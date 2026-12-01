@@ -40,7 +40,7 @@ Langkah-langkah ini mengikuti panduan rclone [Making your own client_id](https:/
 ## Langkah 1: Buat proyek dan aktifkan Google Drive API
 
 1. Masuk ke [Google Cloud console](https://console.cloud.google.com/). Akun Google apa pun bisa dipakai; tidak harus akun pemilik Google Drive yang ingin Anda hubungkan.
-2. Buka pemilih proyek di bagian atas halaman dan buat proyek baru (atau pilih proyek yang sudah ada). Masukkan **Project name** (misalnya `rcloneview-client-id`), lalu klik **Create**. Jika Anda masuk dengan akun Google Workspace, kolom **Organization** juga ditampilkan; biarkan apa adanya.
+2. Buka pemilih proyek di bagian atas halaman dan buat proyek baru (atau pilih proyek yang sudah ada). Masukkan **Project name** (misalnya `rcloneview-client-id`), lalu klik **Create**. Jika Anda masuk dengan akun Google Workspace, kolom **Organization** juga ditampilkan dengan domain organisasi Anda (tangkapan layar di bawah diambil dengan akun Workspace); biarkan apa adanya. Dengan akun Google pribadi (Gmail), tidak ada kolom **Organization**; **Location** menampilkan **No organization**, dan itu juga bisa dibiarkan apa adanya.
 
    <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-new-project.png" alt="Google Cloud New Project page with the project name rcloneview-client-id and the Create button" class="img-large img-center" />
 

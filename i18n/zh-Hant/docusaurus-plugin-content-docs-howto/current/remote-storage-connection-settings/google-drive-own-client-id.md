@@ -40,7 +40,7 @@ author: Jay
 ## 步驟 1：建立專案並啟用 Google Drive API
 
 1. 登入 [Google Cloud 主控台](https://console.cloud.google.com/)。任何 Google 帳戶皆可，不必與要連接的 Google Drive 帳戶相同。
-2. 開啟頁面上方的專案選擇器，建立新專案（也可以選擇現有專案）。輸入 **Project name**（例如 `rcloneview-client-id`），然後點選 **Create**。如果您以 Google Workspace 帳戶登入，還會顯示 **Organization** 欄位，維持原樣即可。
+2. 開啟頁面上方的專案選擇器，建立新專案（也可以選擇現有專案）。輸入 **Project name**（例如 `rcloneview-client-id`），然後點選 **Create**。如果您以 Google Workspace 帳戶登入，還會顯示填有您所屬組織網域的 **Organization** 欄位（下方截圖使用的是 Workspace 帳戶），維持原樣即可。使用個人 Google 帳戶（Gmail）時沒有 **Organization** 欄位，**Location** 顯示為 **No organization**，同樣維持原樣即可。
 
    <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-new-project.png" alt="Google Cloud New Project page with the project name rcloneview-client-id and the Create button" class="img-large img-center" />
 

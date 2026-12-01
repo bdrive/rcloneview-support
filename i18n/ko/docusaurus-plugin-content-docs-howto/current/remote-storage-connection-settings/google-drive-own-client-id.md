@@ -40,7 +40,7 @@ Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클
 ## 1단계: 프로젝트를 만들고 Google Drive API 사용 설정하기
 
 1. [Google Cloud 콘솔](https://console.cloud.google.com/)에 로그인합니다. 어떤 Google 계정이든 상관없으며, 연결하려는 Google Drive의 계정과 같을 필요는 없습니다.
-2. 페이지 위쪽의 프로젝트 선택기를 열고 새 프로젝트를 만듭니다(기존 프로젝트를 선택해도 됩니다). **Project name**(예: `rcloneview-client-id`)을 입력하고 **Create**를 클릭합니다. Google Workspace 계정으로 로그인했다면 **Organization** 칸도 표시되는데, 그대로 두면 됩니다.
+2. 페이지 위쪽의 프로젝트 선택기를 열고 새 프로젝트를 만듭니다(기존 프로젝트를 선택해도 됩니다). **Project name**(예: `rcloneview-client-id`)을 입력하고 **Create**를 클릭합니다. Google Workspace 계정으로 로그인했다면 조직 도메인이 들어간 **Organization** 칸도 표시되는데(아래 스크린샷은 Workspace 계정으로 찍은 것입니다), 그대로 두면 됩니다. 개인 Google 계정(Gmail)에는 **Organization** 칸이 없고 **Location**에 **No organization**이 표시되며, 이것도 그대로 두면 됩니다.
 
    <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-new-project.png" alt="Google Cloud New Project page with the project name rcloneview-client-id and the Create button" class="img-large img-center" />
 

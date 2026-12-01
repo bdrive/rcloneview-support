@@ -40,7 +40,7 @@ Ces étapes suivent le guide de rclone [Making your own client_id](https://rclon
 ## Étape 1 : Créer un projet et activer la Google Drive API
 
 1. Connectez-vous à la [console Google Cloud](https://console.cloud.google.com/). N'importe quel compte Google convient ; il ne doit pas forcément s'agir du compte propriétaire du Google Drive à connecter.
-2. Ouvrez le sélecteur de projet en haut de la page et créez un nouveau projet (ou sélectionnez-en un existant). Saisissez un **Project name** (par exemple `rcloneview-client-id`) et cliquez sur **Create**. Si vous êtes connecté avec un compte Google Workspace, un champ **Organization** s'affiche également ; laissez-le tel quel.
+2. Ouvrez le sélecteur de projet en haut de la page et créez un nouveau projet (ou sélectionnez-en un existant). Saisissez un **Project name** (par exemple `rcloneview-client-id`) et cliquez sur **Create**. Si vous êtes connecté avec un compte Google Workspace, un champ **Organization** s'affiche également avec le domaine de votre organisation (la capture ci-dessous a été prise avec un compte Workspace) ; laissez-le tel quel. Avec un compte Google personnel (Gmail), il n'y a pas de champ **Organization** ; **Location** affiche **No organization**, et vous pouvez également le laisser tel quel.
 
    <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-new-project.png" alt="Google Cloud New Project page with the project name rcloneview-client-id and the Create button" class="img-large img-center" />
 
