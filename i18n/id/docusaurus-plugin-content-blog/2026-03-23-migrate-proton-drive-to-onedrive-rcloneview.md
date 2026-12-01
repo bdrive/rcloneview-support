@@ -41,6 +41,8 @@ Proton Drive dikenal karena privasi dan enkripsi end-to-end-nya, tetapi beberapa
 
 Sebelum memindahkan file, nilai dulu apa yang Anda miliki: struktur folder, izin berbagi, riwayat versi, dan kontrol akses. RcloneView mempertahankan metadata dan timestamp selama migrasi. Beberapa fitur seperti enkripsi end-to-end milik Proton Drive tidak akan ikut terbawa—sebagai gantinya, rencanakan penggunaan model keamanan OneDrive.
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and OneDrive as remotes in RcloneView" class="img-large img-center" />
 
 ## Menyiapkan Proton Drive dan OneDrive

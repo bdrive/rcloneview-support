@@ -40,6 +40,8 @@ import RvCta from '@site/src/components/RvCta';
 
 開啟 **Remote** 分頁並點選 **New Remote**,先新增 Jottacloud,依照帳戶提示操作。接著新增 Proton Drive:它使用你的 Proton 電子郵件和密碼,如果帳戶啟用了雙重驗證,也可選擇輸入 2FA 驗證碼。Proton Drive 支援需要 rclone v1.69 或更新版本——RcloneView 內建的 embedded rclone 符合此要求,你可以在底部列查看版本。
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Jottacloud and Proton Drive remotes in RcloneView" class="img-large img-center" />
 
 儲存兩個遠端後,在兩個 Explorer 面板中開啟它們。對 Jottacloud 的最上層資料夾使用 **Get Size**,查看需要搬移的資料量,並在 Proton Drive 中建立一個目的地資料夾,例如 `Jottacloud-Import`,讓遷移的內容與既有內容分開。

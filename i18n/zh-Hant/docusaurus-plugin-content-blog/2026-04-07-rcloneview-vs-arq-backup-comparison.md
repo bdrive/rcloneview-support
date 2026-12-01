@@ -100,6 +100,8 @@ Arq 支援大約 10 個儲存目的地:Amazon S3、Google Cloud Storage、Dropbo
 
 RcloneView 透過 rclone,支援超過 70 個供應商。除了 Arq 支援的所有項目外,RcloneView 還能連接 Azure Blob Storage、Cloudflare R2、pCloud、Mega、Proton Drive、Jottacloud、Internet Archive、Hetzner Storage Box、OVH、Scaleway 等數十種服務。如果你使用較為特殊或區域性的雲端供應商,RcloneView 更有可能支援它們。
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Open multiple cloud remotes in RcloneView" class="img-large img-center" />
 
 ## 加密方式

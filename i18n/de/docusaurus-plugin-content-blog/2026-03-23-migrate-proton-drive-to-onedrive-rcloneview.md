@@ -41,6 +41,8 @@ Proton Drive ist bekannt für Datenschutz und Ende-zu-Ende-Verschlüsselung, doc
 
 Bevor Sie Dateien verschieben, prüfen Sie, was Sie haben: Ordnerstruktur, Freigabeberechtigungen, Versionsverlauf und Zugriffskontrollen. RcloneView bewahrt Metadaten und Zeitstempel während der Migration. Einige Funktionen wie die Ende-zu-Ende-Verschlüsselung von Proton Drive werden nicht übernommen—planen Sie stattdessen mit dem Sicherheitsmodell von OneDrive.
 
+> **Hinweis zu Proton Drive:** Das rclone-Backend für Proton Drive ist experimentell. Es kann ausfallen oder sich ändern, wenn Proton seinen Dienst aktualisiert. Bewahren Sie daher eine separate Kopie wichtiger Dateien auf und prüfen Sie die Ergebnisse (zum Beispiel mit Compare), bevor Sie sich auf eine Übertragung verlassen.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and OneDrive as remotes in RcloneView" class="img-large img-center" />
 
 ## Proton Drive und OneDrive einrichten

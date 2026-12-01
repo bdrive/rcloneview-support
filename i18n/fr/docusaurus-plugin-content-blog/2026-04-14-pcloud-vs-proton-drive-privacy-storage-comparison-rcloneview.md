@@ -41,6 +41,8 @@ Lorsque la confidentialité est l'exigence première pour le stockage cloud, pCl
 
 **Proton Drive** est exploité par Proton AG en Suisse (avec des centres de données dans l'UE) et nécessite rclone v1.69+ pour y accéder. Dans RcloneView, ajoutez-le via **New Remote → Proton Drive**, en saisissant votre e-mail et mot de passe Proton (et le code 2FA si activé). Le chiffrement de bout en bout de Proton Drive est géré au niveau de l'API — RcloneView télécharge et envoie les fichiers sous leur forme déchiffrée sur votre appareil.
 
+> **Mise en garde concernant Proton Drive :** le backend rclone pour Proton Drive est expérimental. Il peut cesser de fonctionner ou changer lorsque Proton met à jour son service : conservez donc une copie séparée de vos fichiers importants et vérifiez les résultats (par exemple avec Compare) avant de vous fier à un transfert.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding pCloud and Proton Drive as remotes in RcloneView" class="img-large img-center" />
 
 ## Différences pratiques pour la synchronisation et la sauvegarde

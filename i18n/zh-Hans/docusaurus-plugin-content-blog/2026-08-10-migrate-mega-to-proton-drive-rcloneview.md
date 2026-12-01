@@ -39,6 +39,8 @@ import RvCta from '@site/src/components/RvCta';
 
 在 RcloneView 中添加 Mega 只需邮箱和密码凭据 — 无需 OAuth 流程。添加 Proton Drive 的方式相同:邮箱和密码,如果账户启用了两步验证,还需完成可选的两步验证步骤。两个远程都配置完成后,它们会作为独立标签页出现在资源管理器中,你无需离开应用即可浏览任意一方的文件夹结构。如果你的迁移还涉及企业存储,也可以在 FREE 许可下以完整读写权限连接 S3、Azure 或 Backblaze B2。
 
+> **Proton Drive 注意事项：** Proton Drive 的 rclone 后端仍处于实验阶段（experimental）。当 Proton 更新其服务时，它可能会失效或发生变化，因此请为重要文件另存一份副本，并在依赖某次传输之前先检查结果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="在 RcloneView 中为 Mega 或 Proton Drive 添加新的远程" class="img-large img-center" />
 
 两个标签页都打开后,将文件夹从 Mega 面板拖到 Proton Drive 面板会触发远程之间的直接复制 — 数据通过 rclone 在云端之间流式传输,完整文件内容不会以你机器磁盘作为中间环节。

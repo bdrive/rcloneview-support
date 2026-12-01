@@ -45,6 +45,8 @@ Proton Drive menawarkan penyimpanan terenkripsi end-to-end sebagai bagian dari e
 - **Privasi hibrida** — File sensitif di Proton Drive, file yang dibagikan di Google Drive.
 - **Arsip** — Memindahkan file lama Proton Drive ke penyimpanan yang lebih murah (B2, S3 Glacier).
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 ## Menyiapkan Proton Drive di RcloneView
 
 ### Menambahkan Proton Drive sebagai remote

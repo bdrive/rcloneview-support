@@ -39,6 +39,8 @@ Nutzer, die von pCloud zu Proton Drive wechseln, tun dies meist aus demselben Gr
 
 Fügen Sie zuerst pCloud hinzu — es ist ein OAuth-basierter Remote, sodass sich ein Browserfenster zum Anmelden öffnet und RcloneView sich automatisch verbindet, ohne dass API-Schlüssel kopiert werden müssen. Proton Drive benötigt Ihre Konto-E-Mail und Ihr Passwort, mit optionaler Zwei-Faktor-Authentifizierung, falls aktiviert. Sobald beide Remotes konfiguriert sind, erscheinen sie als separate Tabs im Explorer-Panel, und Sie können jeweils einen auf jeder Seite einer geteilten Panel-Ansicht öffnen, um Quell- und Zielordner nebeneinander zu sehen, bevor Sie etwas verschieben.
 
+> **Hinweis zu Proton Drive:** Das rclone-Backend für Proton Drive ist experimentell. Es kann ausfallen oder sich ändern, wenn Proton seinen Dienst aktualisiert. Bewahren Sie daher eine separate Kopie wichtiger Dateien auf und prüfen Sie die Ergebnisse (zum Beispiel mit Compare), bevor Sie sich auf eine Übertragung verlassen.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Connecting pCloud and Proton Drive as remotes in RcloneView" class="img-large img-center" />
 
 ## Dateien von Cloud zu Cloud übertragen

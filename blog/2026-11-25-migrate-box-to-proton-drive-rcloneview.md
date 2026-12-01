@@ -42,6 +42,8 @@ Open **Remote tab > New Remote** and add Box first. Box uses OAuth, so a browser
 
 Next, add Proton Drive with your Proton email and password, plus a 2FA code if your account has it enabled. Proton Drive support requires rclone v1.69 or later; the embedded rclone bundled with RcloneView meets that, and the footer shows the version in use.
 
+> **Proton Drive caution:** The rclone backend for Proton Drive is experimental. It may break or change when Proton updates its service, so keep a separate copy of important files and check the results (for example with Compare) before you rely on a transfer.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Box and Proton Drive remotes in RcloneView" class="img-large img-center" />
 
 ## Plan the Transfer

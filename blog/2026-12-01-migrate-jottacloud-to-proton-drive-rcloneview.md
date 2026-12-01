@@ -40,6 +40,8 @@ Many Jottacloud users who decide to consolidate into Proton Drive end up downloa
 
 Open the **Remote** tab and click **New Remote** to add Jottacloud first, following the prompts for your account. Then add Proton Drive: it uses your Proton email and password, with an optional 2FA code if your account has two-factor authentication enabled. Proton Drive support requires rclone v1.69 or later — the embedded rclone that ships with RcloneView meets this, and you can check the version in the footer.
 
+> **Proton Drive caution:** The rclone backend for Proton Drive is experimental. It may break or change when Proton updates its service, so keep a separate copy of important files and check the results (for example with Compare) before you rely on a transfer.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Jottacloud and Proton Drive remotes in RcloneView" class="img-large img-center" />
 
 Once both remotes are saved, open them in two Explorer panels. Use **Get Size** on your top-level Jottacloud folders to see how much data you are moving, and create a destination folder such as `Jottacloud-Import` in Proton Drive so the migrated content stays separate from anything already there.

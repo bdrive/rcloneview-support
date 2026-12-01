@@ -100,6 +100,8 @@ Arq unterstützt etwa 10 Speicherziele: Amazon S3, Google Cloud Storage, Dropbox
 
 RcloneView unterstützt über rclone mehr als 70 Anbieter. Zusätzlich zu allem, was Arq unterstützt, verbindet sich RcloneView mit Azure Blob Storage, Cloudflare R2, pCloud, Mega, Proton Drive, Jottacloud, Internet Archive, Hetzner Storage Box, OVH, Scaleway und Dutzenden weiteren. Wenn Sie spezialisierte oder regionale Cloud-Anbieter nutzen, ist die Wahrscheinlichkeit, dass RcloneView diese unterstützt, deutlich höher.
 
+> **Hinweis zu Proton Drive:** Das rclone-Backend für Proton Drive ist experimentell. Es kann ausfallen oder sich ändern, wenn Proton seinen Dienst aktualisiert. Bewahren Sie daher eine separate Kopie wichtiger Dateien auf und prüfen Sie die Ergebnisse (zum Beispiel mit Compare), bevor Sie sich auf eine Übertragung verlassen.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Open multiple cloud remotes in RcloneView" class="img-large img-center" />
 
 ## Verschlüsselungsansätze

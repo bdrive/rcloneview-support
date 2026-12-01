@@ -39,6 +39,8 @@ import RvCta from '@site/src/components/RvCta';
 
 Proton Drive 使用憑證輸入方式：新增遠端，選擇 Proton Drive，輸入電子郵件和密碼；若已啟用兩步驟驗證，還需輸入 2FA 驗證碼。Proton Drive 支援需要 rclone v1.69 或更新版本。RcloneView 內建 rclone，因此若遠端建立失敗，請在頁尾檢查版本。
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 Dropbox 使用瀏覽器 OAuth。RcloneView 會開啟登入頁面，您核准存取後，遠端便會自動連接。
 
 <img src="/support/images/en/blog/new-remote.png" alt="在 RcloneView 中新增 Proton Drive 和 Dropbox 遠端" class="img-large img-center" />

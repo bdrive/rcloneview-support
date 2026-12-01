@@ -42,6 +42,8 @@ Enkripsi end-to-end milik Proton Drive menjadikannya platform penyimpanan yang t
 
 Menambahkan Proton Drive sebagai remote memerlukan rclone v1.69 atau lebih baru — yang secara default sudah dipenuhi oleh rclone bawaan RcloneView. Buka tab Remote > New Remote, pilih Proton Drive, lalu masukkan email dan kata sandi akun Proton Anda. Jika autentikasi dua faktor diaktifkan, Anda juga akan diminta memasukkan kode 2FA.
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 Untuk Google Drive, pilih Google Drive dan selesaikan alur OAuth di browser. Kedua remote akan muncul di file explorer RcloneView setelah dikonfigurasi. Buka Proton Drive dan Google Drive berdampingan pada tampilan dual-panel untuk menilai cakupan migrasi.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and Google Drive remotes in RcloneView" class="img-large img-center" />

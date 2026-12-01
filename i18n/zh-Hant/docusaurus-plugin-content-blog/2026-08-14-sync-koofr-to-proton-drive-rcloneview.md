@@ -40,6 +40,8 @@ Koofr 是一項歐洲雲端儲存服務,也能整合其他帳戶;而 Proton Driv
 
 在 Remote Manager 中使用帳戶憑證將 Koofr 新增為遠端,接著對 Proton Drive 重複相同流程,後者透過你的 Proton 電子郵件、密碼以及選用的雙重驗證碼進行身分驗證。兩個遠端都會在檔案總管中顯示為獨立分頁,因此在設定傳輸之前,你可以在一個面板開啟 Koofr,在另一個面板開啟 Proton Drive 直接比對。
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="在 RcloneView 中將 Koofr 與 Proton Drive 新增為遠端" class="img-large img-center" />
 
 即使是 FREE 授權,也能對 S3、Azure 或 Backblaze B2 進行完整的讀寫連線,因此 Koofr 到 Proton Drive 的同步可以與你已經執行的任何物件儲存備份並存,全部都在同一個視窗中完成。

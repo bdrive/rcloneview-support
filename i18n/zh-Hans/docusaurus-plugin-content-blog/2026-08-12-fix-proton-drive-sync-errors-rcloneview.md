@@ -39,6 +39,8 @@ Proton Drive 通过电子邮件、密码和可选的双重验证码连接到 Rcl
 
 如果 Proton Drive 远程连接失败，请先在 Remote Manager 中重新检查输入的电子邮件和密码——与 OAuth 提供商不同，这里没有浏览器重新登录可以回退，因此一旦 Proton 密码更改，该远程连接会在你手动编辑之前一直悄然失效。如果你的 Proton 账户启用了双重验证，请确保及时输入验证码，因为 2FA 验证码很快会过期，过期的验证码会产生与密码错误相同的通用身份验证错误。
 
+> **Proton Drive 注意事项：** Proton Drive 的 rclone 后端仍处于实验阶段（experimental）。当 Proton 更新其服务时，它可能会失效或发生变化，因此请为重要文件另存一份副本，并在依赖某次传输之前先检查结果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="在 RcloneView Remote Manager 中编辑 Proton Drive 凭据" class="img-large img-center" />
 
 RcloneView 在 Windows、macOS 和 Linux 上使用同一窗口挂载和同步 Proton Drive——因此修复一次凭据后，无需针对每个平台重新配置即可应用到你已配置该远程的所有位置。

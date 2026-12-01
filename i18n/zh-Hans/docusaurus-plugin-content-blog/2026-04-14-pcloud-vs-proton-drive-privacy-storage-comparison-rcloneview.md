@@ -41,6 +41,8 @@ import RvCta from '@site/src/components/RvCta';
 
 **Proton Drive** 由 Proton AG 在瑞士运营（数据中心位于欧盟），需要 rclone v1.69 以上版本才能访问。在 RcloneView 中，通过**新建远程 → Proton Drive**添加，输入你的 Proton 邮箱和密码（如启用了双因素认证，还需输入 2FA 验证码）。Proton Drive 的端到端加密在 API 层面处理——RcloneView 会在你的设备上以解密后的形式下载和上传文件。
 
+> **Proton Drive 注意事项：** Proton Drive 的 rclone 后端仍处于实验阶段（experimental）。当 Proton 更新其服务时，它可能会失效或发生变化，因此请为重要文件另存一份副本，并在依赖某次传输之前先检查结果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding pCloud and Proton Drive as remotes in RcloneView" class="img-large img-center" />
 
 ## 同步与备份方面的实际差异

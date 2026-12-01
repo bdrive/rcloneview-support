@@ -40,6 +40,8 @@ Proton Drive는 강력한 종단간 암호화와 프라이버시 우선 스토�
 
 마이그레이션 전에 RcloneView에서 두 클라우드 리모트를 모두 구성하세요. 먼저 Proton Drive 계정을 추가합니다. 메뉴 바의 Remote 탭으로 이동해 New Remote를 클릭합니다. 제공업체 목록에서 Proton Drive를 선택하고 Proton 계정 이메일과 비밀번호를 입력합니다. 2단계 인증을 사용 중이라면 RcloneView가 설정 중에 2FA 코드를 요청합니다. Proton Drive 지원을 위해서는 rclone v1.69 이상이 필요하지만, RcloneView에 내장된 rclone이 이를 자동으로 처리합니다.
 
+> **Proton Drive 주의:** Proton Drive용 rclone 백엔드는 실험적(experimental) 기능입니다. Proton이 서비스를 변경하면 동작하지 않거나 동작 방식이 바뀔 수 있으므로, 중요한 파일은 별도 사본을 보관하고 전송 결과를 (예: Compare로) 확인한 뒤에 사용하세요.
+
 다음으로 Backblaze B2 리모트를 추가합니다. New Remote를 다시 클릭하고 Backblaze B2를 선택합니다. Backblaze B2 콘솔의 App Keys에서 생성한 Application Key ID와 Application Key가 필요합니다. 마이그레이션 대상으로 사용할 특정 버킷으로 키의 범위를 제한하거나, 설정 중에 새 버킷을 생성할 계획이라면 계정 전체 액세스 권한을 부여하세요.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and Backblaze B2 remotes in RcloneView" class="img-large img-center" />

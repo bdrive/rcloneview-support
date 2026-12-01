@@ -43,6 +43,8 @@ Daten liegen selten nur an einem Ort. Teams bearbeiten gemeinsam Dokumente in **
 - Share-Links und Versionierung, ohne die Kontrolle abzugeben  
 - In RcloneView über das Proton-Backend unterstützt (Durchsuchen, Kopieren, Synchronisation)
 
+> **Hinweis zu Proton Drive:** Das rclone-Backend für Proton Drive ist experimentell. Es kann ausfallen oder sich ändern, wenn Proton seinen Dienst aktualisiert. Bewahren Sie daher eine separate Kopie wichtiger Dateien auf und prüfen Sie die Ergebnisse (zum Beispiel mit Compare), bevor Sie sich auf eine Übertragung verlassen.
+
 **Kollaborations-Clouds im Überblick (Google Drive / OneDrive)**  
 - Dokumente und Tabellen in Echtzeit gemeinsam bearbeiten  
 - Organisationsweites Teilen und Suchen  

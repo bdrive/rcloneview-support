@@ -40,6 +40,8 @@ Koofr는 다른 계정을 통합할 수도 있는 유럽의 클라우드 스토�
 
 Remote Manager를 통해 계정 자격 증명으로 Koofr를 리모트로 추가한 다음, Proton 이메일, 비밀번호, 선택적 2단계 인증 코드로 인증하는 Proton Drive에 대해서도 동일한 과정을 반복하세요. 두 리모트 모두 탐색기에 별도의 탭으로 표시되므로, 전송을 설정하기 전에 한 패널에서 Koofr를, 다른 패널에서 Proton Drive를 열어 나란히 비교할 수 있습니다.
 
+> **Proton Drive 주의:** Proton Drive용 rclone 백엔드는 실험적(experimental) 기능입니다. Proton이 서비스를 변경하면 동작하지 않거나 동작 방식이 바뀔 수 있으므로, 중요한 파일은 별도 사본을 보관하고 전송 결과를 (예: Compare로) 확인한 뒤에 사용하세요.
+
 <img src="/support/images/en/blog/new-remote.png" alt="RcloneView에서 Koofr와 Proton Drive를 리모트로 추가하기" class="img-large img-center" />
 
 FREE 라이선스에서도 S3, Azure, Backblaze B2를 완전한 읽기/쓰기로 연결할 수 있으므로, Koofr에서 Proton Drive로의 동기화가 이미 실행 중인 오브젝트 스토리지 백업과 나란히, 모두 같은 창에서 이루어집니다.

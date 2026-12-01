@@ -45,6 +45,8 @@ Antes de transferir archivos, agrega ambas cuentas en la nube a RcloneView. Ve a
 
 Repite el proceso para Proton Drive: selecciona **Proton Drive** en la lista de remotos, ingresa tu dirección de correo electrónico y contraseña de Proton. Si tienes habilitada la autenticación de dos factores, ingresa el código cuando se te solicite. El binario de rclone incorporado en RcloneView admite Proton Drive de forma nativa (requiere rclone v1.69+, que viene incluido). Una vez agregados ambos remotos, aparecerán como pestañas en el explorador de archivos de doble panel.
 
+> **Precaución sobre Proton Drive:** El backend de rclone para Proton Drive es experimental. Puede dejar de funcionar o cambiar cuando Proton actualice su servicio, así que conserva una copia aparte de tus archivos importantes y comprueba los resultados (por ejemplo, con Compare) antes de confiar en una transferencia.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Dropbox and Proton Drive as remotes in RcloneView" class="img-large img-center" />
 
 ## Planificar la migración con Comparar carpetas

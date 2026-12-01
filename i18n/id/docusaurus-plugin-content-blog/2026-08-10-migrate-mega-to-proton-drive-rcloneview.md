@@ -39,6 +39,8 @@ Pengguna yang beralih dari Mega ke Proton Drive — atau menggabungkan keduanya 
 
 Mega ditambahkan di RcloneView dengan kredensial email dan kata sandi — tidak diperlukan alur OAuth terpisah. Proton Drive ditambahkan dengan cara yang sama: email dan kata sandi, dengan langkah autentikasi dua faktor opsional jika diaktifkan pada akun tersebut. Setelah kedua remote dikonfigurasi, keduanya muncul sebagai tab terpisah di Explorer, dan Anda dapat menelusuri struktur folder salah satunya tanpa keluar dari aplikasi. Hubungkan juga S3, Azure, atau Backblaze B2 dengan akses baca/tulis penuh pada lisensi FREE, jika sebagian migrasi Anda juga menyangkut penyimpanan bisnis.
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Menambahkan remote baru untuk Mega atau Proton Drive di RcloneView" class="img-large img-center" />
 
 Dengan kedua tab terbuka, menyeret folder dari panel Mega ke panel Proton Drive memicu penyalinan langsung antar-remote — data mengalir cloud-ke-cloud melalui rclone, tanpa melalui disk mesin Anda sebagai langkah perantara untuk keseluruhan isi file.

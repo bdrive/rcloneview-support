@@ -40,6 +40,8 @@ Proton Drive menawarkan enkripsi end-to-end yang kuat dan penyimpanan yang mengu
 
 Sebelum melakukan migrasi, konfigurasikan kedua remote cloud di RcloneView. Mulai dengan menambahkan akun Proton Drive Anda: buka tab Remote di menu bar dan klik New Remote. Pilih Proton Drive dari daftar provider lalu masukkan email dan password akun Proton Anda. Jika Anda mengaktifkan autentikasi dua faktor, RcloneView akan meminta kode 2FA Anda selama proses setup. Dukungan Proton Drive membutuhkan rclone v1.69 atau versi yang lebih baru — rclone bawaan RcloneView menangani hal ini secara otomatis.
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 Selanjutnya, tambahkan remote Backblaze B2 Anda. Klik New Remote lagi dan pilih Backblaze B2. Anda memerlukan Application Key ID dan Application Key, yang dibuat dari konsol Backblaze B2 di bagian App Keys. Batasi cakupan key tersebut ke bucket spesifik yang ingin Anda jadikan tujuan migrasi, atau berikan akses ke seluruh akun jika Anda berencana membuat bucket baru selama proses setup.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and Backblaze B2 remotes in RcloneView" class="img-large img-center" />

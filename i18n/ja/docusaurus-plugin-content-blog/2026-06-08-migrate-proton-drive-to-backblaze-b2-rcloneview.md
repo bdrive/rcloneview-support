@@ -40,6 +40,8 @@ Proton Driveは強力なエンドツーエンド暗号化とプライバシー�
 
 移行を行う前に、RcloneViewで両方のクラウドリモートを設定します。まずProton Driveアカウントを追加しましょう。メニューバーのRemoteタブに移動し、New Remoteをクリックします。プロバイダーリストからProton Driveを選択し、Protonアカウントのメールアドレスとパスワードを入力します。二要素認証を有効にしている場合、RcloneViewはセットアップ中に2FAコードの入力を求めます。Proton Driveのサポートにはrclone v1.69以降が必要ですが、RcloneViewに組み込まれたrcloneが自動的に処理します。
 
+> **Proton Driveに関する注意:** Proton Drive用のrcloneバックエンドは実験的(experimental)な機能です。Protonがサービスを更新すると動作しなくなったり挙動が変わったりする可能性があるため、重要なファイルは別のコピーを保管し、転送結果を(たとえばCompareで)確認してから利用してください。
+
 次に、Backblaze B2のリモートを追加します。再度New Remoteをクリックし、Backblaze B2を選択します。Backblaze B2コンソールのApp Keysから生成したApplication Key IDとApplication Keyが必要です。移行先として使用する特定のバケットにキーのスコープを限定するか、セットアップ中に新しいバケットを作成する予定であればアカウント全体へのアクセスを許可してください。
 
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and Backblaze B2 remotes in RcloneView" class="img-large img-center" />

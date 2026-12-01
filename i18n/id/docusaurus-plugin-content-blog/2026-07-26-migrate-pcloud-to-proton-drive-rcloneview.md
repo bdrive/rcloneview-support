@@ -39,6 +39,8 @@ Pengguna yang beralih dari pCloud ke Proton Drive biasanya melakukannya karena a
 
 Tambahkan pCloud terlebih dahulu — ini adalah remote berbasis OAuth, sehingga jendela browser akan terbuka untuk login dan RcloneView terhubung secara otomatis, tanpa perlu menyalin kunci API. Proton Drive memerlukan email dan kata sandi akun Anda, dengan 2FA opsional jika Anda mengaktifkannya. Setelah kedua remote dikonfigurasi, keduanya muncul sebagai tab terpisah di panel Explorer, dan Anda dapat membuka satu di setiap sisi tampilan panel terbagi untuk melihat folder sumber dan tujuan berdampingan sebelum memindahkan apa pun.
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Connecting pCloud and Proton Drive as remotes in RcloneView" class="img-large img-center" />
 
 ## Mentransfer File dari Cloud ke Cloud

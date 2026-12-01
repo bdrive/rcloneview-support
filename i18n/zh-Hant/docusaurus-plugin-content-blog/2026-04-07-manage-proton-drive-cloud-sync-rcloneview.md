@@ -45,6 +45,8 @@ Proton Drive 是 Proton 推出的加密雲端儲存服務，Proton 也是 Proton
 
 Proton Drive 的網頁版與桌面應用程式能妥善處理基本的檔案管理，但不支援跨雲端操作。透過 RcloneView，您可以解鎖 Proton 原生工具無法提供的功能：
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 - **瀏覽 Proton Drive 儲存空間**：在熟悉的雙面板檔案管理員中導覽資料夾、檢視檔案大小，並以視覺化方式管理您的加密資料庫。
 - **將 Proton Drive 與 Google Drive、OneDrive 或 S3 同步**——在協作工具中保留工作副本，同時維持注重隱私的主要副本。
 - **排程自動化備份**：從其他雲端備份至 Proton Drive，善用其加密功能作為安全的備份目的地。

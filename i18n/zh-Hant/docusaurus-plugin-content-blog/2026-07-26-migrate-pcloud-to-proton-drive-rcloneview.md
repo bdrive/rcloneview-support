@@ -39,6 +39,8 @@ import RvCta from '@site/src/components/RvCta';
 
 先新增 pCloud —— 它是以 OAuth 為基礎的遠端,會彈出瀏覽器視窗進行登入,RcloneView 隨即自動連線,不必複製任何 API 金鑰。Proton Drive 需要你的帳戶電子郵件與密碼,若已啟用雙重驗證,也可選擇性使用。兩個遠端都設定完成後,會以獨立分頁的形式出現在 Explorer 面板中,你可以在分割面板檢視中一側開啟一個,在搬移任何內容之前並排查看來源資料夾與目的資料夾。
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Connecting pCloud and Proton Drive as remotes in RcloneView" class="img-large img-center" />
 
 ## 在雲端與雲端之間傳輸檔案

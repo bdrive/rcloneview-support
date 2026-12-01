@@ -41,6 +41,8 @@ Proton Drive はプライバシーとエンドツーエンド暗号化で知ら�
 
 ファイルを移動する前に、フォルダ構造、共有権限、バージョン履歴、アクセス制御など、現状を把握しておきましょう。RcloneView は移行中にメタデータとタイムスタンプを保持します。Proton Drive のエンドツーエンド暗号化のような一部の機能は引き継がれないため、代わりに OneDrive のセキュリティモデルに合わせて計画を立ててください。
 
+> **Proton Driveに関する注意:** Proton Drive用のrcloneバックエンドは実験的(experimental)な機能です。Protonがサービスを更新すると動作しなくなったり挙動が変わったりする可能性があるため、重要なファイルは別のコピーを保管し、転送結果を(たとえばCompareで)確認してから利用してください。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and OneDrive as remotes in RcloneView" class="img-large img-center" />
 
 ## Proton Drive と OneDrive のセットアップ

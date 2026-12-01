@@ -43,6 +43,8 @@ Data jarang hanya berada di satu tempat. Tim melakukan co-editing di **Google Dr
 - Berbagi tautan dan versioning tanpa kehilangan kendali  
 - Didukung di RcloneView melalui backend Proton (browse, copy, sinkronisasi)
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 **Memahami cloud kolaborasi (Google Drive / OneDrive)**  
 - Pengeditan dokumen dan spreadsheet secara real-time  
 - Berbagi dan pencarian di seluruh organisasi  

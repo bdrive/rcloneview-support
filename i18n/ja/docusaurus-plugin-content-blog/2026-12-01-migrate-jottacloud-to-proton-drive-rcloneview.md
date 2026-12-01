@@ -40,6 +40,8 @@ Proton Driveへの集約を決めたJottacloudユーザーの多くは、すべ�
 
 **Remote**タブを開き、**New Remote**をクリックしてまずJottacloudを追加し、アカウントの案内に従います。次にProton Driveを追加します。Protonのメールアドレスとパスワードを使用し、アカウントで2要素認証が有効な場合は任意で2FAコードを入力します。Proton Driveのサポートにはrclone v1.69以降が必要です。RcloneViewに同梱されているembedded rcloneはこの条件を満たしており、フッターでバージョンを確認できます。
 
+> **Proton Driveに関する注意:** Proton Drive用のrcloneバックエンドは実験的(experimental)な機能です。Protonがサービスを更新すると動作しなくなったり挙動が変わったりする可能性があるため、重要なファイルは別のコピーを保管し、転送結果を(たとえばCompareで)確認してから利用してください。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Jottacloud and Proton Drive remotes in RcloneView" class="img-large img-center" />
 
 両方のリモートを保存したら、2つのExplorerパネルで開きます。Jottacloudの最上位フォルダで**Get Size**を使って移動するデータ量を確認し、Proton Driveに`Jottacloud-Import`のような移行先フォルダを作成して、移行したコンテンツを既存のものと分けておきましょう。

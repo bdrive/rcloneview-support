@@ -100,6 +100,8 @@ Arqは約10のストレージ先に対応しています:Amazon S3、Google Clou
 
 RcloneViewはrcloneを通じて70以上のプロバイダーに対応しています。Arqがサポートするものすべてに加えて、RcloneViewはAzure Blob Storage、Cloudflare R2、pCloud、Mega、Proton Drive、Jottacloud、Internet Archive、Hetzner Storage Box、OVH、Scalewayなど、数十のプロバイダーに接続できます。特殊なプロバイダーや地域限定のクラウドプロバイダーを利用している場合、RcloneViewが対応している可能性がはるかに高いです。
 
+> **Proton Driveに関する注意:** Proton Drive用のrcloneバックエンドは実験的(experimental)な機能です。Protonがサービスを更新すると動作しなくなったり挙動が変わったりする可能性があるため、重要なファイルは別のコピーを保管し、転送結果を(たとえばCompareで)確認してから利用してください。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Open multiple cloud remotes in RcloneView" class="img-large img-center" />
 
 ## 暗号化のアプローチ

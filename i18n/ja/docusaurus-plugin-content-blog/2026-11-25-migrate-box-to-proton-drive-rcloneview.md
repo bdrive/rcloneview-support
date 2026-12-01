@@ -42,6 +42,8 @@ import RvCta from '@site/src/components/RvCta';
 
 次に、Proton のメールアドレスとパスワード、アカウントで 2FA を有効にしている場合は 2FA コードを使って Proton Drive を追加します。Proton Drive のサポートには rclone v1.69 以降が必要です。RcloneView に同梱されている組み込み rclone はこの要件を満たしており、使用中のバージョンはフッターに表示されます。
 
+> **Proton Driveに関する注意:** Proton Drive用のrcloneバックエンドは実験的(experimental)な機能です。Protonがサービスを更新すると動作しなくなったり挙動が変わったりする可能性があるため、重要なファイルは別のコピーを保管し、転送結果を(たとえばCompareで)確認してから利用してください。
+
 <img src="/support/images/en/blog/new-remote.png" alt="RcloneView で Box と Proton Drive のリモートを追加" class="img-large img-center" />
 
 ## 転送を計画する

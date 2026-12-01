@@ -39,6 +39,8 @@ Proton Drive에서 Dropbox로 옮기는 이유는 대개 협업입니다. 공유
 
 Proton Drive는 자격 증명 입력 방식을 사용합니다. 새 리모트를 추가하고 Proton Drive를 선택한 뒤 이메일과 비밀번호를 입력하고, 2단계 인증을 켜 두었다면 2FA 코드도 입력하세요. Proton Drive 지원에는 rclone v1.69 이상이 필요합니다. RcloneView에는 rclone이 내장되어 있으므로, 리모트 생성에 실패하면 하단의 버전을 확인해 보세요.
 
+> **Proton Drive 주의:** Proton Drive용 rclone 백엔드는 실험적(experimental) 기능입니다. Proton이 서비스를 변경하면 동작하지 않거나 동작 방식이 바뀔 수 있으므로, 중요한 파일은 별도 사본을 보관하고 전송 결과를 (예: Compare로) 확인한 뒤에 사용하세요.
+
 Dropbox는 브라우저 OAuth를 사용합니다. RcloneView가 로그인 페이지를 열면 접근을 승인하는 것만으로 리모트가 자동으로 연결됩니다.
 
 <img src="/support/images/en/blog/new-remote.png" alt="RcloneView에서 Proton Drive와 Dropbox 리모트 추가하기" class="img-large img-center" />

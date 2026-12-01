@@ -45,6 +45,8 @@ Proton Drive propose un stockage chiffré de bout en bout au sein de l'écosyst�
 - **Confidentialité hybride** — Fichiers sensibles sur Proton Drive, fichiers partagés sur Google Drive.
 - **Archivage** — Déplacer les anciens fichiers Proton Drive vers un stockage moins coûteux (B2, S3 Glacier).
 
+> **Mise en garde concernant Proton Drive :** le backend rclone pour Proton Drive est expérimental. Il peut cesser de fonctionner ou changer lorsque Proton met à jour son service : conservez donc une copie séparée de vos fichiers importants et vérifiez les résultats (par exemple avec Compare) avant de vous fier à un transfert.
+
 ## Configurer Proton Drive dans RcloneView
 
 ### Ajouter Proton Drive comme distant

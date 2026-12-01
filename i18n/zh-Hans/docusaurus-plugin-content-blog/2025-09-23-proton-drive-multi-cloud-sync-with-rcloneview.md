@@ -43,6 +43,8 @@ import RvCta from '@site/src/components/RvCta';
 - 在不放弃控制权的前提下共享链接和管理版本  
 - RcloneView 通过 Proton 后端提供支持(浏览、复制、同步)
 
+> **Proton Drive 注意事项：** Proton Drive 的 rclone 后端仍处于实验阶段（experimental）。当 Proton 更新其服务时，它可能会失效或发生变化，因此请为重要文件另存一份副本，并在依赖某次传输之前先检查结果（例如使用 Compare）。
+
 **了解协作类云存储(Google Drive / OneDrive)**  
 - 实时编辑文档和电子表格  
 - 组织范围内的共享与搜索  

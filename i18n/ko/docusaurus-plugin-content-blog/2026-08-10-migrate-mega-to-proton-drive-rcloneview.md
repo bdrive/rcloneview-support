@@ -39,6 +39,8 @@ Mega에서 Proton Drive로 전환하거나 두 서비스를 하나의 개인정�
 
 RcloneView에서 Mega는 이메일과 비밀번호 자격 증명으로 추가됩니다 — 별도의 OAuth 흐름이 필요하지 않습니다. Proton Drive도 동일한 방식으로 추가됩니다: 이메일과 비밀번호, 계정에 활성화된 경우 선택적인 2단계 인증 단계가 포함됩니다. 두 리모트가 모두 구성되면 탐색기(Explorer)에서 별도의 탭으로 표시되며, 앱을 벗어나지 않고도 각각의 폴더 구조를 탐색할 수 있습니다. 마이그레이션의 일부가 비즈니스 스토리지에도 관련된다면, FREE 라이선스로 전체 읽기/쓰기가 가능한 S3, Azure 또는 Backblaze B2도 함께 연결할 수 있습니다.
 
+> **Proton Drive 주의:** Proton Drive용 rclone 백엔드는 실험적(experimental) 기능입니다. Proton이 서비스를 변경하면 동작하지 않거나 동작 방식이 바뀔 수 있으므로, 중요한 파일은 별도 사본을 보관하고 전송 결과를 (예: Compare로) 확인한 뒤에 사용하세요.
+
 <img src="/support/images/en/blog/new-remote.png" alt="RcloneView에서 Mega 또는 Proton Drive용 새 리모트 추가하기" class="img-large img-center" />
 
 두 탭이 모두 열려 있는 상태에서 Mega 패널에서 Proton Drive 패널로 폴더를 드래그하면 리모트 간 직접 복사가 트리거됩니다 — 데이터는 전체 파일 내용에 대해 중간 단계로 사용자의 기기 디스크를 거치지 않고 rclone을 통해 클라우드 간에 스트리밍됩니다.

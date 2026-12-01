@@ -39,6 +39,8 @@ import RvCta from '@site/src/components/RvCta';
 - 跨平台存取，支援分享連結與檔案版本控制  
 - 由 rclone 的 Proton 後端支援，因此您可以透過 RcloneView 瀏覽、複製與同步
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 **認識您的硬碟**  
 - 大型資料夾、巢狀結構與多重版本相當常見  
 - 可靠的工具（續傳、比較、選擇性複製）讓遷移過程更順暢

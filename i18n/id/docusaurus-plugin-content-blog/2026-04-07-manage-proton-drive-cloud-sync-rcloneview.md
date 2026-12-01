@@ -45,6 +45,8 @@ Konsekuensinya, Proton Drive beroperasi agak terpisah dari ekosistem cloud yang 
 
 Aplikasi web dan desktop Proton Drive menangani manajemen file dasar dengan baik, tetapi tidak mendukung operasi lintas-cloud. Dengan RcloneView Anda membuka kemampuan yang tidak dapat ditawarkan oleh alat bawaan Proton:
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 - **Telusuri penyimpanan Proton Drive** dalam pengelola file dua panel yang familier — navigasi folder, periksa ukuran file, dan kelola pustaka terenkripsi Anda secara visual.
 - **Sinkronkan Proton Drive dengan Google Drive, OneDrive, atau S3** — pertahankan salinan kerja di alat kolaborasi sambil menjaga salinan induk yang mengutamakan privasi.
 - **Jadwalkan pencadangan otomatis** dari cloud lain ke Proton Drive, memanfaatkan enkripsinya sebagai tujuan pencadangan yang aman.
