@@ -18,6 +18,18 @@ test('미지원 서비스명은 단어 경계로만 잡는다', () => {
   assert.equal(findTextHits('Sync TeraBox to Dropbox').length, 1);
   assert.equal(findTextHits('Sync TeraBox to Dropbox')[0].service, 'TeraBox');
   assert.equal(findTextHits('rename the filename first').length, 0); // "filen" 오탐 금지
+  // 2026-12-01: Filen·Internxt 는 rclone v1.76.0 번들에 백엔드가 있어 허용
+  assert.equal(findTextHits('Back up Filen to B2').length, 0);
+  assert.equal(findTextHits('Internxt Drive').length, 0);
+  // ShareFile·Linkbox 는 deprecated (rclone tier 5) — 블로그가 다루지 않는다
+  assert.equal(findTextHits('Sync ShareFile to OneDrive').length, 1);
+  assert.equal(findTextHits('Sync ShareFile to OneDrive')[0].service, 'ShareFile');
+  assert.equal(findTextHits('Linkbox mirror').length, 1);
+  assert.equal(findTextHits('Linkbox mirror')[0].service, 'Linkbox');
+  assert.equal(findTextHits('Migrate Citrix Share File to Box').length, 1);
+  // 일반 영어·인도네시아어 "share file" 은 서비스명이 아니다
+  assert.equal(findTextHits('- share file without account').length, 0);
+  assert.equal(findTextHits('Azure Files memberikan share file SMB yang dikelola').length, 0);
 });
 
 test('Google Photos 기존 라이브러리 전체를 받는다는 문구는 잡는다', () => {

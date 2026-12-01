@@ -25,7 +25,7 @@ import path from 'node:path';
 import process from 'node:process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-// 서비스명 → 검출 정규식 (단어 경계 필수: "filen" 이 "filename" 에 걸리지 않게)
+// 서비스명 → 검출 정규식 (단어 경계 필수: 서비스명이 다른 단어 일부에 걸리지 않게)
 const BLACKLIST = [
   ['TeraBox',        /\bterabox\b/i],
   ['Baidu Netdisk',  /\bbaidu\b/i],
@@ -33,13 +33,17 @@ const BLACKLIST = [
   ['Degoo',          /\bdegoo\b/i],
   ['Sync.com',       /\bsync\.com\b/i],
   ['Tresorit',       /\btresorit\b/i],
-  ['Internxt',       /\binternxt\b/i],
-  ['Filen',          /\bfilen\b(?!\w)/i],
+  // Filen·Internxt 는 제거: rclone v1.76.0 번들에 백엔드 있음, 2026-12-01
   ['Icedrive',       /\bicedrive\b/i],   // rclone 백엔드 없음, WebDAV 도 2026-04 부터 폐지 중
   ['Hubic',          /\bhubic\b/i],      // rclone 백엔드 제거 + 서비스 종료
   ['NordLocker',     /\bnordlocker\b/i],
   ['Amazon Drive',   /\bamazon\s+(cloud\s+)?drive\b/i], // 2023 종료
   ['Zippyshare',     /\bzippyshare\b/i], // 2023 종료
+  // ShareFile: rclone tier 5 (deprecated) — Feature Spec §10 에서 제외.
+  // 붙여 쓴 "ShareFile" 또는 "Citrix Share File" 만 잡는다 (일반 영어 "share file",
+  // 인도네시아어 "share file"(=file share) 오탐 방지)
+  ['ShareFile',      /\bsharefile\b|\bcitrix\s+share\s?file\b/i],
+  ['Linkbox',        /\blinkbox\b/i],      // rclone tier 5 (deprecated) — Feature Spec §10 에서 제외
 ];
 
 // Google Photos — 기존 라이브러리 전체를 내려받을 수 있다는 약속 (Feature Spec 19.5)
