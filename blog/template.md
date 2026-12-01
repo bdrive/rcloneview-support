@@ -21,9 +21,9 @@ Use this when generating new RcloneView articles. Keep CTAs, imports, imagery, a
 ## Writing Tips
 
 - Always follow the `CTA & Component Template (required)` rules (imports, RvCta block, `<CloudSupportGrid />`).
-- From the GUI Image Reference list, place the image link that best matches the section you’re writing.
+- For app screenshots, use the capture catalog (see `RcloneView App Screenshots — Capture Catalog`).
 - Add related guide links from the How-to list that match the topic you’re covering.
-- For existing documents, replace images with the closest matches from the image list.
+- For existing documents, keep their current images; they still exist under `static/images/en/`.
 - For existing documents, add or swap guide links using the closest matches from the How-to list.
 
 <!-- truncate -->
@@ -39,54 +39,9 @@ Use this when generating new RcloneView articles. Keep CTAs, imports, imagery, a
 - After `<!-- truncate -->`, insert the RvCta block above.
 - End the document with `<CloudSupportGrid />` on its own line.
 
-## RcloneView GUI Image References
+## RcloneView App Screenshots — Capture Catalog
 
-Use these to show the actual UI (sourced from Jay-authored posts). Copy-paste the HTML image tags:
-
-- **New Remote screen**:
-
-<img src="/support/images/en/blog/new-remote.png" alt="Open multiple cloud remotes in RcloneView" class="img-large img-center" />
-
-- **Two-pane Explorer (remotes open)**:
-
-<img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="cloud to cloud transfer default" class="img-large img-center" />
-
-- **Drag & Drop in Explorer**:  
-  <img src="/support/images/en/tutorials/wasabi-drag-and-drop.png" alt="drag and drop" class="img-large img-center" />
-
-- **Compare folders and copy**:  
-  <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Compare shared folder and My Drive contents" class="img-large img-center" />
-
-- **Job Management, Job Execution**
-  <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Running an encrypted sync job in RcloneView" class="img-large img-center" />
-
-- **Job execution monitoring**:  
-  <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="transfer monitoring" class="img-large img-center" />
-
-- **Job scheduling & automation setup**:  
-  <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="create job schedule" class="img-large img-center" />
-
-- Job History
-
-<img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="job history" class="img-large img-center" />
-
-- **Create Mount**
-
-  - Directly mount from opened remote/folder
-    <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="mount from remote explorer" class="img-large img-center" />
-
-  - Mount with Mount Manager
-    <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Configure a mount from Mount Manager" class="img-large img-center" />
-
-- RcloneView Connecting with Embedded Rclone
-
-<img src="/support/images/en/howto/rcloneview-advanced/embedded-rclone-model.png" alt="embedded rclone model" class="img-large img-center" />
-
-- RcloneView Connecting with External Rclone
-
-<img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="external rclone model" class="img-large img-center" />
-- Synology NAS Connection. 
-<img src="/support/images/en/blog/synology-nas-autodection-and-connection.png" alt="synology nas autodection and connection" class="img-large img-center" />
+App screenshots for new posts come from the capture catalog, `rcloneview-blog-automation/captures/catalog.json`: real, current RcloneView screens, each in a dark and a light version. Use the capture ids listed on the post's topic row (`captures` in `topics/topics.json`). The image path is `/support/images/en/captures/<os>/<id>.png` (the entry's `file` with `static` replaced by `/support`); base the alt text on the entry's `shows` and respect its `limits`. Do not guess file names. The older images under `static/images/en/` stay in place because existing posts still use them.
 
 ## Core How-to Links (use descriptive link text)
 
@@ -134,9 +89,9 @@ Use these to show the actual UI (sourced from Jay-authored posts). Copy-paste th
 - Synology Nas Connection Guide
   - [Synology NAS Auto Detection and Connection](https://rcloneview.com/support/tutorials/synology-nas-cloud-transfer)
 
-## RcloneView GUI Image References
+## Existing Asset Inventory
 
-Use these to show the actual UI. Copy-paste the HTML image tags:
+Icons and the image files that older posts use. For new app screenshots, use the capture catalog above.
 
 ### Icons
 
