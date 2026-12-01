@@ -96,7 +96,7 @@ EC2 インスタンスには通常、OAuth フロー用のローカルブラウ�
 2. 生成されたトークンをコピーします。
 3. EC2 インスタンス上で、RcloneView のリモート設定にそのトークンを貼り付けます。
 
-または、外部の rclone インスタンスと連携するよう RcloneView を設定し、RcloneView の接続マネージャーを通じて OAuth トークンをセットアップすることもできます。
+または、Rclone Connections で RcloneView を外部の rclone インスタンスに接続し、そのインスタンス上のリモートに OAuth トークンを追加することもできます。
 
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="Configuring external rclone on EC2 for RcloneView" class="img-large img-center" />
 

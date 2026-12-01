@@ -65,7 +65,7 @@ RcloneView 可連接您已在使用的所有雲端帳戶 — Google Drive、Drop
 
 在趕工期間，手動備份很容易被遺漏 — 將其自動化可以消除人為疏失。PLUS 授權使用者可以為任何同步工作附加 cron 排程，設定每晚執行，或在每次剪輯工作結束後執行。搭配電子郵件或 Telegram 通知，備份完成時您會收到確認訊息，若出現問題也會即時收到警示。
 
-對於經常出差的創作者，RcloneView 的連線管理員可讓應用程式連接至執行於家用 NAS 或雲端伺服器上的外部 rclone 執行個體。這代表您的備份工作可以將繁重的傳輸工作卸載到家用網路，同時您仍能在遠端處理較輕量的工作，藉此控管行動數據用量。
+對於經常出差的創作者，RcloneView 的 Rclone Connections 可讓應用程式連接至執行於家用 NAS 或雲端伺服器上的外部 rclone 執行個體。這代表您的備份工作可以將繁重的傳輸工作卸載到家用網路，同時您仍能在遠端處理較輕量的工作，藉此控管行動數據用量。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitoring real-time content upload progress in RcloneView" class="img-large img-center" />
 

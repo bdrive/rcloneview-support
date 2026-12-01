@@ -65,7 +65,7 @@ La función de Comparación de Carpetas te ayuda a auditar el contenido entre pr
 
 Las copias de seguridad manuales se omiten durante periodos de mucho trabajo — automatizarlas elimina el punto de fallo humano. Los titulares de licencia PLUS pueden asociar una programación tipo cron a cualquier trabajo de sincronización, configurándolo para que se ejecute cada noche o después de cada sesión de edición. Combina esto con notificaciones por correo electrónico o Telegram para recibir un aviso de confirmación cuando finalice la copia de seguridad, o una alerta si algo sale mal.
 
-Para los creadores que viajan con frecuencia, el Gestor de Conexiones de RcloneView permite apuntar la aplicación a una instancia externa de rclone que se ejecuta en un NAS doméstico o un servidor en la nube. Esto significa que tus trabajos de copia de seguridad pueden delegar las transferencias pesadas a la red doméstica mientras tú trabajas en tareas más ligeras de forma remota, manteniendo bajo control tu factura de datos móviles.
+Para los creadores que viajan con frecuencia, Rclone Connections de RcloneView permite apuntar la aplicación a una instancia externa de rclone que se ejecuta en un NAS doméstico o un servidor en la nube. Esto significa que tus trabajos de copia de seguridad pueden delegar las transferencias pesadas a la red doméstica mientras tú trabajas en tareas más ligeras de forma remota, manteniendo bajo control tu factura de datos móviles.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitoring real-time content upload progress in RcloneView" class="img-large img-center" />
 

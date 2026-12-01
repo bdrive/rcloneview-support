@@ -84,6 +84,6 @@ Ein Rolling-Release-Desktop und ein einziges Multi-Cloud-Fenster ergeben ein pfl
 
 - [Mount-Performance mit VFS-Cache](https://rcloneview.com/support/blog/vfs-cache-mount-performance-rcloneview)
 - [FUSE-Fehler beim Rclone-Mount beheben](https://rcloneview.com/support/blog/fix-rclone-mount-fuse-errors-rcloneview)
-- [Connection Manager — eingebettetes und externes Rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections in RcloneView — eingebettetes und externes rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 
 <CloudSupportGrid />

@@ -65,7 +65,7 @@ The Folder Compare feature helps you audit content across providers. Open your l
 
 Manual backups get skipped during crunch periods — automating them removes the human failure point. PLUS license holders can attach a cron-style schedule to any sync job, setting it to run nightly or after every editing session. Pair this with email or Telegram notifications so you get a confirmation ping when the backup completes, or an alert if something goes wrong.
 
-For creators who travel frequently, RcloneView's Connection Manager lets you point the app at an external rclone instance running on a home NAS or cloud server. This means your backup jobs can offload heavy transfers to the home network while you work on lighter tasks remotely, keeping your mobile data bill in check.
+For creators who travel frequently, Rclone Connections in RcloneView lets you point the app at an external rclone instance running on a home NAS or cloud server. This means your backup jobs can offload heavy transfers to the home network while you work on lighter tasks remotely, keeping your mobile data bill in check.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitoring real-time content upload progress in RcloneView" class="img-large img-center" />
 

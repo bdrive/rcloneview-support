@@ -108,7 +108,7 @@ Good remote management is the foundation of good cloud management.
 
 **Related Guides:**
 
-- [Connection Manager Guide](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections in RcloneView — Embedded and External rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Encrypt Cloud Backups](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 - [Virtual Remotes: Combine, Union, Alias](https://rcloneview.com/support/blog/virtual-remotes-combine-union-alias-rcloneview)
 

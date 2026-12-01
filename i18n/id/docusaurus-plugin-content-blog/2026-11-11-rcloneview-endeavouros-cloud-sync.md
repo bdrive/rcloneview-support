@@ -84,6 +84,6 @@ Desktop rolling release dan satu jendela multi-cloud menghasilkan pengaturan pen
 
 - [Performa Mount dengan VFS Cache](https://rcloneview.com/support/blog/vfs-cache-mount-performance-rcloneview)
 - [Mengatasi Error FUSE pada Mount Rclone](https://rcloneview.com/support/blog/fix-rclone-mount-fuse-errors-rcloneview)
-- [Connection Manager — Rclone Tertanam dan Eksternal](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections di RcloneView — rclone Embedded dan External](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 
 <CloudSupportGrid />

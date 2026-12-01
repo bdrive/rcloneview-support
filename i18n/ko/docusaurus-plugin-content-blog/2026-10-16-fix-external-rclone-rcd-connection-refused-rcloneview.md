@@ -72,7 +72,7 @@ Settings > Rclone Connections > New Connection을 열고 표시 이름, `http://
 
 **관련 가이드:**
 
-- [RcloneView Rclone Connections — 내장 및 외부](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView의 Rclone Connections — 내장 및 외부 rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [SSL/TLS 인증서 오류 해결](https://rcloneview.com/support/blog/fix-ssl-tls-certificate-errors-cloud-rcloneview)
 - [SFTP 연결 거부 및 시간 초과 해결](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 

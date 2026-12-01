@@ -72,7 +72,7 @@ Une fois la liaison stable, vous pouvez gérer le stockage cloud d'un serveur di
 
 **Guides associés :**
 
-- [RcloneView Connection Manager — intégré et externe](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections de RcloneView — rclone intégré et externe](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Corriger les erreurs de certificat SSL/TLS](https://rcloneview.com/support/blog/fix-ssl-tls-certificate-errors-cloud-rcloneview)
 - [Corriger SFTP connexion refusée et délai dépassé](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 

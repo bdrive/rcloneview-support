@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-connection-manager-embedded-external
-title: "RcloneView Connection Manager：切換內建與外部 rclone，實現更安全的雲端操作"
+title: "RcloneView 的 Rclone Connections：切換內建與外部 rclone，實現更安全的雲端操作"
 authors:
   - tayson
-description: "使用 RcloneView Connection Manager 在內建（Embedded）與外部（External）rclone 執行個體之間切換，隔離環境並執行更安全、可稽核的工作流程。"
+description: "使用 RcloneView 的 Rclone Connections 在內建（Embedded）與外部（External）rclone 執行個體之間切換，隔離環境並執行更安全、可稽核的工作流程。"
 keywords:
   - rcloneview connection manager
   - embedded rclone
@@ -27,9 +27,9 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# RcloneView Connection Manager：切換內建與外部 rclone，實現更安全的雲端操作
+# RcloneView 的 Rclone Connections：切換內建與外部 rclone，實現更安全的雲端操作
 
-> 需要在個人任務、正式環境資料與測試環境之間做出乾淨的區隔嗎？RcloneView Connection Manager 讓你在幾秒鐘內切換 rclone 執行個體 -- 無需承擔 CLI 風險。
+> 需要在個人任務、正式環境資料與測試環境之間做出乾淨的區隔嗎？RcloneView 的 Rclone Connections 讓你在幾秒鐘內切換 rclone 執行個體 -- 無需承擔 CLI 風險。
 
 RcloneView 內建了一個 Embedded rclone 引擎，同時也能連接到外部（External）rclone 執行個體（本機、遠端或容器）。這讓你能以安全的方式隔離環境、測試變更，並以企業規模運作，而無需重寫設定或在多個終端機之間切換。
 
@@ -37,7 +37,7 @@ RcloneView 內建了一個 Embedded rclone 引擎，同時也能連接到外部�
 
 <!-- truncate -->
 
-## 為什麼 Connection Manager 很重要
+## 為什麼 Rclone Connections 很重要
 
 大多數 rclone 使用者最終都會面臨以下其中一個問題：
 
@@ -45,7 +45,7 @@ RcloneView 內建了一個 Embedded rclone 引擎，同時也能連接到外部�
 - 一台機器需要與另一台不同的憑證
 - 你希望由遠端伺服器執行傳輸，同時讓你的電腦保持乾淨
 
-Connection Manager 透過單次點擊即可在 **Embedded** 與 **External** rclone 執行個體之間切換，解決了這個問題。
+Rclone Connections 透過單次點擊即可在 **Embedded** 與 **External** rclone 執行個體之間切換，解決了這個問題。
 
 ## Embedded 與 External rclone（快速心智模型）
 
@@ -59,16 +59,16 @@ Connection Manager 透過單次點擊即可在 **Embedded** 與 **External** rcl
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="External rclone model" class="img-large img-center" />
 </div>
 
-## Connection Manager 的功能
+## Rclone Connections 的功能
 
-Connection Manager 讓你能夠：
+Rclone Connections 讓你能夠：
 
 - 查看所有可用的 rclone 執行個體
 - 一次連接一個
 - 在 Embedded 與 External 之間即時切換
 - 依執行個體保持設定隔離
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Connection Manager with embedded rclone" class="img-large img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone" class="img-large img-center" />
 
 ## 為什麼這是團隊的高價值工作流程
 
@@ -134,10 +134,10 @@ Connection Manager 讓你能夠：
 - 讓不相關的團隊共用同一個外部執行個體
 - 忘記目前啟用的是哪個執行個體
 
-Connection Manager 透過視覺化情境與快速切換解決了大多數這類問題。
+Rclone Connections 透過視覺化情境與快速切換解決了大多數這類問題。
 
 ## 結論
 
-RcloneView Connection Manager 將 rclone 轉變為一個安全的多環境系統。Embedded 非常適合日常使用；External 則適合隔離、伺服器端傳輸與企業工作流程。依需求切換，並保持操作乾淨。
+RcloneView 的 Rclone Connections 將 rclone 轉變為一個安全的多環境系統。Embedded 非常適合日常使用；External 則適合隔離、伺服器端傳輸與企業工作流程。依需求切換，並保持操作乾淨。
 
 <CloudSupportGrid />

@@ -96,7 +96,7 @@ EC2 인스턴스에는 일반적으로 OAuth 흐름을 위한 로컬 브라우�
 2. 결과로 나온 토큰을 복사합니다.
 3. EC2 인스턴스에서 RcloneView의 리모트 설정에 토큰을 붙여넣습니다.
 
-또는 외부 rclone 인스턴스로 RcloneView를 구성하고 RcloneView 연결 관리자를 통해 OAuth 토큰을 설정할 수도 있습니다.
+또는 Rclone Connections로 RcloneView를 외부 rclone 인스턴스에 연결한 뒤, 해당 인스턴스의 리모트에 OAuth 토큰을 추가할 수도 있습니다.
 
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="Configuring external rclone on EC2 for RcloneView" class="img-large img-center" />
 

@@ -84,6 +84,6 @@ PLUS 라이선스에서는 Step 4에 crontab 방식의 예약 기능이 추가�
 
 - [VFS 캐시 마운트 성능](https://rcloneview.com/support/blog/vfs-cache-mount-performance-rcloneview)
 - [Rclone 마운트 FUSE 오류 해결](https://rcloneview.com/support/blog/fix-rclone-mount-fuse-errors-rcloneview)
-- [Connection Manager — 내장 및 외부 Rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView의 Rclone Connections — 내장 및 외부 rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 
 <CloudSupportGrid />

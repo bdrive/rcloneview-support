@@ -84,6 +84,6 @@ PLUS ライセンスでは Step 4 に crontab 形式のスケジュール機能�
 
 - [VFS キャッシュによるマウントのパフォーマンス](https://rcloneview.com/support/blog/vfs-cache-mount-performance-rcloneview)
 - [Rclone マウントの FUSE エラーを修正する](https://rcloneview.com/support/blog/fix-rclone-mount-fuse-errors-rcloneview)
-- [Connection Manager — 組み込み rclone と外部 rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneViewのRclone Connections — 組み込みrcloneと外部rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 
 <CloudSupportGrid />

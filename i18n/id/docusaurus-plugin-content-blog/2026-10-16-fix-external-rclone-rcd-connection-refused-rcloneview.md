@@ -72,7 +72,7 @@ Setelah koneksi stabil, Anda dapat mengelola penyimpanan cloud server jarak jauh
 
 **Panduan Terkait:**
 
-- [RcloneView Connection Manager — Bawaan dan Eksternal](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections di RcloneView — rclone Embedded dan External](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Atasi Error Sertifikat SSL/TLS](https://rcloneview.com/support/blog/fix-ssl-tls-certificate-errors-cloud-rcloneview)
 - [Atasi SFTP Connection Refused dan Timeout](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 

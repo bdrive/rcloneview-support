@@ -71,7 +71,7 @@ Die eingebettete Engine aktuell zu halten, ist eine kleine Gewohnheit, die einen
 
 **Verwandte Anleitungen:**
 
-- [RcloneView-Verbindungsmanager — Eingebettetes und externes Rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections in RcloneView — eingebettetes und externes rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Rclone RC API — Fernsteuerung mit RcloneView](https://rcloneview.com/support/blog/rclone-rc-api-remote-control-rcloneview)
 - [Benutzerdefinierte Rclone-Flags — Erweiterte Optionen in RcloneView](https://rcloneview.com/support/blog/custom-rclone-flags-advanced-options-rcloneview)
 

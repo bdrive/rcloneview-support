@@ -96,7 +96,7 @@ EC2 实例通常没有可用于 OAuth 流程的本地浏览器。对于需要 OA
 2. 复制生成的令牌。
 3. 在 EC2 实例上，将该令牌粘贴到 RcloneView 的远程配置中。
 
-或者，也可以将 RcloneView 配置为使用外部 rclone 实例，并通过 RcloneView 连接管理器设置 OAuth 令牌。
+或者，也可以通过 Rclone Connections 将 RcloneView 连接到外部 rclone 实例，并在该实例上为远程添加 OAuth 令牌。
 
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="Configuring external rclone on EC2 for RcloneView" class="img-large img-center" />
 

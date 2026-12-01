@@ -72,7 +72,7 @@ Una vez que el enlace sea estable, podrás gestionar el almacenamiento en la nub
 
 **Guías relacionadas:**
 
-- [RcloneView Connection Manager — integrado y externo](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections de RcloneView — rclone integrado y externo](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Solucionar errores de certificado SSL/TLS](https://rcloneview.com/support/blog/fix-ssl-tls-certificate-errors-cloud-rcloneview)
 - [Solucionar conexión rechazada y tiempo de espera en SFTP](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 

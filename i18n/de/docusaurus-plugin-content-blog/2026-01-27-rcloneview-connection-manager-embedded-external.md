@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-connection-manager-embedded-external
-title: "RcloneView Connection Manager: Zwischen eingebettetem und externem rclone wechseln für sicherere Cloud-Operationen"
+title: "Rclone Connections in RcloneView: Zwischen eingebettetem und externem rclone wechseln für sicherere Cloud-Operationen"
 authors:
   - tayson
-description: "Nutzen Sie den RcloneView Connection Manager, um zwischen eingebetteten und externen rclone-Instanzen zu wechseln, Umgebungen zu isolieren und sicherere, überprüfbare Workflows auszuführen."
+description: "Nutzen Sie Rclone Connections in RcloneView, um zwischen eingebetteten und externen rclone-Instanzen zu wechseln, Umgebungen zu isolieren und sicherere, überprüfbare Workflows auszuführen."
 keywords:
   - rcloneview connection manager
   - embedded rclone
@@ -27,9 +27,9 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# RcloneView Connection Manager: Zwischen eingebettetem und externem rclone wechseln für sicherere Cloud-Operationen
+# Rclone Connections in RcloneView: Zwischen eingebettetem und externem rclone wechseln für sicherere Cloud-Operationen
 
-> Benötigen Sie eine klare Trennung zwischen persönlichen Jobs, Produktionsdaten und Testumgebungen? Mit dem RcloneView Connection Manager wechseln Sie rclone-Instanzen in Sekunden -- ganz ohne CLI-Risiko.
+> Benötigen Sie eine klare Trennung zwischen persönlichen Jobs, Produktionsdaten und Testumgebungen? Mit Rclone Connections in RcloneView wechseln Sie rclone-Instanzen in Sekunden -- ganz ohne CLI-Risiko.
 
 RcloneView enthält eine eingebettete rclone-Engine, verbindet sich aber auch mit externen rclone-Instanzen (lokal, remote oder in einem Container). So können Sie Umgebungen sicher isolieren, Änderungen testen und im Enterprise-Maßstab arbeiten, ohne Konfigurationen neu zu schreiben oder mit Terminals zu jonglieren.
 
@@ -37,7 +37,7 @@ RcloneView enthält eine eingebettete rclone-Engine, verbindet sich aber auch mi
 
 <!-- truncate -->
 
-## Warum der Connection Manager wichtig ist
+## Warum Rclone Connections wichtig ist
 
 Die meisten rclone-Nutzer stoßen früher oder später auf eines dieser Probleme:
 
@@ -45,7 +45,7 @@ Die meisten rclone-Nutzer stoßen früher oder später auf eines dieser Probleme
 - Eine Maschine benötigt andere Zugangsdaten als eine andere
 - Sie möchten, dass ein Remote-Server Übertragungen durchführt, während Ihr PC sauber bleibt
 
-Der Connection Manager löst dies, indem Sie mit einem einzigen Klick zwischen **eingebetteten** und **externen** rclone-Instanzen wechseln können.
+Rclone Connections löst dies, indem Sie mit einem einzigen Klick zwischen **eingebetteten** und **externen** rclone-Instanzen wechseln können.
 
 ## Eingebettetes vs. externes rclone (kurzes Grundmodell)
 
@@ -59,16 +59,16 @@ Dies ist die Grundlage für sichere Workflows: Umgebungen isolieren, statt sie z
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="External rclone model" class="img-large img-center" />
 </div>
 
-## Was der Connection Manager leistet
+## Was Rclone Connections leistet
 
-Mit dem Connection Manager können Sie:
+Mit Rclone Connections können Sie:
 
 - Alle verfügbaren rclone-Instanzen einsehen
 - Sich jeweils mit einer verbinden
 - Sofort zwischen eingebettet und extern wechseln
 - Konfigurationen pro Instanz isoliert halten
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Connection Manager with embedded rclone" class="img-large img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone" class="img-large img-center" />
 
 ## Warum das ein besonders wertvoller Workflow für Teams ist
 
@@ -134,10 +134,10 @@ Betreiben Sie rclone auf einem Server (EC2, NAS oder Docker). Nutzen Sie RcloneV
 - Eine externe Instanz für nicht zusammenhängende Teams gemeinsam nutzen
 - Vergessen, welche Instanz gerade aktiv ist
 
-Der Connection Manager behebt die meisten dieser Probleme durch visuellen Kontext und schnellen Wechsel.
+Rclone Connections behebt die meisten dieser Probleme durch visuellen Kontext und schnellen Wechsel.
 
 ## Fazit
 
-Der RcloneView Connection Manager macht aus rclone ein sicheres Multi-Umgebungs-System. Embedded eignet sich perfekt für den täglichen Gebrauch. External ist ideal für Isolation, serverseitige Übertragungen und Enterprise-Workflows. Wechseln Sie bei Bedarf und halten Sie den Betrieb sauber.
+Rclone Connections in RcloneView macht aus rclone ein sicheres Multi-Umgebungs-System. Embedded eignet sich perfekt für den täglichen Gebrauch. External ist ideal für Isolation, serverseitige Übertragungen und Enterprise-Workflows. Wechseln Sie bei Bedarf und halten Sie den Betrieb sauber.
 
 <CloudSupportGrid />

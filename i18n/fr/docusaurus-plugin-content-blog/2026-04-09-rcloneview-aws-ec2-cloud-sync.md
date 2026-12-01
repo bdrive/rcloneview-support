@@ -96,7 +96,7 @@ Les instances EC2 ne disposent généralement pas de navigateur local pour les f
 2. Copiez le jeton (token) obtenu.
 3. Sur l'instance EC2, collez le jeton dans la configuration du distant RcloneView.
 
-Vous pouvez également configurer RcloneView avec une instance rclone externe et définir le jeton OAuth via le gestionnaire de connexions de RcloneView.
+Vous pouvez également connecter RcloneView à une instance rclone externe via Rclone Connections et ajouter le jeton OAuth au distant sur cette instance.
 
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="Configuring external rclone on EC2 for RcloneView" class="img-large img-center" />
 

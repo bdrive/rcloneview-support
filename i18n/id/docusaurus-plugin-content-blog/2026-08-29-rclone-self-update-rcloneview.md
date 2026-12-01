@@ -71,7 +71,7 @@ Menjaga mesin bawaan tetap terbaru adalah kebiasaan kecil yang mencegah sebagian
 
 **Panduan Terkait:**
 
-- [Pengelola Koneksi RcloneView — Rclone Bawaan dan Eksternal](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections di RcloneView — rclone Embedded dan External](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Rclone RC API — Kontrol Jarak Jauh dengan RcloneView](https://rcloneview.com/support/blog/rclone-rc-api-remote-control-rcloneview)
 - [Flag Rclone Kustom — Opsi Lanjutan di RcloneView](https://rcloneview.com/support/blog/custom-rclone-flags-advanced-options-rcloneview)
 
