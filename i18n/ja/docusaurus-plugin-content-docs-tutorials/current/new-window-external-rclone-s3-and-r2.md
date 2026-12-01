@@ -99,7 +99,7 @@ rclone rcd --rc-addr=0.0.0.0:5572 --rc-user=admin --rc-pass=admin --log-level IN
 
 **新しく開いたウィンドウ**で、以下の手順に従ってEC2上の外部Rcloneに接続します。
 
-1. 新しいウィンドウで、**設定 → Connection Manager**を開く。
+1. 新しいウィンドウで、**設定 → Rclone Connections**を開く。
 2. **New Connection**をクリックし、フォームに入力する:
 
 | 項目          | 値                              |

@@ -69,7 +69,7 @@ Jedes RcloneView-Fenster kann mit einer anderen Rclone-Instanz gekoppelt werden.
 
 Im neuen Fenster:
 
-1. Öffnen Sie **Settings -> Connection Manager** -> **New Connection**.  
+1. Öffnen Sie **Settings -> Rclone Connections** -> **New Connection**.  
 2. Füllen Sie aus:
 
 | Feld           | Wert                                |

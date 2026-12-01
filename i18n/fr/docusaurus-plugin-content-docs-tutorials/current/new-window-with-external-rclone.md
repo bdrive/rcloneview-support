@@ -119,7 +119,7 @@ Pour garder les connexions organisées, RcloneView permet à chaque fenêtre de 
 
 Dans la **fenêtre nouvellement ouverte**, suivez ces étapes pour vous connecter à votre Rclone externe hébergé sur EC2 :
 
-1. Ouvrez **`Connection Manager`** depuis le menu `Settings`.
+1. Ouvrez **`Rclone Connections`** depuis le menu `Settings`.
 
 2. Cliquez sur **`New Connection`** pour créer un nouveau profil de connexion Rclone.
 

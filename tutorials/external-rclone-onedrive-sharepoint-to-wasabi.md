@@ -69,7 +69,7 @@ Each RcloneView window can pair with a different Rclone instance.
 
 In the new window:
 
-1. Open **Settings -> Connection Manager** -> **New Connection**.  
+1. Open **Settings -> Rclone Connections** -> **New Connection**.  
 2. Fill in:
 
 | Field          | Value                              |

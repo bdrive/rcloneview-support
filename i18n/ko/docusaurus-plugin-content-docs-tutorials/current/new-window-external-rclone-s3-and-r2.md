@@ -99,7 +99,7 @@ rclone rcd --rc-addr=0.0.0.0:5572 --rc-user=admin --rc-pass=admin --log-level IN
 
 **새로 열린 창**에서 다음 단계에 따라 EC2에서 호스팅되는 외부 Rclone에 연결합니다.
 
-1. 새 창에서 **Settings → Connection Manager**를 엽니다.
+1. 새 창에서 **Settings → Rclone Connections**를 엽니다.
 2. **New Connection**을 클릭하고 양식을 작성합니다:
 
 | 필드          | 값                              |
