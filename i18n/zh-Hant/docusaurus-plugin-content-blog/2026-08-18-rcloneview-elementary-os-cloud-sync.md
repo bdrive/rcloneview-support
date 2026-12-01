@@ -28,7 +28,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > 在 Elementary OS 上執行 RcloneView，透過一款符合 Pantheon 桌面風格的原生 GUI 瀏覽、同步、掛載並備份 90 多個雲端服務供應商。
 
-Elementary OS 建構於 Ubuntu LTS 之上，但搭載了自己的 Pantheon 桌面環境，選擇它以獲得簡潔、類似 macOS 工作流程的使用者，通常也希望雲端儲存工具具備同樣的精緻體驗，而不是退回到單純的終端機操作。RcloneView 在 Elementary OS 上以原生 .deb 套件形式安裝，為 rclone 支援的每一個遠端——從 Google Drive 到 Amazon S3 再到 SFTP 伺服器——提供完整的檔案管理員式介面。與僅支援掛載的工具不同，RcloneView 在 FREE 授權下也提供同步與資料夾比較功能，因此掛載磁碟機與執行排程備份都可以在同一個應用程式中完成。
+Elementary OS 建構於 Ubuntu LTS 之上，但搭載了自己的 Pantheon 桌面環境，選擇它以獲得簡潔、類似 macOS 工作流程的使用者，通常也希望雲端儲存工具具備同樣的精緻體驗，而不是退回到單純的終端機操作。RcloneView 在 Elementary OS 上以原生 .deb 套件形式安裝，為 rclone 支援的每一個遠端——從 Google Drive 到 Amazon S3 再到 SFTP 伺服器——提供完整的檔案管理員式介面。與僅支援掛載的工具不同，RcloneView 在 FREE 授權下也提供同步與資料夾比較功能，因此掛載磁碟機與執行排程備份都可以在同一個應用程式中完成。其中排程備份屬於 PLUS 功能，包含在 14 天免費試用中。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 

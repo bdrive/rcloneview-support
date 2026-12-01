@@ -59,7 +59,7 @@ Robocopy (Robust File Copy) ha formado parte de Windows desde Vista y sigue sien
 | **Limitación de ancho de banda** | Sí | No (pero /IPG, intervalo entre paquetes) |
 | **Monitoreo de transferencias en tiempo real** | Sí (progreso visual) | Salida de registro basada en texto |
 | **Plataformas** | Windows, macOS, Linux | Solo Windows |
-| **Precio** | Gratis | Gratis (incluido en Windows) |
+| **Precio** | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) | Gratis (incluido en Windows) |
 
 ## Lo que Robocopy hace bien
 

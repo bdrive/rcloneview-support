@@ -54,7 +54,7 @@ import RvCta from '@site/src/components/RvCta';
 | **内蔵ターミナル** | あり（v1.1） | なし |
 | **アプリロック** | あり | なし |
 | **対応プラットフォーム** | Windows、macOS、Linux | Windows、macOS |
-| **価格** | 無料版＋Proプラン | 無料（寄付制） |
+| **価格** | FREEライセンス。スケジュールなどのPLUS機能にはPLUSが必要(14日間トライアル) | 無料（寄付制） |
 
 ## Cyberduckが優れている点
 

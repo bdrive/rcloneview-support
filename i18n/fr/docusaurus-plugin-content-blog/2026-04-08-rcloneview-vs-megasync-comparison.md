@@ -111,7 +111,7 @@ La licence FREE de RcloneView fonctionne quels que soient les fournisseurs que v
 | Prise en charge S3/stockage objet | Oui | Non |
 | Explorateur à deux volets | Oui | Non |
 | Stockage gratuit inclus | Selon le fournisseur | 20 Go avec MEGA |
-| Prix | Gratuit | Gratuit (avec compte MEGA) |
+| Prix | Licence FREE ; la planification et les autres fonctions PLUS nécessitent PLUS (essai de 14 jours) | Gratuit (avec compte MEGA) |
 | Plateformes prises en charge | Windows, macOS, Linux | Windows, macOS, Linux |
 
 ## Pour commencer

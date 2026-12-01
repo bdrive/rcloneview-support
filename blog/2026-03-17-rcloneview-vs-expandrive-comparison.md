@@ -50,7 +50,7 @@ ExpanDrive is a commercial tool that mounts cloud storage as native drives on Wi
 | Encryption | Crypt remotes | No built-in |
 | S3-compatible | Any endpoint | Major providers |
 | Linux support | Yes | Yes |
-| Pricing | Free | ~$49.95/year |
+| Pricing | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | ~$49.95/year |
 
 ## Where ExpanDrive Excels
 
@@ -88,7 +88,7 @@ Move files between providers without going through your local machine.
 
 ### Zero cost
 
-RcloneView is free. ExpanDrive costs ~$50/year.
+RcloneView's FREE license covers mounting, sync, and transfers; scheduling and other PLUS features need PLUS (14-day trial). ExpanDrive costs ~$50/year.
 
 ## Use Case Matrix
 
@@ -101,7 +101,7 @@ RcloneView is free. ExpanDrive costs ~$50/year.
 | Scheduled backups and sync | RcloneView |
 | Verify data integrity | RcloneView |
 | S3-compatible / self-hosted | RcloneView |
-| Budget-conscious | RcloneView (free) |
+| Budget-conscious | RcloneView (FREE license) |
 
 ## Getting Started with RcloneView
 

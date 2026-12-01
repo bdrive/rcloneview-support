@@ -111,7 +111,7 @@ RcloneView의 FREE 라이선스는 연결하는 제공업체에 관계없이 사
 | S3/객체 스토리지 지원 | 예 | 아니오 |
 | 2단 창 탐색기 | 예 | 아니오 |
 | 포함된 무료 스토리지 | 제공업체에 따라 다름 | MEGA 20GB |
-| 가격 | 무료 | 무료(MEGA 계정 필요) |
+| 가격 | FREE 라이선스; 예약 실행 등 PLUS 기능은 PLUS 필요(14일 체험) | 무료(MEGA 계정 필요) |
 | 플랫폼 지원 | Windows, macOS, Linux | Windows, macOS, Linux |
 
 ## 시작하기

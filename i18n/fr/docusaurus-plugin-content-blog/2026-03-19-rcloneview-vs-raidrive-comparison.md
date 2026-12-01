@@ -51,7 +51,7 @@ RaiDrive est un outil Windows populaire qui monte le stockage cloud sous forme d
 | Chiffrement | Distants Crypt | Non |
 | Compatible S3 | N'importe quel endpoint | AWS S3, GCS uniquement |
 | Plateformes | Windows, macOS, Linux | Windows uniquement |
-| Tarification | Gratuit | Gratuit (Pro : ~3 $/mois) |
+| Tarification | Licence FREE ; la planification et les autres fonctions PLUS nécessitent PLUS (essai de 14 jours) | Gratuit (Pro : ~3 $/mois) |
 
 ## Là où RaiDrive excelle
 

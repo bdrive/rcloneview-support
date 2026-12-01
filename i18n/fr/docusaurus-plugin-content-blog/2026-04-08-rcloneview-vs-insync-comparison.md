@@ -106,7 +106,7 @@ RcloneView offre un explorateur de fichiers à deux volets similaire aux gestion
 | Planification de tâches | Oui | Non |
 | Support du stockage objet S3 | Oui | Non |
 | Chiffrement | Oui (remote crypt) | Non |
-| Prix | Gratuit | ~30 $ par compte |
+| Prix | Licence FREE ; la planification et les autres fonctions PLUS nécessitent PLUS (essai de 14 jours) | ~30 $ par compte |
 | Explorateur à deux volets | Oui | Non |
 | Suivi des transferts en temps réel | Oui | Limité |
 | Plateformes prises en charge | Windows, macOS, Linux | Windows, macOS, Linux |

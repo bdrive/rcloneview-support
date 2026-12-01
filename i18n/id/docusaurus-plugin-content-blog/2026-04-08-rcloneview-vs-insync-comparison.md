@@ -106,7 +106,7 @@ RcloneView menawarkan file explorer dua panel yang mirip dengan file manager kla
 | Penjadwalan job | Ya | Tidak |
 | Dukungan S3/object storage | Ya | Tidak |
 | Enkripsi | Ya (crypt remote) | Tidak |
-| Harga | Gratis | ~$30 per akun |
+| Harga | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | ~$30 per akun |
 | Explorer dua panel | Ya | Tidak |
 | Pemantauan transfer real-time | Ya | Terbatas |
 | Dukungan platform | Windows, macOS, Linux | Windows, macOS, Linux |

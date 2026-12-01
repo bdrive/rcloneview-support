@@ -46,7 +46,7 @@ Edit dan Delete dinonaktifkan saat drive sedang di-mount, jadi lakukan unmount t
 
 ## Tentukan Ukuran Cache dan Waktu Direktori
 
-Ukuran maksimum cache secara default adalah -1, artinya tanpa batas ukuran, yang dapat memenuhi disk kecil. Tetapkan batas yang sesuai dengan ruang kosong Anda, dan gunakan cache max age untuk mengatur berapa lama data cache tetap valid. Dir cache time mengatur berapa lama daftar folder diingat: nilai yang lebih panjang mengurangi pencarian folder berulang, tetapi perubahan yang dibuat orang lain membutuhkan waktu lebih lama untuk muncul.
+Maximum cache size secara default kosong, artinya memakai default rclone tanpa batas ukuran, yang dapat memenuhi disk kecil. Tetapkan batas yang sesuai dengan ruang kosong Anda (misalnya `20G`), dan gunakan Cache retention time untuk mengatur berapa lama data cache tetap valid. Folder listing cache time mengatur berapa lama daftar folder diingat: nilai yang lebih panjang mengurangi pencarian folder berulang, tetapi perubahan yang dibuat orang lain membutuhkan waktu lebih lama untuk muncul.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Me-mount folder remote dari toolbar Explorer" class="img-large img-center" />
 
@@ -64,8 +64,8 @@ Jika masalah berlanjut, aktifkan logging rclone di Settings, atur levelnya ke DE
 
 1. **Unduh RcloneView** dari [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Buka Mount Manager, unmount drive yang lambat, lalu klik Edit.
-3. Ubah mode cache ke full untuk pekerjaan yang banyak membaca dan atur ukuran maksimum cache.
-4. Naikkan dir cache time jika penjelajahan lambat, lalu Save dan mount kembali.
+3. Ubah mode cache ke full untuk pekerjaan yang banyak membaca dan atur Maximum cache size.
+4. Naikkan Folder listing cache time jika penjelajahan lambat, lalu Save dan mount kembali.
 
 Dengan pengaturan cache yang disesuaikan dengan cara Anda bekerja, drive cloud yang di-mount dapat berperilaku sesuai kebutuhan alur kerja Anda.
 

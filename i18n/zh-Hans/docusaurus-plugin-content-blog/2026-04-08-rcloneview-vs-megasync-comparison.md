@@ -111,7 +111,7 @@ MEGA 提供 20 GB 免费存储，是目前最慷慨的免费额度之一。付�
 | S3/对象存储支持 | 是 | 否 |
 | 双栏浏览器 | 是 | 否 |
 | 包含免费存储 | 取决于服务商 | MEGA 提供 20 GB |
-| 价格 | 免费 | 免费（需 MEGA 账户） |
+| 价格 | FREE 授权；定时任务等 PLUS 功能需要 PLUS（14 天试用） | 免费（需 MEGA 账户） |
 | 平台支持 | Windows、macOS、Linux | Windows、macOS、Linux |
 
 ## 开始使用

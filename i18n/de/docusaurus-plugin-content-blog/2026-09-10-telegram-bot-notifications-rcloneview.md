@@ -41,7 +41,7 @@ Langlaufende Cloud-Aufträge sind nur selten fertig, während Sie vor dem Bildsc
 
 Desktop-Popups sind nützlich, solange Sie an Ihrem Rechner sitzen, verschwinden aber, sobald Sie aufstehen. Telegram-Benachrichtigungen lösen ein anderes Problem: Sie folgen Ihnen. Ob Sie vom Schreibtisch weg sind, unterwegs oder einfach in einer anderen App auf einem anderen Gerät arbeiten — eine Telegram-Nachricht kommt genauso an wie eine SMS.
 
-Das zählt am meisten bei unbeaufsichtigten Abläufen — nächtlichen Backups, geplanten Synchronisationen zwischen einem NAS und Cloud-Speicher oder großen einmaligen Migrationen, die Sie vor Verlassen des Büros gestartet haben. Anders als reine Mount-Tools synchronisiert und vergleicht RcloneView Ordner bereits in der FREE-Lizenz, und in Kombination mit einem mobilen Benachrichtigungskanal können Sie sich darauf verlassen, dass Hintergrundaufträge ohne ständige Überwachung laufen.
+Das zählt am meisten bei unbeaufsichtigten Abläufen — nächtlichen Backups, geplanten Synchronisationen zwischen einem NAS und Cloud-Speicher oder großen einmaligen Migrationen, die Sie vor Verlassen des Büros gestartet haben. Anders als reine Mount-Tools synchronisiert und vergleicht RcloneView Ordner bereits in der FREE-Lizenz, und in Kombination mit einem mobilen Benachrichtigungskanal können Sie sich darauf verlassen, dass Hintergrundaufträge ohne ständige Überwachung laufen. Geplante Aufträge und der Telegram-Bot (Remote Control) sind PLUS-Funktionen und in der 14-tägigen kostenlosen Testversion enthalten.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Remote- und Auftragskonfiguration in RcloneView" class="img-large img-center" />
 

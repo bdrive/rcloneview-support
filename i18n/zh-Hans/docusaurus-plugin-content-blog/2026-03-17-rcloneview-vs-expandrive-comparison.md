@@ -50,7 +50,7 @@ ExpanDrive 是一款商业工具，可以在 Windows、macOS 和 Linux 上将云
 | 加密 | Crypt 远程 | 无内置支持 |
 | S3 兼容 | 任意端点 | 主要提供商 |
 | Linux 支持 | 是 | 是 |
-| 定价 | 免费 | 约 49.95 美元/年 |
+| 定价 | FREE 授权；定时任务等 PLUS 功能需要 PLUS（14 天试用） | 约 49.95 美元/年 |
 
 ## ExpanDrive 的优势所在
 
@@ -88,7 +88,7 @@ ExpanDrive 会将文件操作加入队列并在后台处理，因此将文件保
 
 ### 零成本
 
-RcloneView 完全免费。ExpanDrive 每年花费约 50 美元。
+RcloneView 的 FREE 授权涵盖挂载、同步和传输；定时任务等 PLUS 功能需要 PLUS（14 天试用）。ExpanDrive 每年花费约 50 美元。
 
 ## 使用场景对照表
 
@@ -101,7 +101,7 @@ RcloneView 完全免费。ExpanDrive 每年花费约 50 美元。
 | 计划备份与同步 | RcloneView |
 | 校验数据完整性 | RcloneView |
 | S3 兼容/自托管 | RcloneView |
-| 预算有限 | RcloneView（免费） |
+| 预算有限 | RcloneView（FREE 授权） |
 
 ## 开始使用 RcloneView
 

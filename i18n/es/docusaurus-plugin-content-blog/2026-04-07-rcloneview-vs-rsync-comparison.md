@@ -62,7 +62,7 @@ rclone fue creado específicamente para llevar la filosofía de rsync a la nube,
 | **Reanudación de transferencia parcial** | Sí | Sí (--partial) |
 | **Filtros de exclusión/inclusión** | Sí | Sí (--exclude, --include, --filter) |
 | **Plataformas** | Windows, macOS, Linux | Linux, macOS, BSD (Windows mediante WSL/Cygwin) |
-| **Precio** | Gratis | Gratis (código abierto, GPL) |
+| **Precio** | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) | Gratis (código abierto, GPL) |
 
 ## La herencia de rsync
 

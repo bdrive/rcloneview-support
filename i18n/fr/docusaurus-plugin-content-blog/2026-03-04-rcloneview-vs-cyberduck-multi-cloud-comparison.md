@@ -54,7 +54,7 @@ Lorsque vous cherchez un outil pour gérer plusieurs comptes de stockage cloud, 
 | **Terminal intégré** | Oui (v1.1) | Non |
 | **Verrouillage de l'application** | Oui | Non |
 | **Plateformes** | Windows, macOS, Linux | Windows, macOS |
-| **Prix** | Gratuit + plans Pro | Gratuit (donationware) |
+| **Prix** | Licence FREE ; la planification et les autres fonctions PLUS nécessitent PLUS (essai de 14 jours) | Gratuit (donationware) |
 
 ## Là où Cyberduck excelle
 

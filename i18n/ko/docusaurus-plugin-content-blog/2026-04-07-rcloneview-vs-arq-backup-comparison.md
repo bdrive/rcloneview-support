@@ -57,7 +57,7 @@ Arq Backup과 RcloneView는 둘 다 클라우드 스토리지와 상호작용하
 | **대역폭 제한** | 지원 | 지원 |
 | **실시간 전송 모니터링** | 지원 | 지원 (진행 상황 표시) |
 | **플랫폼** | Windows, macOS, Linux | Windows, macOS |
-| **가격** | 무료 | 49.99달러 일회성 구매 (Arq 7) 또는 연 59.99달러 Arq Premium (1TB 스토리지 포함) |
+| **가격** | FREE 라이선스; 예약 실행 등 PLUS 기능은 PLUS 필요(14일 체험) | 49.99달러 일회성 구매 (Arq 7) 또는 연 59.99달러 Arq Premium (1TB 스토리지 포함) |
 | **백엔드** | rclone (오픈소스) | 독점 소프트웨어 |
 
 ## Arq Backup이 잘하는 것

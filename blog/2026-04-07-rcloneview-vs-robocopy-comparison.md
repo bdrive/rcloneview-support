@@ -59,7 +59,7 @@ Robocopy (Robust File Copy) has been part of Windows since Vista and remains a t
 | **Bandwidth throttling** | Yes | No (but /IPG inter-packet gap) |
 | **Real-time transfer monitoring** | Yes (visual progress) | Text-based log output |
 | **Platforms** | Windows, macOS, Linux | Windows only |
-| **Pricing** | Free | Free (built into Windows) |
+| **Pricing** | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | Free (built into Windows) |
 
 ## What Robocopy Does Well
 

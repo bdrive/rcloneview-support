@@ -55,7 +55,7 @@ CloudMounter dari Eltima (kini bagian dari Electronic Team) telah mendapatkan re
 | **Pemantauan transfer real-time** | Ya | Tidak |
 | **Integrasi Finder/Explorer** | Melalui mount | Integrasi Finder native |
 | **Platform** | Windows, macOS, Linux | macOS, Windows |
-| **Harga** | Gratis | $44.99 sekali bayar atau langganan $29.99/tahun |
+| **Harga** | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | $44.99 sekali bayar atau langganan $29.99/tahun |
 | **Backend** | rclone (open source) | Proprietary |
 
 ## Kemampuan Mounting

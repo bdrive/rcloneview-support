@@ -50,7 +50,7 @@ Mountain Duck (von den Machern von Cyberduck) ist darauf spezialisiert, Cloud-Sp
 | Verschlüsselung | Crypt-Remotes | Cryptomator-Tresore |
 | S3-kompatible Unterstützung | Beliebiger S3-Endpunkt | Große Anbieter |
 | Plattformen | Windows, macOS, Linux | Windows, macOS |
-| Preis | Kostenlos | ~39 $ (einmalig) |
+| Preis | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) | ~39 $ (einmalig) |
 
 ## Wo Mountain Duck überzeugt
 

@@ -54,7 +54,7 @@ Wenn du ein Tool zur Verwaltung mehrerer Cloud-Speicherkonten suchst, gehören C
 | **Integriertes Terminal** | Ja (v1.1) | Nein |
 | **App-Sperre** | Ja | Nein |
 | **Plattformen** | Windows, macOS, Linux | Windows, macOS |
-| **Preis** | Kostenlos + Pro-Pläne | Kostenlos (Donationware) |
+| **Preis** | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) | Kostenlos (Donationware) |
 
 ## Wo Cyberduck glänzt
 

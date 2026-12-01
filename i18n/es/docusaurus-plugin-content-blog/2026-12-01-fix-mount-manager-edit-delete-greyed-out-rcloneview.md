@@ -60,7 +60,7 @@ Si Unmount falla porque todavía hay un archivo abierto, cierra la aplicación q
 El cuadro de diálogo de edición es un buen momento para revisar las opciones que causan la mayoría de las quejas sobre montajes:
 
 - **Cache mode** — off, minimal, writes (predeterminado) o full. Las aplicaciones que necesitan acceso aleatorio a archivos grandes suelen funcionar mejor con full.
-- **Maximum cache size** — el valor predeterminado es -1 (ilimitado). Establece un límite si la caché está llenando tu disco local.
+- **Maximum cache size** — vacío de forma predeterminada (valor predeterminado de rclone, ilimitado). Establece un tamaño como `10G` si la caché está llenando tu disco local.
 - **Folder listing cache time** — controla durante cuánto tiempo se confía en los listados de carpetas; redúcelo si los archivos nuevos de la nube aparecen con retraso.
 - **Read only** — útil para unidades de archivo que nunca deben modificarse.
 - **Mount location** — una letra de unidad en Windows o una ruta personalizada en macOS y Linux.

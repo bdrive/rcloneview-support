@@ -50,7 +50,7 @@ FreeFileSync ha sido durante años una herramienta de código abierto de referen
 | Cifrado | Remotos crypt (conocimiento cero) | No integrado |
 | Montar como unidad | Sí (montaje FUSE) | No |
 | Comparación de carpetas | Sí (entre nubes) | Sí (local/red) |
-| Precio | Gratis | Gratis (edición con donación disponible) |
+| Precio | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) | Gratis (edición con donación disponible) |
 
 ## Dónde destaca FreeFileSync
 

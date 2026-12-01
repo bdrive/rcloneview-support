@@ -53,7 +53,7 @@ Windows 11 usa el tipo de montaje `cmount` de forma predeterminada. También pue
 
 ## Sincronizar y hacer copia de seguridad de archivos
 
-Además de montar, el asistente de sincronización de RcloneView te permite configurar trabajos de sincronización unidireccional entre dos remotos conectados, o entre una carpeta local de Windows 11 y un proveedor en la nube. Conecta S3, Azure o Backblaze B2 con acceso completo de lectura y escritura en la licencia FREE, y luego configura un trabajo de copia de seguridad programado para que tus carpetas de Documentos o de proyectos se reflejen automáticamente en el almacenamiento en la nube.
+Además de montar, el asistente de sincronización de RcloneView te permite configurar trabajos de sincronización unidireccional entre dos remotos conectados, o entre una carpeta local de Windows 11 y un proveedor en la nube. Conecta S3, Azure o Backblaze B2 con acceso completo de lectura y escritura en la licencia FREE, y luego configura un trabajo de copia de seguridad programado para que tus carpetas de Documentos o de proyectos se reflejen automáticamente en el almacenamiento en la nube. Los trabajos programados son una función PLUS, incluida en la prueba gratuita de 14 días.
 
 El asistente de sincronización de cuatro pasos cubre la selección de origen y destino, la concurrencia de transferencia, las reglas de filtrado (tamaño de archivo, antigüedad, profundidad de carpetas) y, en la licencia PLUS, la programación estilo crontab. Una opción de Dry Run permite previsualizar exactamente qué se copiará o eliminará antes de que se realice ningún cambio real.
 

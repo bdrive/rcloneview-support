@@ -51,7 +51,7 @@ RaiDrive 是一款流行的 Windows 工具,可将云存储挂载为本地驱动�
 | 加密 | Crypt 远程 | 不支持 |
 | S3 兼容 | 任意端点 | 仅限 AWS S3、GCS |
 | 支持平台 | Windows、macOS、Linux | 仅限 Windows |
-| 价格 | 免费 | 免费(专业版:约 3 美元/月) |
+| 价格 | FREE 授权；定时任务等 PLUS 功能需要 PLUS（14 天试用） | 免费(专业版:约 3 美元/月) |
 
 ## RaiDrive 的优势
 

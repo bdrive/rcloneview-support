@@ -50,7 +50,7 @@ Air Explorer is a popular multi-cloud file manager for Windows and macOS. It pro
 | S3-compatible support | Full (any S3 endpoint) | Limited |
 | Self-hosted clouds | SFTP, WebDAV, SMB, Nextcloud | WebDAV |
 | Platforms | Windows, macOS, Linux | Windows, macOS |
-| Pricing | Free | Free (Pro: ~$42/year) |
+| Pricing | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | Free (Pro: ~$42/year) |
 
 ## Where Air Explorer Excels
 

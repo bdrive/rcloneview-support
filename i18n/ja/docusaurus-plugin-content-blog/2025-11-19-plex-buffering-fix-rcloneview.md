@@ -54,7 +54,7 @@ Plexのバッファリングにはさまざまな原因があります—低速�
 4. Plexが固定のドライブレターを必要としない限り、**Mount location**は`Auto`のままにしておきます。固定したい場合は、レター（Windows）を選択するか、永続的なフォルダーのパスを指定します（Linux/macOS）。
 5. **Advanced**では、Windowsの場合は**Mount type**を`cmount`のままにします。すでにLinux/macOSでNFSを利用している場合のみ`nfsmount`を使用してください。Windowsでは**Network drive**をチェックし、Plexサービスがマウントを認識できるようにします。Plexが別ユーザーとして実行される場合はLinuxで**Allow other**を使用します。マウントを通じてファイルや字幕を追加する場合は**Read only**をオフのままにしておきます。
 6. **Cache mode**では**Full**を選択します（Plexに最適）。大きなメディアをキャッシュしておくために、同じダイアログで**Maximum cache size**、**Cache retention time**、**Folder listing cache time**を設定します。
-7. サーバー再起動後にマウントが復元されるよう**Auto start on launch**を有効にします。
+7. サーバー再起動後にマウントが復元されるよう**Auto mount**(PLUS — 14日間の無料トライアルに含まれます)を有効にします。
 
   <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="mount from remote explorer" class="img-large img-center" />
 
@@ -89,7 +89,7 @@ RcloneViewには、Plexの再生に直接影響するキャッシュ設定があ
 ## ステップ3 — RcloneViewのスループットをPlexの需要に合わせる
 
 - Plexライブラリが再起動後にマウントパスを失わないよう、**fixed Mount location**を維持します。
-- Plexサービスが起動する前にマウントが復元されるよう**Auto start on launch**を使用します。
+- Plexサービスが起動する前にマウントが復元されるよう**Auto mount**を使用します。
 - Windowsでは**Network drive**を、Linuxでは**Allow other**を有効にして、Plexサービスアカウントがマウントを認識できるようにします。
 - **Mount Manager**のステータスを監視します。マウントがUnmountedに切り替わった場合は、ライブラリを再構築するのではなく、そこかシステムトレイメニューから再マウントしてください。
 - 複数ライブラリ構成の場合は、別々のマウント（例: MoviesとShows）を作成し、あるライブラリのキャッシュが別のライブラリのキャッシュを追い出さないよう、マウントごとに**Maximum cache size**を設定します。
@@ -108,7 +108,7 @@ RcloneViewには、Plexの再生に直接影響するキャッシュ設定があ
 | --- | --- |
 | アイドル期間後にバッファリングが発生する | **Cache retention time**を増やし（例: 6〜12時間）、キャッシュされたチャンクをウォームに保つため**Cache mode**を Full のままにする |
 | 複数ユーザーがストリーミングするとバッファリングが発生する | 同時再生される4Kファイルに合うよう**Maximum cache size**を増やし、SSDの空き容量を確保する |
-| 一晩でドライブがアンマウントされる | **Auto start on launch**を有効にし、固定の**Mount location**を使用する |
+| 一晩でドライブがアンマウントされる | **Auto mount**を有効にし、固定の**Mount location**を使用する |
 | Plexがマウントを認識できない | Windowsでは**Network drive**を確認し、同じ認証情報でPlexを実行する。Linuxでは**Allow other**を有効にする |
 | ライブラリのスキャンが遅い | **Folder listing cache time**を5〜15分に増やし、新しいコンテンツを追加した後はキャッシュを更新する |
 

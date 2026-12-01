@@ -51,7 +51,7 @@ RaiDrive는 클라우드 스토리지를 로컬 드라이브 문자로 마운트
 | 암호화 | Crypt 리모트 | 미지원 |
 | S3 호환 | 모든 엔드포인트 | AWS S3, GCS만 |
 | 플랫폼 | Windows, macOS, Linux | Windows 전용 |
-| 가격 | 무료 | 무료 (Pro: 약 $3/월) |
+| 가격 | FREE 라이선스; 예약 실행 등 PLUS 기능은 PLUS 필요(14일 체험) | 무료 (Pro: 약 $3/월) |
 
 ## RaiDrive가 뛰어난 부분
 

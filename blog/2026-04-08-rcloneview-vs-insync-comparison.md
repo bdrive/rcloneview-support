@@ -106,7 +106,7 @@ RcloneView offers a two-pane file explorer similar to classic file managers. It 
 | Job scheduling | Yes | No |
 | S3/object storage support | Yes | No |
 | Encryption | Yes (crypt remote) | No |
-| Price | Free | ~$30 per account |
+| Price | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | ~$30 per account |
 | Two-pane explorer | Yes | No |
 | Real-time transfer monitoring | Yes | Limited |
 | Platform support | Windows, macOS, Linux | Windows, macOS, Linux |

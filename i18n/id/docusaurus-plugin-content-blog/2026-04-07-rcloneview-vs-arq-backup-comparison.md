@@ -57,7 +57,7 @@ Arq Backup dan RcloneView sama-sama berinteraksi dengan penyimpanan cloud, tetap
 | **Pembatasan bandwidth** | Ya | Ya |
 | **Pemantauan transfer real-time** | Ya | Ya (tampilan progres) |
 | **Platform** | Windows, macOS, Linux | Windows, macOS |
-| **Harga** | Gratis | $49,99 sekali bayar (Arq 7) atau Arq Premium $59,99/tahun (termasuk penyimpanan 1 TB) |
+| **Harga** | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | $49,99 sekali bayar (Arq 7) atau Arq Premium $59,99/tahun (termasuk penyimpanan 1 TB) |
 | **Backend** | rclone (open source) | Proprietary |
 
 ## Keunggulan Arq Backup

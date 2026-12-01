@@ -106,7 +106,7 @@ RcloneView bietet einen Zwei-Fenster-Dateiexplorer, ähnlich klassischen Dateima
 | Job-Planung | Ja | Nein |
 | S3/Objektspeicher-Unterstützung | Ja | Nein |
 | Verschlüsselung | Ja (Crypt-Remote) | Nein |
-| Preis | Kostenlos | ~30 $ pro Konto |
+| Preis | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) | ~30 $ pro Konto |
 | Zwei-Fenster-Explorer | Ja | Nein |
 | Echtzeit-Übertragungsüberwachung | Ja | Eingeschränkt |
 | Plattformunterstützung | Windows, macOS, Linux | Windows, macOS, Linux |

@@ -51,7 +51,7 @@ RaiDrive is a popular Windows tool that mounts cloud storage as local drive lett
 | Encryption | Crypt remotes | No |
 | S3-compatible | Any endpoint | AWS S3, GCS only |
 | Platforms | Windows, macOS, Linux | Windows only |
-| Pricing | Free | Free (Pro: ~$3/mo) |
+| Pricing | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | Free (Pro: ~$3/mo) |
 
 ## Where RaiDrive Excels
 

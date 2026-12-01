@@ -57,7 +57,7 @@ Arq Backup y RcloneView interactúan ambos con el almacenamiento en la nube, per
 | **Limitación de ancho de banda** | Sí | Sí |
 | **Monitoreo de transferencias en tiempo real** | Sí | Sí (indicador de progreso) |
 | **Plataformas** | Windows, macOS, Linux | Windows, macOS |
-| **Precio** | Gratuito | $49.99 pago único (Arq 7) o Arq Premium $59.99/año (incluye 1 TB de almacenamiento) |
+| **Precio** | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) | $49.99 pago único (Arq 7) o Arq Premium $59.99/año (incluye 1 TB de almacenamiento) |
 | **Backend** | rclone (código abierto) | Propietario |
 
 ## En qué destaca Arq Backup

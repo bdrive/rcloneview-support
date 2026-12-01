@@ -51,7 +51,7 @@ Duplicati adalah alat pencadangan open-source yang membuat pencadangan terenkrip
 | Mount sebagai drive | Ya | Tidak |
 | Pemulihan file | Akses file langsung | Pulihkan dari arsip |
 | Penjadwalan | Bawaan | Bawaan |
-| Harga | Gratis | Gratis |
+| Harga | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | Gratis |
 
 ## Keunggulan Duplicati
 

@@ -9,7 +9,7 @@ keywords:
   - RcloneView 外部 rclone
   - rclone 遠端控制無法連線
   - rclone rcd 連接埠 5572
-  - RcloneView 連線管理員
+  - RcloneView Rclone Connections
   - rclone rcd 驗證失敗
   - 修復 rclone rc 連線
   - rclone rcd 防火牆
@@ -51,7 +51,7 @@ RcloneView 透過以 `rclone rcd` 啟動的遠端控制（Remote Control）API �
 
 <img src="/support/images/en/blog/new-remote.png" alt="在 RcloneView 中輸入外部連線資訊" class="img-large img-center" />
 
-## 在連線管理員中驗證設定
+## 在 Rclone Connections 中驗證設定
 
 開啟 Settings > Rclone Connections > New Connection，填寫顯示名稱、`http://<host>:5572` 形式的位址以及憑證。如果伺服器使用自簽憑證，可透過停用 SSL 憑證驗證的選項繼續連線。儲存前請按下 Test Connection，立即查看結果。
 
@@ -64,7 +64,7 @@ RcloneView 透過以 `rclone rcd` 啟動的遠端控制（Remote Control）API �
 1. **下載 RcloneView** ： [rcloneview.com](https://rcloneview.com/src/download.html)。
 2. 在伺服器上以使用者名稱、密碼與可連線的位址啟動 `rclone rcd`。
 3. 在防火牆或安全群組中開放連接埠。
-4. 在連線管理員中新增連線並按下 Test Connection。
+4. 在 Rclone Connections 中新增連線並按下 Test Connection。
 
 連線穩定後，您就可以在桌面端管理遠端伺服器的雲端儲存。
 
@@ -72,7 +72,7 @@ RcloneView 透過以 `rclone rcd` 啟動的遠端控制（Remote Control）API �
 
 **相關指南：**
 
-- [RcloneView 連線管理員 — 內建與外部](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView Rclone Connections — 內建與外部](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [修復 SSL/TLS 憑證錯誤](https://rcloneview.com/support/blog/fix-ssl-tls-certificate-errors-cloud-rcloneview)
 - [修復 SFTP 連線被拒絕與逾時](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 

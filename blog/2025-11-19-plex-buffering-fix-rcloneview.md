@@ -54,7 +54,7 @@ If the mount is the bottleneck, the fix lives in RcloneView.
 4. Keep **Mount location** on `Auto` unless Plex needs a fixed drive letter. To lock it in, choose a letter (Windows) or set a persistent folder path (Linux/macOS).
 5. In **Advanced**, keep **Mount type** on `cmount` for Windows; use `nfsmount` only if you already rely on NFS on Linux/macOS. Check **Network drive** on Windows so the Plex service sees the mount. Use **Allow other** on Linux when Plex runs as another user. Leave **Read only** off if you add files or subtitles through the mount.
 6. Under **Cache mode**, pick **Full** (best for Plex). Set **Maximum cache size**, **Cache retention time**, and **Folder listing cache time** in the same dialog to keep large media cached.
-7. Enable **Auto start on launch** so mounts return when the server reboots.
+7. Enable **Auto mount** (PLUS — included in the 14-day free trial) so mounts return when the server reboots.
 
   <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="mount from remote explorer" class="img-large img-center" />
 
@@ -89,7 +89,7 @@ RcloneView exposes cache knobs that directly affect Plex playback. Enter values 
 ## Step 3 — Match RcloneView throughput to Plex demand
 
 - Keep a **fixed Mount location** so Plex libraries never lose their mount path after reboot.
-- Use **Auto start on launch** so mounts come back before Plex services start.
+- Use **Auto mount** so mounts come back before Plex services start.
 - On Windows, enable **Network drive**; on Linux, enable **Allow other** so the Plex service account can see the mount.
 - Watch **Mount Manager** status. If a mount flips to Unmounted, re-mount from there or the system tray menu instead of rebuilding libraries.
 - For multi-library setups, create separate mounts (e.g., Movies vs. Shows) and set **Maximum cache size** per mount to prevent one library from evicting another’s cache.
@@ -108,7 +108,7 @@ RcloneView exposes cache knobs that directly affect Plex playback. Enter values 
 | --- | --- |
 | Buffering after idle period | Increase **Cache retention time** (e.g., 6–12 hours) and keep **Cache mode** on Full so cached chunks stay warm |
 | Buffering when multiple users stream | Raise **Maximum cache size** to fit simultaneous 4K files and ensure the SSD has free space |
-| Drive un-mounts overnight | Enable **Auto start on launch** and use a fixed **Mount location** |
+| Drive un-mounts overnight | Enable **Auto mount** and use a fixed **Mount location** |
 | Plex can’t see mount | On Windows, check **Network drive** and run Plex with the same credentials; on Linux, enable **Allow other** |
 | Library scans are slow | Increase **Folder listing cache time** to 5–15 minutes; refresh cache after adding new content |
 

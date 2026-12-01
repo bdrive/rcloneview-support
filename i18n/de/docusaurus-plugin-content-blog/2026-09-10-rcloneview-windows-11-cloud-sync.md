@@ -53,7 +53,7 @@ Windows 11 verwendet standardmäßig den Mount-Typ `cmount`. Sie können den Mou
 
 ## Dateien synchronisieren und sichern
 
-Über das Mounten hinaus können Sie mit dem Sync-Assistenten von RcloneView einseitige Synchronisationsaufträge zwischen zwei verbundenen Remotes oder zwischen einem lokalen Windows-11-Ordner und einem Cloud-Anbieter einrichten. Verbinden Sie S3, Azure oder Backblaze B2 mit vollem Lese-/Schreibzugriff in der FREE-Lizenz und richten Sie dann einen geplanten Backup-Auftrag ein, damit Ihre Dokumente- oder Projektordner automatisch in den Cloud-Speicher gespiegelt werden.
+Über das Mounten hinaus können Sie mit dem Sync-Assistenten von RcloneView einseitige Synchronisationsaufträge zwischen zwei verbundenen Remotes oder zwischen einem lokalen Windows-11-Ordner und einem Cloud-Anbieter einrichten. Verbinden Sie S3, Azure oder Backblaze B2 mit vollem Lese-/Schreibzugriff in der FREE-Lizenz und richten Sie dann einen geplanten Backup-Auftrag ein, damit Ihre Dokumente- oder Projektordner automatisch in den Cloud-Speicher gespiegelt werden. Geplante Aufträge sind eine PLUS-Funktion und in der 14-tägigen kostenlosen Testversion enthalten.
 
 Der vierstufige Sync-Assistent umfasst die Auswahl von Quelle und Ziel, die Übertragungs-Parallelität, Filterregeln (Dateigröße, Alter, Ordnertiefe) und — in der PLUS-Lizenz — eine Crontab-artige Planung. Eine Dry-Run-Option zeigt vorab genau an, was kopiert oder gelöscht wird, bevor tatsächlich etwas geändert wird.
 

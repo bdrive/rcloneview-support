@@ -51,7 +51,7 @@ RaiDrive adalah alat Windows populer yang me-mount penyimpanan cloud sebagai hur
 | Enkripsi | Remote crypt | Tidak |
 | Kompatibel S3 | Endpoint apa pun | Hanya AWS S3, GCS |
 | Platform | Windows, macOS, Linux | Hanya Windows |
-| Harga | Gratis | Gratis (Pro: ~$3/bln) |
+| Harga | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | Gratis (Pro: ~$3/bln) |
 
 ## Keunggulan RaiDrive
 

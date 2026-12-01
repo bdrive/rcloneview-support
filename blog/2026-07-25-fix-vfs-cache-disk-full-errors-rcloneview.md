@@ -54,7 +54,7 @@ RcloneView mounts and syncs 90+ providers from one window, on Windows, macOS, an
 
 ## Setting Cache Max Size and Max Age
 
-Beyond the cache mode itself, RcloneView lets you cap the cache with Maximum cache size (in bytes, or -1 for unlimited) and Cache retention time, which controls how long cached data stays valid before it's evicted. Setting a concrete max size — for example, capping it well below your free disk space — prevents a single large read session from ever consuming the entire drive, even in "full" mode. Pair that with a shorter max age if you're working with files that change frequently elsewhere.
+Beyond the cache mode itself, RcloneView lets you cap the cache with Maximum cache size (a size such as `10G`; empty means rclone's default, no limit) and Cache retention time, which controls how long cached data stays valid before it's evicted. Setting a concrete max size — for example, capping it well below your free disk space — prevents a single large read session from ever consuming the entire drive, even in "full" mode. Pair that with a shorter max age if you're working with files that change frequently elsewhere.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Setting cache max size and cache max age for a mount in RcloneView" class="img-large img-center" />
 

@@ -9,7 +9,7 @@ keywords:
   - RcloneView 外部rclone
   - rclone リモートコントロール 接続できない
   - rclone rcd ポート5572
-  - RcloneView 接続マネージャー
+  - RcloneView Rclone Connections
   - rclone rcd 認証失敗
   - rclone rc 接続の修正
   - rclone rcd ファイアウォール
@@ -51,7 +51,7 @@ rcdが動作しているのに接続が拒否される場合は、経路をテ�
 
 <img src="/support/images/en/blog/new-remote.png" alt="RcloneViewで外部接続の詳細を入力" class="img-large img-center" />
 
-## 接続マネージャーで設定を確認
+## Rclone Connectionsで設定を確認
 
 Settings > Rclone Connections > New Connectionを開き、表示名、`http://<host>:5572`形式のアドレス、認証情報を入力します。サーバーが自己署名証明書を使用している場合は、SSL証明書の検証を無効にするオプションで接続を続行できます。保存する前にTest Connectionを押して、結果をすぐに確認してください。
 
@@ -64,7 +64,7 @@ Settings > Rclone Connections > New Connectionを開き、表示名、`http://<h
 1. **RcloneViewをダウンロード** ： [rcloneview.com](https://rcloneview.com/src/download.html)から入手できます。
 2. サーバーでユーザー、パスワード、到達可能なアドレスを指定して`rclone rcd`を起動します。
 3. ファイアウォールまたはセキュリティグループでポートを開放します。
-4. 接続マネージャーで接続を追加し、Test Connectionを押します。
+4. Rclone Connectionsで接続を追加し、Test Connectionを押します。
 
 接続が安定すれば、デスクトップからリモートサーバーのクラウドストレージを管理できます。
 

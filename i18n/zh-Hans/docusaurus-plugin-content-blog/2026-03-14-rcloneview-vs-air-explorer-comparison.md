@@ -50,7 +50,7 @@ Air Explorer 是一款广受欢迎的 Windows 和 macOS 多云文件管理器，
 | S3 兼容支持 | 完整支持（任意 S3 端点） | 有限支持 |
 | 自建云存储 | SFTP、WebDAV、SMB、Nextcloud | WebDAV |
 | 支持平台 | Windows、macOS、Linux | Windows、macOS |
-| 价格 | 免费 | 免费（Pro 版：约每年 42 美元） |
+| 价格 | FREE 授权；定时任务等 PLUS 功能需要 PLUS（14 天试用） | 免费（Pro 版：约每年 42 美元） |
 
 ## Air Explorer 的优势
 

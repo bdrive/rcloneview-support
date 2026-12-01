@@ -62,7 +62,7 @@ rclone a été créé spécifiquement pour apporter la philosophie de rsync au c
 | **Reprise de transfert partiel** | Oui | Oui (--partial) |
 | **Filtres d'exclusion/inclusion** | Oui | Oui (--exclude, --include, --filter) |
 | **Plateformes** | Windows, macOS, Linux | Linux, macOS, BSD (Windows via WSL/Cygwin) |
-| **Tarification** | Gratuit | Gratuit (open source, GPL) |
+| **Tarification** | Licence FREE ; la planification et les autres fonctions PLUS nécessitent PLUS (essai de 14 jours) | Gratuit (open source, GPL) |
 
 ## L'héritage de rsync
 

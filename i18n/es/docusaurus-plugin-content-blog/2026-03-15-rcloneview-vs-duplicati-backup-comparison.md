@@ -51,7 +51,7 @@ Duplicati es una herramienta de copia de seguridad de código abierto que crea c
 | Montar como unidad | Sí | No |
 | Restauración de archivos | Acceso directo a los archivos | Restauración desde el archivo |
 | Programación | Integrada | Integrada |
-| Precio | Gratis | Gratis |
+| Precio | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) | Gratis |
 
 ## Dónde destaca Duplicati
 

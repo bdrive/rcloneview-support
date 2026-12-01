@@ -46,11 +46,11 @@ import RvCta from '@site/src/components/RvCta';
 
 在 RcloneView 中，打开你的同步任务并导航到第 2 步（传输选项）。查找重试设置：
 
-- **失败时重试整个同步**：启用此选项后，如果任何传输失败，将自动重新运行整个同步。默认重试次数为 3 次。
+- **Retry the entire operation if it fails this many times**：启用此选项后，如果任何传输失败，将自动重新运行整个同步。默认重试次数为 3 次。
 - **底层重试次数**：控制单个文件传输在被标记为失败之前重试的次数（默认：10 次）
 - **失败时重试**：确保瞬时错误（包括网络超时）触发带退避机制的自动重试
 
-对于连接不稳定的同步任务，将**重试整个同步**设置为 5 次，同时保持**底层重试次数**为 10 次，可以提供相当强的容错能力。
+对于连接不稳定的同步任务，将**Retry the entire operation if it fails this many times**设置为 5 次，同时保持**底层重试次数**为 10 次，可以提供相当强的容错能力。
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Configuring retry settings in RcloneView job options" class="img-large img-center" />
 
@@ -73,7 +73,7 @@ import RvCta from '@site/src/components/RvCta';
 ## 快速上手
 
 1. 从 [rcloneview.com](https://rcloneview.com/src/download.html) **下载 RcloneView**。
-2. 打开你的同步任务设置，启用**失败时重试整个同步**，并设置为 3-5 次重试。
+2. 打开你的同步任务设置，启用**Retry the entire operation if it fails this many times**，并设置为 3-5 次重试。
 3. 在网络中断导致任务失败后，转到**任务历史**并使用**重新运行**来恢复。
 4. 在最终重新运行之前，使用 **Dry Run** 验证剩余的传输范围。
 

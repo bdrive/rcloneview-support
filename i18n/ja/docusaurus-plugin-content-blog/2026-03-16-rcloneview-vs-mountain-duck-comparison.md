@@ -50,7 +50,7 @@ Mountain Duck(Cyberduckの開発元による製品)は、WindowsとmacOSでク�
 | 暗号化 | Cryptリモート | Cryptomatorボールト |
 | S3互換サポート | 任意のS3エンドポイント | 主要プロバイダー |
 | プラットフォーム | Windows、macOS、Linux | Windows、macOS |
-| 価格 | 無料 | 約$39(買い切り) |
+| 価格 | FREEライセンス。スケジュールなどのPLUS機能にはPLUSが必要(14日間トライアル) | 約$39(買い切り) |
 
 ## Mountain Duckが優れている点
 

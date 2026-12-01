@@ -111,7 +111,7 @@ Lisensi FREE RcloneView berfungsi terlepas dari penyedia mana pun yang Anda hubu
 | Dukungan S3/object storage | Ya | Tidak |
 | Penjelajah dua panel | Ya | Tidak |
 | Penyimpanan gratis tersedia | Tergantung penyedia | 20 GB dengan MEGA |
-| Harga | Gratis | Gratis (dengan akun MEGA) |
+| Harga | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | Gratis (dengan akun MEGA) |
 | Dukungan platform | Windows, macOS, Linux | Windows, macOS, Linux |
 
 ## Memulai

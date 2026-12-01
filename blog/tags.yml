@@ -23,6 +23,11 @@ amazon-s3:
   permalink: /amazon-s3
   description: Posts about Amazon S3.
 
+android:
+  label: Android
+  permalink: /android
+  description: Posts about Android.
+
 api:
   label: API
   permalink: /api
@@ -453,6 +458,11 @@ internet-archive:
   permalink: /internet-archive
   description: Posts about Internet Archive.
 
+ios:
+  label: iOS
+  permalink: /ios
+  description: Posts about iOS.
+
 job-history:
   label: Job History
   permalink: /job-history
@@ -517,6 +527,11 @@ minio:
   label: MinIO
   permalink: /minio
   description: Posts about MinIO.
+
+mobile:
+  label: RcloneView Mobile
+  permalink: /mobile
+  description: Posts about RcloneView Mobile.
 
 monitoring:
   label: Monitoring
@@ -737,11 +752,6 @@ sftp:
   label: SFTP
   permalink: /sftp
   description: Posts about SFTP.
-
-sharefile:
-  label: ShareFile
-  permalink: /sharefile
-  description: Posts about ShareFile.
 
 sharepoint:
   label: SharePoint

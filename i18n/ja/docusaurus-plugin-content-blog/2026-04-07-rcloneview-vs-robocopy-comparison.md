@@ -59,7 +59,7 @@ Robocopy（Robust File Copy）は Vista 以降 Windows に標準搭載されて�
 | **帯域幅の制限** | 対応 | 非対応（ただし /IPG パケット間隔） |
 | **リアルタイム転送モニタリング** | 対応（ビジュアル進捗表示） | テキストベースのログ出力 |
 | **対応プラットフォーム** | Windows、macOS、Linux | Windows のみ |
-| **価格** | 無料 | 無料（Windows に標準搭載） |
+| **価格** | FREEライセンス。スケジュールなどのPLUS機能にはPLUSが必要(14日間トライアル) | 無料（Windows に標準搭載） |
 
 ## Robocopy が優れている点
 

@@ -53,7 +53,7 @@ Windows 11 uses the `cmount` mount type by default. You can also configure the m
 
 ## Syncing and Backing Up Files
 
-Beyond mounting, RcloneView's Sync wizard lets you configure one-way sync jobs between any two connected remotes, or between a local Windows 11 folder and a cloud provider. Connect S3, Azure, or Backblaze B2 with full read/write access on the FREE license, then set up a scheduled backup job so your Documents or project folders mirror to cloud storage automatically.
+Beyond mounting, RcloneView's Sync wizard lets you configure one-way sync jobs between any two connected remotes, or between a local Windows 11 folder and a cloud provider. Connect S3, Azure, or Backblaze B2 with full read/write access on the FREE license, then set up a scheduled backup job so your Documents or project folders mirror to cloud storage automatically. Scheduled jobs are a PLUS feature, included in the 14-day free trial.
 
 The four-step sync wizard covers source and destination selection, transfer concurrency, filtering rules (file size, age, folder depth), and — on the PLUS license — crontab-style scheduling. A Dry Run option previews exactly what will be copied or deleted before anything actually changes.
 

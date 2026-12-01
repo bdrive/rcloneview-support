@@ -28,7 +28,7 @@ import RvCta from '../src/components/RvCta';
 
 > Run RcloneView on Elementary OS to browse, sync, mount, and back up 90+ cloud providers from a native GUI that fits the Pantheon desktop.
 
-Elementary OS is built on Ubuntu LTS but ships its own Pantheon desktop, and users who picked it for a clean, macOS-like workflow often want their cloud storage tools to match that same polish instead of falling back to a bare terminal. RcloneView installs as a native .deb package on Elementary OS and provides a full file-manager-style interface for every remote rclone supports, from Google Drive to Amazon S3 to SFTP servers. Unlike mount-only tools, RcloneView also syncs and compares folders — on the FREE license — so mounting a drive and running a scheduled backup both come from the same app.
+Elementary OS is built on Ubuntu LTS but ships its own Pantheon desktop, and users who picked it for a clean, macOS-like workflow often want their cloud storage tools to match that same polish instead of falling back to a bare terminal. RcloneView installs as a native .deb package on Elementary OS and provides a full file-manager-style interface for every remote rclone supports, from Google Drive to Amazon S3 to SFTP servers. Unlike mount-only tools, RcloneView also syncs and compares folders — on the FREE license — so mounting a drive and running a scheduled backup both come from the same app. Scheduling the backup is a PLUS feature, included in the 14-day free trial.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 

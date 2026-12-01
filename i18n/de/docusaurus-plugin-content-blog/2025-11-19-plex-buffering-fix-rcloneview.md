@@ -54,7 +54,7 @@ Wenn der Mount der Engpass ist, liegt die Lösung in RcloneView.
 4. Belassen Sie **Mount location** auf `Auto`, außer Plex benötigt einen festen Laufwerksbuchstaben. Um ihn festzulegen, wählen Sie einen Buchstaben (Windows) oder geben Sie einen dauerhaften Ordnerpfad an (Linux/macOS).
 5. Belassen Sie unter **Advanced** den **Mount type** für Windows auf `cmount`; verwenden Sie `nfsmount` nur, wenn Sie unter Linux/macOS bereits auf NFS setzen. Aktivieren Sie **Network drive** unter Windows, damit der Plex-Dienst den Mount sieht. Nutzen Sie **Allow other** unter Linux, wenn Plex als anderer Benutzer läuft. Lassen Sie **Read only** deaktiviert, falls Sie Dateien oder Untertitel über den Mount hinzufügen.
 6. Wählen Sie unter **Cache mode** die Option **Full** (am besten für Plex). Stellen Sie **Maximum cache size**, **Cache retention time** und **Folder listing cache time** im selben Dialog ein, um große Medien im Cache zu halten.
-7. Aktivieren Sie **Auto start on launch**, damit Mounts nach einem Serverneustart automatisch zurückkehren.
+7. Aktivieren Sie **Auto mount** (PLUS — in der 14-tägigen kostenlosen Testversion enthalten), damit Mounts nach einem Serverneustart automatisch zurückkehren.
 
   <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="mount from remote explorer" class="img-large img-center" />
 
@@ -89,7 +89,7 @@ RcloneView bietet Cache-Regler, die die Plex-Wiedergabe direkt beeinflussen. Geb
 ## Schritt 3 — RcloneView-Durchsatz an den Plex-Bedarf anpassen
 
 - Behalten Sie ein **feste Mount location**, damit Plex-Bibliotheken ihren Mount-Pfad nach einem Neustart nie verlieren.
-- Nutzen Sie **Auto start on launch**, damit Mounts wiederhergestellt sind, bevor die Plex-Dienste starten.
+- Nutzen Sie **Auto mount**, damit Mounts wiederhergestellt sind, bevor die Plex-Dienste starten.
 - Aktivieren Sie unter Windows **Network drive**, unter Linux **Allow other**, damit das Plex-Dienstkonto den Mount sehen kann.
 - Beobachten Sie den **Mount Manager**-Status. Wechselt ein Mount zu Unmounted, binden Sie ihn dort oder über das System-Tray-Menü erneut ein, statt die Bibliotheken neu aufzubauen.
 - Erstellen Sie bei Mehrfach-Bibliotheken separate Mounts (z. B. Filme vs. Serien) und legen Sie **Maximum cache size** pro Mount fest, damit eine Bibliothek nicht den Cache der anderen verdrängt.
@@ -108,7 +108,7 @@ RcloneView bietet Cache-Regler, die die Plex-Wiedergabe direkt beeinflussen. Geb
 | --- | --- |
 | Pufferung nach Leerlaufphase | **Cache retention time** erhöhen (z. B. 6–12 Stunden) und **Cache mode** auf Full belassen, damit zwischengespeicherte Chunks warm bleiben |
 | Pufferung bei mehreren gleichzeitigen Nutzern | **Maximum cache size** erhöhen, um gleichzeitige 4K-Dateien unterzubringen, und sicherstellen, dass die SSD freien Speicherplatz hat |
-| Laufwerk wird über Nacht ausgehängt | **Auto start on launch** aktivieren und ein festes **Mount location** verwenden |
+| Laufwerk wird über Nacht ausgehängt | **Auto mount** aktivieren und ein festes **Mount location** verwenden |
 | Plex sieht den Mount nicht | Unter Windows **Network drive** prüfen und Plex mit denselben Zugangsdaten ausführen; unter Linux **Allow other** aktivieren |
 | Bibliotheks-Scans sind langsam | **Folder listing cache time** auf 5–15 Minuten erhöhen; Cache nach dem Hinzufügen neuer Inhalte aktualisieren |
 

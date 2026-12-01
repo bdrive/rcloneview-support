@@ -62,7 +62,7 @@ rclone은 rsync의 철학을 클라우드로 가져오기 위해 특별히 만�
 | **부분 전송 재개** | 예 | 예 (--partial) |
 | **제외/포함 필터** | 예 | 예 (--exclude, --include, --filter) |
 | **플랫폼** | Windows, macOS, Linux | Linux, macOS, BSD (Windows는 WSL/Cygwin 경유) |
-| **가격** | 무료 | 무료 (오픈소스, GPL) |
+| **가격** | FREE 라이선스; 예약 실행 등 PLUS 기능은 PLUS 필요(14일 체험) | 무료 (오픈소스, GPL) |
 
 ## rsync의 유산
 

@@ -106,7 +106,7 @@ RcloneView ofrece un explorador de archivos de dos paneles similar a los gestore
 | Programación de tareas | Sí | No |
 | Soporte de almacenamiento de objetos/S3 | Sí | No |
 | Cifrado | Sí (remoto crypt) | No |
-| Precio | Gratis | ~$30 por cuenta |
+| Precio | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) | ~$30 por cuenta |
 | Explorador de dos paneles | Sí | No |
 | Monitoreo de transferencias en tiempo real | Sí | Limitado |
 | Soporte de plataforma | Windows, macOS, Linux | Windows, macOS, Linux |

@@ -23,6 +23,11 @@ amazon-s3:
   permalink: /amazon-s3
   description: Amazon S3 관련 게시물입니다.
 
+android:
+  label: Android
+  permalink: /android
+  description: Android 관련 게시물입니다.
+
 api:
   label: API
   permalink: /api
@@ -453,6 +458,11 @@ internet-archive:
   permalink: /internet-archive
   description: Internet Archive 관련 게시물입니다.
 
+ios:
+  label: iOS
+  permalink: /ios
+  description: iOS 관련 게시물입니다.
+
 job-history:
   label: 작업 기록
   permalink: /job-history
@@ -517,6 +527,11 @@ minio:
   label: MinIO
   permalink: /minio
   description: MinIO 관련 게시물입니다.
+
+mobile:
+  label: RcloneView Mobile
+  permalink: /mobile
+  description: RcloneView Mobile 관련 게시물입니다.
 
 monitoring:
   label: 모니터링
@@ -737,11 +752,6 @@ sftp:
   label: SFTP
   permalink: /sftp
   description: SFTP 관련 게시물입니다.
-
-sharefile:
-  label: ShareFile
-  permalink: /sharefile
-  description: ShareFile 관련 게시물입니다.
 
 sharepoint:
   label: SharePoint

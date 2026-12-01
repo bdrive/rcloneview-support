@@ -41,7 +41,7 @@ Los trabajos en la nube de larga duración rara vez terminan mientras estás fre
 
 Las notificaciones emergentes del escritorio son útiles mientras estás frente a tu equipo, pero desaparecen en cuanto te alejas. Las notificaciones de Telegram resuelven un problema distinto: te siguen a donde vayas. Ya sea que estés lejos de tu escritorio, viajando, o simplemente usando otra aplicación en otro dispositivo, un mensaje de Telegram llega igual que lo haría un SMS.
 
-Esto importa sobre todo en flujos de trabajo desatendidos: copias de seguridad nocturnas, sincronizaciones programadas entre un NAS y almacenamiento en la nube, o migraciones grandes y puntuales que lanzas antes de salir de la oficina. A diferencia de las herramientas que solo montan unidades, RcloneView también sincroniza y compara carpetas con la licencia FREE, y combinar eso con un canal de alertas móvil significa que puedes confiar en que los trabajos en segundo plano se ejecuten sin tener que vigilarlos.
+Esto importa sobre todo en flujos de trabajo desatendidos: copias de seguridad nocturnas, sincronizaciones programadas entre un NAS y almacenamiento en la nube, o migraciones grandes y puntuales que lanzas antes de salir de la oficina. A diferencia de las herramientas que solo montan unidades, RcloneView también sincroniza y compara carpetas con la licencia FREE, y combinar eso con un canal de alertas móvil significa que puedes confiar en que los trabajos en segundo plano se ejecuten sin tener que vigilarlos. Los trabajos programados y el bot de Telegram (Remote Control) son funciones PLUS, incluidas en la prueba gratuita de 14 días.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Pantalla de configuración de remotos y trabajos en RcloneView" class="img-large img-center" />
 

@@ -60,7 +60,7 @@ Wenn Unmount fehlschlägt, weil noch eine Datei geöffnet ist, schließen Sie di
 Der Bearbeitungsdialog ist ein guter Moment, um die Optionen zu überprüfen, die die meisten Mount-Probleme verursachen:
 
 - **Cache mode** — off, minimal, writes (Standard) oder full. Anwendungen, die wahlfreien Zugriff auf große Dateien benötigen, funktionieren mit full oft besser.
-- **Maximum cache size** — Standard ist -1 (unbegrenzt). Legen Sie ein Limit fest, wenn der Cache Ihre lokale Festplatte füllt.
+- **Maximum cache size** — standardmäßig leer (rclone-Standard, unbegrenzt). Legen Sie eine Größe wie `10G` fest, wenn der Cache Ihre lokale Festplatte füllt.
 - **Folder listing cache time** — steuert, wie lange Ordnerlisten als gültig gelten; verringern Sie den Wert, wenn neue Cloud-Dateien verspätet erscheinen.
 - **Read only** — nützlich für Archivlaufwerke, die niemals verändert werden sollen.
 - **Mount location** — ein Laufwerksbuchstabe unter Windows oder ein benutzerdefinierter Pfad unter macOS und Linux.

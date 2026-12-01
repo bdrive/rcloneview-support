@@ -111,7 +111,7 @@ RcloneView's FREE license works regardless of which providers you connect. Since
 | S3/object storage support | Yes | No |
 | Two-pane explorer | Yes | No |
 | Free storage included | Depends on provider | 20 GB with MEGA |
-| Price | Free | Free (with MEGA account) |
+| Price | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | Free (with MEGA account) |
 | Platform support | Windows, macOS, Linux | Windows, macOS, Linux |
 
 ## Getting Started

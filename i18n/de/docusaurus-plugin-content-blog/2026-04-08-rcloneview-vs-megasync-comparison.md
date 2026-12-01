@@ -111,7 +111,7 @@ Die FREE-Lizenz von RcloneView funktioniert unabhängig davon, welche Anbieter S
 | S3/Objektspeicher-Unterstützung | Ja | Nein |
 | Zweigeteilter Explorer | Ja | Nein |
 | Kostenloser Speicher inklusive | Abhängig vom Anbieter | 20 GB mit MEGA |
-| Preis | Kostenlos | Kostenlos (mit MEGA-Konto) |
+| Preis | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) | Kostenlos (mit MEGA-Konto) |
 | Plattformunterstützung | Windows, macOS, Linux | Windows, macOS, Linux |
 
 ## Erste Schritte

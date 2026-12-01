@@ -54,7 +54,7 @@ RcloneView는 하나의 창에서 Windows, macOS, Linux 전반에 걸쳐 90개 �
 
 ## 캐시 최대 크기와 최대 유효 기간 설정하기
 
-캐시 모드 자체 외에도, RcloneView는 캐시 최대 크기(바이트 단위, 무제한은 -1)와 캐시된 데이터가 삭제되기 전까지 유효한 기간을 제어하는 캐시 최대 유효 기간으로 캐시를 제한할 수 있게 해줍니다. 여유 디스크 공간보다 확실히 낮은 구체적인 최대 크기를 설정하면 "full" 모드에서도 한 번의 대규모 읽기 세션이 드라이브 전체를 소비하는 일을 막을 수 있습니다. 다른 곳에서 자주 변경되는 파일을 다룬다면 더 짧은 최대 유효 기간과 함께 사용하세요.
+캐시 모드 자체 외에도, RcloneView는 Maximum cache size(`10G` 같은 크기 형식, 비워 두면 rclone 기본값인 무제한)와 캐시된 데이터가 삭제되기 전까지 유효한 기간을 제어하는 Cache retention time으로 캐시를 제한할 수 있게 해줍니다. 여유 디스크 공간보다 확실히 낮은 구체적인 최대 크기를 설정하면 "full" 모드에서도 한 번의 대규모 읽기 세션이 드라이브 전체를 소비하는 일을 막을 수 있습니다. 다른 곳에서 자주 변경되는 파일을 다룬다면 더 짧은 최대 유효 기간과 함께 사용하세요.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Setting cache max size and cache max age for a mount in RcloneView" class="img-large img-center" />
 

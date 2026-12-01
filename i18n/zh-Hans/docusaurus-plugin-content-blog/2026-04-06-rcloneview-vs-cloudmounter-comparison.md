@@ -55,7 +55,7 @@ Eltima(现隶属于 Electronic Team)开发的 CloudMounter,在希望将云存储
 | **实时传输监控** | 支持 | 不支持 |
 | **Finder/资源管理器集成** | 通过挂载实现 | 原生 Finder 集成 |
 | **支持平台** | Windows、macOS、Linux | macOS、Windows |
-| **定价** | 免费 | 一次性 $44.99 或订阅 $29.99/年 |
+| **定价** | FREE 授权；定时任务等 PLUS 功能需要 PLUS（14 天试用） | 一次性 $44.99 或订阅 $29.99/年 |
 | **后端引擎** | rclone(开源) | 专有 |
 
 ## 挂载能力

@@ -41,7 +41,7 @@ Tugas cloud yang berjalan lama jarang selesai saat Anda sedang duduk di depan la
 
 Notifikasi pop-up di desktop berguna saat Anda berada di depan komputer, tetapi akan hilang begitu Anda beranjak pergi. Notifikasi Telegram menyelesaikan masalah yang berbeda: notifikasi ini mengikuti Anda ke mana pun. Baik Anda sedang jauh dari meja kerja, dalam perjalanan, atau sekadar menggunakan aplikasi lain di perangkat lain, pesan Telegram akan sampai seperti halnya pesan teks.
 
-Hal ini paling penting untuk alur kerja tanpa pengawasan — pencadangan malam hari, sinkronisasi terjadwal antara NAS dan penyimpanan cloud, atau migrasi besar satu kali yang dimulai sebelum Anda meninggalkan kantor. Tidak seperti alat yang hanya mendukung mounting, RcloneView juga mendukung sinkronisasi dan perbandingan folder pada lisensi FREE, dan memadukannya dengan saluran peringatan seluler berarti Anda dapat mempercayakan tugas latar belakang berjalan tanpa harus terus mengawasinya.
+Hal ini paling penting untuk alur kerja tanpa pengawasan — pencadangan malam hari, sinkronisasi terjadwal antara NAS dan penyimpanan cloud, atau migrasi besar satu kali yang dimulai sebelum Anda meninggalkan kantor. Tidak seperti alat yang hanya mendukung mounting, RcloneView juga mendukung sinkronisasi dan perbandingan folder pada lisensi FREE, dan memadukannya dengan saluran peringatan seluler berarti Anda dapat mempercayakan tugas latar belakang berjalan tanpa harus terus mengawasinya. Job terjadwal dan bot Telegram (Remote Control) adalah fitur PLUS, termasuk dalam uji coba gratis 14 hari.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Layar konfigurasi remote dan tugas RcloneView" class="img-large img-center" />
 

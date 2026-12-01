@@ -54,7 +54,7 @@ Plex 缓冲问题的成因多种多样——慢速磁盘、VFS 缓存能力不�
 4. 除非 Plex 需要固定盘符，否则将 **Mount location** 保持为 `Auto`。若要锁定，可选择一个盘符（Windows），或指定一个持久化文件夹路径（Linux/macOS）。
 5. 在 **Advanced** 中，Windows 用户请保持 **Mount type** 为 `cmount`；只有在 Linux/macOS 上已经依赖 NFS 时才使用 `nfsmount`。在 Windows 上勾选 **Network drive**，以便 Plex 服务能识别该挂载。当 Plex 以其他用户身份运行时，在 Linux 上使用 **Allow other**。如果你需要通过挂载添加文件或字幕，请保持 **Read only** 关闭。
 6. 在 **Cache mode** 下选择 **Full**（对 Plex 最佳）。在同一对话框中设置 **Maximum cache size**、**Cache retention time** 和 **Folder listing cache time**，以保持大型媒体文件常驻缓存。
-7. 启用 **Auto start on launch**，以便服务器重启后挂载能自动恢复。
+7. 启用 **Auto mount**（PLUS — 包含在 14 天免费试用中），以便服务器重启后挂载能自动恢复。
 
   <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="mount from remote explorer" class="img-large img-center" />
 
@@ -89,7 +89,7 @@ RcloneView 提供了直接影响 Plex 播放的缓存调节项。数值使用 rc
 ## 步骤 3——让 RcloneView 的吞吐量匹配 Plex 的需求
 
 - 保持**固定的 Mount location**，以确保 Plex 媒体库在重启后不会丢失挂载路径。
-- 使用 **Auto start on launch**，让挂载在 Plex 服务启动前就已恢复。
+- 使用 **Auto mount**，让挂载在 Plex 服务启动前就已恢复。
 - 在 Windows 上启用 **Network drive**；在 Linux 上启用 **Allow other**，以便 Plex 服务账户能够识别该挂载。
 - 留意 **Mount Manager** 的状态。如果某个挂载变为 Unmounted，请从该处或系统托盘菜单重新挂载，而不是重建媒体库。
 - 对于多媒体库场景，为每个库创建独立挂载（例如 Movies 和 Shows 分开），并为每个挂载单独设置 **Maximum cache size**，避免一个媒体库挤占另一个的缓存。
@@ -108,7 +108,7 @@ RcloneView 提供了直接影响 Plex 播放的缓存调节项。数值使用 rc
 | --- | --- |
 | 闲置一段时间后出现缓冲 | 增大 **Cache retention time**（例如 6–12 小时），并将 **Cache mode** 保持为 Full，使缓存的数据块保持"温度" |
 | 多用户同时播放时出现缓冲 | 提高 **Maximum cache size**，以容纳同时播放的多个 4K 文件，并确保 SSD 有足够可用空间 |
-| 驱动器在夜间自动卸载 | 启用 **Auto start on launch**，并使用固定的 **Mount location** |
+| 驱动器在夜间自动卸载 | 启用 **Auto mount**，并使用固定的 **Mount location** |
 | Plex 看不到挂载 | 在 Windows 上检查 **Network drive** 并以相同凭据运行 Plex；在 Linux 上启用 **Allow other** |
 | 媒体库扫描速度慢 | 将 **Folder listing cache time** 增大到 5–15 分钟；添加新内容后刷新缓存 |
 

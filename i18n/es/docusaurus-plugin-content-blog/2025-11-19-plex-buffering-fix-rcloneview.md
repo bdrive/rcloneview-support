@@ -54,7 +54,7 @@ Si el montaje es el cuello de botella, la solución está en RcloneView.
 4. Mantén **Mount location** en `Auto` a menos que Plex necesite una letra de unidad fija. Para fijarla, elige una letra (Windows) o indica la ruta de una carpeta persistente (Linux/macOS).
 5. En **Advanced**, mantén **Mount type** en `cmount` para Windows; usa `nfsmount` solo si ya dependes de NFS en Linux/macOS. Marca **Network drive** en Windows para que el servicio de Plex vea el montaje. Usa **Allow other** en Linux cuando Plex se ejecute como otro usuario. Deja **Read only** desactivado si agregas archivos o subtítulos a través del montaje.
 6. En **Cache mode**, elige **Full** (lo mejor para Plex). Configura **Maximum cache size**, **Cache retention time** y **Folder listing cache time** en el mismo diálogo para mantener en caché los medios grandes.
-7. Habilita **Auto start on launch** para que los montajes vuelvan al reiniciar el servidor.
+7. Habilita **Auto mount** (PLUS — incluido en la prueba gratuita de 14 días) para que los montajes vuelvan al reiniciar el servidor.
 
   <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="mount from remote explorer" class="img-large img-center" />
 
@@ -89,7 +89,7 @@ RcloneView expone parámetros de caché que afectan directamente la reproducció
 ## Paso 3 — Ajusta el rendimiento de RcloneView a la demanda de Plex
 
 - Mantén un **Mount location fijo** para que las bibliotecas de Plex nunca pierdan su ruta de montaje después de un reinicio.
-- Usa **Auto start on launch** para que los montajes vuelvan antes de que se inicien los servicios de Plex.
+- Usa **Auto mount** para que los montajes vuelvan antes de que se inicien los servicios de Plex.
 - En Windows, habilita **Network drive**; en Linux, habilita **Allow other** para que la cuenta de servicio de Plex pueda ver el montaje.
 - Vigila el estado del **Mount Manager**. Si un montaje pasa a Unmounted, vuelve a montarlo desde ahí o desde el menú de la bandeja del sistema en lugar de reconstruir las bibliotecas.
 - Para configuraciones con múltiples bibliotecas, crea montajes separados (p. ej., Movies vs. Shows) y establece **Maximum cache size** por montaje para evitar que una biblioteca desaloje la caché de otra.
@@ -108,7 +108,7 @@ RcloneView expone parámetros de caché que afectan directamente la reproducció
 | --- | --- |
 | Buffering después de un período de inactividad | Aumenta **Cache retention time** (p. ej., 6–12 horas) y mantén **Cache mode** en Full para que los fragmentos en caché sigan disponibles |
 | Buffering cuando varios usuarios transmiten a la vez | Aumenta **Maximum cache size** para dar cabida a archivos 4K simultáneos y asegúrate de que el SSD tenga espacio libre |
-| La unidad se desmonta durante la noche | Habilita **Auto start on launch** y usa un **Mount location** fijo |
+| La unidad se desmonta durante la noche | Habilita **Auto mount** y usa un **Mount location** fijo |
 | Plex no puede ver el montaje | En Windows, revisa **Network drive** y ejecuta Plex con las mismas credenciales; en Linux, habilita **Allow other** |
 | Los escaneos de biblioteca son lentos | Aumenta **Folder listing cache time** a 5–15 minutos; actualiza la caché después de agregar contenido nuevo |
 

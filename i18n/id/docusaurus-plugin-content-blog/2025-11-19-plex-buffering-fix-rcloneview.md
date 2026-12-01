@@ -54,7 +54,7 @@ Jika mount adalah bottleneck-nya, solusinya ada di RcloneView.
 4. Biarkan **Mount location** pada `Auto` kecuali Plex membutuhkan drive letter tetap. Untuk menguncinya, pilih sebuah letter (Windows) atau tentukan path folder permanen (Linux/macOS).
 5. Di **Advanced**, biarkan **Mount type** pada `cmount` untuk Windows; gunakan `nfsmount` hanya jika Anda sudah mengandalkan NFS di Linux/macOS. Centang **Network drive** di Windows agar layanan Plex dapat melihat mount tersebut. Gunakan **Allow other** di Linux saat Plex berjalan sebagai user lain. Biarkan **Read only** nonaktif jika Anda menambahkan file atau subtitle melalui mount.
 6. Pada **Cache mode**, pilih **Full** (terbaik untuk Plex). Atur **Maximum cache size**, **Cache retention time**, dan **Folder listing cache time** pada dialog yang sama agar media besar tetap ter-cache.
-7. Aktifkan **Auto start on launch** agar mount kembali aktif saat server reboot.
+7. Aktifkan **Auto mount** (PLUS — termasuk dalam uji coba gratis 14 hari) agar mount kembali aktif saat server reboot.
 
   <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="mount from remote explorer" class="img-large img-center" />
 
@@ -89,7 +89,7 @@ RcloneView menyediakan pengaturan cache yang secara langsung memengaruhi pemutar
 ## Langkah 3 — Sesuaikan throughput RcloneView dengan kebutuhan Plex
 
 - Pertahankan **Mount location** tetap agar pustaka Plex tidak pernah kehilangan path mount-nya setelah reboot.
-- Gunakan **Auto start on launch** agar mount kembali aktif sebelum layanan Plex dimulai.
+- Gunakan **Auto mount** agar mount kembali aktif sebelum layanan Plex dimulai.
 - Di Windows, aktifkan **Network drive**; di Linux, aktifkan **Allow other** agar akun layanan Plex dapat melihat mount.
 - Pantau status **Mount Manager**. Jika sebuah mount berubah menjadi Unmounted, mount ulang dari sana atau dari menu system tray alih-alih membangun ulang pustaka.
 - Untuk pengaturan multi-pustaka, buat mount terpisah (misalnya, Movies vs. Shows) dan atur **Maximum cache size** per mount agar satu pustaka tidak menggusur cache pustaka lainnya.
@@ -108,7 +108,7 @@ RcloneView menyediakan pengaturan cache yang secara langsung memengaruhi pemutar
 | --- | --- |
 | Buffering setelah periode idle | Naikkan **Cache retention time** (misalnya, 6–12 jam) dan biarkan **Cache mode** pada Full agar bagian yang ter-cache tetap hangat |
 | Buffering saat beberapa pengguna streaming | Naikkan **Maximum cache size** agar cukup untuk file 4K yang berjalan bersamaan dan pastikan SSD memiliki ruang kosong |
-| Drive ter-unmount di malam hari | Aktifkan **Auto start on launch** dan gunakan **Mount location** tetap |
+| Drive ter-unmount di malam hari | Aktifkan **Auto mount** dan gunakan **Mount location** tetap |
 | Plex tidak dapat melihat mount | Di Windows, periksa **Network drive** dan jalankan Plex dengan kredensial yang sama; di Linux, aktifkan **Allow other** |
 | Pemindaian pustaka lambat | Naikkan **Folder listing cache time** menjadi 5–15 menit; segarkan cache setelah menambahkan konten baru |
 

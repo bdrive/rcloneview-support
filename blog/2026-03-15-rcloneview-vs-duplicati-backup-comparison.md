@@ -51,7 +51,7 @@ Duplicati is an open-source backup tool that creates encrypted, deduplicated bac
 | Mount as drive | Yes | No |
 | File restore | Direct file access | Restore from archive |
 | Scheduling | Built-in | Built-in |
-| Price | Free | Free |
+| Price | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | Free |
 
 ## Where Duplicati Excels
 

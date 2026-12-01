@@ -59,7 +59,7 @@ Robocopy（Robust File Copy）自 Vista 以來就是 Windows 的一部分，一�
 | **頻寬節流** | 支援 | 不支援（但有 /IPG 封包間隔） |
 | **即時傳輸監控** | 支援（視覺化進度） | 文字型記錄輸出 |
 | **平台** | Windows、macOS、Linux | 僅限 Windows |
-| **價格** | 免費 | 免費（內建於 Windows） |
+| **價格** | FREE 授權；排程等 PLUS 功能需要 PLUS（14 天試用） | 免費（內建於 Windows） |
 
 ## Robocopy 的優勢
 

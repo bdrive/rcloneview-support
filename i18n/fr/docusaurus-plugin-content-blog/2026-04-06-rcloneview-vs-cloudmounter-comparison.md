@@ -55,7 +55,7 @@ CloudMounter, édité par Eltima (désormais partie d'Electronic Team), s'est fo
 | **Suivi des transferts en temps réel** | Oui | Non |
 | **Intégration Finder/Explorateur** | Via le montage | Intégration native au Finder |
 | **Plateformes** | Windows, macOS, Linux | macOS, Windows |
-| **Tarification** | Gratuit | 44,99 $ en achat unique ou 29,99 $/an en abonnement |
+| **Tarification** | Licence FREE ; la planification et les autres fonctions PLUS nécessitent PLUS (essai de 14 jours) | 44,99 $ en achat unique ou 29,99 $/an en abonnement |
 | **Moteur** | rclone (open source) | Propriétaire |
 
 ## Capacités de montage

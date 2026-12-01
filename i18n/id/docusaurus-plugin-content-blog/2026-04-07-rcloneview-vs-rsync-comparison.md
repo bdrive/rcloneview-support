@@ -62,7 +62,7 @@ rclone diciptakan secara khusus untuk membawa filosofi rsync ke cloud, dan Rclon
 | **Resume transfer sebagian** | Ya | Ya (--partial) |
 | **Filter exclude/include** | Ya | Ya (--exclude, --include, --filter) |
 | **Platform** | Windows, macOS, Linux | Linux, macOS, BSD (Windows via WSL/Cygwin) |
-| **Harga** | Gratis | Gratis (open source, GPL) |
+| **Harga** | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | Gratis (open source, GPL) |
 
 ## Warisan rsync
 

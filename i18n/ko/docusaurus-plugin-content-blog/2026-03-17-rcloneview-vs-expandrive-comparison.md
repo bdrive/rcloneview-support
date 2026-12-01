@@ -50,7 +50,7 @@ ExpanDrive는 Windows, macOS, Linux에서 클라우드 스토리지를 네이티
 | 암호화 | Crypt 리모트 | 내장 기능 없음 |
 | S3 호환 | 모든 엔드포인트 | 주요 프로바이더 |
 | Linux 지원 | 지원 | 지원 |
-| 가격 | 무료 | 약 $49.95/년 |
+| 가격 | FREE 라이선스; 예약 실행 등 PLUS 기능은 PLUS 필요(14일 체험) | 약 $49.95/년 |
 
 ## ExpanDrive가 뛰어난 점
 
@@ -88,7 +88,7 @@ ExpanDrive는 파일 작업을 큐에 넣고 백그라운드에서 처리하므�
 
 ### 비용 없음
 
-RcloneView는 무료입니다. ExpanDrive는 연간 약 $50가 듭니다.
+RcloneView의 FREE 라이선스로 마운트, 동기화, 전송을 사용할 수 있으며, 예약 실행 등 PLUS 기능은 PLUS가 필요합니다(14일 체험). ExpanDrive는 연간 약 $50가 듭니다.
 
 ## 사용 사례 매트릭스
 
@@ -101,7 +101,7 @@ RcloneView는 무료입니다. ExpanDrive는 연간 약 $50가 듭니다.
 | 예약된 백업 및 동기화 | RcloneView |
 | 데이터 무결성 검증 | RcloneView |
 | S3 호환/셀프 호스팅 | RcloneView |
-| 예산이 중요한 경우 | RcloneView (무료) |
+| 예산이 중요한 경우 | RcloneView (FREE 라이선스) |
 
 ## RcloneView 시작하기
 

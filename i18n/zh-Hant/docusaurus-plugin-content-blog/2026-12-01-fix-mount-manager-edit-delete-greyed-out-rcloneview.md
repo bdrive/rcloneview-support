@@ -60,7 +60,7 @@ Mount Manager 會依每個掛載的狀態顯示不同的操作。**Mounted** 項
 編輯對話框是檢查那些最常引發掛載問題的選項的好時機:
 
 - **Cache mode** — off、minimal、writes(預設)或 full。需要隨機存取大型檔案的應用程式通常在 full 模式下表現更好。
-- **Maximum cache size** — 預設為 -1(無限制)。如果快取佔滿了本機磁碟,請設定上限。
+- **Maximum cache size** — 預設留空(使用 rclone 預設值,即無限制)。如果快取佔滿了本機磁碟,請設定 `10G` 這樣的上限。
 - **Folder listing cache time** — 控制資料夾清單的可信時間;如果新的雲端檔案較晚出現,請調低此值。
 - **Read only** — 適用於不應被修改的封存磁碟機。
 - **Mount location** — 在 Windows 上為磁碟機代號,在 macOS 和 Linux 上為自訂路徑。

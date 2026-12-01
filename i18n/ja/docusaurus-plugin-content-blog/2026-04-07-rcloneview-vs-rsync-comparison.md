@@ -62,7 +62,7 @@ rcloneはrsyncの哲学をクラウドへもたらすために特別に開発さ
 | **部分転送の再開** | あり | あり(--partial) |
 | **除外/包含フィルター** | あり | あり(--exclude、--include、--filter) |
 | **対応プラットフォーム** | Windows、macOS、Linux | Linux、macOS、BSD(WindowsはWSL/Cygwin経由) |
-| **価格** | 無料 | 無料(オープンソース、GPL) |
+| **価格** | FREEライセンス。スケジュールなどのPLUS機能にはPLUSが必要(14日間トライアル) | 無料(オープンソース、GPL) |
 
 ## rsyncの系譜
 

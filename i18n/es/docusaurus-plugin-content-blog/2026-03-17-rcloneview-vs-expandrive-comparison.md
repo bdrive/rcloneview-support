@@ -50,7 +50,7 @@ ExpanDrive es una herramienta comercial que monta el almacenamiento en la nube c
 | Cifrado | Remotos crypt | Sin cifrado integrado |
 | Compatible con S3 | Cualquier endpoint | Proveedores principales |
 | Soporte de Linux | Sí | Sí |
-| Precio | Gratis | ~$49.95/año |
+| Precio | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) | ~$49.95/año |
 
 ## Dónde Destaca ExpanDrive
 
@@ -88,7 +88,7 @@ Más de 70 proveedores frente a ~20. Es fundamental si usas almacenamiento compa
 
 ### Costo cero
 
-RcloneView es gratuito. ExpanDrive cuesta ~$50/año.
+La licencia FREE de RcloneView cubre el montaje, la sincronización y las transferencias; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días). ExpanDrive cuesta ~$50/año.
 
 ## Matriz de Casos de Uso
 
@@ -101,7 +101,7 @@ RcloneView es gratuito. ExpanDrive cuesta ~$50/año.
 | Copias de seguridad y sincronización programadas | RcloneView |
 | Verificar la integridad de los datos | RcloneView |
 | Compatible con S3 / autoalojado | RcloneView |
-| Consciente del presupuesto | RcloneView (gratis) |
+| Consciente del presupuesto | RcloneView (licencia FREE) |
 
 ## Primeros Pasos con RcloneView
 

@@ -50,7 +50,7 @@ Air Explorer는 Windows와 macOS용으로 인기 있는 멀티 클라우드 파�
 | S3 호환 지원 | 완전 지원 (모든 S3 엔드포인트) | 제한적 |
 | 자체 호스팅 클라우드 | SFTP, WebDAV, SMB, Nextcloud | WebDAV |
 | 플랫폼 | Windows, macOS, Linux | Windows, macOS |
-| 가격 | 무료 | 무료 (Pro: 연 약 $42) |
+| 가격 | FREE 라이선스; 예약 실행 등 PLUS 기능은 PLUS 필요(14일 체험) | 무료 (Pro: 연 약 $42) |
 
 ## Air Explorer가 강점을 갖는 부분
 

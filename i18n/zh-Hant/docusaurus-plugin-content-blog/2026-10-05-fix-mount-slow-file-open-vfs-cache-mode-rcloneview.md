@@ -46,7 +46,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 設定快取大小與目錄時間
 
-快取最大大小預設為 -1，表示沒有大小限制，這可能會佔滿較小的磁碟。請設定一個符合可用空間的上限，並使用 cache max age 控制快取資料的有效時間。Dir cache time 控制資料夾清單的記憶時間：數值越大，重複的資料夾查詢越少，但其他人所做的變更需要更久才會顯示。
+Maximum cache size 預設留空，即使用 rclone 預設值（沒有大小限制），這可能會佔滿較小的磁碟。請設定一個符合可用空間的上限（例如 `20G`），並使用 Cache retention time 控制快取資料的有效時間。Folder listing cache time 控制資料夾清單的記憶時間：數值越大，重複的資料夾查詢越少，但其他人所做的變更需要更久才會顯示。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="從 Explorer 工具列掛載遠端資料夾" class="img-large img-center" />
 
@@ -64,8 +64,8 @@ import RvCta from '@site/src/components/RvCta';
 
 1. **下載 RcloneView** [rcloneview.com](https://rcloneview.com/src/download.html)。
 2. 開啟 Mount Manager，卸載速度慢的磁碟機，然後按一下 Edit。
-3. 對於以讀取為主的工作，將快取模式切換為 full，並設定快取最大大小。
-4. 如果瀏覽緩慢，請增加 dir cache time，然後 Save 並重新掛載。
+3. 對於以讀取為主的工作，將快取模式切換為 full，並設定 Maximum cache size。
+4. 如果瀏覽緩慢，請增加 Folder listing cache time，然後 Save 並重新掛載。
 
 依照您的工作方式調整快取設定後，已掛載的雲端磁碟就能以您的工作流程所需的方式運作。
 

@@ -50,7 +50,7 @@ Mountain Duck (from the makers of Cyberduck) specializes in mounting cloud stora
 | Encryption | Crypt remotes | Cryptomator vaults |
 | S3-compatible support | Any S3 endpoint | Major providers |
 | Platforms | Windows, macOS, Linux | Windows, macOS |
-| Pricing | Free | ~$39 (one-time) |
+| Pricing | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | ~$39 (one-time) |
 
 ## Where Mountain Duck Excels
 

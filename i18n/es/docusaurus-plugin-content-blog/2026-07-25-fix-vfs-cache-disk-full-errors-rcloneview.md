@@ -54,7 +54,7 @@ RcloneView monta y sincroniza más de 90 proveedores desde una sola ventana, en 
 
 ## Configurar el tamaño máximo de caché y la antigüedad máxima
 
-Más allá del propio modo de caché, RcloneView le permite limitar la caché con un tamaño máximo de caché (en bytes, o -1 para ilimitado) y una antigüedad máxima de caché, que controla cuánto tiempo siguen siendo válidos los datos almacenados en caché antes de descartarse. Establecer un tamaño máximo concreto —por ejemplo, por debajo de su espacio libre en disco— evita que una sola sesión de lectura grande llegue a consumir toda la unidad, incluso en modo "full". Combínelo con una antigüedad máxima más corta si trabaja con archivos que cambian con frecuencia en otro lugar.
+Más allá del propio modo de caché, RcloneView le permite limitar la caché con Maximum cache size (un tamaño como `10G`; vacío = valor predeterminado de rclone, sin límite) y Cache retention time, que controla cuánto tiempo siguen siendo válidos los datos almacenados en caché antes de descartarse. Establecer un tamaño máximo concreto —por ejemplo, por debajo de su espacio libre en disco— evita que una sola sesión de lectura grande llegue a consumir toda la unidad, incluso en modo "full". Combínelo con una antigüedad máxima más corta si trabaja con archivos que cambian con frecuencia en otro lugar.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Setting cache max size and cache max age for a mount in RcloneView" class="img-large img-center" />
 

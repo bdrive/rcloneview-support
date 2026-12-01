@@ -50,7 +50,7 @@ ExpanDrive adalah alat komersial yang melakukan mount penyimpanan cloud sebagai 
 | Enkripsi | Remote crypt | Tidak ada bawaan |
 | Kompatibel S3 | Endpoint apa pun | Provider utama |
 | Dukungan Linux | Ya | Ya |
-| Harga | Gratis | ~$49.95/tahun |
+| Harga | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | ~$49.95/tahun |
 
 ## Keunggulan ExpanDrive
 
@@ -88,7 +88,7 @@ Pindahkan file antar provider tanpa melalui komputer lokal Anda.
 
 ### Tanpa biaya
 
-RcloneView gratis. ExpanDrive membebankan biaya ~$50/tahun.
+Lisensi FREE RcloneView mencakup mount, sinkronisasi, dan transfer; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari). ExpanDrive membebankan biaya ~$50/tahun.
 
 ## Matriks Kasus Penggunaan
 
@@ -101,7 +101,7 @@ RcloneView gratis. ExpanDrive membebankan biaya ~$50/tahun.
 | Pencadangan dan sinkronisasi terjadwal | RcloneView |
 | Memverifikasi integritas data | RcloneView |
 | Kompatibel S3 / self-hosted | RcloneView |
-| Sadar anggaran | RcloneView (gratis) |
+| Sadar anggaran | RcloneView (lisensi FREE) |
 
 ## Memulai dengan RcloneView
 

@@ -62,7 +62,7 @@ rclone wurde speziell entwickelt, um die Philosophie von rsync in die Cloud zu b
 | **Wiederaufnahme unterbrochener Übertragungen** | Ja | Ja (--partial) |
 | **Ausschluss-/Einschlussfilter** | Ja | Ja (--exclude, --include, --filter) |
 | **Plattformen** | Windows, macOS, Linux | Linux, macOS, BSD (Windows über WSL/Cygwin) |
-| **Preis** | Kostenlos | Kostenlos (Open Source, GPL) |
+| **Preis** | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) | Kostenlos (Open Source, GPL) |
 
 ## Das rsync-Erbe
 

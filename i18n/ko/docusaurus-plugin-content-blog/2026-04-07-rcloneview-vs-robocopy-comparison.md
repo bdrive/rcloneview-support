@@ -59,7 +59,7 @@ Robocopy(Robust File Copy)는 Vista 이후 Windows에 포함되어 있으며, �
 | **대역폭 제한** | 가능 | 불가능 (단, /IPG 패킷 간격 옵션 제공) |
 | **실시간 전송 모니터링** | 가능 (시각적 진행 상황) | 텍스트 기반 로그 출력 |
 | **플랫폼** | Windows, macOS, Linux | Windows 전용 |
-| **가격** | 무료 | 무료 (Windows 내장) |
+| **가격** | FREE 라이선스; 예약 실행 등 PLUS 기능은 PLUS 필요(14일 체험) | 무료 (Windows 내장) |
 
 ## Robocopy가 잘하는 것
 

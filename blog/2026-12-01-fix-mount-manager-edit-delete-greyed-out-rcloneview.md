@@ -60,7 +60,7 @@ If Unmount fails because a file is still open, close the application holding it 
 The edit dialog is a good moment to review the options that cause most mount complaints:
 
 - **Cache mode** — off, minimal, writes (default), or full. Apps that need random access to large files often behave better with full.
-- **Maximum cache size** — defaults to -1 (unlimited). Set a limit if the cache is filling your local disk.
+- **Maximum cache size** — empty by default (rclone's default, no limit). Set a size such as `10G` if the cache is filling your local disk.
 - **Folder listing cache time** — controls how long folder listings are trusted; lower it if new cloud files appear late.
 - **Read only** — useful for archive drives that should never be modified.
 - **Mount location** — a drive letter on Windows, or a custom path on macOS and Linux.

@@ -55,7 +55,7 @@ CloudMounter von Eltima (jetzt Teil von Electronic Team) hat sich bei macOS-Nutz
 | **Echtzeit-Übertragungsüberwachung** | Ja | Nein |
 | **Finder/Explorer-Integration** | Über Mount | Native Finder-Integration |
 | **Plattformen** | Windows, macOS, Linux | macOS, Windows |
-| **Preisgestaltung** | Kostenlos | 44,99 $ einmalig oder 29,99 $/Jahr im Abo |
+| **Preisgestaltung** | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) | 44,99 $ einmalig oder 29,99 $/Jahr im Abo |
 | **Backend** | rclone (Open Source) | Proprietär |
 
 ## Mounting-Fähigkeiten

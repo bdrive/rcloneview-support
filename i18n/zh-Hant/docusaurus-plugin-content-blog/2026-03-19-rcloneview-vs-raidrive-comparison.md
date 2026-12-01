@@ -51,7 +51,7 @@ RaiDrive 是一款熱門的 Windows 工具，能將雲端儲存掛載為本機�
 | 加密 | Crypt 遠端 | 不支援 |
 | 相容 S3 | 任意端點 | 僅限 AWS S3、GCS |
 | 平台 | Windows、macOS、Linux | 僅限 Windows |
-| 價格 | 免費 | 免費（Pro：約 $3/月） |
+| 價格 | FREE 授權；排程等 PLUS 功能需要 PLUS（14 天試用） | 免費（Pro：約 $3/月） |
 
 ## RaiDrive 的優勢
 
