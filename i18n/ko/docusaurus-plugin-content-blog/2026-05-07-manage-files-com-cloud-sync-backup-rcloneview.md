@@ -74,7 +74,6 @@ RcloneView는 Files.com의 엔터프라이즈 파일 관리 기능을 더 넓은
 **관련 가이드:**
 
 - [Seafile 관리 — RcloneView로 클라우드 동기화 및 백업하기](https://rcloneview.com/support/blog/manage-seafile-cloud-sync-backup-rcloneview)
-- [Citrix ShareFile 관리 — RcloneView로 클라우드 동기화 및 백업하기](https://rcloneview.com/support/blog/manage-citrix-sharefile-cloud-sync-backup-rcloneview)
 - [RcloneView로 SFTP 연결 거부 및 시간 초과 오류 해결하기](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 
 <CloudSupportGrid />

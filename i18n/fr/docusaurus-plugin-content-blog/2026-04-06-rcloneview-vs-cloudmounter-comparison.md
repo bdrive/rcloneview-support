@@ -142,7 +142,6 @@ Si le montage est tout ce dont vous avez besoin et que vous êtes sur macOS, Clo
 
 **Guides connexes :**
 
-- [RcloneView vs NetDrive](https://rcloneview.com/support/blog/rcloneview-vs-netdrive-comparison)
 - [RcloneView vs FreeFileSync](https://rcloneview.com/support/blog/rcloneview-vs-freefilesync-comparison)
 - [RcloneView vs GoodSync](https://rcloneview.com/support/blog/rcloneview-vs-goodsync-comparison)
 

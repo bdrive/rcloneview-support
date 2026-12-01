@@ -142,7 +142,6 @@ RcloneView 内置任务调度功能,支持周期性的同步、复制和移动�
 
 **相关指南:**
 
-- [RcloneView 与 NetDrive 对比](https://rcloneview.com/support/blog/rcloneview-vs-netdrive-comparison)
 - [RcloneView 与 FreeFileSync 对比](https://rcloneview.com/support/blog/rcloneview-vs-freefilesync-comparison)
 - [RcloneView 与 GoodSync 对比](https://rcloneview.com/support/blog/rcloneview-vs-goodsync-comparison)
 

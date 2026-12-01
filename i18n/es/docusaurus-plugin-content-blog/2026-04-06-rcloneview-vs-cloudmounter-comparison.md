@@ -142,7 +142,6 @@ Si lo único que necesitas es montar unidades y usas macOS, CloudMounter es una 
 
 **Guías relacionadas:**
 
-- [RcloneView frente a NetDrive](https://rcloneview.com/support/blog/rcloneview-vs-netdrive-comparison)
 - [RcloneView frente a FreeFileSync](https://rcloneview.com/support/blog/rcloneview-vs-freefilesync-comparison)
 - [RcloneView frente a GoodSync](https://rcloneview.com/support/blog/rcloneview-vs-goodsync-comparison)
 

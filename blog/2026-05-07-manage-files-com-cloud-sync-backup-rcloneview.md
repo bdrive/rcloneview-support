@@ -74,7 +74,6 @@ RcloneView bridges Files.com's enterprise file management capabilities with the 
 **Related Guides:**
 
 - [Manage Seafile — Cloud Sync and Backup with RcloneView](https://rcloneview.com/support/blog/manage-seafile-cloud-sync-backup-rcloneview)
-- [Manage Citrix ShareFile — Cloud Sync and Backup with RcloneView](https://rcloneview.com/support/blog/manage-citrix-sharefile-cloud-sync-backup-rcloneview)
 - [Fix SFTP Connection Refused and Timeout Errors with RcloneView](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 
 <CloudSupportGrid />

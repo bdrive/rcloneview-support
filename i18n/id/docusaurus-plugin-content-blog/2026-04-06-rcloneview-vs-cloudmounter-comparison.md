@@ -142,7 +142,6 @@ Jika mounting adalah satu-satunya kebutuhan Anda dan Anda menggunakan macOS, Clo
 
 **Panduan Terkait:**
 
-- [RcloneView vs NetDrive](https://rcloneview.com/support/blog/rcloneview-vs-netdrive-comparison)
 - [RcloneView vs FreeFileSync](https://rcloneview.com/support/blog/rcloneview-vs-freefilesync-comparison)
 - [RcloneView vs GoodSync](https://rcloneview.com/support/blog/rcloneview-vs-goodsync-comparison)
 

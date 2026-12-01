@@ -74,7 +74,6 @@ RcloneView menjembatani kemampuan manajemen file perusahaan Files.com dengan eko
 **Panduan Terkait:**
 
 - [Kelola Seafile — Sinkronisasi dan Pencadangan Cloud dengan RcloneView](https://rcloneview.com/support/blog/manage-seafile-cloud-sync-backup-rcloneview)
-- [Kelola Citrix ShareFile — Sinkronisasi dan Pencadangan Cloud dengan RcloneView](https://rcloneview.com/support/blog/manage-citrix-sharefile-cloud-sync-backup-rcloneview)
 - [Perbaiki Kesalahan SFTP Connection Refused dan Timeout dengan RcloneView](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 
 <CloudSupportGrid />

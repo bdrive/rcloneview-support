@@ -142,7 +142,6 @@ RcloneView 內建工作排程功能,支援週期性同步、複製及移動操�
 
 **相關指南：**
 
-- [RcloneView 與 NetDrive 比較](https://rcloneview.com/support/blog/rcloneview-vs-netdrive-comparison)
 - [RcloneView 與 FreeFileSync 比較](https://rcloneview.com/support/blog/rcloneview-vs-freefilesync-comparison)
 - [RcloneView 與 GoodSync 比較](https://rcloneview.com/support/blog/rcloneview-vs-goodsync-comparison)
 
