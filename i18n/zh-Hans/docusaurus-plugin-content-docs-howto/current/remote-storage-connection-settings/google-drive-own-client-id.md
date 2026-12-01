@@ -42,11 +42,11 @@ author: Jay
 1. 登录 [Google Cloud 控制台](https://console.cloud.google.com/)。任何 Google 账号都可以，不必与要连接的 Google Drive 账号相同。
 2. 打开页面顶部的项目选择器，新建一个项目（也可以选择现有项目）。输入 **Project name**（例如 `rcloneview-client-id`），然后点击 **Create**。如果你使用 Google Workspace 账号登录，还会显示 **Organization** 字段，保持原样即可。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-new-project.png" alt="Google Cloud New Project page with the project name rcloneview-client-id and the Create button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-new-project.png" alt="Google Cloud New Project page with the project name rcloneview-client-id and the Create button" class="img-large img-center" />
 
 3. 确认页面顶部已选中新项目。在搜索栏中搜索 **Google Drive API**，打开它并点击 **Enable**。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-enable-google-drive-api.png" alt="Google Drive API product details page with the Enable button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-enable-google-drive-api.png" alt="Google Drive API product details page with the Enable button" class="img-large img-center" />
 
 ---
 
@@ -54,15 +54,15 @@ author: Jay
 
 1. 进入 **APIs & Services** › **Credentials**（点击左侧面板中的 **Credentials**，不要点 **Create credentials**，那会打开向导）。页面上会显示 "Remember to configure the OAuth consent screen" 横幅。点击 **Configure consent screen**，然后点击 **Get started**。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-credentials-configure-consent-screen.png" alt="Credentials page with the banner asking to configure the OAuth consent screen and the Configure consent screen button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-credentials-configure-consent-screen.png" alt="Credentials page with the banner asking to configure the OAuth consent screen and the Configure consent screen button" class="img-large img-center" />
 
 2. **Project configuration** 向导随即打开。在 **1 App Information** 中输入 **App name**（例如 `rclone`），选择 **User support email**（填你自己的邮箱即可），然后点击 **Next**。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-consent-app-information.png" alt="Project configuration wizard, App Information step with the App name rclone and a user support email" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-consent-app-information.png" alt="Project configuration wizard, App Information step with the App name rclone and a user support email" class="img-large img-center" />
 
 3. 在 **2 Audience** 中选择 **External**，然后点击 **Next**。如果你使用 Google Workspace 账号，且只有组织内的用户会使用此客户端 ID，也可以选择 **Internal**；这样就不需要添加测试用户或发布应用（第 4 步）。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-consent-audience-external.png" alt="Project configuration wizard, Audience step with Internal and External options and External selected" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-consent-audience-external.png" alt="Project configuration wizard, Audience step with Internal and External options and External selected" class="img-large img-center" />
 
 4. 在 **3 Contact Information** 中输入 Google 用于发送项目相关通知的邮箱地址，然后点击 **Next**。
 5. 在 **4 Finish** 中勾选 **I agree to the Google API Services User Data Policy**，点击 **Continue**，再点击 **Create**。
@@ -77,15 +77,15 @@ author: Jay
    - `https://www.googleapis.com/auth/drive`
    - `https://www.googleapis.com/auth/drive.metadata.readonly`
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-manually-add-scopes.png" alt="Update selected scopes panel with the three Google Drive scopes pasted into Manually add scopes" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-manually-add-scopes.png" alt="Update selected scopes panel with the three Google Drive scopes pasted into Manually add scopes" class="img-large img-center" />
 
 3. 这三个范围会出现在表格顶部，并已勾选。点击面板底部的 **Update**。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-scopes-update.png" alt="Update selected scopes panel with the docs, drive and drive.metadata.readonly scopes checked and the Update button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-scopes-update.png" alt="Update selected scopes panel with the docs, drive and drive.metadata.readonly scopes checked and the Update button" class="img-large img-center" />
 
 4. 回到 **Data Access** 页面后，这些范围会列在 **Your sensitive scopes** 和 **Your restricted scopes** 下。点击页面底部的 **Save**。只有点击 **Save** 后，范围才会被保存。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-save-scopes.png" alt="Data Access page listing the auth/docs scope under sensitive scopes and the auth/drive scopes under restricted scopes, with the Save button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-save-scopes.png" alt="Data Access page listing the auth/docs scope under sensitive scopes and the auth/drive scopes under restricted scopes, with the Save button" class="img-large img-center" />
 
 ---
 
@@ -96,7 +96,7 @@ author: Jay
 1. 点击左侧面板中的 **Audience**。在 **Test users** 下点击 **+ Add users**。
 2. 输入拥有要连接的 Google Drive 的 Google 账号邮箱地址，然后点击 **Save**。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-audience-add-test-users.png" alt="Audience page with Publishing status Testing, a greyed-out Publish app button, and the Add users panel with one test user and the Save button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-audience-add-test-users.png" alt="Audience page with Publishing status Testing, a greyed-out Publish app button, and the Add users panel with one test user and the Save button" class="img-large img-center" />
 
 此时 **Publishing status** 为 **Testing**。在完成 **Branding** 页面之前，**Publish app** 按钮会一直是灰色的（"To publish your app, you must complete your configuration on the Branding page"）。Branding 需要应用主页、隐私政策链接和已授权网域（authorized domain）。详情请参阅 rclone 的指南。不发布应用，保持 **Testing** 状态也可以使用该客户端 ID。
 
@@ -110,11 +110,11 @@ author: Jay
 
 1. 点击左侧面板中的 **Clients**，新建一个客户端。在 **Create OAuth client ID** 页面中，**Application type** 选择 **Desktop app**。**Name** 保持默认（例如 `Desktop client 1`）即可。点击 **Create**。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-create-oauth-client-desktop-app.png" alt="Create OAuth client ID page with Application type Desktop app, the name Desktop client 1 and the Create button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-create-oauth-client-desktop-app.png" alt="Create OAuth client ID page with Application type Desktop app, the name Desktop client 1 and the Create button" class="img-large img-center" />
 
 2. **OAuth client created** 对话框会显示你的 **Client ID** 和 **Client secret**。使用复制按钮复制两者并妥善保存，或点击 **Download JSON**。然后点击 **OK**。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-oauth-client-created.png" alt="OAuth client created dialog with the Client ID, the masked Client secret, the warning that the secret cannot be viewed again, and the Download JSON and OK buttons" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-oauth-client-created.png" alt="OAuth client created dialog with the Client ID, the masked Client secret, the warning that the secret cannot be viewed again, and the Download JSON and OK buttons" class="img-large img-center" />
 
 :::warning 关闭对话框前先复制客户端密钥
 关闭 **OAuth client created** 对话框后，就无法再查看或下载客户端密钥。客户端 ID 之后随时可以在 **Clients** 中找到，但如果丢失了密钥，就必须新建一个客户端。请在点击 **OK** 之前复制客户端密钥或点击 **Download JSON**，并妥善保密。
@@ -128,15 +128,15 @@ author: Jay
 
 1. 打开该远程的 **Edit Remote** 对话框：在 **Remote** 选项卡中点击 **Remote Manager**，然后点击 Google Drive 远程卡片上的 **Edit**。也可以点击显示该远程的 Explorer 窗格右上角的 **齿轮图标**。参见 [编辑远程设置](/howto/rcloneview-basic/remote-manager#编辑远程设置)。对话框中会显示共享客户端 ID 的提示。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-shared-client-id-notice.png" alt="RcloneView Remote Manager with the Edit Google Drive dialog showing the shared client ID notice and the Show advanced options link" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-shared-client-id-notice.png" alt="RcloneView Remote Manager with the Edit Google Drive dialog showing the shared client ID notice and the Show advanced options link" class="img-large img-center" />
 
 2. 点击 **`Show advanced options`**。会出现 **`client_id`** 和 **`client_secret`** 字段。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-advanced-options.png" alt="Edit Google Drive dialog with advanced options shown, including the empty client_id and client_secret fields" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-advanced-options.png" alt="Edit Google Drive dialog with advanced options shown, including the empty client_id and client_secret fields" class="img-large img-center" />
 
 3. 将客户端 ID 粘贴到 **`client_id`**，将客户端密钥粘贴到 **`client_secret`**。`client_id` 一有值，共享客户端 ID 的提示就会消失。
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-client-id-entered.png" alt="Edit Google Drive dialog with client_id and client_secret filled in and the shared client ID notice gone" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-client-id-entered.png" alt="Edit Google Drive dialog with client_id and client_secret filled in and the shared client ID notice gone" class="img-large img-center" />
 
 4. 点击 **`Save`**，然后继续第 7 步。
 
@@ -159,7 +159,7 @@ author: Jay
 
 1. 点击 **`Save`**（或 **`Add Remote`**）后，浏览器会像首次添加远程时一样打开 Google 登录页面。
 2. 使用拥有该 Google Drive 的账号登录（如果选择了 **External**，该账号必须是你在第 4 步中添加的测试用户），并允许访问。
-3. 应用处于 **Testing** 状态时，Google 可能会显示 "unverified app" 警告。它指的是你在第 2 步中创建的应用。点击 **Advanced**，然后继续前往该应用。
+3. 应用处于 **Testing** 状态时，Google 可能会显示 "unverified app" 警告。它指的是你在第 2 步中创建的应用。点击 **Advanced**，然后点击 **Go to rclone (unsafe)**（显示的是你在第 2 步中输入的应用名称）。
 4. 浏览器会显示 rclone 的成功页面。关闭浏览器标签页，回到 RcloneView 即可。
 
 如果保存后远程仍然失败，请使用相同的客户端 ID 和客户端密钥新建一个 Google Drive 远程（参见第 6 步的"新建 Google Drive 远程"），然后在 **Remote Manager** 中删除旧远程。
@@ -168,7 +168,7 @@ author: Jay
 
 再次打开 **Edit Remote** 对话框。由于 `client_id` 现在已有值，共享客户端 ID 的提示不再显示。
 
-<img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-no-notice.png" alt="Edit Google Drive dialog reopened after saving, without the shared client ID notice" class="img-medium img-center" />
+<img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-no-notice.png" alt="Edit Google Drive dialog reopened after saving, without the shared client ID notice" class="img-large img-center" />
 
 现在，你的远程使用自己的请求配额，而不是众多 rclone 用户共享的配额，因此浏览文件夹通常会更快，也更不容易因 **403** 错误而失败。
 

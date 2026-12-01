@@ -42,11 +42,11 @@ Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클
 1. [Google Cloud 콘솔](https://console.cloud.google.com/)에 로그인합니다. 어떤 Google 계정이든 상관없으며, 연결하려는 Google Drive의 계정과 같을 필요는 없습니다.
 2. 페이지 위쪽의 프로젝트 선택기를 열고 새 프로젝트를 만듭니다(기존 프로젝트를 선택해도 됩니다). **Project name**(예: `rcloneview-client-id`)을 입력하고 **Create**를 클릭합니다. Google Workspace 계정으로 로그인했다면 **Organization** 칸도 표시되는데, 그대로 두면 됩니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-new-project.png" alt="Google Cloud New Project page with the project name rcloneview-client-id and the Create button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-new-project.png" alt="Google Cloud New Project page with the project name rcloneview-client-id and the Create button" class="img-large img-center" />
 
 3. 페이지 위쪽에서 새 프로젝트가 선택되어 있는지 확인합니다. 검색창에서 **Google Drive API**를 검색해 열고 **Enable**을 클릭합니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-enable-google-drive-api.png" alt="Google Drive API product details page with the Enable button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-enable-google-drive-api.png" alt="Google Drive API product details page with the Enable button" class="img-large img-center" />
 
 ---
 
@@ -54,15 +54,15 @@ Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클
 
 1. **APIs & Services** › **Credentials**로 이동합니다(왼쪽 패널의 **Credentials**를 클릭합니다. 마법사가 열리는 **Create credentials**가 아닙니다). "Remember to configure the OAuth consent screen"이라는 배너가 보입니다. **Configure consent screen**을 클릭한 뒤 **Get started**를 클릭합니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-credentials-configure-consent-screen.png" alt="Credentials page with the banner asking to configure the OAuth consent screen and the Configure consent screen button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-credentials-configure-consent-screen.png" alt="Credentials page with the banner asking to configure the OAuth consent screen and the Configure consent screen button" class="img-large img-center" />
 
 2. **Project configuration** 마법사가 열립니다. **1 App Information**에서 **App name**(예: `rclone`)을 입력하고 **User support email**(본인 이메일이면 됩니다)을 선택한 뒤 **Next**를 클릭합니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-consent-app-information.png" alt="Project configuration wizard, App Information step with the App name rclone and a user support email" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-consent-app-information.png" alt="Project configuration wizard, App Information step with the App name rclone and a user support email" class="img-large img-center" />
 
 3. **2 Audience**에서 **External**을 선택하고 **Next**를 클릭합니다. Google Workspace 계정을 쓰고 조직 내 사용자만 이 클라이언트 ID를 쓴다면 **Internal**을 선택해도 됩니다. 이 경우 테스트 사용자 추가와 게시(4단계)가 필요 없습니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-consent-audience-external.png" alt="Project configuration wizard, Audience step with Internal and External options and External selected" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-consent-audience-external.png" alt="Project configuration wizard, Audience step with Internal and External options and External selected" class="img-large img-center" />
 
 4. **3 Contact Information**에서 Google이 프로젝트 관련 알림을 보낼 이메일 주소를 입력하고 **Next**를 클릭합니다.
 5. **4 Finish**에서 **I agree to the Google API Services User Data Policy**에 체크하고 **Continue**를 클릭한 뒤 **Create**를 클릭합니다.
@@ -77,15 +77,15 @@ Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클
    - `https://www.googleapis.com/auth/drive`
    - `https://www.googleapis.com/auth/drive.metadata.readonly`
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-manually-add-scopes.png" alt="Update selected scopes panel with the three Google Drive scopes pasted into Manually add scopes" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-manually-add-scopes.png" alt="Update selected scopes panel with the three Google Drive scopes pasted into Manually add scopes" class="img-large img-center" />
 
 3. 세 범위가 체크된 상태로 표 맨 위에 나타납니다. 패널 아래쪽의 **Update**를 클릭합니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-scopes-update.png" alt="Update selected scopes panel with the docs, drive and drive.metadata.readonly scopes checked and the Update button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-scopes-update.png" alt="Update selected scopes panel with the docs, drive and drive.metadata.readonly scopes checked and the Update button" class="img-large img-center" />
 
 4. **Data Access** 페이지로 돌아오면 범위가 **Your sensitive scopes**와 **Your restricted scopes** 아래에 표시됩니다. 페이지 아래쪽의 **Save**를 클릭합니다. **Save**를 클릭해야 범위가 저장됩니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-save-scopes.png" alt="Data Access page listing the auth/docs scope under sensitive scopes and the auth/drive scopes under restricted scopes, with the Save button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-data-access-save-scopes.png" alt="Data Access page listing the auth/docs scope under sensitive scopes and the auth/drive scopes under restricted scopes, with the Save button" class="img-large img-center" />
 
 ---
 
@@ -96,7 +96,7 @@ Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클
 1. 왼쪽 패널에서 **Audience**를 클릭합니다. **Test users** 아래의 **+ Add users**를 클릭합니다.
 2. 연결하려는 Google Drive를 소유한 Google 계정의 이메일 주소를 입력하고 **Save**를 클릭합니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-audience-add-test-users.png" alt="Audience page with Publishing status Testing, a greyed-out Publish app button, and the Add users panel with one test user and the Save button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-audience-add-test-users.png" alt="Audience page with Publishing status Testing, a greyed-out Publish app button, and the Add users panel with one test user and the Save button" class="img-large img-center" />
 
 이제 **Publishing status**는 **Testing**입니다. **Branding** 페이지를 완성하기 전까지 **Publish app** 버튼은 비활성화되어 있습니다("To publish your app, you must complete your configuration on the Branding page"). Branding에는 애플리케이션 홈페이지, 개인정보처리방침 링크, 승인된 도메인(authorized domain)이 필요합니다. 자세한 내용은 rclone 가이드를 참고하세요. 게시하지 않고 **Testing** 상태로도 클라이언트 ID를 쓸 수 있습니다.
 
@@ -110,11 +110,11 @@ Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클
 
 1. 왼쪽 패널에서 **Clients**를 클릭하고 새 클라이언트를 만듭니다. **Create OAuth client ID** 페이지에서 **Application type**으로 **Desktop app**을 선택합니다. **Name**은 기본값(예: `Desktop client 1`)이면 됩니다. **Create**를 클릭합니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-create-oauth-client-desktop-app.png" alt="Create OAuth client ID page with Application type Desktop app, the name Desktop client 1 and the Create button" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-create-oauth-client-desktop-app.png" alt="Create OAuth client ID page with Application type Desktop app, the name Desktop client 1 and the Create button" class="img-large img-center" />
 
 2. **OAuth client created** 대화상자에 **Client ID**와 **Client secret**이 표시됩니다. 복사 버튼으로 둘 다 복사해 안전한 곳에 보관하거나 **Download JSON**을 클릭합니다. 그런 다음 **OK**를 클릭합니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-oauth-client-created.png" alt="OAuth client created dialog with the Client ID, the masked Client secret, the warning that the secret cannot be viewed again, and the Download JSON and OK buttons" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/gcp-oauth-client-created.png" alt="OAuth client created dialog with the Client ID, the masked Client secret, the warning that the secret cannot be viewed again, and the Download JSON and OK buttons" class="img-large img-center" />
 
 :::warning 대화상자를 닫기 전에 클라이언트 시크릿을 복사하세요
 **OAuth client created** 대화상자를 닫으면 클라이언트 시크릿을 다시 보거나 다운로드할 수 없습니다. 클라이언트 ID는 나중에 **Clients**에서 언제든 다시 확인할 수 있지만, 시크릿을 잃어버리면 새 클라이언트를 만들어야 합니다. **OK**를 클릭하기 전에 클라이언트 시크릿을 복사하거나 **Download JSON**을 클릭하고, 다른 사람에게 공개하지 마세요.
@@ -128,15 +128,15 @@ Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클
 
 1. 리모트의 **Edit Remote** 대화상자를 엽니다. **Remote** 탭에서 **Remote Manager**를 클릭한 뒤 Google Drive 리모트 카드의 **Edit**를 클릭합니다. 해당 리모트를 보여 주는 Explorer 패널 오른쪽 위의 **톱니바퀴 아이콘**을 클릭해도 됩니다. [리모트 설정 편집](/howto/rcloneview-basic/remote-manager#리모트-설정-편집)을 참고하세요. 대화상자에 공용 클라이언트 ID 안내가 표시됩니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-shared-client-id-notice.png" alt="RcloneView Remote Manager with the Edit Google Drive dialog showing the shared client ID notice and the Show advanced options link" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-shared-client-id-notice.png" alt="RcloneView Remote Manager with the Edit Google Drive dialog showing the shared client ID notice and the Show advanced options link" class="img-large img-center" />
 
 2. **`Show advanced options`**를 클릭합니다. **`client_id`**와 **`client_secret`** 칸이 나타납니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-advanced-options.png" alt="Edit Google Drive dialog with advanced options shown, including the empty client_id and client_secret fields" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-advanced-options.png" alt="Edit Google Drive dialog with advanced options shown, including the empty client_id and client_secret fields" class="img-large img-center" />
 
 3. **`client_id`**에 클라이언트 ID를, **`client_secret`**에 클라이언트 시크릿을 붙여넣습니다. `client_id`에 값이 들어가는 즉시 공용 클라이언트 ID 안내가 사라집니다.
 
-   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-client-id-entered.png" alt="Edit Google Drive dialog with client_id and client_secret filled in and the shared client ID notice gone" class="img-medium img-center" />
+   <img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-client-id-entered.png" alt="Edit Google Drive dialog with client_id and client_secret filled in and the shared client ID notice gone" class="img-large img-center" />
 
 4. **`Save`**를 클릭하고 7단계로 넘어갑니다.
 
@@ -159,7 +159,7 @@ Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클
 
 1. **`Save`**(또는 **`Add Remote`**)를 클릭하면 처음 리모트를 추가했을 때처럼 브라우저에 Google 로그인 페이지가 열립니다.
 2. Google Drive를 소유한 계정으로 로그인하고(**External**을 선택했다면 4단계에서 추가한 테스트 사용자여야 합니다) 접근을 허용합니다.
-3. 앱이 **Testing** 상태인 동안에는 Google이 "unverified app" 경고를 표시할 수 있습니다. 이는 2단계에서 만든 앱을 가리킵니다. **Advanced**를 클릭한 뒤 앱으로 계속 진행합니다.
+3. 앱이 **Testing** 상태인 동안에는 Google이 "unverified app" 경고를 표시할 수 있습니다. 이는 2단계에서 만든 앱을 가리킵니다. **Advanced**를 클릭한 뒤 **Go to rclone (unsafe)**를 클릭합니다(2단계에서 입력한 앱 이름이 표시됩니다).
 4. 브라우저에 rclone의 성공 페이지가 표시됩니다. 브라우저 탭을 닫고 RcloneView로 돌아갑니다.
 
 저장한 뒤에도 리모트가 실패하면, 같은 클라이언트 ID와 클라이언트 시크릿으로 새 Google Drive 리모트를 추가한 다음(6단계의 "새 Google Drive 리모트" 참고) **Remote Manager**에서 기존 리모트를 삭제합니다.
@@ -168,7 +168,7 @@ Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클
 
 **Edit Remote** 대화상자를 다시 열어 봅니다. 이제 `client_id`에 값이 있으므로 공용 클라이언트 ID 안내가 더 이상 표시되지 않습니다.
 
-<img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-no-notice.png" alt="Edit Google Drive dialog reopened after saving, without the shared client ID notice" class="img-medium img-center" />
+<img src="/support/images/en/howto/remote-storage-connection-settings/google-drive-own-client-id/rcloneview-edit-remote-no-notice.png" alt="Edit Google Drive dialog reopened after saving, without the shared client ID notice" class="img-large img-center" />
 
 이제 리모트는 많은 rclone 사용자가 함께 쓰는 한도 대신 자체 요청 한도를 쓰므로, 폴더 탐색이 대체로 빨라지고 **403** 오류로 실패할 가능성도 줄어듭니다.
 
