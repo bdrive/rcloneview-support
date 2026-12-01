@@ -74,6 +74,6 @@ FreeBSD 桌面使用者可受益於 RcloneView 跨多個雲端服務同步檔案
 
 - [在 ARM Linux 上執行 RcloneView](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
 - [在 WSL（Windows Subsystem for Linux）上執行 RcloneView](https://rcloneview.com/support/blog/rcloneview-wsl-windows-subsystem-linux)
-- [在 Docker 容器中執行 RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [以 RcloneView 設定，在 Docker 中執行 Rclone](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

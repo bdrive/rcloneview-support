@@ -117,7 +117,7 @@ ARM 裝置在雲端同步方面表現良好，因為瓶頸通常在於網路速�
 **相關指南：**
 
 - [在 Raspberry Pi 上執行 RcloneView](https://rcloneview.com/support/blog/rcloneview-on-raspberry-pi-cloud-backup-rcloneview)
-- [在 Docker 中執行 RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [以 RcloneView 設定，在 Docker 中執行 Rclone](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [工作排程](https://rcloneview.com/support/howto/rcloneview-advanced/job-scheduling-and-execution)
 
 <CloudSupportGrid />

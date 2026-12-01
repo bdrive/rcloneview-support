@@ -144,6 +144,6 @@ Pengguna Linux berbasis Red Hat mendapatkan kekuatan RcloneView yang sama sepert
 
 - [RcloneView di ARM Linux — Sinkronisasi Cloud untuk Raspberry Pi dan Edge Devices](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
 - [RcloneView di FreeBSD — Sinkronisasi Cloud Melampaui Linux](https://rcloneview.com/support/blog/rcloneview-freebsd-cloud-sync)
-- [Jalankan RcloneView dalam Docker Container — Sinkronisasi Cloud Terkontainerisasi](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Menjalankan Rclone di Docker, Dikonfigurasi dengan RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

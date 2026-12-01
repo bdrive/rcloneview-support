@@ -231,6 +231,6 @@ Fedora 워크스테이션과 RHEL 서버는 RcloneView의 Linux 지원에서 동
 
 - [Ubuntu 및 Debian Linux에 RcloneView 설치하기](https://rcloneview.com/support/blog/install-rcloneview-ubuntu-debian-linux)
 - [ARM Linux에서 RcloneView 실행하기](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
-- [Docker에서 RcloneView 실행하기](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [RcloneView로 설정하고 Docker에서 Rclone 실행하기](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

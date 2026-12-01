@@ -231,6 +231,6 @@ Fedora 工作站和 RHEL 服务器是 RcloneView Linux 支持中的一等公民�
 
 - [在 Ubuntu 和 Debian Linux 上安装 RcloneView](https://rcloneview.com/support/blog/install-rcloneview-ubuntu-debian-linux)
 - [在 ARM Linux 上运行 RcloneView](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
-- [在 Docker 中运行 RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [用 RcloneView 配置，在 Docker 中运行 Rclone](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

@@ -74,6 +74,6 @@ FreeBSDデスクトップユーザーは、RcloneViewの複数のクラウドプ
 
 - [ARM Linux上のRcloneView](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
 - [WSL(Windows Subsystem for Linux)上のRcloneView](https://rcloneview.com/support/blog/rcloneview-wsl-windows-subsystem-linux)
-- [Dockerコンテナ内でRcloneViewを実行する](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [RcloneViewで設定してDockerでrcloneを実行](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

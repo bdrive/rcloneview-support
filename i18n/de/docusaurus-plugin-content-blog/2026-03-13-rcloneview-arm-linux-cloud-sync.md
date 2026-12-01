@@ -117,7 +117,7 @@ Großes Cloud-Management auf kleiner Hardware.
 **Weiterführende Anleitungen:**
 
 - [RcloneView auf Raspberry Pi ausführen](https://rcloneview.com/support/blog/rcloneview-on-raspberry-pi-cloud-backup-rcloneview)
-- [RcloneView in Docker ausführen](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Rclone in Docker ausführen, mit RcloneView konfiguriert](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [Job-Planung](https://rcloneview.com/support/howto/rcloneview-advanced/job-scheduling-and-execution)
 
 <CloudSupportGrid />

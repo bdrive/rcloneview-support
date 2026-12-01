@@ -144,6 +144,6 @@ sudo systemctl start rcloneview
 
 - [在 ARM Linux 上运行 RcloneView — 面向树莓派和边缘设备的云同步](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
 - [在 FreeBSD 上运行 RcloneView — 超越 Linux 的云同步](https://rcloneview.com/support/blog/rcloneview-freebsd-cloud-sync)
-- [在 Docker 容器中运行 RcloneView — 容器化云同步](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [用 RcloneView 配置，在 Docker 中运行 Rclone](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

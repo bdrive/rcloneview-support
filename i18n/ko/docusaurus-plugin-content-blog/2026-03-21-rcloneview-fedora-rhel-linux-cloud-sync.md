@@ -144,6 +144,6 @@ Red Hat 기반 Linux 사용자도 다른 사용자와 동일한 RcloneView의 �
 
 - [ARM Linux에서 RcloneView 실행하기 — Raspberry Pi와 엣지 디바이스를 위한 클라우드 동기화](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
 - [FreeBSD에서 RcloneView 실행하기 — Linux를 넘어선 클라우드 동기화](https://rcloneview.com/support/blog/rcloneview-freebsd-cloud-sync)
-- [Docker 컨테이너에서 RcloneView 실행하기 — 컨테이너화된 클라우드 동기화](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [RcloneView로 설정하고 Docker에서 Rclone 실행하기](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />
