@@ -54,7 +54,7 @@ Pour la migration complète, ouvrez le **Job Manager** et ajoutez une nouvelle t
 
 ## Ajuster le transfert et suivre la progression
 
-Dropbox applique des limites de débit à son API ; un nombre modéré de transferts de fichiers simultanés est donc plus fiable qu'un réglage élevé. Laissez **Retry entire sync if fails** à sa valeur par défaut de 3 afin que les erreurs temporaires se résolvent d'elles-mêmes. Si l'espace de travail contient de gros fichiers vidéo ou de conception, le réglage des transferts multi-thread (par défaut 4) aide pour les gros fichiers individuels.
+Dropbox applique des limites de débit à son API ; un nombre modéré de transferts de fichiers simultanés est donc plus fiable qu'un réglage élevé. Laissez **Retry the entire operation if it fails this many times** à sa valeur par défaut de 3 afin que les erreurs temporaires se résolvent d'elles-mêmes. Si l'espace de travail contient de gros fichiers vidéo ou de conception, le réglage des transferts multi-thread (par défaut 4) aide pour les gros fichiers individuels.
 
 Pendant l'exécution de la tâche, l'onglet **Transferring** affiche la progression, la vitesse et le nombre de fichiers. À la fin, **Job History** enregistre le statut, la taille totale et le nombre de fichiers — une preuve utile si un responsable demande la confirmation que la migration est terminée.
 

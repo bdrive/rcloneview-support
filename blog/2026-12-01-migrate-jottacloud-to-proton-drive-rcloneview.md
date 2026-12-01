@@ -40,6 +40,8 @@ Many Jottacloud users who decide to consolidate into Proton Drive end up downloa
 
 Open the **Remote** tab and click **New Remote** to add Jottacloud first, following the prompts for your account. Then add Proton Drive: it uses your Proton email and password, with an optional 2FA code if your account has two-factor authentication enabled. Proton Drive support requires rclone v1.69 or later — the embedded rclone that ships with RcloneView meets this, and you can check the version in the footer.
 
+> **Proton Drive caution:** The rclone backend for Proton Drive is experimental. It may break or change when Proton updates its service, so keep a separate copy of important files and check the results (for example with Compare) before you rely on a transfer.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Jottacloud and Proton Drive remotes in RcloneView" class="img-large img-center" />
 
 Once both remotes are saved, open them in two Explorer panels. Use **Get Size** on your top-level Jottacloud folders to see how much data you are moving, and create a destination folder such as `Jottacloud-Import` in Proton Drive so the migrated content stays separate from anything already there.
@@ -54,7 +56,7 @@ Before running for real, use **Dry Run**. It lists the files that would be copie
 
 ## Tune and Run the Transfer
 
-In Step 2 (Advanced Settings), consider lowering the number of file transfers and equality checkers if you see errors or slowdowns; RcloneView suggests 4 or fewer equality checkers for slow backends. Leave **Retry entire sync if fails** at its default of 3 so a temporary error does not end the job. Step 3 lets you skip clutter such as `.tmp` files or limit files by size.
+In Step 2 (Advanced Settings), consider lowering the number of file transfers and equality checkers if you see errors or slowdowns; RcloneView suggests 4 or fewer equality checkers for slow backends. Leave **Retry the entire operation if it fails this many times** at its default of 3 so a temporary error does not end the job. Step 3 lets you skip clutter such as `.tmp` files or limit files by size.
 
 Run the job and watch progress in the **Transferring** tab. Large libraries are easier to manage when split into several jobs — one per top-level folder — so each finishes and can be checked on its own.
 

@@ -51,7 +51,7 @@ Duplicati est un outil de sauvegarde open source qui crée des sauvegardes chiff
 | Montage en tant que lecteur | Oui | Non |
 | Restauration de fichiers | Accès direct aux fichiers | Restauration depuis l'archive |
 | Planification | Intégrée | Intégrée |
-| Prix | Gratuit | Gratuit |
+| Prix | Licence FREE ; la planification et les autres fonctions PLUS nécessitent PLUS (essai de 14 jours) | Gratuit |
 
 ## Là où Duplicati excelle
 

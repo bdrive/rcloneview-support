@@ -55,7 +55,7 @@ Run a Dry Run before the real job. It lists the files that would be copied or de
 
 ## Run the Transfer and Watch Progress
 
-Start the job and follow it in the Transferring tab, which shows progress, speed, and file counts. For a large library, raise the number of file transfers in Step 2, but keep the equality checkers modest if either service responds slowly. "Retry entire sync if fails" defaults to 3, which absorbs transient network errors.
+Start the job and follow it in the Transferring tab, which shows progress, speed, and file counts. For a large library, raise the number of file transfers in Step 2, but keep the equality checkers modest if either service responds slowly. "Retry the entire operation if it fails this many times" defaults to 3, which absorbs transient network errors.
 
 If the library is too big for one sitting, save the job in Job Manager and re-run it later. A Copy job only transfers what is missing or different, so a second pass picks up where the first stopped.
 

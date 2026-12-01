@@ -44,7 +44,7 @@ The most common failure is a sync job that errors on specific folders while succ
 
 ## Connection Timeouts on Self-Hosted Instances
 
-Self-hosted Seafile servers behind a reverse proxy or on a slower connection can time out mid-sync, especially with a large number of small files. In the Sync job's Advanced Settings, lower the Number of file transfers and Number of equality checkers — the spec recommends 4 or fewer equality checkers for slower backends — to reduce concurrent load on the server. Increasing Retry entire sync if fails above the default of 3 also helps jobs recover automatically from transient network drops instead of failing outright.
+Self-hosted Seafile servers behind a reverse proxy or on a slower connection can time out mid-sync, especially with a large number of small files. In the Sync job's Advanced Settings, lower the Number of file transfers and Number of equality checkers — the spec recommends 4 or fewer equality checkers for slower backends — to reduce concurrent load on the server. Increasing Retry the entire operation if it fails this many times above the default of 3 also helps jobs recover automatically from transient network drops instead of failing outright.
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Adjusting sync settings to fix Seafile connection timeouts" class="img-large img-center" />
 

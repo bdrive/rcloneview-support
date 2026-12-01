@@ -54,7 +54,7 @@ Remote > New Remote를 열어 Jottacloud를 추가한 다음 pCloud를 추가합
 
 ## 작업 실행 및 진행 상황 확인
 
-작업을 시작하고 Transferring 탭에서 진행률, 속도, 파일 수를 확인하세요. 라이브러리가 크다면 2단계에서 전송 수를 적당히 유지하고, 짧은 네트워크 중단으로 실행이 끝나지 않도록 "Retry entire sync if fails"를 3으로 두세요.
+작업을 시작하고 Transferring 탭에서 진행률, 속도, 파일 수를 확인하세요. 라이브러리가 크다면 2단계에서 전송 수를 적당히 유지하고, 짧은 네트워크 중단으로 실행이 끝나지 않도록 "Retry the entire operation if it fails this many times"를 3으로 두세요.
 
 단계적으로 마이그레이션할 계획이라면 필터링 단계에서 폴더, 파일 사용 기간, 또는 Image나 Document 같은 사전 정의 유형으로 범위를 제한하세요.
 

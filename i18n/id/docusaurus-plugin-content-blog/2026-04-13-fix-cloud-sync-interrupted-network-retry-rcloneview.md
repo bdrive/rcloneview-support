@@ -46,11 +46,11 @@ Yang perlu dipahami adalah bahwa job sinkronisasi RcloneView bersifat idempoten:
 
 Di RcloneView, buka job sinkronisasi Anda dan navigasikan ke langkah 2 (opsi transfer). Cari pengaturan retry:
 
-- **Retry entire sync if fails**: aktifkan opsi ini agar seluruh sinkronisasi dijalankan ulang secara otomatis jika ada transfer yang gagal. Nilai default adalah 3 kali percobaan ulang.
+- **Retry the entire operation if it fails this many times**: aktifkan opsi ini agar seluruh sinkronisasi dijalankan ulang secara otomatis jika ada transfer yang gagal. Nilai default adalah 3 kali percobaan ulang.
 - **Low level retries**: mengatur berapa kali transfer file individual dicoba ulang sebelum ditandai gagal (default: 10)
 - **Retry on failure**: memastikan error sementara (termasuk timeout jaringan) memicu percobaan ulang otomatis dengan backoff
 
-Untuk job sinkronisasi melalui koneksi yang tidak stabil, mengatur **Retry entire sync** ke 5 dan mempertahankan **Low level retries** di 10 memberikan ketahanan yang signifikan.
+Untuk job sinkronisasi melalui koneksi yang tidak stabil, mengatur **Retry the entire operation if it fails this many times** ke 5 dan mempertahankan **Low level retries** di 10 memberikan ketahanan yang signifikan.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Configuring retry settings in RcloneView job options" class="img-large img-center" />
 
@@ -73,7 +73,7 @@ Untuk transfer file individual yang sangat besar (multi-GB), gangguan jaringan d
 ## Memulai
 
 1. **Unduh RcloneView** dari [rcloneview.com](https://rcloneview.com/src/download.html).
-2. Buka pengaturan job sinkronisasi Anda dan aktifkan **Retry entire sync if fails** dengan 3–5 kali percobaan ulang.
+2. Buka pengaturan job sinkronisasi Anda dan aktifkan **Retry the entire operation if it fails this many times** dengan 3–5 kali percobaan ulang.
 3. Setelah job terputus karena jaringan, buka **Job History** dan gunakan **Re-run** untuk melanjutkan.
 4. Gunakan **Dry Run** untuk memverifikasi cakupan transfer yang tersisa sebelum menjalankan ulang yang final.
 

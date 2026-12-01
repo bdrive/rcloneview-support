@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > RcloneView의 배치 작업 기능을 사용하면 폴더 생성, 파일 복사, 동기화, 검증, 이동, 정리와 같은 클라우드 작업을 연결하여 처음부터 끝까지 실행되는 하나의 자동화된 워크플로우로 만들 수 있습니다.
 
-대부분의 클라우드 관리 작업은 단일 단계로 끝나지 않습니다. 일반적인 파일 처리 워크플로우는 스테이징 폴더 생성, 소스 파일을 해당 폴더로 복사, 프로덕션 버킷으로의 동기화 실행, 전송 검증, 그리고 스테이징 콘텐츠 제거까지 포함할 수 있습니다. 각 단계를 순서대로 수동으로 처리하는 것은 번거롭고 오류가 발생하기 쉽습니다. RcloneView의 배치 작업 기능(베타)은 단계 간 변수 전달을 통해 정의된 순서로 작업을 연결함으로써 바로 이러한 다단계 워크플로우를 자동화합니다.
+대부분의 클라우드 관리 작업은 단일 단계로 끝나지 않습니다. 일반적인 파일 처리 워크플로우는 스테이징 폴더 생성, 소스 파일을 해당 폴더로 복사, 프로덕션 버킷으로의 동기화 실행, 전송 검증, 그리고 스테이징 콘텐츠 제거까지 포함할 수 있습니다. 각 단계를 순서대로 수동으로 처리하는 것은 번거롭고 오류가 발생하기 쉽습니다. RcloneView의 배치 작업 기능(PLUS)은 단계 간 변수 전달을 통해 정의된 순서로 작업을 연결함으로써 바로 이러한 다단계 워크플로우를 자동화합니다.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -79,9 +79,9 @@ import RvCta from '@site/src/components/RvCta';
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Monitoring batch operation step-by-step progress in RcloneView" class="img-large img-center" />
 
-## 중요 참고 사항: 베타 상태
+## 중요 참고 사항: PLUS 기능
 
-배치 작업은 RcloneView의 베타 기능입니다. 핵심 기능은 검증되었고 애플리케이션에서 사용 가능하지만, 복잡한 다단계 워크플로우의 경우 안정성이 달라질 수 있습니다. 중요한 데이터 파이프라인에 배포하기 전에 프로덕션이 아닌 환경에서 배치 워크플로우를 충분히 테스트하세요.
+배치 작업(앱에서는 Batch Jobs)은 RcloneView 1.7에서 베타를 벗어나 PLUS 기능이 되었으며, FREE 라이선스에서는 7일 체험으로 사용해 볼 수 있습니다. 다른 자동화와 마찬가지로, 중요한 데이터 파이프라인에 배포하기 전에 프로덕션이 아닌 환경에서 배치 워크플로우를 충분히 테스트하세요.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Reviewing batch operation execution status in RcloneView" class="img-large img-center" />
 

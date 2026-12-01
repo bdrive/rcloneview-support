@@ -90,7 +90,7 @@ If an external instance fails or misbehaves, switch back to Embedded instantly.
 
 ## Step-by-step: add an External rclone connection
 
-1) Open **Settings -> Connection Manager**.
+1) Open **Settings -> Rclone Connections**.
 2) Click **New Connection**.
 3) Enter the remote address for `rclone rcd`.
 

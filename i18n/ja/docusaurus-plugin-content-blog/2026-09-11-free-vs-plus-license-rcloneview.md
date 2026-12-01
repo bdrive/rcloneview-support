@@ -38,7 +38,7 @@ FREEとPLUSライセンスのどちらを選ぶかは、推測に頼るべきで
 
 ## FREEライセンスがすでに含んでいるもの
 
-FREEライセンスは機能を削ったお試し版ではありません — 完全な日常使いのツールセットです。クラウドドライブのマウントとアンマウント、完全なファイルエクスプローラー操作(コピー、移動、削除、名前変更)、基本的なFolder Compare、そしてSync & Job Management システム全体が、すべて無料で含まれています。つまり、1:N同期(1つのソースを複数の宛先にミラーリング)、詳細ログ付きのJob History、同期実行前のDry Runプレビュー、ジョブ設定のエクスポート/インポートは、すべてFREEで動作します。
+FREEライセンスは機能を削ったお試し版ではありません — 完全な日常使いのツールセットです。クラウドドライブのマウントとアンマウント、完全なファイルエクスプローラー操作(コピー、移動、削除、名前変更)、基本的なFolder Compare、そしてSync & Job Management システム全体が、すべて無料で含まれています。つまり、1:N同期(1つのソースを複数の宛先にミラーリング)、詳細ログ付きのJob History、同期実行前のDry Runプレビューは、すべてFREEで動作します。ジョブ設定のエクスポート/インポートはバージョン1.7からPLUS機能になり、FREEでは7日間のトライアルで試せます。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="RcloneView job history showing completed sync jobs on the FREE license" class="img-large img-center" />
 
@@ -63,7 +63,7 @@ PLUSは、RcloneViewを無人で実行したり、複数のコンテキストで
 1. **RcloneViewをダウンロード**: [rcloneview.com](https://rcloneview.com/src/download.html)から入手してください。
 2. リモートを設定し、手動で同期またはマウントを実行して、FREEの機能セットが日常の利用に合っているか確認してください。
 3. 毎日同じ時間に同じ転送を繰り返していることに気づいたら、スケジュールを組んでPLUSのスケジューリングが合うかどうか試してみてください。
-4. どのティアがワークフローに合うか決めたら、Help > Activate Licenseでライセンスキーを有効化してください。
+4. どのティアがワークフローに合うか決めたら、Help > Register License Keyでライセンスキーを有効化してください。
 
 実際の習慣にライセンスを合わせること — その逆ではなく — が、クラウドストレージの設定をシンプルで予測可能に保ちます。
 

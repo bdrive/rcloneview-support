@@ -32,7 +32,7 @@ import RvCta from '@site/src/components/RvCta';
 
 # RcloneView vs CloudMounter: Perbandingan Mounting Multi-Cloud dan Manajemen File
 
-> CloudMounter adalah alat macOS/Windows yang rapi untuk mounting cloud drive tanpa perlu menyinkronkan semuanya ke disk. RcloneView melangkah lebih jauh dengan sinkronisasi, transfer, penjadwalan, dan dukungan 70+ penyedia — semuanya gratis.
+> CloudMounter adalah alat macOS/Windows yang rapi untuk mounting cloud drive tanpa perlu menyinkronkan semuanya ke disk. RcloneView melangkah lebih jauh dengan sinkronisasi, transfer, dan dukungan 70+ penyedia pada lisensi FREE, ditambah penjadwalan job dengan PLUS.
 
 CloudMounter dari Eltima (kini bagian dari Electronic Team) telah mendapatkan reputasi kuat di kalangan pengguna macOS yang ingin melakukan mount penyimpanan cloud sebagai drive lokal tanpa menyinkronkan semuanya ke disk. RcloneView mengambil filosofi berbeda: alih-alih hanya melakukan mount, RcloneView menyediakan platform manajemen file cloud yang lengkap, dibangun di atas mesin rclone. Perbandingan ini membantu Anda memahami kapan masing-masing alat lebih tepat digunakan.
 
@@ -55,7 +55,7 @@ CloudMounter dari Eltima (kini bagian dari Electronic Team) telah mendapatkan re
 | **Pemantauan transfer real-time** | Ya | Tidak |
 | **Integrasi Finder/Explorer** | Melalui mount | Integrasi Finder native |
 | **Platform** | Windows, macOS, Linux | macOS, Windows |
-| **Harga** | Gratis | $44.99 sekali bayar atau langganan $29.99/tahun |
+| **Harga** | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | $44.99 sekali bayar atau langganan $29.99/tahun |
 | **Backend** | rclone (open source) | Proprietary |
 
 ## Kemampuan Mounting
@@ -96,7 +96,7 @@ RcloneView menyertakan file manager dua panel lengkap di mana Anda dapat menjela
 
 CloudMounter adalah produk berbayar. Eltima menawarkan pembelian sekali bayar seharga $44.99 atau langganan tahunan $29.99/tahun. Paket langganan Setapp juga menyertakan CloudMounter untuk pengguna macOS. Tidak ada tingkatan gratis selain uji coba terbatas.
 
-RcloneView sepenuhnya gratis tanpa batasan fitur, tanpa batas jumlah perangkat, dan tanpa persyaratan langganan. Bagi tim atau pengguna yang mengelola banyak mesin, perbedaan ini terasa semakin signifikan.
+Lisensi FREE RcloneView mencakup mounting, sinkronisasi, transfer, dan perbandingan folder tanpa persyaratan langganan; otomatisasi seperti penjadwalan job memerlukan lisensi PLUS. Bagi tim atau pengguna yang mengelola banyak mesin, perbedaan ini terasa semakin signifikan.
 
 ## Dukungan Lintas Platform
 
@@ -136,13 +136,12 @@ RcloneView menyertakan penjadwalan tugas bawaan dengan dukungan untuk operasi si
 3. **Mount drive** dari Mount Manager atau remote explorer.
 4. **Transfer dan sinkronkan** file antar-cloud dengan pelacakan progres real-time.
 
-Jika mounting adalah satu-satunya kebutuhan Anda dan Anda menggunakan macOS, CloudMounter adalah alat yang mumpuni. Jika Anda memerlukan platform manajemen cloud yang lebih luas dengan sinkronisasi, penjadwalan, enkripsi, dan 70+ penyedia, RcloneView mencakup jauh lebih banyak — secara gratis.
+Jika mounting adalah satu-satunya kebutuhan Anda dan Anda menggunakan macOS, CloudMounter adalah alat yang mumpuni. Jika Anda memerlukan platform manajemen cloud yang lebih luas dengan sinkronisasi, enkripsi, dan 70+ penyedia, RcloneView mencakup jauh lebih banyak pada lisensi FREE, dengan penjadwalan job tersedia di PLUS.
 
 ---
 
 **Panduan Terkait:**
 
-- [RcloneView vs NetDrive](https://rcloneview.com/support/blog/rcloneview-vs-netdrive-comparison)
 - [RcloneView vs FreeFileSync](https://rcloneview.com/support/blog/rcloneview-vs-freefilesync-comparison)
 - [RcloneView vs GoodSync](https://rcloneview.com/support/blog/rcloneview-vs-goodsync-comparison)
 

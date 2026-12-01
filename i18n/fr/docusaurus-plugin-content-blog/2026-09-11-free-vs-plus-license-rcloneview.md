@@ -38,7 +38,7 @@ Choisir entre la licence FREE et PLUS ne devrait pas nécessiter de deviner. Rcl
 
 ## Ce que la licence FREE inclut déjà
 
-La licence FREE n'est pas un essai limité — c'est une boîte à outils complète pour un usage quotidien. Le montage et le démontage des lecteurs cloud, les opérations complètes de l'explorateur de fichiers (copier, déplacer, supprimer, renommer), le Folder Compare de base, ainsi que l'ensemble du système Sync & Job Management sont tous inclus gratuitement. Cela signifie que la synchronisation 1:N (une source répliquée vers plusieurs destinations), le Job History avec journaux détaillés, les aperçus Dry Run avant l'exécution d'une synchronisation, et l'export/import des configurations de tâches fonctionnent tous avec FREE.
+La licence FREE n'est pas un essai limité — c'est une boîte à outils complète pour un usage quotidien. Le montage et le démontage des lecteurs cloud, les opérations complètes de l'explorateur de fichiers (copier, déplacer, supprimer, renommer), le Folder Compare de base, ainsi que l'ensemble du système Sync & Job Management sont tous inclus gratuitement. Cela signifie que la synchronisation 1:N (une source répliquée vers plusieurs destinations), le Job History avec journaux détaillés et les aperçus Dry Run avant l'exécution d'une synchronisation fonctionnent tous avec FREE. L'export/import des configurations de tâches est passé en PLUS avec la version 1.7, avec un essai de 7 jours sur FREE.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="RcloneView job history showing completed sync jobs on the FREE license" class="img-large img-center" />
 
@@ -63,7 +63,7 @@ Si vous déclenchez manuellement les transferts, parcourez le stockage cloud com
 1. **Téléchargez RcloneView** depuis [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Configurez vos distants et exécutez une synchronisation ou un montage manuel pour vérifier que l'ensemble de fonctionnalités FREE convient à votre usage quotidien.
 3. Si vous constatez que vous répétez le même transfert à la même heure chaque jour, essayez de créer une planification pour voir si la planification PLUS vous convient.
-4. Activez une clé de licence sous Help > Activate License une fois que vous avez décidé quel niveau correspond à votre flux de travail.
+4. Activez une clé de licence sous Help > Register License Key une fois que vous avez décidé quel niveau correspond à votre flux de travail.
 
 Adapter la licence à vos habitudes réelles — et non l'inverse — garde votre configuration de stockage cloud simple et prévisible.
 

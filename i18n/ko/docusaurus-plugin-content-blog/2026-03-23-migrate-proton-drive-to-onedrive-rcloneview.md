@@ -41,6 +41,8 @@ Proton Drive는 프라이버시와 종단 간 암호화로 유명하지만, 일�
 
 파일을 이동하기 전에 보유하고 있는 것들을 평가하세요: 폴더 구조, 공유 권한, 버전 기록, 접근 제어 등입니다. RcloneView는 마이그레이션 중 메타데이터와 타임스탬프를 보존합니다. Proton Drive의 종단 간 암호화와 같은 일부 기능은 이전되지 않으므로, 대신 OneDrive의 보안 모델에 맞춰 계획하세요.
 
+> **Proton Drive 주의:** Proton Drive용 rclone 백엔드는 실험적(experimental) 기능입니다. Proton이 서비스를 변경하면 동작하지 않거나 동작 방식이 바뀔 수 있으므로, 중요한 파일은 별도 사본을 보관하고 전송 결과를 (예: Compare로) 확인한 뒤에 사용하세요.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and OneDrive as remotes in RcloneView" class="img-large img-center" />
 
 ## Proton Drive와 OneDrive 설정하기

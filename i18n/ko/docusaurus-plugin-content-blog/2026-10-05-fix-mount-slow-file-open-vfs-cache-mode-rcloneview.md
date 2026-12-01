@@ -46,7 +46,7 @@ Remote 탭에서 Mount Manager를 열고 마운트를 편집하세요. 캐시 �
 
 ## 캐시 크기와 디렉터리 시간 설정
 
-캐시 최대 크기의 기본값은 -1로, 크기 제한이 없음을 의미하며 작은 디스크를 가득 채울 수 있습니다. 여유 공간에 맞는 제한을 설정하고, 캐시 최대 유지 기간(cache max age)으로 캐시된 데이터가 유효한 기간을 조절하세요. Dir cache time은 폴더 목록을 기억하는 기간을 제어합니다. 값이 길수록 반복적인 폴더 조회가 줄지만, 다른 사용자가 만든 변경 사항이 나타나는 데 더 오래 걸립니다.
+Maximum cache size는 기본적으로 비어 있어 rclone 기본값인 무제한이 적용되며 작은 디스크를 가득 채울 수 있습니다. 여유 공간에 맞는 제한(예: `20G`)을 설정하고, Cache retention time으로 캐시된 데이터가 유효한 기간을 조절하세요. Folder listing cache time은 폴더 목록을 기억하는 기간을 제어합니다. 값이 길수록 반복적인 폴더 조회가 줄지만, 다른 사용자가 만든 변경 사항이 나타나는 데 더 오래 걸립니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Explorer 툴바에서 리모트 폴더 마운트" class="img-large img-center" />
 
@@ -64,8 +64,8 @@ Remote 탭에서 Mount Manager를 열고 마운트를 편집하세요. 캐시 �
 
 1. **RcloneView 다운로드** [rcloneview.com](https://rcloneview.com/src/download.html)에서 받으세요.
 2. Mount Manager를 열고, 느린 드라이브의 마운트를 해제한 다음 Edit를 클릭합니다.
-3. 읽기 위주 작업에는 캐시 모드를 full로 바꾸고 캐시 최대 크기를 설정합니다.
-4. 탐색이 느리면 dir cache time을 늘린 다음 Save하고 다시 마운트합니다.
+3. 읽기 위주 작업에는 캐시 모드를 full로 바꾸고 Maximum cache size를 설정합니다.
+4. 탐색이 느리면 Folder listing cache time을 늘린 다음 Save하고 다시 마운트합니다.
 
 작업 방식에 맞게 캐시 설정을 조정하면 마운트된 클라우드 드라이브를 워크플로에 필요한 방식으로 사용할 수 있습니다.
 

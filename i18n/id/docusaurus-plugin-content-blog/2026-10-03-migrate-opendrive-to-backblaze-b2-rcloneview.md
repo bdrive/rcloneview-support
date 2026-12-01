@@ -55,7 +55,7 @@ Jika beberapa jenis file perlu ditinggalkan, Langkah 3 wizard sinkronisasi memun
 
 Buat job dengan OpenDrive sebagai sumber dan bucket B2 Anda sebagai tujuan. Untuk migrasi, job Copy adalah pilihan yang lebih aman karena tidak mengubah sumber; job Sync dapat menghapus file di tujuan agar sama dengan sumber. Jalankan Dry Run terlebih dahulu untuk melihat daftar file yang akan disalin.
 
-Pada Langkah 2, biarkan "Retry entire sync if fails" pada nilai bawaan 3 dan pertimbangkan menurunkan jumlah transfer bersamaan jika sumber melakukan throttling. Lalu jalankan job dan pantau progres, kecepatan, dan jumlah file di tab Transferring.
+Pada Langkah 2, biarkan "Retry the entire operation if it fails this many times" pada nilai bawaan 3 dan pertimbangkan menurunkan jumlah transfer bersamaan jika sumber melakukan throttling. Lalu jalankan job dan pantau progres, kecepatan, dan jumlah file di tab Transferring.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Menjalankan job OpenDrive ke B2 di RcloneView" class="img-large img-center" />
 

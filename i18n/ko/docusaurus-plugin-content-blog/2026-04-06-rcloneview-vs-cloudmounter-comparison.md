@@ -32,7 +32,7 @@ import RvCta from '@site/src/components/RvCta';
 
 # RcloneView vs CloudMounter: 멀티 클라우드 마운트와 파일 관리 비교
 
-> CloudMounter는 클라우드 드라이브를 로컬 드라이브처럼 마운트할 수 있는 세련된 macOS/Windows 도구입니다. RcloneView는 여기서 한 걸음 더 나아가 동기화, 전송, 예약 실행, 70개 이상의 제공업체 지원을 무료로 제공합니다.
+> CloudMounter는 클라우드 드라이브를 로컬 드라이브처럼 마운트할 수 있는 세련된 macOS/Windows 도구입니다. RcloneView는 여기서 한 걸음 더 나아가 동기화, 전송, 70개 이상의 제공업체 지원을 FREE 라이선스로 제공하며, 예약 실행은 PLUS에서 사용할 수 있습니다.
 
 Eltima(현재는 Electronic Team의 일부)가 개발한 CloudMounter는 모든 것을 디스크에 동기화하지 않고도 클라우드 스토리지를 로컬 드라이브로 마운트하려는 macOS 사용자들 사이에서 좋은 평판을 얻어왔습니다. RcloneView는 다른 철학을 취합니다. 단순히 마운트만 하는 것이 아니라, rclone 엔진 위에 구축된 완전한 클라우드 파일 관리 플랫폼을 제공합니다. 이 비교는 각 도구가 어떤 상황에 적합한지 이해하는 데 도움이 됩니다.
 
@@ -55,7 +55,7 @@ Eltima(현재는 Electronic Team의 일부)가 개발한 CloudMounter는 모든 
 | **실시간 전송 모니터링** | 가능 | 불가능 |
 | **Finder/탐색기 통합** | 마운트를 통해 지원 | 네이티브 Finder 통합 |
 | **지원 플랫폼** | Windows, macOS, Linux | macOS, Windows |
-| **가격** | 무료 | $44.99 일회성 결제 또는 $29.99/년 구독 |
+| **가격** | FREE 라이선스; 예약 실행 등 PLUS 기능은 PLUS 필요(14일 체험) | $44.99 일회성 결제 또는 $29.99/년 구독 |
 | **백엔드** | rclone (오픈소스) | 독점 소프트웨어 |
 
 ## 마운트 기능
@@ -96,7 +96,7 @@ RcloneView는 두 개의 서로 다른 클라우드 제공업체를 나란히 �
 
 CloudMounter는 유료 제품입니다. Eltima는 $44.99 일회성 구매 또는 $29.99/년 구독 중 선택할 수 있는 옵션을 제공합니다. Setapp 구독 번들에도 macOS 사용자를 위한 CloudMounter가 포함되어 있습니다. 제한된 체험판 외에는 무료 요금제가 없습니다.
 
-RcloneView는 기능 제한, 기기 수 제한, 구독 요구사항 없이 완전히 무료입니다. 여러 기기를 관리하는 팀이나 사용자에게는 이 차이가 빠르게 누적됩니다.
+RcloneView의 FREE 라이선스는 구독 없이 마운트, 동기화, 전송, 폴더 비교를 제공하며, 작업 예약 같은 자동화 기능에는 PLUS 라이선스가 필요합니다. 여러 기기를 관리하는 팀이나 사용자에게는 이 차이가 빠르게 누적됩니다.
 
 ## 크로스 플랫폼 지원
 
@@ -136,13 +136,12 @@ RcloneView는 반복적인 동기화, 복사, 이동 작업을 지원하는 내�
 3. Mount Manager 또는 리모트 탐색기에서 **드라이브를 마운트**합니다.
 4. 실시간 진행 상황 추적과 함께 클라우드 간 파일을 **전송 및 동기화**합니다.
 
-마운트 기능만 필요하고 macOS를 사용한다면 CloudMounter는 충분히 훌륭한 도구입니다. 동기화, 예약, 암호화, 70개 이상의 제공업체를 갖춘 더 폭넓은 클라우드 관리 플랫폼이 필요하다면, RcloneView가 훨씬 더 많은 영역을 무료로 다룹니다.
+마운트 기능만 필요하고 macOS를 사용한다면 CloudMounter는 충분히 훌륭한 도구입니다. 동기화, 암호화, 70개 이상의 제공업체를 갖춘 더 폭넓은 클라우드 관리 플랫폼이 필요하다면, RcloneView가 FREE 라이선스로 훨씬 더 많은 영역을 다루며, 작업 예약은 PLUS에서 사용할 수 있습니다.
 
 ---
 
 **관련 가이드:**
 
-- [RcloneView vs NetDrive](https://rcloneview.com/support/blog/rcloneview-vs-netdrive-comparison)
 - [RcloneView vs FreeFileSync](https://rcloneview.com/support/blog/rcloneview-vs-freefilesync-comparison)
 - [RcloneView vs GoodSync](https://rcloneview.com/support/blog/rcloneview-vs-goodsync-comparison)
 

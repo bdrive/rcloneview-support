@@ -50,7 +50,7 @@ Resilio Sync (antes BitTorrent Sync) usa tecnología peer-to-peer para sincroniz
 | Nube a nube | Sí | No |
 | Comparación de carpetas | Sí | No |
 | Montar como unidad | Sí | No |
-| Precio | Gratis | Gratis (Pro: $60 pago único) |
+| Precio | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) | Gratis (Pro: $60 pago único) |
 
 ## Dónde destaca Resilio Sync
 

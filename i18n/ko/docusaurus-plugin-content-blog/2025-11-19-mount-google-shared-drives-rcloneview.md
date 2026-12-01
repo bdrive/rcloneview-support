@@ -85,23 +85,23 @@ RcloneView는 rclone 위에 GUI를 얹어, 공유 드라이브 선택, 인증 �
 1. **Mount Manager**로 이동합니다(또는 Remote Explorer 안의 마운트 아이콘을 클릭).
 2. 공유 드라이브 리모트를 선택하고 마운트할 폴더(루트 또는 하위 폴더)를 지정합니다.
 3. 마운트 대상과 옵션을 설정합니다:
-   - **Target**: `Auto`를 유지하거나 **Mount to local path**로 고정 드라이브 문자/마운트 경로를 지정합니다.
+   - **Mount location**: `Auto`를 유지하거나 고정 드라이브 문자/마운트 경로를 지정합니다.
    - **Auto mount**: RcloneView가 실행 시 다시 마운트하도록 활성화합니다(Settings의 로그인 시 실행과 함께 사용).
    - **Advanced options**: **Volume name**(선택적 레이블), **Mount type**(기본값 `cmount`), **Network drive**(Windows), **Allow other**(Linux), 쓰기를 막으려면 **Read only**를 설정합니다.
-   - **Cache options**: **Cache mode**(호환성이 가장 좋은 `full`)를 선택하고, 대화 상자에 표시되는 나노초 값을 사용해 **Cache max size**, **Cache max age**, **Dir cache time**을 설정합니다.
+   - **Cache options**: **Cache mode**(호환성이 가장 좋은 `full`)를 선택하고, rclone 기간·크기 형식 값(예: `1h`, `10G`)으로 **Maximum cache size**, **Cache retention time**, **Folder listing cache time**을 설정합니다.
 
 ### 4단계 -- 실행 및 확인하기
 
 1. **Save & Mount**를 클릭합니다. 마운트가 활성화되면 상태 칩이 초록색으로 바뀝니다.
-2. 파일 탐색기나 Finder에서 새 드라이브를 엽니다. 공유 드라이브 폴더가 보여야 하며, 큰 디렉터리는 **Dir cache time** 설정에 따라 디렉터리 캐시가 채워지는 동안 시간이 걸릴 수 있습니다.
+2. 파일 탐색기나 Finder에서 새 드라이브를 엽니다. 공유 드라이브 폴더가 보여야 하며, 큰 디렉터리는 **Folder listing cache time** 설정에 따라 디렉터리 캐시가 채워지는 동안 시간이 걸릴 수 있습니다.
 3. Mount Manager를 사용해 마운트 해제, 마운트된 폴더 열기, 설정 편집을 할 수 있습니다.
 
 ## 성능 및 접근 관련 팁
 
-- 가장 매끄러운 편집 경험을 위해 **Cache mode**를 **Full**로 설정하고 **Cache max size**를 넉넉하게 지정하세요.
+- 가장 매끄러운 편집 경험을 위해 **Cache mode**를 **Full**로 설정하고 **Maximum cache size**를 넉넉하게 지정하세요.
 - 재무/법무 드라이브에는 실수로 인한 삭제를 방지하기 위해 **Read only**를 사용하고, 필요할 때 별도의 쓰기 가능한 마운트를 만드세요.
-- 변경 빈도에 따라 **Dir cache time**을 조정하세요(활발한 드라이브는 짧게, 아카이브는 길게).
-- 스크립트와 애플리케이션이 항상 같은 마운트를 찾을 수 있도록 고정된 **Target** 또는 **Mount to local path**를 재사용하세요.
+- 변경 빈도에 따라 **Folder listing cache time**을 조정하세요(활발한 드라이브는 짧게, 아카이브는 길게).
+- 스크립트와 애플리케이션이 항상 같은 마운트를 찾을 수 있도록 고정된 **Mount location**을 재사용하세요.
 
 ## 접근 자동화, 공유, 보안 유지
 
@@ -116,7 +116,7 @@ RcloneView는 여러 기기에서 공유 드라이브 마운트를 일관되게 
 | 증상 | 원인 추정 | 해결 방법 |
 | --- | --- | --- |
 | 절전 모드 이후 드라이브가 사라짐 | OS가 WinFsp/macFUSE를 마운트 해제함 | **Auto mount**와 **Launch at login**을 활성화하여 시작 시 RcloneView가 다시 마운트하도록 하세요. |
-| 파일 열기가 느림 | 캐시가 너무 작거나 느린 디스크에 있음 | **Cache max size**를 늘리고 **Cache mode**를 Full로 유지하세요. |
+| 파일 열기가 느림 | 캐시가 너무 작거나 느린 디스크에 있음 | **Maximum cache size**를 늘리고 **Cache mode**를 Full로 유지하세요. |
 | macOS에서 권한 오류 | FUSE에 전체 디스크 접근 권한이 없음 | RcloneView와 macFUSE에 전체 디스크 접근 권한을 부여한 뒤 마운트를 재시작하세요(Apple 메뉴 -> System Settings -> Privacy & Security). |
 | `too many open files` | macOS ulimit 기본값 256 | [/support/howto/FAQ/increase-file-handle-limit-on-macos](/howto/FAQ/increase-file-handle-limit-on-macos)의 plist 튜닝을 적용하세요. |
 | 공유 드라이브 목록이 비어 있음 | Workspace 관리자가 Drive API를 비활성화함 | Google Admin에서 Drive API를 다시 활성화하거나 공유 드라이브에 대한 위임 접근 권한을 요청하세요. |

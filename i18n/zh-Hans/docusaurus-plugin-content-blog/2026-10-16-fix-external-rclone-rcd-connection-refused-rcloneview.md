@@ -9,7 +9,7 @@ keywords:
   - RcloneView 外部 rclone
   - rclone 远程控制无法连接
   - rclone rcd 端口 5572
-  - RcloneView 连接管理器
+  - RcloneView Rclone Connections
   - rclone rcd 认证失败
   - 修复 rclone rc 连接
   - rclone rcd 防火墙
@@ -29,7 +29,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > 当 RcloneView 无法连接到外部 rclone 服务器时，原因几乎总是以下五种之一，几分钟内即可排查。
 
-RcloneView 自带内置 rclone，但许多用户会通过连接管理器（Connect Manager）连接到运行在 NAS、VPS 或 AWS EC2 实例上的外部 rclone。当连接因“connection refused”、超时或认证错误而失败时，一份简短的检查清单就能找到原因。
+RcloneView 自带内置 rclone，但许多用户会通过 Settings > Rclone Connections 连接到运行在 NAS、VPS 或 AWS EC2 实例上的外部 rclone。当连接因“connection refused”、超时或认证错误而失败时，一份简短的检查清单就能找到原因。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -51,9 +51,9 @@ RcloneView 通过以 `rclone rcd` 启动的远程控制（Remote Control）API �
 
 <img src="/support/images/en/blog/new-remote.png" alt="在 RcloneView 中输入外部连接信息" class="img-large img-center" />
 
-## 在连接管理器中验证设置
+## 在 Rclone Connections 中验证设置
 
-打开 Settings > Connect Manager > New Connection，填写显示名称、`http://<host>:5572` 形式的地址以及凭据。如果服务器使用自签名证书，可通过禁用 SSL 证书验证的选项继续连接。保存前请点击 Test Connection，立即查看结果。
+打开 Settings > Rclone Connections > New Connection，填写显示名称、`http://<host>:5572` 形式的地址以及凭据。如果服务器使用自签名证书，可通过禁用 SSL 证书验证的选项继续连接。保存前请点击 Test Connection，立即查看结果。
 
 如果仍然失败，请在 Settings > Embedded Rclone 中启用 rclone 日志，将级别设置为 DEBUG，重启后重现问题以获取日志。
 
@@ -64,7 +64,7 @@ RcloneView 通过以 `rclone rcd` 启动的远程控制（Remote Control）API �
 1. **下载 RcloneView** ： [rcloneview.com](https://rcloneview.com/src/download.html)。
 2. 在服务器上使用用户名、密码和可访问的地址启动 `rclone rcd`。
 3. 在防火墙或安全组中开放端口。
-4. 在连接管理器中添加连接并点击 Test Connection。
+4. 在 Rclone Connections 中添加连接并点击 Test Connection。
 
 连接稳定后，您就可以在桌面端管理远程服务器的云存储。
 
@@ -72,7 +72,7 @@ RcloneView 通过以 `rclone rcd` 启动的远程控制（Remote Control）API �
 
 **相关指南：**
 
-- [RcloneView 连接管理器 — 内置与外部](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView Rclone Connections — 内置与外部](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [修复 SSL/TLS 证书错误](https://rcloneview.com/support/blog/fix-ssl-tls-certificate-errors-cloud-rcloneview)
 - [修复 SFTP 连接被拒绝和超时](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 

@@ -54,7 +54,7 @@ Rclone Terminal(Terminal 탭)을 열고 `rclone about b2-remote:`를 실행하�
 
 Backblaze B2 용량은 태평양 표준시 자정에 매일 초기화됩니다. 용량 초과 오류로 작업이 실패하면, RcloneView의 동기화는 멱등성을 가지므로 초기화 후 같은 작업을 다시 실행하면 이미 전송된 파일은 건너뛰고 중단된 지점부터 재개됩니다. Folder Compare 기능을 사용하면 소스와 대상을 비교하여 실패 전에 완료된 파일을 확인할 수 있습니다.
 
-안전을 위해 작업 마법사 2단계에서 **Retry entire sync if fails**를 활성화하고(재시도 3회로 설정) 재시도 간격이 용량이 초기화될 만큼 충분히 길게 설정되어 있는지 확인하세요. Job History 탭을 정기적으로 확인하여 실패를 조기에 발견하고, 새 전송을 예약하기 전에 용량 상태를 검토하세요.
+안전을 위해 작업 마법사 2단계에서 **Retry the entire operation if it fails this many times**를 활성화하고(재시도 3회로 설정) 재시도 간격이 용량이 초기화될 만큼 충분히 길게 설정되어 있는지 확인하세요. Job History 탭을 정기적으로 확인하여 실패를 조기에 발견하고, 새 전송을 예약하기 전에 용량 상태를 검토하세요.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Reviewing Backblaze B2 job failure history in RcloneView" class="img-large img-center" />
 

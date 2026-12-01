@@ -54,7 +54,7 @@ When you're looking for a tool to manage multiple cloud storage accounts, Cyberd
 | **Built-in terminal** | Yes (v1.1) | No |
 | **App Lock** | Yes | No |
 | **Platforms** | Windows, macOS, Linux | Windows, macOS |
-| **Price** | Free + Pro plans | Free (donationware) |
+| **Price** | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | Free (donationware) |
 
 ## Where Cyberduck Excels
 

@@ -183,7 +183,6 @@ Tidak semua orang menggunakan Slack. RcloneView v1.3 juga meningkatkan notifikas
 - Tata letak yang lebih rapi dan format yang lebih baik
 - Informasi status job yang detail (file yang ditransfer, error, durasi)
 - Perbaikan masalah UI di panel konfigurasi email
-- Notifikasi email kini tetap berfungsi bahkan setelah masa uji coba gratis berakhir
 
 Ini berarti Anda dapat menyiapkan notifikasi untuk audiens yang berbeda — Slack untuk tim ops, email untuk manajemen.
 

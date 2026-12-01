@@ -39,7 +39,7 @@ An office running mapped drives from a Synology NAS, a VPN client, and two cloud
 
 ## Understand How RcloneView Assigns Drive Letters
 
-Each mount in RcloneView has a **Target** setting that's either Auto or a manually chosen drive letter, configured when you create or edit the mount. Auto mode lets Windows pick the next available letter, which is convenient until another application — a NAS client, a VPN, or a USB drive — claims that same letter first on a later boot. Unlike mount-only tools, RcloneView also syncs and compares folders on the same FREE license, so fixing the mount doesn't cost you access to any other feature while you sort it out.
+Each mount in RcloneView has a **Mount location** setting that's either Auto or a manually chosen drive letter, configured when you create or edit the mount. Auto mode lets Windows pick the next available letter, which is convenient until another application — a NAS client, a VPN, or a USB drive — claims that same letter first on a later boot. Unlike mount-only tools, RcloneView also syncs and compares folders on the same FREE license, so fixing the mount doesn't cost you access to any other feature while you sort it out.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Mounting a cloud remote from the RcloneView Explorer panel toolbar" class="img-large img-center" />
 

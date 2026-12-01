@@ -39,7 +39,7 @@ Schedule-based sync is one of RcloneView's most practical PLUS features: configu
 
 Schedule-based sync is exclusively a PLUS or Lifetime license feature. The FREE license does not enable crontab scheduling, and a job saved under a FREE license will have its schedule silently inactive. Check the footer bar at the bottom of the RcloneView window — it displays either "FREE License" or "PLUS License" alongside the rclone version and connection info.
 
-If the license shows as FREE or expired, go to **Help → Activate License** and re-enter your email address and license key. Discount coupons are one-time use per email address, so a duplicate activation attempt with the same coupon will not extend the subscription — contact support if the key appears invalid after a recent renewal.
+If the license shows as FREE or expired, go to **Help → Register License Key** and re-enter your email address and license key. Discount coupons are one-time use per email address, so a duplicate activation attempt with the same coupon will not extend the subscription — contact support if the key appears invalid after a recent renewal.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Verifying a sync job is configured and ready to run in RcloneView" class="img-large img-center" />
 

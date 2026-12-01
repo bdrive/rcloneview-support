@@ -44,6 +44,8 @@ Google Drive 透過 OAuth 連接 — 在遠端頁籤點選 **New Remote**，選�
 
 Proton Drive 需要你的電子郵件地址、密碼，以及選擇性的雙重驗證碼。在新增遠端精靈中選擇 Proton Drive，輸入你的憑證，RcloneView 內建的 rclone 後端即會建立連線。Proton Drive 所需的最低 rclone 版本為 v1.69+，RcloneView 預設即已內建此版本。當兩個遠端都出現在 Explorer 面板中後，你就能並排瀏覽 Google Drive 與 Proton Drive 的目錄樹狀結構。
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Google Drive and Proton Drive as remotes in RcloneView" class="img-large img-center" />
 
 ## 使用資料夾比對在遷移前進行檢查

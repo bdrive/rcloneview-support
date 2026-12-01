@@ -50,7 +50,7 @@ FreeFileSync est depuis des années un outil open source incontournable pour la 
 | Chiffrement | Distants Crypt (zero-knowledge) | Non intégré |
 | Montage en tant que lecteur | Oui (montage FUSE) | Non |
 | Comparaison de dossiers | Oui (inter-cloud) | Oui (local/réseau) |
-| Prix | Gratuit | Gratuit (édition avec don disponible) |
+| Prix | Licence FREE ; la planification et les autres fonctions PLUS nécessitent PLUS (essai de 14 jours) | Gratuit (édition avec don disponible) |
 
 ## Là où FreeFileSync excelle
 

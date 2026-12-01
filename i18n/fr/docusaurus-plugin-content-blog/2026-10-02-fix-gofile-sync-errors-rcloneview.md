@@ -55,7 +55,7 @@ Pour plus de détails, activez la journalisation de rclone dans Settings > Embed
 
 ## Isoler les échecs d'envoi avec un Dry Run
 
-Si seuls certains fichiers échouent, lancez d'abord un Dry Run. Il liste ce qui serait copié ou supprimé sans rien modifier, ce qui vous permet de confirmer que la source et la destination sont bien celles attendues. Réduisez ensuite le nombre de transferts de fichiers à l'étape 2 de l'assistant de synchronisation et conservez « Retry entire sync if fails » à sa valeur par défaut de 3. Moins de transferts parallèles résolvent souvent les erreurs d'envoi intermittentes.
+Si seuls certains fichiers échouent, lancez d'abord un Dry Run. Il liste ce qui serait copié ou supprimé sans rien modifier, ce qui vous permet de confirmer que la source et la destination sont bien celles attendues. Réduisez ensuite le nombre de transferts de fichiers à l'étape 2 de l'assistant de synchronisation et conservez « Retry the entire operation if it fails this many times » à sa valeur par défaut de 3. Moins de transferts parallèles résolvent souvent les erreurs d'envoi intermittentes.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Exécution d'une tâche de synchronisation Gofile après ajustement des paramètres de transfert dans RcloneView" class="img-large img-center" />
 

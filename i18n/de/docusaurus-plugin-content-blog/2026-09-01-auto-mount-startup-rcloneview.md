@@ -60,7 +60,7 @@ Automatisches Einbinden beim Start funktioniert am besten zusammen mit „Minimi
 
 ## Erste Schritte
 
-1. **RcloneView herunterladen** von [rcloneview.com](https://rcloneview.com/src/download.html) und bestätigen, dass Ihre PLUS-Lizenz unter Help > Activate License aktiv ist.
+1. **RcloneView herunterladen** von [rcloneview.com](https://rcloneview.com/src/download.html) und bestätigen, dass Ihre PLUS-Lizenz unter Help > Register License Key aktiv ist.
 2. Öffnen Sie den Mount Manager und wählen Sie das Mount aus, das automatisch neu verbunden werden soll.
 3. Aktivieren Sie den Auto-Mount-Schalter in den Einstellungen dieses Mounts und speichern Sie.
 4. Schalten Sie „Beim Anmelden starten" in den allgemeinen Einstellungen ein, damit RcloneView — und seine automatisch eingebundenen Laufwerke — bereit sind, bevor Sie sich hinsetzen.

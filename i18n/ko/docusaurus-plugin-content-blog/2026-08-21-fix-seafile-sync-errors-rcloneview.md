@@ -44,7 +44,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 셀프 호스팅 인스턴스의 연결 시간 초과
 
-리버스 프록시 뒤에 있거나 연결 속도가 느린 셀프 호스팅 Seafile 서버는 특히 작은 파일이 많을 때 동기화 도중 시간 초과가 발생할 수 있습니다. Sync 작업의 Advanced Settings에서 파일 전송 수와 동일성 검사기 수를 낮추세요 — 사양에서는 속도가 느린 백엔드의 경우 동일성 검사기를 4개 이하로 권장합니다 — 이렇게 하면 서버에 걸리는 동시 부하를 줄일 수 있습니다. 기본값인 3보다 Retry entire sync if fails 값을 높이면 작업이 완전히 실패하는 대신 일시적인 네트워크 끊김에서 자동으로 복구되는 데 도움이 됩니다.
+리버스 프록시 뒤에 있거나 연결 속도가 느린 셀프 호스팅 Seafile 서버는 특히 작은 파일이 많을 때 동기화 도중 시간 초과가 발생할 수 있습니다. Sync 작업의 Advanced Settings에서 파일 전송 수와 동일성 검사기 수를 낮추세요 — 사양에서는 속도가 느린 백엔드의 경우 동일성 검사기를 4개 이하로 권장합니다 — 이렇게 하면 서버에 걸리는 동시 부하를 줄일 수 있습니다. 기본값인 3보다 Retry the entire operation if it fails this many times 값을 높이면 작업이 완전히 실패하는 대신 일시적인 네트워크 끊김에서 자동으로 복구되는 데 도움이 됩니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Adjusting sync settings to fix Seafile connection timeouts" class="img-large img-center" />
 

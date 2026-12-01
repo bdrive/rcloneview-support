@@ -55,7 +55,7 @@ Remote 탭에서 Remote Manager를 열고 Gofile 리모트를 편집한 뒤 토�
 
 ## Dry Run으로 업로드 실패 원인 분리하기
 
-일부 파일만 실패한다면 먼저 Dry Run을 실행하세요. 아무것도 변경하지 않고 복사되거나 삭제될 항목을 나열하므로 원본과 대상이 예상과 같은지 확인할 수 있습니다. 그런 다음 동기화 마법사 2단계에서 파일 전송 수를 낮추고 "Retry entire sync if fails"는 기본값인 3으로 유지하세요. 병렬 전송을 줄이면 간헐적인 업로드 오류가 해소되는 경우가 많습니다.
+일부 파일만 실패한다면 먼저 Dry Run을 실행하세요. 아무것도 변경하지 않고 복사되거나 삭제될 항목을 나열하므로 원본과 대상이 예상과 같은지 확인할 수 있습니다. 그런 다음 동기화 마법사 2단계에서 파일 전송 수를 낮추고 "Retry the entire operation if it fails this many times"는 기본값인 3으로 유지하세요. 병렬 전송을 줄이면 간헐적인 업로드 오류가 해소되는 경우가 많습니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="RcloneView에서 전송 설정을 조정한 뒤 Gofile 동기화 작업을 실행하는 모습" class="img-large img-center" />
 

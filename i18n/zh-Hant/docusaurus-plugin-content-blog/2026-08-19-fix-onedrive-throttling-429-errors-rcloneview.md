@@ -50,7 +50,7 @@ OneDrive 對 Microsoft Graph API 施加了請求速率限制,一項搬移數千�
 
 ## 讓重試機制發揮作用
 
-RcloneView 的同步工作包含一項「Retry entire sync if fails」(失敗時重試整個同步)設定,預設為 3 次嘗試,這通常足以撐過一次暫時的限流視窗,因為 OneDrive 的速率限制會在短暫的冷卻期後重設。對於搬移大量檔案的 OneDrive 工作,請避免將此值設為 1(停用重試),否則單一次 429 回應就會讓整項工作失敗,而不會自動重試。RcloneView 可以在同一個視窗中跨 Windows、macOS 與 Linux 掛載並同步 90+ 服務商,因此若 OneDrive 只是你工作流程中眾多遠端之一,你可以將工作分散到不同服務商,避免請求集中在最容易限流的那個後端上。
+RcloneView 的同步工作包含一項「Retry the entire operation if it fails this many times」(失敗時重試整個同步)設定,預設為 3 次嘗試,這通常足以撐過一次暫時的限流視窗,因為 OneDrive 的速率限制會在短暫的冷卻期後重設。對於搬移大量檔案的 OneDrive 工作,請避免將此值設為 1(停用重試),否則單一次 429 回應就會讓整項工作失敗,而不會自動重試。RcloneView 可以在同一個視窗中跨 Windows、macOS 與 Linux 掛載並同步 90+ 服務商,因此若 OneDrive 只是你工作流程中眾多遠端之一,你可以將工作分散到不同服務商,避免請求集中在最容易限流的那個後端上。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Scheduling a OneDrive sync job to run at off-peak times" class="img-large img-center" />
 

@@ -53,7 +53,7 @@ Lancez ensuite Dry Run. Il liste chaque fichier qui serait copié ou supprimé s
 
 ## Lancez le transfert et surveillez-le
 
-Démarrez le job et suivez-le dans l'onglet Transferring, qui affiche la progression, la vitesse et le nombre de fichiers. À l'étape 2, vous pouvez augmenter le nombre de transferts de fichiers pour une grande archive ; gardez un nombre modeste d'equality checkers si le côté Zoho répond lentement. « Retry entire sync if fails » vaut 3 par défaut, ce qui couvre les erreurs réseau transitoires.
+Démarrez le job et suivez-le dans l'onglet Transferring, qui affiche la progression, la vitesse et le nombre de fichiers. À l'étape 2, vous pouvez augmenter le nombre de transferts de fichiers pour une grande archive ; gardez un nombre modeste d'equality checkers si le côté Zoho répond lentement. « Retry the entire operation if it fails this many times » vaut 3 par défaut, ce qui couvre les erreurs réseau transitoires.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Surveillance d'un transfert de Zoho WorkDrive vers Wasabi" class="img-large img-center" />
 

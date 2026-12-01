@@ -74,7 +74,6 @@ Intégrer Uloz.to dans un véritable flux de gestion de fichiers signifie moins 
 
 **Guides connexes :**
 
-- [Gérer le stockage Linkbox — Synchronisez et sauvegardez vos fichiers avec RcloneView](https://rcloneview.com/support/blog/manage-linkbox-cloud-sync-backup-rcloneview)
 - [Gérer la synchronisation cloud Pixeldrain — Sauvegardez vos fichiers avec RcloneView](https://rcloneview.com/support/blog/manage-pixeldrain-cloud-sync-rcloneview)
 
 <CloudSupportGrid />

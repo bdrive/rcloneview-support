@@ -74,7 +74,6 @@ Membawa Uloz.to ke dalam alur kerja manajemen file yang tepat berarti lebih sedi
 
 **Panduan Terkait:**
 
-- [Kelola Penyimpanan Linkbox — Sinkronisasi dan Pencadangan File dengan RcloneView](https://rcloneview.com/support/blog/manage-linkbox-cloud-sync-backup-rcloneview)
 - [Kelola Sinkronisasi Cloud Pixeldrain — Pencadangan File dengan RcloneView](https://rcloneview.com/support/blog/manage-pixeldrain-cloud-sync-rcloneview)
 
 <CloudSupportGrid />

@@ -79,7 +79,7 @@ Conecta una nube, crea un montaje y apunta Plex hacia él. Eso es todo.
 4. Configura la caché para Plex
 
 - En las Opciones Avanzadas del diálogo de Montaje, configura **Cache mode** en `full` para la mejor compatibilidad con Plex.
-- Opcionalmente configura **Cache max size** (p. ej., 10–50 GB) y **Dir cache time**.
+- Opcionalmente configura **Maximum cache size** (p. ej., 10–50 GB) y **Folder listing cache time**.
 - También puedes ajustar flags globales como `--vfs-read-ahead` en Embedded Rclone → **Global Rclone Flags**. Ver: /support/howto/rcloneview-basic/general-settings
 
 5. Monta y verifica

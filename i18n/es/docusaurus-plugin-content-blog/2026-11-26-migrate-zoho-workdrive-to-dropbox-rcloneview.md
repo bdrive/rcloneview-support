@@ -54,7 +54,7 @@ Para la migración completa, abre **Job Manager** y añade un nuevo trabajo. Est
 
 ## Ajustar la transferencia y supervisar el progreso
 
-Dropbox aplica límites de velocidad a su API, por lo que un número moderado de transferencias de archivos simultáneas es más fiable que subir mucho ese ajuste. Deja **Retry entire sync if fails** en su valor predeterminado de 3 para que los errores temporales se recuperen solos. Si el espacio de trabajo contiene vídeos o archivos de diseño grandes, el ajuste de transferencias multihilo (predeterminado 4) ayuda con los archivos grandes individuales.
+Dropbox aplica límites de velocidad a su API, por lo que un número moderado de transferencias de archivos simultáneas es más fiable que subir mucho ese ajuste. Deja **Retry the entire operation if it fails this many times** en su valor predeterminado de 3 para que los errores temporales se recuperen solos. Si el espacio de trabajo contiene vídeos o archivos de diseño grandes, el ajuste de transferencias multihilo (predeterminado 4) ayuda con los archivos grandes individuales.
 
 Mientras se ejecuta el trabajo, la pestaña **Transferring** muestra el progreso, la velocidad y el número de archivos. Al terminar, **Job History** registra el estado, el tamaño total y el número de archivos, una prueba útil si un responsable pide constancia de que la migración se completó.
 

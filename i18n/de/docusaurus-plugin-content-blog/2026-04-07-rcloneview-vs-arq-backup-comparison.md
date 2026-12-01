@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 # RcloneView vs. Arq Backup: Multi-Cloud-Management im Vergleich
 
-> Arq Backup glänzt bei versionierten, deduplizierten Backups in Cloud-Speicher. RcloneView ist ein vollwertiger Multi-Cloud-Dateimanager mit Synchronisation, Übertragungen, Einbinden (Mount) und Zeitplanung für über 70 Anbieter — kostenlos.
+> Arq Backup glänzt bei versionierten, deduplizierten Backups in Cloud-Speicher. RcloneView ist ein vollwertiger Multi-Cloud-Dateimanager mit Synchronisation, Übertragungen und Einbinden (Mount) für über 70 Anbieter mit der FREE-Lizenz; die Job-Zeitplanung ist mit PLUS verfügbar.
 
 Arq Backup und RcloneView interagieren beide mit Cloud-Speicher, lösen jedoch unterschiedliche Probleme. Arq ist eine speziell entwickelte Backup-Anwendung mit Versionierung, Deduplizierung und Aufbewahrungsrichtlinien. RcloneView ist eine Multi-Cloud-Dateimanagement-Plattform auf Basis von rclone, die Synchronisation, Kopieren, Verschieben, Einbinden (Mount), Vergleichen und Zeitplanung über mehr als 70 Cloud-Anbieter hinweg abwickelt. Zu verstehen, wo jedes Tool seine Stärken hat, hilft Ihnen bei der Wahl des richtigen Tools — oder bei der Entscheidung, beide zu nutzen.
 
@@ -57,7 +57,7 @@ Arq Backup und RcloneView interagieren beide mit Cloud-Speicher, lösen jedoch u
 | **Bandbreitendrosselung** | Ja | Ja |
 | **Echtzeit-Übertragungsüberwachung** | Ja | Ja (Fortschrittsanzeige) |
 | **Plattformen** | Windows, macOS, Linux | Windows, macOS |
-| **Preisgestaltung** | Kostenlos | 49,99 $ einmalig (Arq 7) oder Arq Premium 59,99 $/Jahr (inklusive 1 TB Speicher) |
+| **Preisgestaltung** | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) | 49,99 $ einmalig (Arq 7) oder Arq Premium 59,99 $/Jahr (inklusive 1 TB Speicher) |
 | **Backend** | rclone (Open Source) | Proprietär |
 
 ## Worin Arq Backup gut ist
@@ -100,6 +100,8 @@ Arq unterstützt etwa 10 Speicherziele: Amazon S3, Google Cloud Storage, Dropbox
 
 RcloneView unterstützt über rclone mehr als 70 Anbieter. Zusätzlich zu allem, was Arq unterstützt, verbindet sich RcloneView mit Azure Blob Storage, Cloudflare R2, pCloud, Mega, Proton Drive, Jottacloud, Internet Archive, Hetzner Storage Box, OVH, Scaleway und Dutzenden weiteren. Wenn Sie spezialisierte oder regionale Cloud-Anbieter nutzen, ist die Wahrscheinlichkeit, dass RcloneView diese unterstützt, deutlich höher.
 
+> **Hinweis zu Proton Drive:** Das rclone-Backend für Proton Drive ist experimentell. Es kann ausfallen oder sich ändern, wenn Proton seinen Dienst aktualisiert. Bewahren Sie daher eine separate Kopie wichtiger Dateien auf und prüfen Sie die Ergebnisse (zum Beispiel mit Compare), bevor Sie sich auf eine Übertragung verlassen.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Open multiple cloud remotes in RcloneView" class="img-large img-center" />
 
 ## Verschlüsselungsansätze
@@ -114,7 +116,7 @@ Beide Tools bieten starke Verschlüsselung. Arqs Verschlüsselung ist eng in sei
 
 **Arq 7** ist als einmaliger Kauf für 49,99 $ erhältlich, der einen Computer abdeckt. **Arq Premium** ist ein Abonnement für 59,99 $/Jahr, das die Software plus 1 TB von Arq verwalteten Cloud-Speicher umfasst. Es gibt keine kostenlose Stufe über eine Testphase hinaus.
 
-**RcloneView** ist vollständig kostenlos, ohne Funktionseinschränkungen, ohne Geräteanzahl-Limits und ohne Abonnement. Es basiert auf rclone, einer Open-Source-Software. Für Teams oder Nutzer mit mehreren Geräten summiert sich der Kostenunterschied schnell.
+**RcloneView** bietet eine FREE-Lizenz, die Mounting, Synchronisation, Übertragungen und Ordnervergleich ohne Abonnement abdeckt; Job-Zeitplanung und weitere Automatisierungsfunktionen erfordern eine PLUS-Lizenz. Es basiert auf rclone, einer Open-Source-Software. Für Teams oder Nutzer mit mehreren Geräten summiert sich der Kostenunterschied schnell.
 
 ## Plattformübergreifende Unterstützung
 
@@ -156,7 +158,7 @@ Beispielsweise könnten Sie Ihren lokalen Projektordner mit Arq (mit Versionieru
 2. **Fügen Sie Ihre Cloud-Remotes hinzu** — verbinden Sie sich mit einem der 70+ unterstützten Anbieter.
 3. **Durchsuchen, übertragen, synchronisieren und binden Sie ein** Ihren Cloud-Speicher über eine visuelle Oberfläche.
 
-Wenn Sie ein dediziertes Backup mit Versionierung und Deduplizierung benötigen, ist Arq ein leistungsfähiges Tool. Wenn Sie ein umfassendes Multi-Cloud-Management mit Synchronisation, Einbinden, Zeitplanung und Cloud-zu-Cloud-Übertragungen benötigen, deckt RcloneView weitaus mehr ab — und das kostenlos.
+Wenn Sie ein dediziertes Backup mit Versionierung und Deduplizierung benötigen, ist Arq ein leistungsfähiges Tool. Wenn Sie ein umfassendes Multi-Cloud-Management mit Synchronisation, Einbinden und Cloud-zu-Cloud-Übertragungen benötigen, deckt RcloneView mit der FREE-Lizenz weitaus mehr ab; die Job-Zeitplanung ist mit PLUS verfügbar.
 
 ---
 

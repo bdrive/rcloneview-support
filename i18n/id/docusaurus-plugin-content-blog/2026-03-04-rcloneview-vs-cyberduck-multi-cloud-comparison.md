@@ -54,7 +54,7 @@ Saat Anda mencari alat untuk mengelola beberapa akun penyimpanan cloud sekaligus
 | **Terminal bawaan** | Ya (v1.1) | Tidak |
 | **App Lock** | Ya | Tidak |
 | **Platform** | Windows, macOS, Linux | Windows, macOS |
-| **Harga** | Gratis + paket Pro | Gratis (donationware) |
+| **Harga** | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | Gratis (donationware) |
 
 ## Keunggulan Cyberduck
 

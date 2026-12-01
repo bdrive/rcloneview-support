@@ -39,6 +39,8 @@ Nutzer, die von Mega zu Proton Drive wechseln — oder beide in einer einzigen d
 
 Mega wird in RcloneView mit E-Mail- und Passwort-Anmeldedaten hinzugefügt — kein separater OAuth-Ablauf erforderlich. Proton Drive wird auf dieselbe Weise hinzugefügt: E-Mail und Passwort, mit einem optionalen Zwei-Faktor-Authentifizierungsschritt, falls im Konto aktiviert. Sobald beide Remotes konfiguriert sind, erscheinen sie als separate Tabs im Explorer, und Sie können die Ordnerstruktur beider durchsuchen, ohne die App zu verlassen. Verbinden Sie bei Bedarf auch S3, Azure oder Backblaze B2 mit vollem Lese-/Schreibzugriff über die FREE-Lizenz, falls Ihre Migration auch Business-Speicher betrifft.
 
+> **Hinweis zu Proton Drive:** Das rclone-Backend für Proton Drive ist experimentell. Es kann ausfallen oder sich ändern, wenn Proton seinen Dienst aktualisiert. Bewahren Sie daher eine separate Kopie wichtiger Dateien auf und prüfen Sie die Ergebnisse (zum Beispiel mit Compare), bevor Sie sich auf eine Übertragung verlassen.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Hinzufügen eines neuen Remotes für Mega oder Proton Drive in RcloneView" class="img-large img-center" />
 
 Wenn beide Tabs geöffnet sind, löst das Ziehen eines Ordners vom Mega-Panel auf das Proton-Drive-Panel eine direkte Kopie zwischen den Remotes aus — die Daten fließen über rclone direkt zwischen den Clouds, ohne den vollständigen Dateiinhalt zwischenzeitlich auf der Festplatte Ihres Rechners abzulegen.

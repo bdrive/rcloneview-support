@@ -53,13 +53,13 @@ Laden Sie das aktuelle Visual C++ 2015-2022 Redistributable (x64) direkt von Mic
 
 ## Installation verifizieren und Ihr erstes Remote verbinden
 
-Sobald RcloneView geöffnet ist, prüfen Sie in der Fußleiste Ihre Embedded-Rclone-Version und den Verbindungsstatus — das bestätigt, dass die App korrekt gestartet wurde und rclone unter seiner Standard-lokalen Adresse läuft. Verwenden Sie von dort aus **New Remote**, um Ihr erstes Cloud-Konto zu verbinden. Anders als reine Mount-Tools synchronisiert und vergleicht RcloneView auch Ordner — bereits mit der FREE-Lizenz, sodass Sie mit derselben Installation ohne Upgrade Dateien durchsuchen, einbinden und geplante Übertragungen einrichten können.
+Sobald RcloneView geöffnet ist, prüfen Sie in der Fußleiste Ihre Embedded-Rclone-Version und den Verbindungsstatus — das bestätigt, dass die App korrekt gestartet wurde und rclone unter seiner Standard-lokalen Adresse läuft. Verwenden Sie von dort aus **New Remote**, um Ihr erstes Cloud-Konto zu verbinden. Anders als reine Mount-Tools synchronisiert und vergleicht RcloneView auch Ordner — bereits mit der FREE-Lizenz, sodass Sie mit derselben Installation ohne Upgrade Dateien durchsuchen, einbinden und übertragen können (für geplante Übertragungen ist PLUS erforderlich).
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Einbinden eines Cloud-Remotes über den Mount Manager unter Windows" class="img-large img-center" />
 
 ## Zukünftige Installationsprobleme vermeiden
 
-Windows- und Linux-Builds von RcloneView aktualisieren sich nicht automatisch — nur macOS tut dies über seinen integrierten Sparkle-Updater — daher müssen Windows-Nutzer neue Versionen manuell von der offiziellen Seite herunterladen, wenn die In-App-Update-Prüfung sie dazu auffordert. Wenn Sie das VC++ Redistributable zusammen mit Ihrer RcloneView-Version aktuell halten, vermeiden Sie wiederkehrende Startfehler nach künftigen Updates.
+Der Windows-Build von RcloneView aktualisiert sich über den In-App-Auto-Updater selbst (macOS nutzt seinen integrierten Sparkle-Updater); nur Linux-Builds aktualisieren sich nicht automatisch, dort müssen neue Versionen manuell von der offiziellen Seite heruntergeladen werden. Wenn Sie das VC++ Redistributable zusammen mit Ihrer RcloneView-Version aktuell halten, vermeiden Sie wiederkehrende Startfehler nach künftigen Updates.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Job History mit abgeschlossenen Sync-Jobs nach der RcloneView-Installation" class="img-large img-center" />
 

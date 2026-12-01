@@ -46,7 +46,7 @@ Edit et Delete sont désactivés tant qu'un lecteur est monté ; démontez-le do
 
 ## Dimensionner le cache et la durée des répertoires
 
-La taille maximale du cache vaut -1 par défaut, ce qui signifie aucune limite de taille et peut remplir un petit disque. Définissez une limite adaptée à votre espace libre et utilisez cache max age pour contrôler la durée de validité des données en cache. Dir cache time détermine combien de temps les listes de dossiers sont conservées : une valeur plus élevée réduit les requêtes répétées sur les dossiers, mais les modifications faites par d'autres apparaissent plus tard.
+Maximum cache size est vide par défaut, ce qui applique la valeur de rclone (aucune limite de taille) et peut remplir un petit disque. Définissez une limite adaptée à votre espace libre (par exemple `20G`) et utilisez Cache retention time pour contrôler la durée de validité des données en cache. Folder listing cache time détermine combien de temps les listes de dossiers sont conservées : une valeur plus élevée réduit les requêtes répétées sur les dossiers, mais les modifications faites par d'autres apparaissent plus tard.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Montage d'un dossier remote depuis la barre d'outils de l'Explorer" class="img-large img-center" />
 
@@ -64,8 +64,8 @@ Si les problèmes persistent, activez la journalisation de rclone dans les param
 
 1. **Téléchargez RcloneView** depuis [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Ouvrez le Mount Manager, démontez le lecteur lent et cliquez sur Edit.
-3. Passez le mode de cache sur full pour un travail axé sur la lecture et définissez une taille maximale de cache.
-4. Augmentez dir cache time si la navigation est lente, puis cliquez sur Save et remontez le lecteur.
+3. Passez le mode de cache sur full pour un travail axé sur la lecture et définissez un Maximum cache size.
+4. Augmentez Folder listing cache time si la navigation est lente, puis cliquez sur Save et remontez le lecteur.
 
 Avec des paramètres de cache adaptés à votre façon de travailler, un lecteur cloud monté peut se comporter comme votre flux de travail l'exige.
 

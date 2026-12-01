@@ -74,7 +74,6 @@ RcloneView conecta las capacidades de gestión de archivos empresarial de Files.
 **Guías relacionadas:**
 
 - [Gestiona Seafile — Sincronización y copia de seguridad en la nube con RcloneView](https://rcloneview.com/support/blog/manage-seafile-cloud-sync-backup-rcloneview)
-- [Gestiona Citrix ShareFile — Sincronización y copia de seguridad en la nube con RcloneView](https://rcloneview.com/support/blog/manage-citrix-sharefile-cloud-sync-backup-rcloneview)
 - [Soluciona los errores de conexión SFTP rechazada y tiempo de espera agotado con RcloneView](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 
 <CloudSupportGrid />

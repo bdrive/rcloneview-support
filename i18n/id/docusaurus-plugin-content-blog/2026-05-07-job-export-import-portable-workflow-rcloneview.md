@@ -55,7 +55,7 @@ Alur kerja ini sangat berharga setelah migrasi komputer. Alih-alih membuat ulang
 
 Bagi tim yang mengelola beberapa tujuan cloud, konsistensi dalam konfigurasi job sinkronisasi sangatlah penting. Jika setiap anggota tim mengonfigurasi job mereka sendiri secara manual, perbedaan pada aturan filter atau jalur tujuan dapat menyebabkan file terlewat atau penimpaan yang tidak diinginkan. Dengan menjaga satu file ekspor job utama dan mengimpornya ke semua mesin tim, Anda memastikan semua orang menjalankan alur kerja yang identik.
 
-Fitur ekspor/impor ini juga berfungsi sebagai mekanisme pemulihan bencana yang ringan untuk konfigurasi sinkronisasi Anda. Jika RcloneView perlu diinstal ulang atau sebuah mesin diganti, memulihkan seluruh alur kerja Anda hanya membutuhkan dua langkah: impor konfigurasi remote rclone dan impor JSON job. Fitur ekspor/impor RcloneView tersedia pada tingkatan gratis — tidak diperlukan lisensi PLUS untuk fitur ini.
+Fitur ekspor/impor ini juga berfungsi sebagai mekanisme pemulihan bencana yang ringan untuk konfigurasi sinkronisasi Anda. Jika RcloneView perlu diinstal ulang atau sebuah mesin diganti, memulihkan seluruh alur kerja Anda hanya membutuhkan dua langkah: impor konfigurasi remote rclone dan impor JSON job. Ekspor/impor job adalah fitur PLUS sejak RcloneView 1.7; pada lisensi FREE Anda dapat mencobanya dengan uji coba 7 hari.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Standardized sync jobs shared across team machines in RcloneView" class="img-large img-center" />
 

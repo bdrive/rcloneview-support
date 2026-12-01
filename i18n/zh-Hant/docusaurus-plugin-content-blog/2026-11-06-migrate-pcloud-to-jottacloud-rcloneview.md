@@ -54,7 +54,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 執行傳輸並查看進度
 
-啟動工作，並在 Transferring 分頁中追蹤進度、速度與檔案數量。對於大型資料庫，可以在第 2 步中提高檔案傳輸數量，但若任一後端回應較慢，請將等值檢查器的數量維持在較低水準。"Retry entire sync if fails" 預設值為 3，可以因應暫時性的網路錯誤。
+啟動工作，並在 Transferring 分頁中追蹤進度、速度與檔案數量。對於大型資料庫，可以在第 2 步中提高檔案傳輸數量，但若任一後端回應較慢，請將等值檢查器的數量維持在較低水準。"Retry the entire operation if it fails this many times" 預設值為 3，可以因應暫時性的網路錯誤。
 
 如果一次作業不夠用，請將工作儲存在 Job Manager 中，稍後再執行。Copy 工作只會傳輸缺少或不同的檔案，因此重複執行會從上次停止的地方繼續。
 

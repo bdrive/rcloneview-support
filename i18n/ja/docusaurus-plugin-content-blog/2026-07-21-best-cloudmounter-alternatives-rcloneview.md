@@ -49,7 +49,7 @@ CloudMounterは一つの役割を確実にこなします。クラウド、FTP�
 
 ## RcloneView — すべてのOSで無料でマウントと同期
 
-RcloneViewはrcloneをベースに構築されたGUIで、Windows、macOS、Linuxで動作します。クラウドストレージをローカルまたは仮想ドライブとしてマウントできる*だけでなく*、FREEライセンスで一方向同期とフォルダ比較も利用できます。90以上のプロバイダーに接続でき、Amazon S3、Azure、Backblaze B2への読み書きアクセスも無料で、広告も表示されません。マルチパネルのExplorerでは、同じプロバイダーの複数アカウントを並べて開き、比較や移行に利用できます。スケジュール同期、マルチウィンドウ、バッチ操作(ベータ)といった高度な機能はPLUSライセンス限定ですが、マウント・同期・比較は無料のままです。
+RcloneViewはrcloneをベースに構築されたGUIで、Windows、macOS、Linuxで動作します。クラウドストレージをローカルまたは仮想ドライブとしてマウントできる*だけでなく*、FREEライセンスで一方向同期とフォルダ比較も利用できます。90以上のプロバイダーに接続でき、Amazon S3、Azure、Backblaze B2への読み書きアクセスも無料で、広告も表示されません。マルチパネルのExplorerでは、同じプロバイダーの複数アカウントを並べて開き、比較や移行に利用できます。スケジュール同期、マルチウィンドウ、バッチ操作といった高度な機能はPLUSライセンス限定ですが、マウント・同期・比較は無料のままです。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Mounting cloud storage as a local drive in RcloneView" class="img-large img-center" />
 

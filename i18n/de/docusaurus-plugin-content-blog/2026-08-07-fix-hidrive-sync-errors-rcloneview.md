@@ -47,7 +47,7 @@ Tritt der Fehler gleich zu Beginn eines Jobs auf, handelt es sich in der Regel u
 
 ## Erneut authentifizieren und Wiederholungsverhalten anpassen
 
-Wenn eine HiDrive-Sitzung abläuft, stellt das erneute Hinzufügen des Remote über den Remote Manager und das erneute Durchlaufen des Browser-Logins die Verbindung wieder her, ohne bestehende Job-Konfigurationen zu löschen. Prüfen Sie nach der Wiederverbindung in **Schritt 2: Advanced Settings** des Sync-Assistenten, ob **Retry entire sync if fails** auf einen Wert größer als 1 gesetzt ist — der Standardwert 3 wiederholt einen fehlgeschlagenen Job automatisch, statt ihn im Fehlerstatus zu belassen.
+Wenn eine HiDrive-Sitzung abläuft, stellt das erneute Hinzufügen des Remote über den Remote Manager und das erneute Durchlaufen des Browser-Logins die Verbindung wieder her, ohne bestehende Job-Konfigurationen zu löschen. Prüfen Sie nach der Wiederverbindung in **Schritt 2: Advanced Settings** des Sync-Assistenten, ob **Retry the entire operation if it fails this many times** auf einen Wert größer als 1 gesetzt ist — der Standardwert 3 wiederholt einen fehlgeschlagenen Job automatisch, statt ihn im Fehlerstatus zu belassen.
 
 Senken Sie bei Ordnern mit vielen kleinen Dateien außerdem die **Number of equality checkers** auf 4 oder weniger, da langsamere Backends wie HiDrive bei zu vielen gleichzeitig geprüften Dateien in ein Timeout laufen können. Die Aktivierung des **Checksum**-Vergleichs anstelle der alleinigen Prüfung des Änderungsdatums verhindert zudem fälschliche „geänderte Datei“-Fehler, die unnötige erneute Uploads auslösen.
 

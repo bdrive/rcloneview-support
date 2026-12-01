@@ -53,13 +53,13 @@ Microsoft에서 최신 Visual C++ 2015-2022 재배포 패키지(x64)를 다운�
 
 ## 설치 확인 및 첫 리모트 연결하기
 
-RcloneView가 열리면 푸터 바에서 임베디드 rclone 버전과 연결 상태를 확인하세요 — 이는 앱이 정상적으로 실행되었고 rclone이 기본 로컬 주소에서 실행 중임을 확인해 줍니다. 그런 다음 **New Remote**를 사용하여 첫 번째 클라우드 계정을 연결하세요. 마운트 전용 도구와 달리, RcloneView는 동기화와 폴더 비교도 지원합니다 — FREE 라이선스에서도 사용할 수 있으므로 업그레이드 없이도 같은 설치로 파일을 탐색, 마운트, 예약 전송할 수 있습니다.
+RcloneView가 열리면 푸터 바에서 임베디드 rclone 버전과 연결 상태를 확인하세요 — 이는 앱이 정상적으로 실행되었고 rclone이 기본 로컬 주소에서 실행 중임을 확인해 줍니다. 그런 다음 **New Remote**를 사용하여 첫 번째 클라우드 계정을 연결하세요. 마운트 전용 도구와 달리, RcloneView는 동기화와 폴더 비교도 지원합니다 — FREE 라이선스에서도 사용할 수 있으므로 업그레이드 없이도 같은 설치로 파일을 탐색, 마운트, 전송할 수 있습니다(예약 전송에는 PLUS가 필요합니다).
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Windows에서 Mount Manager를 통해 클라우드 리모트를 마운트하기" class="img-large img-center" />
 
 ## 향후 설치 문제 피하기
 
-RcloneView의 Windows 및 Linux 빌드는 자동 업데이트되지 않습니다 — macOS만 내장된 Sparkle 업데이터를 통해 자동 업데이트됩니다 — 따라서 Windows 사용자는 인앱 업데이트 확인에서 알림을 받으면 공식 사이트에서 새 버전을 수동으로 다운로드해야 합니다. VC++ 재배포 패키지를 RcloneView 버전과 함께 최신 상태로 유지하면 향후 업데이트 이후 반복되는 실행 실패를 방지할 수 있습니다.
+RcloneView의 Windows 빌드는 인앱 자동 업데이터로 스스로 업데이트됩니다(macOS는 내장 Sparkle 업데이터 사용) — 자동 업데이트가 없는 것은 Linux 빌드뿐이며, Linux에서는 공식 사이트에서 새 버전을 수동으로 다운로드해야 합니다. VC++ 재배포 패키지를 RcloneView 버전과 함께 최신 상태로 유지하면 향후 업데이트 이후 반복되는 실행 실패를 방지할 수 있습니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="RcloneView 설치 후 완료된 동기화 작업을 보여주는 Job History" class="img-large img-center" />
 

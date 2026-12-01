@@ -51,7 +51,7 @@ RaiDrive ist ein beliebtes Windows-Tool, das Cloud-Speicher als lokale Laufwerks
 | Verschlüsselung | Crypt-Remotes | Nein |
 | S3-kompatibel | Jeder Endpunkt | Nur AWS S3, GCS |
 | Plattformen | Windows, macOS, Linux | Nur Windows |
-| Preis | Kostenlos | Kostenlos (Pro: ~3 $/Monat) |
+| Preis | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) | Kostenlos (Pro: ~3 $/Monat) |
 
 ## Wo RaiDrive überzeugt
 
@@ -93,9 +93,9 @@ RcloneView funktioniert unter Windows, macOS und Linux. RaiDrive gibt es nur fü
 
 RcloneView unterstützt über 70 Cloud-Anbieter, darunter jeden S3-kompatiblen Endpunkt, selbst gehostete Clouds und Nischendienste.
 
-### Kostenlos ohne Einschränkungen
+### FREE-Lizenz für die Kernfunktionen
 
-RcloneView ist vollständig kostenlos. Die kostenlose Version von RaiDrive hat Einschränkungen; Pro-Funktionen erfordern ein Abonnement.
+Die FREE-Lizenz von RcloneView deckt Mounting, Synchronisation und Übertragungen ab; PLUS ergänzt Zeitplanung und Automatisierung. Die kostenlose Version von RaiDrive hat Einschränkungen; Pro-Funktionen erfordern ein Abonnement.
 
 ## Erste Schritte mit RcloneView
 

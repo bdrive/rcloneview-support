@@ -39,6 +39,8 @@ import RvCta from '@site/src/components/RvCta';
 - 공유 링크와 파일 버전 관리를 지원하는 크로스 플랫폼 접근  
 - rclone의 Proton 백엔드로 지원되므로, RcloneView를 통해 탐색, 복사, 동기화 가능
 
+> **Proton Drive 주의:** Proton Drive용 rclone 백엔드는 실험적(experimental) 기능입니다. Proton이 서비스를 변경하면 동작하지 않거나 동작 방식이 바뀔 수 있으므로, 중요한 파일은 별도 사본을 보관하고 전송 결과를 (예: Compare로) 확인한 뒤에 사용하세요.
+
 **하드 드라이브 이해하기**  
 - 큰 폴더, 중첩된 구조, 여러 버전이 흔함  
 - 안정적인 도구(재개, 비교, 선택적 복사)로 마이그레이션이 더 수월해짐

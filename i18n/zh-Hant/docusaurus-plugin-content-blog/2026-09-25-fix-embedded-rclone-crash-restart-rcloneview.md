@@ -46,7 +46,7 @@ RcloneView 可在單一視窗中跨 Windows、macOS 及 Linux 掛載並同步 90
 
 ## 重新啟動內建處理程序
 
-前往 Settings 分頁 > Embedded Rclone，使用其中的重新啟動控制項 —— 這會重新啟動內建的執行檔，而不需要結束並重新開啟 RcloneView 本身。當機發生當下正在傳輸的工作，會在 Job History 中顯示為 Errored 而非 Completed，因此請事後檢查並重新執行任何未完成的工作；RcloneView 的 Retry entire sync if fails 設定（位於每項工作的 Advanced Settings 步驟中）有助於在日後執行時自動吸收此類中斷。
+前往 Settings 分頁 > Embedded Rclone，使用其中的重新啟動控制項 —— 這會重新啟動內建的執行檔，而不需要結束並重新開啟 RcloneView 本身。當機發生當下正在傳輸的工作，會在 Job History 中顯示為 Errored 而非 Completed，因此請事後檢查並重新執行任何未完成的工作；RcloneView 的 Retry the entire operation if it fails this many times 設定（位於每項工作的 Advanced Settings 步驟中）有助於在日後執行時自動吸收此類中斷。
 
 若重新啟動持續失敗，請檢查 Settings > Embedded Rclone > Local Rclone location 下的 rclone 執行檔路徑。指向已移動、已刪除或遭防毒軟體隔離之執行檔的路徑，即使點擊重新啟動按鈕，也會阻止處理程序啟動。
 
@@ -62,7 +62,7 @@ RcloneView 可在單一視窗中跨 Windows、macOS 及 Linux 掛載並同步 90
 
 ## 回退至外部 Rclone 執行個體
 
-若內建引擎在特定機器上持續當機 —— 通常發生在資源受限的硬體上 —— 你可以改讓 RcloneView 連接至外部 rclone 執行個體。在終端機中執行 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572`，接著使用該位址與憑證，在 Settings 分頁 > Connect Manager > New Connection 中新增連線。如此可將 rclone 處理程序的生命週期與 RcloneView 應用程式脫鉤，讓 GUI 問題不會拖垮你的傳輸引擎，反之亦然。
+若內建引擎在特定機器上持續當機 —— 通常發生在資源受限的硬體上 —— 你可以改讓 RcloneView 連接至外部 rclone 執行個體。在終端機中執行 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572`，接著使用該位址與憑證，在 Settings 分頁 > Rclone Connections > New Connection 中新增連線。如此可將 rclone 處理程序的生命週期與 RcloneView 應用程式脫鉤，讓 GUI 問題不會拖垮你的傳輸引擎，反之亦然。
 
 ## 快速上手
 

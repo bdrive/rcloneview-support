@@ -55,7 +55,7 @@ Lancez un Dry Run avant la tâche réelle. Il liste les fichiers qui seraient co
 
 ## Lancer le transfert et suivre la progression
 
-Démarrez la tâche et suivez-la dans l'onglet Transferring, qui affiche la progression, la vitesse et le nombre de fichiers. Pour une grande bibliothèque, augmentez le nombre de transferts de fichiers à l'étape 2, mais gardez un nombre modeste de vérificateurs d'égalité si l'un des services répond lentement. « Retry entire sync if fails » vaut 3 par défaut, ce qui absorbe les erreurs réseau passagères.
+Démarrez la tâche et suivez-la dans l'onglet Transferring, qui affiche la progression, la vitesse et le nombre de fichiers. Pour une grande bibliothèque, augmentez le nombre de transferts de fichiers à l'étape 2, mais gardez un nombre modeste de vérificateurs d'égalité si l'un des services répond lentement. « Retry the entire operation if it fails this many times » vaut 3 par défaut, ce qui absorbe les erreurs réseau passagères.
 
 Si la bibliothèque est trop volumineuse pour une seule session, enregistrez la tâche dans Job Manager et relancez-la plus tard. Une tâche Copy ne transfère que les fichiers manquants ou différents, de sorte qu'un second passage reprend là où le premier s'est arrêté.
 

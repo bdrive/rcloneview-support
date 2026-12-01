@@ -50,7 +50,7 @@ Resilio Sync (anciennement BitTorrent Sync) utilise la technologie pair-à-pair 
 | Cloud à cloud | Oui | Non |
 | Comparaison de dossiers | Oui | Non |
 | Montage en tant que lecteur | Oui | Non |
-| Tarification | Gratuit | Gratuit (Pro : 60 $ paiement unique) |
+| Tarification | Licence FREE ; la planification et les autres fonctions PLUS nécessitent PLUS (essai de 14 jours) | Gratuit (Pro : 60 $ paiement unique) |
 
 ## Là où Resilio Sync excelle
 

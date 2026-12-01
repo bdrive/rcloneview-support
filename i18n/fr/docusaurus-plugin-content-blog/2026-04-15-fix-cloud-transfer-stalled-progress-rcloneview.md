@@ -60,7 +60,7 @@ Pour des blocages persistants sur des fichiers volumineux spécifiques vers des 
 
 ## Prévenir les blocages futurs
 
-Réglez le nombre de tentatives dans les paramètres de tâche (Step 2: Advanced Settings > **Retry entire sync if fails**) à 3 ou plus — cela garantit que les problèmes réseau transitoires déclenchent des nouvelles tentatives automatiques plutôt qu'un échec immédiat de la tâche. Pour les transferts sur des connexions lentes ou instables (VPN, point d'accès mobile), réduire le **nombre de transferts de fichiers** (transferts simultanés) diminue la contention sur la liaison.
+Réglez le nombre de tentatives dans les paramètres de tâche (Step 2: Advanced Settings > **Retry the entire operation if it fails this many times**) à 3 ou plus — cela garantit que les problèmes réseau transitoires déclenchent des nouvelles tentatives automatiques plutôt qu'un échec immédiat de la tâche. Pour les transferts sur des connexions lentes ou instables (VPN, point d'accès mobile), réduire le **nombre de transferts de fichiers** (transferts simultanés) diminue la contention sur la liaison.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Job history showing recovered transfers after stall resolution in RcloneView" class="img-large img-center" />
 

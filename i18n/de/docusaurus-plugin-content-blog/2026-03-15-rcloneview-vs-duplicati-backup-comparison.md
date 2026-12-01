@@ -51,7 +51,7 @@ Duplicati ist ein Open-Source-Backup-Tool, das verschlüsselte, deduplizierte Ba
 | Als Laufwerk einbinden | Ja | Nein |
 | Dateiwiederherstellung | Direkter Dateizugriff | Wiederherstellung aus Archiv |
 | Planung | Integriert | Integriert |
-| Preis | Kostenlos | Kostenlos |
+| Preis | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) | Kostenlos |
 
 ## Wo Duplicati überzeugt
 

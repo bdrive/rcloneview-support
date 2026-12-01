@@ -50,7 +50,7 @@ Mountain Duck(Cyberduck 제작사)은 Windows와 macOS에서 클라우드 스토
 | 암호화 | Crypt 리모트 | Cryptomator vault |
 | S3 호환 지원 | 모든 S3 엔드포인트 | 주요 프로바이더 |
 | 플랫폼 | Windows, macOS, Linux | Windows, macOS |
-| 가격 | 무료 | 약 $39 (일회성) |
+| 가격 | FREE 라이선스; 예약 실행 등 PLUS 기능은 PLUS 필요(14일 체험) | 약 $39 (일회성) |
 
 ## Mountain Duck가 우수한 점
 

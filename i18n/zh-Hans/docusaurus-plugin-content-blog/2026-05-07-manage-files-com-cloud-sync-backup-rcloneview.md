@@ -74,7 +74,6 @@ RcloneView 将 Files.com 的企业文件管理能力与更广泛的云存储生�
 **相关指南：**
 
 - [管理 Seafile — 使用 RcloneView 进行云同步和备份](https://rcloneview.com/support/blog/manage-seafile-cloud-sync-backup-rcloneview)
-- [管理 Citrix ShareFile — 使用 RcloneView 进行云同步和备份](https://rcloneview.com/support/blog/manage-citrix-sharefile-cloud-sync-backup-rcloneview)
 - [使用 RcloneView 修复 SFTP 连接被拒绝和超时错误](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 
 <CloudSupportGrid />

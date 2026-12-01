@@ -183,7 +183,6 @@ Not everyone uses Slack. RcloneView v1.3 also improved email notifications with:
 - Cleaner layout and better formatting
 - Detailed job status information (files transferred, errors, duration)
 - Fixed UI issues in the email configuration panel
-- Email notifications now work even after a free trial ends
 
 This means you can set up notifications for different audiences — Slack for the ops team, email for management.
 

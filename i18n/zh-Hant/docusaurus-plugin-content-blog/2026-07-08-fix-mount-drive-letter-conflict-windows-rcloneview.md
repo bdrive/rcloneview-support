@@ -39,7 +39,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 了解 RcloneView 如何指派磁碟機代號
 
-RcloneView 中的每個掛載都有一個 **Target** 設定,可以是自動(Auto),也可以是建立或編輯掛載時手動選擇的磁碟機代號。自動模式讓 Windows 選擇下一個可用的代號,這雖然方便,但一旦其他應用程式 — 例如 NAS 用戶端、VPN 或 USB 磁碟機 — 在下次開機時搶先佔用了相同的代號,就會出現問題。與僅提供掛載功能的工具不同,RcloneView 在同一個免費授權下也提供同步與資料夾比對功能,因此在你排除掛載問題的過程中,不會影響你使用其他任何功能。
+RcloneView 中的每個掛載都有一個 **Mount location** 設定,可以是自動(Auto),也可以是建立或編輯掛載時手動選擇的磁碟機代號。自動模式讓 Windows 選擇下一個可用的代號,這雖然方便,但一旦其他應用程式 — 例如 NAS 用戶端、VPN 或 USB 磁碟機 — 在下次開機時搶先佔用了相同的代號,就會出現問題。與僅提供掛載功能的工具不同,RcloneView 在同一個免費授權下也提供同步與資料夾比對功能,因此在你排除掛載問題的過程中,不會影響你使用其他任何功能。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Mounting a cloud remote from the RcloneView Explorer panel toolbar" class="img-large img-center" />
 

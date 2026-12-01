@@ -54,7 +54,7 @@ Um die genaue Meldung pro Datei zu sehen, gehen Sie zu Settings > Embedded Rclon
 
 ## Last bei unterbrochenen Übertragungen reduzieren
 
-Uploads, die sporadisch fehlschlagen, werden oft besser, wenn weniger Dateien gleichzeitig übertragen werden. Verringern Sie in Schritt 2 des Sync-Assistenten die Anzahl der Dateiübertragungen und der Equality Checker (für langsame Backends gilt ein Richtwert von 4 oder weniger). Belassen Sie „Retry entire sync if fails“ bei 3, damit vorübergehende Fehler automatisch wiederholt werden.
+Uploads, die sporadisch fehlschlagen, werden oft besser, wenn weniger Dateien gleichzeitig übertragen werden. Verringern Sie in Schritt 2 des Sync-Assistenten die Anzahl der Dateiübertragungen und der Equality Checker (für langsame Backends gilt ein Richtwert von 4 oder weniger). Belassen Sie „Retry the entire operation if it fails this many times“ bei 3, damit vorübergehende Fehler automatisch wiederholt werden.
 
 Nutzen Sie vor dem erneuten Lauf einen Dry Run, um zu prüfen, ob die Liste der zu kopierenden oder zu löschenden Dateien Ihren Erwartungen entspricht.
 

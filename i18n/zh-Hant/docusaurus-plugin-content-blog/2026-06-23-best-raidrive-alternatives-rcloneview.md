@@ -49,7 +49,7 @@ RaiDrive 有一項強項——在 Windows 上串流並掛載雲端儲存,而且�
 
 ## RcloneView——在每個作業系統上都能免費掛載與同步
 
-RcloneView 是一款以 rclone 為基礎打造的圖形化介面工具,可在 Windows、macOS 與 Linux 上執行。它能將雲端儲存掛載為本機或虛擬磁碟機,*同時*還在免費授權下提供單向同步與資料夾比對功能。它支援 90 多個服務供應商,而且對 Amazon S3、Azure 與 Backblaze B2 的讀寫權限也是免費提供,不含廣告。其多面板檔案總管可以並排開啟同一服務供應商的多個帳戶。進階功能——排程同步、多視窗以及批次作業(Beta)——則保留給 PLUS 授權,其餘所有功能皆為免費。
+RcloneView 是一款以 rclone 為基礎打造的圖形化介面工具,可在 Windows、macOS 與 Linux 上執行。它能將雲端儲存掛載為本機或虛擬磁碟機,*同時*還在免費授權下提供單向同步與資料夾比對功能。它支援 90 多個服務供應商,而且對 Amazon S3、Azure 與 Backblaze B2 的讀寫權限也是免費提供,不含廣告。其多面板檔案總管可以並排開啟同一服務供應商的多個帳戶。進階功能——排程同步、多視窗以及批次作業——則保留給 PLUS 授權,其餘所有功能皆為免費。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Mounting cloud storage as a local drive in RcloneView" class="img-large img-center" />
 

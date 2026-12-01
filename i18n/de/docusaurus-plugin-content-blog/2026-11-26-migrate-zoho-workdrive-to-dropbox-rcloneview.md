@@ -54,7 +54,7 @@ Für die vollständige Migration öffnen Sie den **Job Manager** und fügen eine
 
 ## Übertragung abstimmen und Fortschritt überwachen
 
-Dropbox setzt API-Ratenlimits durch, daher ist eine moderate Anzahl gleichzeitiger Dateiübertragungen zuverlässiger als ein hoher Wert. Belassen Sie **Retry entire sync if fails** beim Standardwert 3, damit sich vorübergehende Fehler von selbst beheben. Enthält der Arbeitsbereich große Video- oder Designdateien, hilft die Multi-Thread-Übertragung (Standard 4) bei einzelnen großen Dateien.
+Dropbox setzt API-Ratenlimits durch, daher ist eine moderate Anzahl gleichzeitiger Dateiübertragungen zuverlässiger als ein hoher Wert. Belassen Sie **Retry the entire operation if it fails this many times** beim Standardwert 3, damit sich vorübergehende Fehler von selbst beheben. Enthält der Arbeitsbereich große Video- oder Designdateien, hilft die Multi-Thread-Übertragung (Standard 4) bei einzelnen großen Dateien.
 
 Während der Job läuft, zeigt der Tab **Transferring** Fortschritt, Geschwindigkeit und Dateianzahl. Nach Abschluss zeichnet **Job History** Status, Gesamtgröße und Anzahl der Dateien auf — ein nützlicher Nachweis, falls eine Führungskraft einen Beleg für die abgeschlossene Migration verlangt.
 

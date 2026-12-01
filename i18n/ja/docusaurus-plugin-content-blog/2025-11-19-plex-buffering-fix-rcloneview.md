@@ -36,11 +36,11 @@ Plexのバッファリングにはさまざまな原因があります—低速�
 
 | 症状 | 想定される原因 | RcloneViewで確認すべき項目 |
 | --- | --- | --- |
-| 30〜60秒後にバッファリングが発生する | キャッシュがファイル全体を保持できていない、またはキャッシュが低速なディスク上にある | マウント詳細 → キャッシュモード（**Full**）、SSD上で十分な大きさの**Cache max size** |
-| チャプターをスキップするとバッファリングする | キャッシュされたデータの有効期限が短すぎる | 詳細マウントオプション → **Cache max age**を長めに、**Dir cache time**（5〜15分） |
+| 30〜60秒後にバッファリングが発生する | キャッシュがファイル全体を保持できていない、またはキャッシュが低速なディスク上にある | マウント詳細 → キャッシュモード（**Full**）、SSD上で十分な大きさの**Maximum cache size** |
+| チャプターをスキップするとバッファリングする | キャッシュされたデータの有効期限が短すぎる | 詳細マウントオプション → **Cache retention time**を長めに、**Folder listing cache time**（5〜15分） |
 | ローカルでは問題なく再生できるがリモートでは止まる | ネットワーク/ISPのボトルネック | マウントが高速なストレージ上にあることを確認し、LAN/ISPをチェック。Mount Managerでマウントが維持されているか確認する |
-| SDは再生できるが4Kは失敗する | 大きなファイルに対してキャッシュサイズが小さすぎる、またはマウントパスが変更された | 詳細オプション → **Cache max size**を増やし、Plex用に固定の**Target**または**Mount to local path**を維持する |
-| ライブラリスキャンでPlexがフリーズする | ディレクトリの取得が繰り返される | 詳細オプション → **Dir cache time**（例: 5〜15分）；スキャンはオフピーク時間帯にスケジュールする |
+| SDは再生できるが4Kは失敗する | 大きなファイルに対してキャッシュサイズが小さすぎる、またはマウントパスが変更された | 詳細オプション → **Maximum cache size**を増やし、Plex用に固定の**Mount location**を維持する |
+| ライブラリスキャンでPlexがフリーズする | ディレクトリの取得が繰り返される | 詳細オプション → **Folder listing cache time**（例: 5〜15分）；スキャンはオフピーク時間帯にスケジュールする |
 
 マウントがボトルネックであれば、解決策はRcloneViewにあります。
 
@@ -51,10 +51,10 @@ Plexのバッファリングにはさまざまな原因があります—低速�
 1. **Explorer → + New Remote**でクラウドリモート（Google Drive、Dropbox、Wasabi、S3など）を追加します。手順の確認が必要な場合は[/support/howto/remote-storage-connection-settings/add-oath-online-login](/howto/remote-storage-connection-settings/add-oath-online-login)を参照してください。
 2. **Mount Manager → Add Mount**を開きます。
 3. メディアが入っているリモートフォルダー（`gdrive-media:Movies`）を選択し、Plexから見えるマウントパスを設定します（Windowsではドライブレター、macOS/Linuxでは`/Volumes/CloudMovies`など）。
-4. Plexが固定のドライブレターを必要としない限り、**Target**は`Auto`のままにしておきます。固定したい場合は、レター（Windows）を選択するか、**Mount to local path**を有効にして永続的なフォルダーを指定します（Linux/macOS）。
+4. Plexが固定のドライブレターを必要としない限り、**Mount location**は`Auto`のままにしておきます。固定したい場合は、レター（Windows）を選択するか、永続的なフォルダーのパスを指定します（Linux/macOS）。
 5. **Advanced**では、Windowsの場合は**Mount type**を`cmount`のままにします。すでにLinux/macOSでNFSを利用している場合のみ`nfsmount`を使用してください。Windowsでは**Network drive**をチェックし、Plexサービスがマウントを認識できるようにします。Plexが別ユーザーとして実行される場合はLinuxで**Allow other**を使用します。マウントを通じてファイルや字幕を追加する場合は**Read only**をオフのままにしておきます。
-6. **Cache mode**では**Full**を選択します（Plexに最適）。大きなメディアをキャッシュしておくために、同じダイアログで**Cache max size**、**Cache max age**、**Dir cache time**を設定します。
-7. サーバー再起動後にマウントが復元されるよう**Auto start on launch**を有効にします。
+6. **Cache mode**では**Full**を選択します（Plexに最適）。大きなメディアをキャッシュしておくために、同じダイアログで**Maximum cache size**、**Cache retention time**、**Folder listing cache time**を設定します。
+7. サーバー再起動後にマウントが復元されるよう**Auto mount**(PLUS — 14日間の無料トライアルに含まれます)を有効にします。
 
   <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="mount from remote explorer" class="img-large img-center" />
 
@@ -67,33 +67,32 @@ Plexのバッファリングにはさまざまな原因があります—低速�
 | --- | --- | --- |
 | Volume name | OS/ファイルマネージャーに表示されるラベル。 | 任意。`Plex Cloud`のようなわかりやすい名前を使用。 |
 | Mount type | バックエンドエンジン（Windowsのデフォルトは`cmount`、主にLinux/macOSでは`nfsmount`）。 | すでにNFSを使用している場合を除き`cmount`のままにする。切り替えてもバッファリングが改善することはほぼない。 |
-| Target | ドライブレターまたは自動割り当てされるマウントターゲット。 | `Auto`で問題ない。Plexがサービスとして実行される場合は固定のレター/パスを選択する。 |
-| Mount to local path | カスタムマウント位置。 | Plexが安定したUnixパスを期待している場合に使用（例: `/mnt/plex-media`）。 |
+| Mount location | ドライブレターまたは自動割り当てされるマウントターゲット。 | `Auto`で問題ない。Plexがサービスとして実行される場合は固定のレター/パスを選択する。 |
 | Network drive | Windowsでマウントをネットワークドライブとしてマークする。 | Plexサービスアカウントがマウントを認識できるよう有効にする。 |
 | Read only | リモートへの書き込みをブロックする。 | 字幕のダウンロードやメタデータの更新を許可するためオフのままにする。再生専用マウントの場合のみ有効にする。 |
 | Allow other | 他のOSユーザーにマウントへのアクセスを許可する（Linux）。 | Plexが自分のログインと異なるユーザーで動作している場合に有効にする。 |
 | Cache mode | VFSキャッシュの動作: `off`、`minimal`、`writes`、`full`（デフォルトは`writes`）。 | Plexではファイル全体をキャッシュしてシークを高速化するために**Full**を使用する。 |
-| Cache max size | VFSキャッシュの最大サイズ（バイト）。`-1`は無制限。 | SSDの容量を守るため明示的なサイズを設定する（例: 約75GBなら`75000000000`）。 |
-| Cache max age | キャッシュされたデータが有効なままの期間（ナノ秒）。 | `3600000000000` = 1時間、`21600000000000` = 6時間。4Kファイルをウォームに保つため6〜12時間から始める。 |
-| Dir cache time | ディレクトリ一覧がキャッシュされる期間（ナノ秒）。 | `300000000000` = 5分、`900000000000` = 15分。スキャン頻度に合わせる（通常5〜15分）。 |
+| Maximum cache size | VFSキャッシュの最大サイズ（rcloneのサイズ形式、例: `75G`）。空欄ならrcloneの既定値（無制限）。 | SSDの容量を守るため明示的なサイズを設定する（例: 約75GBなら`75G`）。 |
+| Cache retention time | キャッシュされたデータが有効なままの期間（rcloneの期間形式、例: `6h`）。 | `1h` = 1時間、`6h` = 6時間。4Kファイルをウォームに保つため6〜12時間から始める。 |
+| Folder listing cache time | ディレクトリ一覧がキャッシュされる期間（rcloneの期間形式、例: `6h`）。 | `5m` = 5分、`15m` = 15分。スキャン頻度に合わせる（通常5〜15分）。 |
 
 ## ステップ2 — Plex向けにVFSキャッシュのサイズと鮮度を調整する
 
-RcloneViewには、Plexの再生に直接影響するキャッシュ設定があります。時間の値は**ナノ秒**で入力します。
+RcloneViewには、Plexの再生に直接影響するキャッシュ設定があります。値はrcloneの期間・サイズ形式（例: `6h`、`15m`、`100G`）で入力します。
 
 - **Cache mode**: シークをスムーズにするためファイル全体をキャッシュに保持する**Full**をPlexで使用します。マウント経由で字幕/メタデータも書き込む場合、Fullでも問題ありません。書き込みを許可するため**Read only**はチェックを外したままにしてください。
-- **Cache max size**: 同時ストリーミングに十分なSSD容量を確保します（例: アクティブな4Kユーザー1人あたり約75〜100GB）。例: `107374182400` ≈ 100GB。
-- **Cache max age**: キャッシュされたメディアを数時間ウォームに保つことで、エピソードに戻ったときの再取得をスキップできます。例: `21600000000000` = 6時間、`43200000000000` = 12時間。
-- **Dir cache time**: Plexのスキャン時のディレクトリの入れ替わりを減らします。例: `300000000000` = 5分、`900000000000` = 15分。コンテンツを追加した後は手動で更新してください。
-- RcloneViewでは`VFS read ahead`、`buffer-size`、`--tpslimit`は公開されていません。Plexで最大の効果を得るには上記のキャッシュ項目に注目してください。
+- **Maximum cache size**: 同時ストリーミングに十分なSSD容量を確保します（例: アクティブな4Kユーザー1人あたり約75〜100GB）。例: `100G` ≈ 100GB。
+- **Cache retention time**: キャッシュされたメディアを数時間ウォームに保つことで、エピソードに戻ったときの再取得をスキップできます。例: `6h` = 6時間、`12h` = 12時間。
+- **Folder listing cache time**: Plexのスキャン時のディレクトリの入れ替わりを減らします。例: `5m` = 5分、`15m` = 15分。コンテンツを追加した後は手動で更新してください。
+- バージョン1.7以降、マウントダイアログにはrcloneのすべてのVFSオプション（`--vfs-read-ahead`を含む）が項目として表示されます。Plexで最大の効果を得るには、まず上記のキャッシュ項目から調整してください。
 
 ## ステップ3 — RcloneViewのスループットをPlexの需要に合わせる
 
-- Plexライブラリが再起動後にマウントパスを失わないよう、**fixed Target or Mount to local path**を維持します。
-- Plexサービスが起動する前にマウントが復元されるよう**Auto start on launch**を使用します。
+- Plexライブラリが再起動後にマウントパスを失わないよう、**fixed Mount location**を維持します。
+- Plexサービスが起動する前にマウントが復元されるよう**Auto mount**を使用します。
 - Windowsでは**Network drive**を、Linuxでは**Allow other**を有効にして、Plexサービスアカウントがマウントを認識できるようにします。
 - **Mount Manager**のステータスを監視します。マウントがUnmountedに切り替わった場合は、ライブラリを再構築するのではなく、そこかシステムトレイメニューから再マウントしてください。
-- 複数ライブラリ構成の場合は、別々のマウント（例: MoviesとShows）を作成し、あるライブラリのキャッシュが別のライブラリのキャッシュを追い出さないよう、マウントごとに**Cache max size**を設定します。
+- 複数ライブラリ構成の場合は、別々のマウント（例: MoviesとShows）を作成し、あるライブラリのキャッシュが別のライブラリのキャッシュを追い出さないよう、マウントごとに**Maximum cache size**を設定します。
 
 ## ステップ4 — ネットワークとOS設定を強化する
 
@@ -107,19 +106,19 @@ RcloneViewには、Plexの再生に直接影響するキャッシュ設定があ
 
 | 問題 | 対処法 |
 | --- | --- |
-| アイドル期間後にバッファリングが発生する | **Cache max age**を増やし（例: 6〜12時間）、キャッシュされたチャンクをウォームに保つため**Cache mode**を Full のままにする |
-| 複数ユーザーがストリーミングするとバッファリングが発生する | 同時再生される4Kファイルに合うよう**Cache max size**を増やし、SSDの空き容量を確保する |
-| 一晩でドライブがアンマウントされる | **Auto start on launch**を有効にし、固定の**Target**または**Mount to local path**を使用する |
+| アイドル期間後にバッファリングが発生する | **Cache retention time**を増やし（例: 6〜12時間）、キャッシュされたチャンクをウォームに保つため**Cache mode**を Full のままにする |
+| 複数ユーザーがストリーミングするとバッファリングが発生する | 同時再生される4Kファイルに合うよう**Maximum cache size**を増やし、SSDの空き容量を確保する |
+| 一晩でドライブがアンマウントされる | **Auto mount**を有効にし、固定の**Mount location**を使用する |
 | Plexがマウントを認識できない | Windowsでは**Network drive**を確認し、同じ認証情報でPlexを実行する。Linuxでは**Allow other**を有効にする |
-| ライブラリのスキャンが遅い | **Dir cache time**を5〜15分に増やし、新しいコンテンツを追加した後はキャッシュを更新する |
+| ライブラリのスキャンが遅い | **Folder listing cache time**を5〜15分に増やし、新しいコンテンツを追加した後はキャッシュを更新する |
 
 ## 実例で見るバッファリング解消法
 
 1. **4K HDRコレクター**
    - Cache Mode: Full
-   - Cache max size: 120GB（SSD/NVMe）
-   - Cache max age: 12時間（`43200000000000` ns）
-   - Dir cache time: 15分（`900000000000` ns）
+   - Maximum cache size: 120GB（SSD/NVMe）
+   - Cache retention time: 12時間（`12h`）
+   - Folder listing cache time: 15分（`15m`）
    結果: チャプタースキップが瞬時に行われ、Dolby Visionのリマックスでもバッファリングは1秒未満。
 
 2. **1080p/4K混在のファミリーサーバー**

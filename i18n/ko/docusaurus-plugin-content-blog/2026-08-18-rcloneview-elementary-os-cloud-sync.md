@@ -28,7 +28,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > Elementary OS에서 RcloneView를 실행하여 Pantheon 데스크톱에 어울리는 네이티브 GUI로 90개 이상의 클라우드 공급자를 탐색, 동기화, 마운트, 백업하세요.
 
-Elementary OS는 Ubuntu LTS를 기반으로 하지만 자체 Pantheon 데스크톱을 탑재하고 있으며, 깔끔한 macOS와 유사한 워크플로를 위해 이 배포판을 선택한 사용자들은 대개 클라우드 스토리지 도구도 그와 같은 완성도를 갖추기를 원하지, 맨 터미널로 되돌아가고 싶어 하지 않습니다. RcloneView는 Elementary OS에 네이티브 .deb 패키지로 설치되며, Google Drive부터 Amazon S3, SFTP 서버까지 rclone이 지원하는 모든 리모트에 대해 완전한 파일 관리자 스타일의 인터페이스를 제공합니다. 마운트 전용 도구와 달리, RcloneView는 FREE 라이선스에서도 동기화와 폴더 비교 기능을 함께 제공하므로, 드라이브 마운트와 예약 백업 실행이 모두 같은 앱에서 이루어집니다.
+Elementary OS는 Ubuntu LTS를 기반으로 하지만 자체 Pantheon 데스크톱을 탑재하고 있으며, 깔끔한 macOS와 유사한 워크플로를 위해 이 배포판을 선택한 사용자들은 대개 클라우드 스토리지 도구도 그와 같은 완성도를 갖추기를 원하지, 맨 터미널로 되돌아가고 싶어 하지 않습니다. RcloneView는 Elementary OS에 네이티브 .deb 패키지로 설치되며, Google Drive부터 Amazon S3, SFTP 서버까지 rclone이 지원하는 모든 리모트에 대해 완전한 파일 관리자 스타일의 인터페이스를 제공합니다. 마운트 전용 도구와 달리, RcloneView는 FREE 라이선스에서도 동기화와 폴더 비교 기능을 함께 제공하므로, 드라이브 마운트와 예약 백업 실행이 모두 같은 앱에서 이루어집니다. 단, 백업 예약은 PLUS 기능이며 14일 무료 체험에 포함됩니다.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 

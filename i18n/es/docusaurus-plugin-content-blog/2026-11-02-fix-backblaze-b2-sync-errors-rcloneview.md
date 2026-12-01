@@ -53,7 +53,7 @@ Para más detalle, active el registro de rclone en Settings > Embedded Rclone, e
 
 ## Ajuste las transferencias y los reintentos
 
-Los errores en ejecuciones grandes suelen deberse a demasiada concurrencia. En Advanced Settings del trabajo, reduzca el número de transferencias de archivos y de equality checkers (se recomiendan 4 o menos checkers para backends lentos). Mantenga "Retry entire sync if fails" en su valor predeterminado de 3 para que las caídas de red transitorias se recuperen solas. Para un fotógrafo que sincroniza miles de archivos RAW durante la noche, reducir la concurrencia es un primer ajuste razonable cuando aparecen errores.
+Los errores en ejecuciones grandes suelen deberse a demasiada concurrencia. En Advanced Settings del trabajo, reduzca el número de transferencias de archivos y de equality checkers (se recomiendan 4 o menos checkers para backends lentos). Mantenga "Retry the entire operation if it fails this many times" en su valor predeterminado de 3 para que las caídas de red transitorias se recuperen solas. Para un fotógrafo que sincroniza miles de archivos RAW durante la noche, reducir la concurrencia es un primer ajuste razonable cuando aparecen errores.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Supervisión en vivo de las transferencias en la pestaña Transferring de RcloneView" class="img-large img-center" />
 

@@ -46,7 +46,7 @@ Penyebab umum kedua adalah menerapkan kupon diskon untuk kedua kalinya. Kupon di
 
 ## Mengatasi Error Kode Tidak Valid dan Email Tidak Cocok
 
-Buka Help > Activate License dan ketik ulang alamat email secara manual alih-alih menempelkannya — cara ini menghilangkan spasi tersembunyi atau karakter format yang mungkin ikut terbawa saat menyalin dari aplikasi email. Untuk kode lisensi itu sendiri, tempelkan langsung dari email konfirmasi alih-alih mengetik ulang, karena kode lisensi panjang dan mudah salah tulis jika diketik manual.
+Buka Help > Register License Key dan ketik ulang alamat email secara manual alih-alih menempelkannya — cara ini menghilangkan spasi tersembunyi atau karakter format yang mungkin ikut terbawa saat menyalin dari aplikasi email. Untuk kode lisensi itu sendiri, tempelkan langsung dari email konfirmasi alih-alih mengetik ulang, karena kode lisensi panjang dan mudah salah tulis jika diketik manual.
 
 Jika kode masih belum bisa diaktifkan, periksa bilah footer di bagian bawah jendela utama — bagian ini menampilkan status lisensi saat ini (FREE atau PLUS) beserta versi aplikasi dan informasi koneksi rclone. Status FREE yang masih terkonfirmasi setelah aktivasi biasanya menandakan permintaan tidak sampai ke server lisensi, yang lebih mengarah pada masalah jaringan atau firewall dibandingkan kode yang salah.
 
@@ -61,7 +61,7 @@ Setelah aktivasi berhasil, verifikasi dengan memeriksa langsung fitur eksklusif 
 ## Memulai
 
 1. **Unduh RcloneView** dari [rcloneview.com](https://rcloneview.com/src/download.html).
-2. Buka Help > Activate License dan masukkan email Anda persis seperti saat pembelian.
+2. Buka Help > Register License Key dan masukkan email Anda persis seperti saat pembelian.
 3. Tempelkan kode lisensi langsung dari email konfirmasi Anda, jangan mengetik ulang secara manual.
 4. Periksa bilah footer untuk memastikan status PLUS sebelum melanjutkan pemecahan masalah lainnya.
 

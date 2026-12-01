@@ -40,6 +40,8 @@ Banyak pengguna Jottacloud yang memutuskan untuk menyatukan data di Proton Drive
 
 Buka tab **Remote** dan klik **New Remote** untuk menambahkan Jottacloud terlebih dahulu, dengan mengikuti petunjuk untuk akun Anda. Lalu tambahkan Proton Drive: remote ini menggunakan email dan kata sandi Proton Anda, dengan kode 2FA opsional jika akun Anda mengaktifkan autentikasi dua faktor. Dukungan Proton Drive memerlukan rclone v1.69 atau lebih baru — embedded rclone yang disertakan dengan RcloneView sudah memenuhinya, dan Anda dapat memeriksa versinya di footer.
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Jottacloud and Proton Drive remotes in RcloneView" class="img-large img-center" />
 
 Setelah kedua remote disimpan, buka keduanya di dua panel Explorer. Gunakan **Get Size** pada folder tingkat atas Jottacloud untuk melihat berapa banyak data yang akan dipindahkan, dan buat folder tujuan seperti `Jottacloud-Import` di Proton Drive agar konten hasil migrasi terpisah dari isi yang sudah ada.
@@ -54,7 +56,7 @@ Sebelum menjalankan secara nyata, gunakan **Dry Run**. Fitur ini menampilkan daf
 
 ## Sesuaikan dan Jalankan Transfer
 
-Pada Step 2 (Advanced Settings), pertimbangkan untuk menurunkan jumlah transfer file dan equality checker jika Anda melihat error atau perlambatan; RcloneView menyarankan 4 equality checker atau kurang untuk backend yang lambat. Biarkan **Retry entire sync if fails** pada nilai default 3 agar error sementara tidak menghentikan job. Step 3 memungkinkan Anda melewati file yang tidak perlu seperti file `.tmp` atau membatasi file berdasarkan ukuran.
+Pada Step 2 (Advanced Settings), pertimbangkan untuk menurunkan jumlah transfer file dan equality checker jika Anda melihat error atau perlambatan; RcloneView menyarankan 4 equality checker atau kurang untuk backend yang lambat. Biarkan **Retry the entire operation if it fails this many times** pada nilai default 3 agar error sementara tidak menghentikan job. Step 3 memungkinkan Anda melewati file yang tidak perlu seperti file `.tmp` atau membatasi file berdasarkan ukuran.
 
 Jalankan job dan pantau kemajuannya di tab **Transferring**. Pustaka besar lebih mudah dikelola jika dibagi menjadi beberapa job — satu per folder tingkat atas — sehingga masing-masing selesai dan dapat diperiksa secara terpisah.
 

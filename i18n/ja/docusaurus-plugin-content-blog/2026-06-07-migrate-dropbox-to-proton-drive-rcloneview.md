@@ -45,6 +45,8 @@ import RvCta from '@site/src/components/RvCta';
 
 Proton Driveについても同じ手順を繰り返します。リモートのリストから **Proton Drive** を選択し、Protonのメールアドレスとパスワードを入力します。二要素認証を有効にしている場合は、求められたらコードを入力してください。RcloneViewに組み込まれたrcloneバイナリはProton Driveをネイティブにサポートしています(rclone v1.69以上が必要で、これはバンドルされています)。両方のリモートを追加すると、デュアルペインのファイルエクスプローラーにタブとして表示されます。
 
+> **Proton Driveに関する注意:** Proton Drive用のrcloneバックエンドは実験的(experimental)な機能です。Protonがサービスを更新すると動作しなくなったり挙動が変わったりする可能性があるため、重要なファイルは別のコピーを保管し、転送結果を(たとえばCompareで)確認してから利用してください。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Dropbox and Proton Drive as remotes in RcloneView" class="img-large img-center" />
 
 ## Folder Compareで移行を計画する

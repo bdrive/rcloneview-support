@@ -54,7 +54,7 @@ RcloneView unterstützt über 70 Anbieter, darunter alle drei, die Insync unters
 
 Insync verwendet ein Einmalkaufmodell, ist aber nicht kostenlos. Eine einzelne Lizenz kostet etwa 30 $ pro Google- oder OneDrive-Konto, mit zusätzlichen Kosten für Team- oder Unternehmensfunktionen. Wenn Sie mehrere Konten bei mehreren Anbietern verwalten, summieren sich die Kosten schnell.
 
-RcloneView ist kostenlos. Es basiert auf rclone, einer Open-Source-Software. Es gibt keine Gebühren pro Konto, keine Abokosten und keine Funktionssperren. Jede Funktion -- von der Mount-Unterstützung über die Job-Planung bis hin zur Verschlüsselung -- steht kostenlos zur Verfügung.
+RcloneView bietet eine FREE-Lizenz. Es basiert auf rclone, einer Open-Source-Software. Es gibt keine Gebühren pro Konto, und die Kernfunktionen -- von der Mount-Unterstützung über die Synchronisation bis hin zur Verschlüsselung -- stehen kostenlos zur Verfügung. Job-Planung und weitere Automatisierungsfunktionen erfordern eine PLUS-Lizenz.
 
 ## Synchronisationsfunktionen
 
@@ -106,7 +106,7 @@ RcloneView bietet einen Zwei-Fenster-Dateiexplorer, ähnlich klassischen Dateima
 | Job-Planung | Ja | Nein |
 | S3/Objektspeicher-Unterstützung | Ja | Nein |
 | Verschlüsselung | Ja (Crypt-Remote) | Nein |
-| Preis | Kostenlos | ~30 $ pro Konto |
+| Preis | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) | ~30 $ pro Konto |
 | Zwei-Fenster-Explorer | Ja | Nein |
 | Echtzeit-Übertragungsüberwachung | Ja | Eingeschränkt |
 | Plattformunterstützung | Windows, macOS, Linux | Windows, macOS, Linux |

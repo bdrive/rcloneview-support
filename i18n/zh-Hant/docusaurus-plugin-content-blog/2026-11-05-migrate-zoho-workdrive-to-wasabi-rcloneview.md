@@ -53,7 +53,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 執行傳輸並監控
 
-啟動工作，並在 Transferring 分頁中追蹤進度，其中顯示進度、速度和檔案數量。在第 2 步中，對於大型封存，你可以提高檔案傳輸數量；如果 Zoho 一側回應較慢，請讓 equality checkers 保持適中。"Retry entire sync if fails" 預設值為 3，可應對暫時性的網路錯誤。
+啟動工作，並在 Transferring 分頁中追蹤進度，其中顯示進度、速度和檔案數量。在第 2 步中，對於大型封存，你可以提高檔案傳輸數量；如果 Zoho 一側回應較慢，請讓 equality checkers 保持適中。"Retry the entire operation if it fails this many times" 預設值為 3，可應對暫時性的網路錯誤。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="監控從 Zoho WorkDrive 到 Wasabi 的傳輸" class="img-large img-center" />
 

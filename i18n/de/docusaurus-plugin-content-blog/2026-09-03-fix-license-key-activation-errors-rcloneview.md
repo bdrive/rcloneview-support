@@ -46,7 +46,7 @@ Eine zweite häufige Ursache ist die zweifache Anwendung eines Rabattgutscheins.
 
 ## Fehler bei ungültigem Schlüssel und E-Mail-Abweichung beheben
 
-Öffnen Sie Help > Activate License und geben Sie die E-Mail-Adresse manuell ein, statt sie einzufügen — so vermeiden Sie versteckte Leerzeichen oder Formatierungszeichen, die beim Kopieren aus einem E-Mail-Programm entstehen können. Fügen Sie den Lizenzschlüssel selbst direkt aus der Bestätigungs-E-Mail ein, statt ihn abzutippen, da Schlüssel lang sind und sich beim manuellen Eintippen leicht Fehler einschleichen.
+Öffnen Sie Help > Register License Key und geben Sie die E-Mail-Adresse manuell ein, statt sie einzufügen — so vermeiden Sie versteckte Leerzeichen oder Formatierungszeichen, die beim Kopieren aus einem E-Mail-Programm entstehen können. Fügen Sie den Lizenzschlüssel selbst direkt aus der Bestätigungs-E-Mail ein, statt ihn abzutippen, da Schlüssel lang sind und sich beim manuellen Eintippen leicht Fehler einschleichen.
 
 Lässt sich der Schlüssel weiterhin nicht aktivieren, prüfen Sie die Fußzeile am unteren Rand des Hauptfensters — sie zeigt den aktuellen Lizenzstatus (FREE oder PLUS) zusammen mit Appversion und rclone-Verbindungsinformationen an. Ein bestätigter FREE-Status nach der Aktivierung bedeutet meist, dass die Anfrage den Lizenzserver nicht erreicht hat, was eher auf ein Netzwerk- oder Firewall-Problem als auf einen fehlerhaften Schlüssel hinweist.
 
@@ -61,7 +61,7 @@ Sobald die Aktivierung erfolgreich war, überprüfen Sie dies, indem Sie direkt 
 ## Erste Schritte
 
 1. **RcloneView herunterladen** von [rcloneview.com](https://rcloneview.com/src/download.html).
-2. Öffnen Sie Help > Activate License und geben Sie Ihre beim Kauf verwendete E-Mail-Adresse exakt ein.
+2. Öffnen Sie Help > Register License Key und geben Sie Ihre beim Kauf verwendete E-Mail-Adresse exakt ein.
 3. Fügen Sie den Lizenzschlüssel direkt aus Ihrer Bestätigungs-E-Mail ein, statt ihn abzutippen.
 4. Prüfen Sie die Fußzeile, um den PLUS-Status zu bestätigen, bevor Sie weiter fehlersuchen.
 

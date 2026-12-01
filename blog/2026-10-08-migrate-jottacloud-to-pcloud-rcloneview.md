@@ -54,7 +54,7 @@ For a full migration, create the job in the four-step wizard, choose the source 
 
 ## Run the Job and Watch Progress
 
-Start the job and follow it in the Transferring tab, which shows progress, speed, and file counts. For a large library, keep transfers moderate in Step 2 and leave "Retry entire sync if fails" at 3 so brief network interruptions do not end the run.
+Start the job and follow it in the Transferring tab, which shows progress, speed, and file counts. For a large library, keep transfers moderate in Step 2 and leave "Retry the entire operation if it fails this many times" at 3 so brief network interruptions do not end the run.
 
 If you plan to migrate in stages, use the filtering step to limit by folder, file age, or predefined types such as Image or Document.
 

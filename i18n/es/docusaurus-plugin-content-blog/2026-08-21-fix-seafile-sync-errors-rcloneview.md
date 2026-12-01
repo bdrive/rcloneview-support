@@ -44,7 +44,7 @@ El fallo más habitual es un trabajo de sincronización que da error en carpetas
 
 ## Tiempos de espera agotados en instancias autoalojadas
 
-Los servidores Seafile autoalojados detrás de un proxy inverso, o con una conexión más lenta, pueden agotar el tiempo de espera a mitad de la sincronización, especialmente con un gran número de archivos pequeños. En Advanced Settings del trabajo de sincronización, reduce el número de transferencias de archivos y el número de comprobadores de igualdad —la especificación recomienda 4 o menos comprobadores de igualdad para backends más lentos— para reducir la carga concurrente sobre el servidor. Aumentar Retry entire sync if fails por encima del valor predeterminado de 3 también ayuda a que los trabajos se recuperen automáticamente de cortes de red pasajeros en lugar de fallar por completo.
+Los servidores Seafile autoalojados detrás de un proxy inverso, o con una conexión más lenta, pueden agotar el tiempo de espera a mitad de la sincronización, especialmente con un gran número de archivos pequeños. En Advanced Settings del trabajo de sincronización, reduce el número de transferencias de archivos y el número de comprobadores de igualdad —la especificación recomienda 4 o menos comprobadores de igualdad para backends más lentos— para reducir la carga concurrente sobre el servidor. Aumentar Retry the entire operation if it fails this many times por encima del valor predeterminado de 3 también ayuda a que los trabajos se recuperen automáticamente de cortes de red pasajeros en lugar de fallar por completo.
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Adjusting sync settings to fix Seafile connection timeouts" class="img-large img-center" />
 

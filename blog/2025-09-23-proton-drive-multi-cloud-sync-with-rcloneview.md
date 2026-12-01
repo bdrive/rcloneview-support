@@ -43,6 +43,8 @@ Data rarely lives in one place. Teams co-edit in **Google Drive** or **OneDrive*
 - Share links and versioning without giving up control  
 - Supported in RcloneView via the Proton backend (browse, copy, sync)
 
+> **Proton Drive caution:** The rclone backend for Proton Drive is experimental. It may break or change when Proton updates its service, so keep a separate copy of important files and check the results (for example with Compare) before you rely on a transfer.
+
 **Understanding collaboration clouds (Google Drive / OneDrive)**  
 - Real-time docs and spreadsheet editing  
 - Organization-wide sharing and search  

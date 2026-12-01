@@ -60,7 +60,7 @@ El Montaje automático al inicio funciona mejor junto con "Iniciar minimizado" y
 
 ## Primeros pasos
 
-1. **Descargue RcloneView** desde [rcloneview.com](https://rcloneview.com/src/download.html) y confirme que su licencia PLUS está activa en Help > Activate License.
+1. **Descargue RcloneView** desde [rcloneview.com](https://rcloneview.com/src/download.html) y confirme que su licencia PLUS está activa en Help > Register License Key.
 2. Abra Mount Manager y seleccione el montaje que desea que se reconecte automáticamente.
 3. Active el interruptor de Auto mount en la configuración de ese montaje y guarde.
 4. Active "Iniciar al iniciar sesión" en la configuración general para que RcloneView —y sus unidades montadas automáticamente— estén listos antes de que se siente a trabajar.

@@ -43,6 +43,8 @@ import RvCta from '@site/src/components/RvCta';
 - 통제권을 잃지 않으면서 공유 링크와 버전 관리 제공  
 - Proton 백엔드를 통해 RcloneView에서 지원(탐색, 복사, 동기화)
 
+> **Proton Drive 주의:** Proton Drive용 rclone 백엔드는 실험적(experimental) 기능입니다. Proton이 서비스를 변경하면 동작하지 않거나 동작 방식이 바뀔 수 있으므로, 중요한 파일은 별도 사본을 보관하고 전송 결과를 (예: Compare로) 확인한 뒤에 사용하세요.
+
 **협업 클라우드(Google Drive / OneDrive) 이해하기**  
 - 실시간 문서 및 스프레드시트 편집  
 - 조직 전체 공유 및 검색  

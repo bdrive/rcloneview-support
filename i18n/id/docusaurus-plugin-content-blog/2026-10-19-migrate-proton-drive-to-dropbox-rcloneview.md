@@ -39,6 +39,8 @@ Berpindah dari Proton Drive ke Dropbox biasanya soal kolaborasi: folder bersama,
 
 Proton Drive menggunakan input kredensial: tambahkan remote baru, pilih Proton Drive, lalu masukkan email dan kata sandi Anda, ditambah kode 2FA jika autentikasi dua faktor diaktifkan. Dukungan Proton Drive memerlukan rclone v1.69 atau lebih baru. RcloneView sudah menyertakan rclone bawaan, jadi periksa versinya di footer jika remote gagal dibuat.
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 Dropbox menggunakan OAuth browser. RcloneView membuka halaman login, Anda menyetujui akses, dan remote terhubung secara otomatis.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Menambahkan remote Proton Drive dan Dropbox di RcloneView" class="img-large img-center" />

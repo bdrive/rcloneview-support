@@ -14,7 +14,7 @@ keywords:
   - plus license troubleshooting
   - rcloneview coupon already used
   - license key does not work
-  - rcloneview help activate license
+  - rcloneview help register license key
 tags:
   - RcloneView
   - troubleshooting
@@ -46,7 +46,7 @@ A second frequent cause is applying a discount coupon a second time. Coupons in 
 
 ## Resolving Invalid Key and Email Mismatch Errors
 
-Open Help > Activate License and retype the email address manually instead of pasting it — this eliminates hidden whitespace or formatting characters a copy from an email client can introduce. For the license key itself, paste directly from the confirmation email rather than retyping it, since keys are long and easy to mis-transcribe by hand.
+Open Help > Register License Key and retype the email address manually instead of pasting it — this eliminates hidden whitespace or formatting characters a copy from an email client can introduce. For the license key itself, paste directly from the confirmation email rather than retyping it, since keys are long and easy to mis-transcribe by hand.
 
 If the key still won't activate, check the footer bar at the bottom of the main window — it displays current license status (FREE or PLUS) alongside the app version and rclone connection info. A confirmed FREE status after activation means the request didn't reach the license server, which usually points to a network or firewall issue rather than a bad key.
 
@@ -61,7 +61,7 @@ Once activation succeeds, verify it by checking a feature exclusive to PLUS dire
 ## Getting Started
 
 1. **Download RcloneView** from [rcloneview.com](https://rcloneview.com/src/download.html).
-2. Open Help > Activate License and enter your email exactly as used at purchase.
+2. Open Help > Register License Key and enter your email exactly as used at purchase.
 3. Paste the license key directly from your confirmation email rather than retyping it.
 4. Check the footer bar to confirm PLUS status before troubleshooting further.
 

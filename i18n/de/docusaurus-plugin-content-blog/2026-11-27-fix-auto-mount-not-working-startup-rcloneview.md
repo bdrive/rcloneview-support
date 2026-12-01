@@ -53,7 +53,7 @@ Prüfen Sie auch **Quit on close**. Ist die Option aktiv, beendet das Schließen
 
 ## Plattformspezifische Hindernisse beheben
 
-**Windows:** Verwendet der Mount einen festen Laufwerksbuchstaben, den ein USB-Stick oder eine Netzwerkfreigabe zuerst belegt hat, kann der Mount nicht angebunden werden. Setzen Sie **Target** auf Auto oder wählen Sie einen Buchstaben, den nichts anderes nutzt.
+**Windows:** Verwendet der Mount einen festen Laufwerksbuchstaben, den ein USB-Stick oder eine Netzwerkfreigabe zuerst belegt hat, kann der Mount nicht angebunden werden. Setzen Sie **Mount location** auf Auto oder wählen Sie einen Buchstaben, den nichts anderes nutzt.
 
 **Linux:** Das Einbinden erfordert FUSE (fuse3 empfohlen). Mounts verwenden standardmäßig nfsmount, und die App benötigt GTK+3 sowie eine laufende X11- oder Wayland-Desktop-Sitzung. RcloneView ist eine GUI-Anwendung und kann Mounts nicht als Headless-systemd-Dienst starten.
 

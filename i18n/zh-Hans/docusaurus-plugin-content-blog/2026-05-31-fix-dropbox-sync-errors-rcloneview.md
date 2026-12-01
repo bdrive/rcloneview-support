@@ -50,7 +50,7 @@ Dropbox 同步失败最常见的原因是 OAuth 令牌过期或被撤销。Dropb
 
 当并发请求过多时，Dropbox 的 API 速率限制会导致同步操作停滞或失败。在 RcloneView 的同步任务向导中（第 2 步：Advanced Settings），处理大型 Dropbox 文件夹时，将 **Number of file transfers** 降低为 2 或 4。这样可以将 API 请求速率控制在 Dropbox 可接受的阈值内，避免批量失败。
 
-**Retry entire sync if fails** 设置（默认：3 次重试）可以自动处理瞬时网络错误和临时速率限制响应。对于同步数百个文件的任务，将此项保持为 3，意味着 RcloneView 会在报告失败之前重新尝试整个任务。如果错误在所有重试后仍然存在，底部 Info View 中的 **Log tab** 会显示带时间戳的 rclone 输出以及具体错误代码——可以直接区分是身份验证失败、网络超时，还是文件级冲突。
+**Retry the entire operation if it fails this many times** 设置（默认：3 次重试）可以自动处理瞬时网络错误和临时速率限制响应。对于同步数百个文件的任务，将此项保持为 3，意味着 RcloneView 会在报告失败之前重新尝试整个任务。如果错误在所有重试后仍然存在，底部 Info View 中的 **Log tab** 会显示带时间戳的 rclone 输出以及具体错误代码——可以直接区分是身份验证失败、网络超时，还是文件级冲突。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Running a Dropbox sync job with adjusted transfer settings in RcloneView" class="img-large img-center" />
 

@@ -55,7 +55,7 @@ Box アカウントには、残したいファイル以外も入っているこ�
 
 ## 転送を実行して進行状況を確認する
 
-ジョブを開始し、Transferring タブで進行状況を確認します。進捗、速度、ファイル数がライブで表示されます。大規模なライブラリの場合は、ステップ 2 でファイル転送数を増やしますが、どちらかのバックエンドの応答が遅い場合は equality checkers の数を控えめにしてください。"Retry entire sync if fails" のデフォルトは 3 で、一時的なネットワークエラーに役立ちます。
+ジョブを開始し、Transferring タブで進行状況を確認します。進捗、速度、ファイル数がライブで表示されます。大規模なライブラリの場合は、ステップ 2 でファイル転送数を増やしますが、どちらかのバックエンドの応答が遅い場合は equality checkers の数を控えめにしてください。"Retry the entire operation if it fails this many times" のデフォルトは 3 で、一時的なネットワークエラーに役立ちます。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Transferring タブで Box から Koofr への転送を監視" class="img-large img-center" />
 

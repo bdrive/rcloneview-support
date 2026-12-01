@@ -47,7 +47,7 @@ Si el error aparece justo al inicio de un trabajo, suele tratarse de un problema
 
 ## Volver a autenticar y ajustar el comportamiento de reintento
 
-Cuando una sesión de HiDrive caduca, volver a añadir el remoto (remote) a través de Remote Manager y completar de nuevo el inicio de sesión en el navegador restaura la conexión sin eliminar las configuraciones de trabajo existentes. Una vez reconectado, vuelve al **Paso 2: Advanced Settings** del asistente de sincronización y confirma que **Retry entire sync if fails** esté configurado por encima de 1 — el valor predeterminado de 3 reintenta automáticamente un trabajo fallido en lugar de dejarlo bloqueado en estado de error.
+Cuando una sesión de HiDrive caduca, volver a añadir el remoto (remote) a través de Remote Manager y completar de nuevo el inicio de sesión en el navegador restaura la conexión sin eliminar las configuraciones de trabajo existentes. Una vez reconectado, vuelve al **Paso 2: Advanced Settings** del asistente de sincronización y confirma que **Retry the entire operation if it fails this many times** esté configurado por encima de 1 — el valor predeterminado de 3 reintenta automáticamente un trabajo fallido en lugar de dejarlo bloqueado en estado de error.
 
 En carpetas con muchos archivos pequeños, reduce también el **Number of equality checkers** a 4 o menos, ya que backends más lentos como HiDrive pueden agotar el tiempo de espera cuando RcloneView comprueba demasiados archivos simultáneamente. Activar la comparación por **checksum** en lugar de depender solo de la fecha de modificación también evita falsos positivos de "archivo modificado" que provocan cargas innecesarias.
 

@@ -54,7 +54,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 降低中斷傳輸的負載
 
-間歇性失敗的上傳通常在同時傳輸的檔案減少後獲得改善。在同步精靈的第 2 步中，降低檔案傳輸數與 equality checker 數(對於較慢的後端，建議不超過 4)。將 "Retry entire sync if fails" 維持為 3，暫時性失敗就會自動重試。
+間歇性失敗的上傳通常在同時傳輸的檔案減少後獲得改善。在同步精靈的第 2 步中，降低檔案傳輸數與 equality checker 數(對於較慢的後端，建議不超過 4)。將 "Retry the entire operation if it fails this many times" 維持為 3，暫時性失敗就會自動重試。
 
 重新執行之前，先使用 Dry Run 確認將要複製或刪除的檔案清單符合預期。
 

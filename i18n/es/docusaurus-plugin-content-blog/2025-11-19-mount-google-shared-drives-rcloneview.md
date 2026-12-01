@@ -85,23 +85,23 @@ Estos pasos reflejan lo que los administradores ya hacen en la CLI, pero en un a
 1. Ve al **Administrador de montajes** (o haz clic en el icono de montaje dentro del Explorador de remotos).
 2. Selecciona el remoto de la unidad compartida y elige la carpeta que quieres montar (raíz o subcarpeta).
 3. Configura los destinos y opciones de montaje:
-   - **Destino (Target)**: mantén `Auto` o asigna una letra de unidad fija/ruta de montaje con **Mount to local path**.
+   - **Mount location**: mantén `Auto` o asigna una letra de unidad fija/ruta de montaje.
    - **Montaje automático (Auto mount)**: actívalo para que RcloneView vuelva a montar al iniciar (combínalo con "Iniciar al arrancar sesión" en Configuración).
    - **Opciones avanzadas**: define **Volume name** (etiqueta opcional), **Mount type** (`cmount` por defecto), **Network drive** (Windows), **Allow other** (Linux) y **Read only** si quieres bloquear la escritura.
-   - **Opciones de caché**: elige **Cache mode** (`full` para la mejor compatibilidad), define **Cache max size**, **Cache max age** y **Dir cache time** usando los valores en nanosegundos mostrados en el diálogo.
+   - **Opciones de caché**: elige **Cache mode** (`full` para la mejor compatibilidad), define **Maximum cache size**, **Cache retention time** y **Folder listing cache time** usando el formato de duración y tamaño de rclone (por ejemplo, `1h`, `10G`).
 
 ### Paso 4 -- Inicia y verifica
 
 1. Haz clic en **Save & Mount**. El indicador de estado se vuelve verde cuando el montaje está activo.
-2. En el Explorador de archivos o Finder, abre la nueva unidad. Deberías ver las carpetas de la unidad compartida; los directorios grandes pueden tardar un momento mientras la caché de directorios se llena según tu configuración de **Dir cache time**.
+2. En el Explorador de archivos o Finder, abre la nueva unidad. Deberías ver las carpetas de la unidad compartida; los directorios grandes pueden tardar un momento mientras la caché de directorios se llena según tu configuración de **Folder listing cache time**.
 3. Usa el Administrador de montajes para desmontar, abrir la carpeta montada o editar la configuración.
 
 ## Consejos de rendimiento y acceso
 
-- Configura **Cache mode** en **Full** y define un **Cache max size** generoso para la experiencia de edición más fluida.
+- Configura **Cache mode** en **Full** y define un **Maximum cache size** generoso para la experiencia de edición más fluida.
 - Usa **Read only** para unidades de finanzas/legal y evitar borrados accidentales; crea un montaje escribible aparte cuando sea necesario.
-- Ajusta **Dir cache time** según la frecuencia de cambios (más corto para unidades activas, más largo para archivos).
-- Reutiliza un **Target** o **Mount to local path** fijo para que los scripts y aplicaciones siempre encuentren el mismo montaje.
+- Ajusta **Folder listing cache time** según la frecuencia de cambios (más corto para unidades activas, más largo para archivos).
+- Reutiliza un **Mount location** fijo para que los scripts y aplicaciones siempre encuentren el mismo montaje.
 
 ## Automatiza, comparte y protege el acceso
 
@@ -116,7 +116,7 @@ RcloneView te permite mantener los montajes de unidades compartidas coherentes e
 | Síntoma | Causa probable | Solución |
 | --- | --- | --- |
 | La unidad desaparece tras suspender el equipo | El sistema operativo desmontó WinFsp/macFUSE | Activa **Auto mount** y **Launch at login** para que RcloneView vuelva a montar al iniciar. |
-| Apertura de archivos lenta | Caché demasiado pequeña o en disco lento | Aumenta **Cache max size** y mantén **Cache mode** en Full. |
+| Apertura de archivos lenta | Caché demasiado pequeña o en disco lento | Aumenta **Maximum cache size** y mantén **Cache mode** en Full. |
 | Error de permisos en macOS | FUSE no tiene acceso total al disco | Concede a RcloneView y macFUSE el acceso total al disco (Full Disk Access) y reinicia el montaje (menú Apple -> Configuración del Sistema -> Privacidad y Seguridad). |
 | `too many open files` | El ulimit predeterminado de macOS es 256 | Aplica el ajuste del plist en [/support/howto/FAQ/increase-file-handle-limit-on-macos](/howto/FAQ/increase-file-handle-limit-on-macos). |
 | La lista de unidades compartidas está vacía | El administrador de Workspace desactivó la API de Drive | Vuelve a activar la API de Drive en Google Admin o solicita acceso delegado a la unidad compartida. |

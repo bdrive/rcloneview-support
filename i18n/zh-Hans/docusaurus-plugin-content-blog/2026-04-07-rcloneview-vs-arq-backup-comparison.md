@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 # RcloneView 对比 Arq Backup:多云管理能力对比
 
-> Arq Backup 擅长为云存储提供带版本管理和去重功能的备份。RcloneView 则是一款完整的多云文件管理工具,支持跨 70+ 服务商的同步、传输、挂载和调度——完全免费。
+> Arq Backup 擅长为云存储提供带版本管理和去重功能的备份。RcloneView 则是一款完整的多云文件管理工具,在 FREE 授权下支持跨 70+ 服务商的同步、传输和挂载,任务调度则需 PLUS 授权。
 
 Arq Backup 和 RcloneView 都与云存储交互,但它们解决的是不同的问题。Arq 是一款专为备份打造的应用程序,具备版本管理、去重和保留策略。RcloneView 则是基于 rclone 构建的多云文件管理平台,可在 70 多个云服务商之间执行同步、复制、移动、挂载、对比和调度操作。了解每个工具各自的优势,有助于您选择合适的工具——或者决定两者兼用。
 
@@ -57,7 +57,7 @@ Arq Backup 和 RcloneView 都与云存储交互,但它们解决的是不同的�
 | **带宽限流** | 是 | 是 |
 | **实时传输监控** | 是 | 是(进度显示) |
 | **平台** | Windows、macOS、Linux | Windows、macOS |
-| **定价** | 免费 | $49.99 一次性购买(Arq 7)或 Arq Premium $59.99/年(含 1 TB 存储空间) |
+| **定价** | FREE 授权；定时任务等 PLUS 功能需要 PLUS（14 天试用） | $49.99 一次性购买(Arq 7)或 Arq Premium $59.99/年(含 1 TB 存储空间) |
 | **后端** | rclone(开源) | 专有 |
 
 ## Arq Backup 的优势
@@ -100,6 +100,8 @@ Arq 支持大约 10 个存储目的地:Amazon S3、Google Cloud Storage、Dropbo
 
 RcloneView 通过 rclone 支持超过 70 个服务商。除了 Arq 支持的所有内容外,RcloneView 还可连接 Azure Blob Storage、Cloudflare R2、pCloud、Mega、Proton Drive、Jottacloud、Internet Archive、Hetzner Storage Box、OVH、Scaleway 以及数十种其他服务。如果您使用的是小众或区域性云服务商,RcloneView 支持它们的可能性要大得多。
 
+> **Proton Drive 注意事项：** Proton Drive 的 rclone 后端仍处于实验阶段（experimental）。当 Proton 更新其服务时，它可能会失效或发生变化，因此请为重要文件另存一份副本，并在依赖某次传输之前先检查结果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Open multiple cloud remotes in RcloneView" class="img-large img-center" />
 
 ## 加密方式
@@ -114,7 +116,7 @@ RcloneView 通过 rclone 支持超过 70 个服务商。除了 Arq 支持的所�
 
 **Arq 7** 提供一次性购买选项,售价为 $49.99,覆盖一台电脑。**Arq Premium** 是订阅制,价格为 $59.99/年,包含软件本身以及 1 TB 的 Arq 托管云存储空间。除试用期外,没有免费版本。
 
-**RcloneView** 完全免费,没有功能限制、设备数量限制,也无需订阅。它构建于开源软件 rclone 之上。对于团队用户或拥有多台设备的用户来说,成本差异会迅速累积。
+**RcloneView** 的 FREE 授权无需订阅即可使用挂载、同步、传输和文件夹比较;任务调度等自动化功能需要 PLUS 授权。它构建于开源软件 rclone 之上。对于团队用户或拥有多台设备的用户来说,成本差异会迅速累积。
 
 ## 跨平台支持
 
@@ -156,7 +158,7 @@ Arq 和 RcloneView 并非互斥。一种实用的配置方式是:使用 Arq 将�
 2. **添加您的云端远程**——连接 70 多个受支持的服务商中的任意一个。
 3. 通过可视化界面**浏览、传输、同步和挂载**您的云存储。
 
-如果您需要具备版本管理和去重功能的专用备份工具,Arq 是一款出色的选择。如果您需要覆盖更广的多云管理能力,包括同步、挂载、调度和云到云传输,RcloneView 能满足更多需求——而且完全免费。
+如果您需要具备版本管理和去重功能的专用备份工具,Arq 是一款出色的选择。如果您需要覆盖更广的多云管理能力,包括同步、挂载和云到云传输,RcloneView 在 FREE 授权下就能满足更多需求,任务调度则可通过 PLUS 使用。
 
 ---
 

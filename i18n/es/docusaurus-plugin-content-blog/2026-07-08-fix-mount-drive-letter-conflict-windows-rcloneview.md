@@ -39,7 +39,7 @@ Una oficina que ejecuta unidades mapeadas desde un NAS Synology, un cliente VPN 
 
 ## Cómo asigna RcloneView las letras de unidad
 
-Cada montaje en RcloneView tiene un ajuste **Target** (Destino) que es Auto o una letra de unidad elegida manualmente, configurada al crear o editar el montaje. El modo Auto deja que Windows elija la siguiente letra disponible, lo cual es conveniente hasta que otra aplicación —un cliente NAS, una VPN o una unidad USB— reclama esa misma letra primero en un arranque posterior. A diferencia de las herramientas que solo montan, RcloneView también sincroniza y compara carpetas con la misma licencia FREE, por lo que solucionar el montaje no te cuesta el acceso a ninguna otra función mientras lo resuelves.
+Cada montaje en RcloneView tiene un ajuste **Mount location** (Destino) que es Auto o una letra de unidad elegida manualmente, configurada al crear o editar el montaje. El modo Auto deja que Windows elija la siguiente letra disponible, lo cual es conveniente hasta que otra aplicación —un cliente NAS, una VPN o una unidad USB— reclama esa misma letra primero en un arranque posterior. A diferencia de las herramientas que solo montan, RcloneView también sincroniza y compara carpetas con la misma licencia FREE, por lo que solucionar el montaje no te cuesta el acceso a ninguna otra función mientras lo resuelves.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Mounting a cloud remote from the RcloneView Explorer panel toolbar" class="img-large img-center" />
 

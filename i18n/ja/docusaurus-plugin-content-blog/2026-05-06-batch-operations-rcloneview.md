@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > RcloneViewのバッチ操作機能を使うと、フォルダの作成、ファイルのコピー、同期、検証、移動、クリーンアップといったクラウドタスクを連結し、最初から最後まで実行される単一の自動化ワークフローにまとめることができます。
 
-ほとんどのクラウド管理タスクは、単一ステップの操作では済みません。典型的なファイル処理ワークフローでは、ステージング用フォルダの作成、ソースファイルのコピー、本番バケットへの同期の実行、転送の検証、そしてステージング内容の削除といった一連の作業が必要になることがあります。これらの手順を手作業で順に行うのは手間がかかり、ミスも起こりやすいものです。RcloneViewのバッチ操作機能(ベータ版)は、ステップ間で変数を受け渡しながら定義された順序で操作を連結することで、まさにこのようなマルチステップワークフローを自動化します。
+ほとんどのクラウド管理タスクは、単一ステップの操作では済みません。典型的なファイル処理ワークフローでは、ステージング用フォルダの作成、ソースファイルのコピー、本番バケットへの同期の実行、転送の検証、そしてステージング内容の削除といった一連の作業が必要になることがあります。これらの手順を手作業で順に行うのは手間がかかり、ミスも起こりやすいものです。RcloneViewのバッチ操作機能(PLUS)は、ステップ間で変数を受け渡しながら定義された順序で操作を連結することで、まさにこのようなマルチステップワークフローを自動化します。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -79,9 +79,9 @@ import RvCta from '@site/src/components/RvCta';
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Monitoring batch operation step-by-step progress in RcloneView" class="img-large img-center" />
 
-## 重要な注意事項: ベータステータス
+## 重要な注意事項: PLUS機能
 
-バッチ操作はRcloneViewのベータ機能です。コア機能は確認済みでアプリケーション内で利用可能ですが、複雑なマルチステップワークフローでは安定性にばらつきがある場合があります。重要なデータパイプラインに展開する前に、非本番環境でバッチワークフローを十分にテストしてください。
+バッチ操作(アプリ上の名称はBatch Jobs)はRcloneView 1.7でベータを終了し、PLUS機能になりました。FREEライセンスでは7日間のトライアルで試せます。他の自動化と同様に、重要なデータパイプラインに展開する前に、非本番環境でバッチワークフローを十分にテストしてください。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Reviewing batch operation execution status in RcloneView" class="img-large img-center" />
 

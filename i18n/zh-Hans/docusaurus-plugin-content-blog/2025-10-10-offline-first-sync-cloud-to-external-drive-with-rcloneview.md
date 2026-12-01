@@ -50,6 +50,8 @@ import RvCta from '@site/src/components/RvCta';
 | **Amazon S3 / Wasabi / R2** | 对象存储的本地备份 | 开发者、档案管理员 |
 | **Proton Drive** | 加密的本地镜像 | 注重隐私的专业人士 |
 
+> **Proton Drive 注意事项：** Proton Drive 的 rclone 后端仍处于实验阶段（experimental）。当 Proton 更新其服务时，它可能会失效或发生变化，因此请为重要文件另存一份副本，并在依赖某次传输之前先检查结果（例如使用 Compare）。
+
 > 使用 RcloneView，您可以将**外接硬盘**当作另一个工作区来对待——并排浏览、比较和同步。
 
 <!-- Obsidian note: CTA 컴포넌트 -->

@@ -49,7 +49,7 @@ Mountain Duck 把一件事做得很好:將雲端和遠端伺服器位置掛載�
 
 ## RcloneView — 在所有作業系統上免費掛載與同步
 
-RcloneView 是建構於 rclone 之上的 GUI 工具,可在 Windows、macOS 和 Linux 上執行。與僅支援掛載的工具不同,RcloneView 在 FREE 授權下也能同步和比較資料夾 — 因此掛載的磁碟並非移動檔案的唯一方式。它可連線至 90 多個服務商,並且對 Amazon S3、Azure、Backblaze B2 的讀寫存取在免費版中即可使用,且不含廣告。其多面板檔案總管可同時開啟多個遠端連線以便比較或遷移,而 Dry Run 會在實際寫入前準確預覽同步將變更的內容。排程同步、多視窗和批次作業(測試版)僅限 PLUS 授權,而掛載、同步和比較則始終保持免費。
+RcloneView 是建構於 rclone 之上的 GUI 工具,可在 Windows、macOS 和 Linux 上執行。與僅支援掛載的工具不同,RcloneView 在 FREE 授權下也能同步和比較資料夾 — 因此掛載的磁碟並非移動檔案的唯一方式。它可連線至 90 多個服務商,並且對 Amazon S3、Azure、Backblaze B2 的讀寫存取在免費版中即可使用,且不含廣告。其多面板檔案總管可同時開啟多個遠端連線以便比較或遷移,而 Dry Run 會在實際寫入前準確預覽同步將變更的內容。排程同步、多視窗和批次作業僅限 PLUS 授權,而掛載、同步和比較則始終保持免費。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="在 RcloneView 中將雲端儲存掛載為本機磁碟" class="img-large img-center" />
 

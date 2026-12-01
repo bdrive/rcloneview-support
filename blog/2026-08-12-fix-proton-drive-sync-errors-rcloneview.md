@@ -39,6 +39,8 @@ Proton Drive connects to RcloneView with an email, password, and an optional two
 
 If a Proton Drive remote fails to connect, re-check the email and password entered in Remote Manager first — unlike OAuth providers, there's no browser re-login to fall back on, so a changed Proton password breaks the remote silently until you edit it. If two-factor authentication is enabled on your Proton account, make sure the code is entered promptly, since 2FA codes expire quickly and a stale code produces the same generic authentication error as a wrong password.
 
+> **Proton Drive caution:** The rclone backend for Proton Drive is experimental. It may break or change when Proton updates its service, so keep a separate copy of important files and check the results (for example with Compare) before you rely on a transfer.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Editing Proton Drive credentials in RcloneView Remote Manager" class="img-large img-center" />
 
 RcloneView mounts and syncs Proton Drive from the same window on Windows, macOS, and Linux — so a credential fix applies everywhere you've configured the remote, without reconfiguring per platform.

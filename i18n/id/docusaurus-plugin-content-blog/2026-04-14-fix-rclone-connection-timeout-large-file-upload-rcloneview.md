@@ -59,7 +59,7 @@ Untuk Google Drive, gunakan `--drive-chunk-size 128M` sebagai pengganti flag S3.
 
 ## Mengaktifkan Retries dan Kelanjutan Transfer
 
-Aktifkan **Retry entire sync if fails** pada Step 2 di sync wizard (atur ke 3 atau 5 retries). Logika retry rclone akan mencoba melanjutkan multipart upload dari titik terakhir untuk provider berbasis S3, meminimalkan waktu transfer yang terbuang. Untuk provider yang tidak mendukung resumable upload (seperti WebDAV dasar), retry akan mengulang file dari awal, tetapi job secara keseluruhan tetap berjalan tanpa mentransfer ulang file yang sudah selesai.
+Aktifkan **Retry the entire operation if it fails this many times** pada Step 2 di sync wizard (atur ke 3 atau 5 retries). Logika retry rclone akan mencoba melanjutkan multipart upload dari titik terakhir untuk provider berbasis S3, meminimalkan waktu transfer yang terbuang. Untuk provider yang tidak mendukung resumable upload (seperti WebDAV dasar), retry akan mengulang file dari awal, tetapi job secara keseluruhan tetap berjalan tanpa mentransfer ulang file yang sudah selesai.
 
 Kurangi jumlah transfer bersamaan untuk job dengan file besar. Mengatur **Number of file transfers** ke 2–4 mengurangi kebutuhan bandwidth puncak dan kontensi slot koneksi, yang menjadi penyebab utama banyak error timeout pada jaringan yang padat.
 

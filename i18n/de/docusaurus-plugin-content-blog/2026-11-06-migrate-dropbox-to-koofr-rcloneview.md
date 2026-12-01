@@ -55,7 +55,7 @@ Führen Sie vor dem eigentlichen Job einen Dry Run aus. Er listet die Dateien au
 
 ## Die Übertragung starten und den Fortschritt beobachten
 
-Starten Sie den Job und verfolgen Sie ihn im Tab Transferring, der Fortschritt, Geschwindigkeit und Dateianzahl anzeigt. Erhöhen Sie bei einer großen Bibliothek in Schritt 2 die Anzahl der Dateiübertragungen, halten Sie die Anzahl der Equality-Checker aber moderat, wenn einer der Dienste langsam antwortet. „Retry entire sync if fails“ ist standardmäßig auf 3 gesetzt, was vorübergehende Netzwerkfehler abfängt.
+Starten Sie den Job und verfolgen Sie ihn im Tab Transferring, der Fortschritt, Geschwindigkeit und Dateianzahl anzeigt. Erhöhen Sie bei einer großen Bibliothek in Schritt 2 die Anzahl der Dateiübertragungen, halten Sie die Anzahl der Equality-Checker aber moderat, wenn einer der Dienste langsam antwortet. „Retry the entire operation if it fails this many times“ ist standardmäßig auf 3 gesetzt, was vorübergehende Netzwerkfehler abfängt.
 
 Ist die Bibliothek für eine Sitzung zu groß, speichern Sie den Job im Job Manager und führen Sie ihn später erneut aus. Ein Copy-Job überträgt nur fehlende oder abweichende Dateien, sodass ein zweiter Durchlauf dort weitermacht, wo der erste aufgehört hat.
 

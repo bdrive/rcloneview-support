@@ -41,7 +41,7 @@ Long-running cloud jobs rarely finish while you are sitting in front of the scre
 
 Desktop popups are useful while you are at your machine, but they disappear the moment you walk away. Telegram notifications solve a different problem: they follow you. Whether you are away from your desk, traveling, or simply working in another app on another device, a Telegram message lands the same way a text message would.
 
-This matters most for unattended workflows — nightly backups, scheduled syncs between a NAS and cloud storage, or large one-off migrations kicked off before you leave the office. Unlike mount-only tools, RcloneView also syncs and compares folders on the FREE license, and pairing that with a mobile alert channel means you can trust background jobs to run without babysitting them.
+This matters most for unattended workflows — nightly backups, scheduled syncs between a NAS and cloud storage, or large one-off migrations kicked off before you leave the office. Unlike mount-only tools, RcloneView also syncs and compares folders on the FREE license, and pairing that with a mobile alert channel means you can trust background jobs to run without babysitting them. Scheduled jobs and the Telegram bot (Remote Control) are PLUS features, included in the 14-day free trial.
 
 <img src="/support/images/en/blog/new-remote.png" alt="RcloneView remote and job configuration screen" class="img-large img-center" />
 

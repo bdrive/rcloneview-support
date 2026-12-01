@@ -50,6 +50,8 @@ Saat Anda sedang bepergian—melakukan perjalanan, memotret, bekerja jarak jauh,
 | **Amazon S3 / Wasabi / R2** | Pencadangan lokal dari object storage | Developer, arsiparis |
 | **Proton Drive** | Mirror lokal terenkripsi | Profesional yang peduli privasi |
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 > Dengan RcloneView, Anda dapat memperlakukan **external drive** Anda seperti ruang kerja lain—jelajahi, bandingkan, dan sinkronkan secara berdampingan.
 
 <!-- Obsidian note: CTA 컴포넌트 -->

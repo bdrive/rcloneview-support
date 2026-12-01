@@ -41,6 +41,8 @@ Proton Drive est réputé pour sa confidentialité et son chiffrement de bout en
 
 Avant de déplacer des fichiers, évaluez ce que vous avez : structure des dossiers, permissions de partage, historique des versions et contrôles d'accès. RcloneView conserve les métadonnées et les horodatages pendant la migration. Certaines fonctionnalités comme le chiffrement de bout en bout de Proton Drive ne seront pas conservées—prévoyez plutôt le modèle de sécurité de OneDrive.
 
+> **Mise en garde concernant Proton Drive :** le backend rclone pour Proton Drive est expérimental. Il peut cesser de fonctionner ou changer lorsque Proton met à jour son service : conservez donc une copie séparée de vos fichiers importants et vérifiez les résultats (par exemple avec Compare) avant de vous fier à un transfert.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and OneDrive as remotes in RcloneView" class="img-large img-center" />
 
 ## Configurer Proton Drive et OneDrive

@@ -45,6 +45,8 @@ Proton Drive offers end-to-end encrypted storage as part of the Proton ecosystem
 - **Hybrid privacy** — Sensitive files on Proton Drive, shared files on Google Drive.
 - **Archive** — Move old Proton Drive files to cheaper storage (B2, S3 Glacier).
 
+> **Proton Drive caution:** The rclone backend for Proton Drive is experimental. It may break or change when Proton updates its service, so keep a separate copy of important files and check the results (for example with Compare) before you rely on a transfer.
+
 ## Setting Up Proton Drive in RcloneView
 
 ### Add Proton Drive as a remote

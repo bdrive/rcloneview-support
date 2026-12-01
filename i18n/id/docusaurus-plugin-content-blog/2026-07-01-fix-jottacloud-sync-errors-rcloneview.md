@@ -53,7 +53,7 @@ Error sinkronisasi tidak selalu berupa kegagalan yang jelas — terkadang job se
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Using Folder Compare to verify Jottacloud files after a sync error in RcloneView" class="img-large img-center" />
 
-Pengaturan retry juga penting di sini: membiarkan "Retry entire sync if fails" pada nilai default 3 memberi kesempatan bagi gangguan koneksi Jottacloud yang sifatnya sementara untuk pulih secara otomatis sebelum Anda perlu turun tangan secara manual.
+Pengaturan retry juga penting di sini: membiarkan "Retry the entire operation if it fails this many times" pada nilai default 3 memberi kesempatan bagi gangguan koneksi Jottacloud yang sifatnya sementara untuk pulih secara otomatis sebelum Anda perlu turun tangan secara manual.
 
 ## Memulai
 

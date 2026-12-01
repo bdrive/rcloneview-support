@@ -47,7 +47,7 @@ Jika error muncul tepat di awal tugas, biasanya itu adalah masalah otorisasi. Ji
 
 ## Melakukan Autentikasi Ulang dan Menyesuaikan Perilaku Retry
 
-Ketika sesi HiDrive kedaluwarsa, menambahkan kembali remote melalui Remote Manager dan menyelesaikan login browser lagi akan memulihkan koneksi tanpa menghapus konfigurasi tugas yang sudah ada. Setelah terhubung kembali, kunjungi ulang **Step 2: Advanced Settings** pada wizard sinkronisasi dan pastikan **Retry entire sync if fails** diatur di atas 1 — nilai default 3 akan otomatis mencoba ulang tugas yang gagal alih-alih membiarkannya macet dalam status error.
+Ketika sesi HiDrive kedaluwarsa, menambahkan kembali remote melalui Remote Manager dan menyelesaikan login browser lagi akan memulihkan koneksi tanpa menghapus konfigurasi tugas yang sudah ada. Setelah terhubung kembali, kunjungi ulang **Step 2: Advanced Settings** pada wizard sinkronisasi dan pastikan **Retry the entire operation if it fails this many times** diatur di atas 1 — nilai default 3 akan otomatis mencoba ulang tugas yang gagal alih-alih membiarkannya macet dalam status error.
 
 Untuk folder dengan banyak file kecil, turunkan juga **Number of equality checkers** menjadi 4 atau lebih rendah, karena backend yang lebih lambat seperti HiDrive dapat mengalami timeout saat RcloneView memeriksa terlalu banyak file secara bersamaan. Mengaktifkan perbandingan **checksum** alih-alih hanya mengandalkan waktu modifikasi juga mencegah error "file berubah" positif palsu yang memicu pengunggahan ulang yang tidak perlu.
 

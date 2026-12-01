@@ -54,7 +54,7 @@ import RvCta from '@site/src/components/RvCta';
 | **內建終端機** | 有（v1.1） | 無 |
 | **App 鎖定** | 有 | 無 |
 | **平台** | Windows、macOS、Linux | Windows、macOS |
-| **價格** | 免費 + 專業版方案 | 免費（贊助制） |
+| **價格** | FREE 授權；排程等 PLUS 功能需要 PLUS（14 天試用） | 免費（贊助制） |
 
 ## Cyberduck 的優勢
 

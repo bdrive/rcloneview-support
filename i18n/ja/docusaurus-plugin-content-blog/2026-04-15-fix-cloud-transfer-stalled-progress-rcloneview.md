@@ -60,7 +60,7 @@ S3互換バックエンドへの特定の大きなファイルで停止が繰り
 
 ## 今後の停止を防ぐ
 
-ジョブ設定のリトライ回数(Step 2: Advanced Settings > **Retry entire sync if fails**)を3回以上に設定してください。これにより、一時的なネットワーク問題が即座のジョブ失敗ではなく自動リトライを引き起こすようになります。低速または不安定な接続(VPN、モバイルホットスポットなど)での転送では、**Number of file transfers**(同時転送数)を減らすことで、回線上の競合を軽減できます。
+ジョブ設定のリトライ回数(Step 2: Advanced Settings > **Retry the entire operation if it fails this many times**)を3回以上に設定してください。これにより、一時的なネットワーク問題が即座のジョブ失敗ではなく自動リトライを引き起こすようになります。低速または不安定な接続(VPN、モバイルホットスポットなど)での転送では、**Number of file transfers**(同時転送数)を減らすことで、回線上の競合を軽減できます。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Job history showing recovered transfers after stall resolution in RcloneView" class="img-large img-center" />
 

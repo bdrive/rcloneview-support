@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > Die Stapelverarbeitungsfunktion von RcloneView ermöglicht es Ihnen, Cloud-Aufgaben zu verketten — Ordner erstellen, Dateien kopieren, synchronisieren, verifizieren, verschieben und bereinigen — zu einem einzigen automatisierten Workflow, der von Anfang bis Ende durchläuft.
 
-Die meisten Cloud-Verwaltungsaufgaben sind keine einstufigen Vorgänge. Ein typischer Dateiverarbeitungs-Workflow könnte das Erstellen eines Staging-Ordners, das Kopieren von Quelldateien hinein, das Ausführen einer Synchronisation zu einem Produktions-Bucket, die Verifizierung der Übertragung und das anschließende Entfernen der Staging-Inhalte umfassen. Jeden Schritt manuell nacheinander auszuführen ist mühsam und fehleranfällig. Die Stapelverarbeitungsfunktion (Beta) von RcloneView automatisiert genau diese Art von mehrstufigem Workflow, indem sie Operationen in einer definierten Reihenfolge mit Variablen-Weiterleitung zwischen den Schritten verkettet.
+Die meisten Cloud-Verwaltungsaufgaben sind keine einstufigen Vorgänge. Ein typischer Dateiverarbeitungs-Workflow könnte das Erstellen eines Staging-Ordners, das Kopieren von Quelldateien hinein, das Ausführen einer Synchronisation zu einem Produktions-Bucket, die Verifizierung der Übertragung und das anschließende Entfernen der Staging-Inhalte umfassen. Jeden Schritt manuell nacheinander auszuführen ist mühsam und fehleranfällig. Die Stapelverarbeitungsfunktion (PLUS) von RcloneView automatisiert genau diese Art von mehrstufigem Workflow, indem sie Operationen in einer definierten Reihenfolge mit Variablen-Weiterleitung zwischen den Schritten verkettet.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -79,9 +79,9 @@ Die schrittweise Fortschrittsverfolgung zeigt an, welcher Schritt gerade ausgef�
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Monitoring batch operation step-by-step progress in RcloneView" class="img-large img-center" />
 
-## Wichtiger Hinweis: Beta-Status
+## Wichtiger Hinweis: PLUS-Funktion
 
-Die Stapelverarbeitung ist eine Beta-Funktion in RcloneView. Während die Kernfunktionalität bestätigt und in der Anwendung verfügbar ist, kann die Stabilität bei komplexen mehrstufigen Workflows variieren. Testen Sie Stapel-Workflows gründlich in Nicht-Produktionsumgebungen, bevor Sie sie für kritische Datenpipelines einsetzen.
+Die Stapelverarbeitung (in der App: Batch Jobs) hat mit RcloneView 1.7 den Beta-Status verlassen und ist jetzt eine PLUS-Funktion; mit der FREE-Lizenz können Sie sie 7 Tage lang testen. Wie bei jeder Automatisierung sollten Sie Batch-Workflows gründlich in Nicht-Produktionsumgebungen testen, bevor Sie sie für kritische Datenpipelines einsetzen.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Reviewing batch operation execution status in RcloneView" class="img-large img-center" />
 

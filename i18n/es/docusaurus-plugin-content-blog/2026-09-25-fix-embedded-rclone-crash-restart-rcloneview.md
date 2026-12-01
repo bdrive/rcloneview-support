@@ -46,7 +46,7 @@ RcloneView monta Y sincroniza más de 90 proveedores desde una sola ventana, en 
 
 ## Reiniciar el proceso integrado
 
-Ve a la pestaña Settings > Embedded Rclone y usa el control de reinicio que hay ahí — esto vuelve a lanzar el binario incluido sin necesidad de cerrar y reabrir RcloneView. Cualquier trabajo que estuviera en medio de una transferencia cuando ocurrió el bloqueo aparecerá como Errored en Job History en lugar de Completed, así que revísalo después y vuelve a ejecutar lo que no haya terminado; el ajuste Retry entire sync if fails de RcloneView (que se encuentra en el paso Advanced Settings de cada trabajo) ayuda a absorber automáticamente este tipo de interrupciones en ejecuciones futuras.
+Ve a la pestaña Settings > Embedded Rclone y usa el control de reinicio que hay ahí — esto vuelve a lanzar el binario incluido sin necesidad de cerrar y reabrir RcloneView. Cualquier trabajo que estuviera en medio de una transferencia cuando ocurrió el bloqueo aparecerá como Errored en Job History en lugar de Completed, así que revísalo después y vuelve a ejecutar lo que no haya terminado; el ajuste Retry the entire operation if it fails this many times de RcloneView (que se encuentra en el paso Advanced Settings de cada trabajo) ayuda a absorber automáticamente este tipo de interrupciones en ejecuciones futuras.
 
 Si los reinicios siguen fallando, comprueba la ruta del binario de rclone en Settings > Embedded Rclone > Local Rclone location. Una ruta que apunte a un binario movido, eliminado o puesto en cuarentena por un antivirus impedirá que el proceso se inicie incluso después de pulsar reiniciar.
 
@@ -62,7 +62,7 @@ Confirma también que el campo Global Rclone Flags de la misma sección de ajust
 
 ## Recurrir a una instancia de rclone externa
 
-Si el motor integrado sigue bloqueándose en una máquina concreta — algo habitual en hardware con recursos limitados —, puedes hacer que RcloneView apunte a una instancia de rclone externa en su lugar. Ejecuta `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` desde una terminal, y luego añádela en Settings > Connect Manager > New Connection usando esa dirección y esas credenciales. Esto desacopla el ciclo de vida del proceso de rclone de la aplicación RcloneView, de modo que un problema de la interfaz gráfica no pueda tumbar tu motor de transferencia, y viceversa.
+Si el motor integrado sigue bloqueándose en una máquina concreta — algo habitual en hardware con recursos limitados —, puedes hacer que RcloneView apunte a una instancia de rclone externa en su lugar. Ejecuta `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` desde una terminal, y luego añádela en Settings > Rclone Connections > New Connection usando esa dirección y esas credenciales. Esto desacopla el ciclo de vida del proceso de rclone de la aplicación RcloneView, de modo que un problema de la interfaz gráfica no pueda tumbar tu motor de transferencia, y viceversa.
 
 ## Primeros pasos
 

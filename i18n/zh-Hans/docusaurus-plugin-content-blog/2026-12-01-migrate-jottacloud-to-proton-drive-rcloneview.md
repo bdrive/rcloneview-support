@@ -40,6 +40,8 @@ import RvCta from '@site/src/components/RvCta';
 
 打开 **Remote** 选项卡并点击 **New Remote**,先添加 Jottacloud,按照账户提示操作。然后添加 Proton Drive:它使用你的 Proton 邮箱和密码,如果账户启用了双重身份验证,还可以选择输入 2FA 验证码。Proton Drive 支持需要 rclone v1.69 或更高版本——RcloneView 自带的 embedded rclone 满足这一要求,你可以在底部栏查看版本。
 
+> **Proton Drive 注意事项：** Proton Drive 的 rclone 后端仍处于实验阶段（experimental）。当 Proton 更新其服务时，它可能会失效或发生变化，因此请为重要文件另存一份副本，并在依赖某次传输之前先检查结果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Jottacloud and Proton Drive remotes in RcloneView" class="img-large img-center" />
 
 保存两个远程后,在两个 Explorer 面板中打开它们。对 Jottacloud 的顶级文件夹使用 **Get Size**,查看需要迁移的数据量,并在 Proton Drive 中创建一个目标文件夹,例如 `Jottacloud-Import`,让迁移的内容与已有内容分开。
@@ -54,7 +56,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 调整并运行传输
 
-在 Step 2(Advanced Settings)中,如果遇到错误或速度变慢,可以考虑降低文件传输数和 equality checker 数;RcloneView 建议对较慢的后端使用 4 个或更少的 equality checker。将 **Retry entire sync if fails** 保留为默认值 3,这样临时错误不会导致作业结束。Step 3 可让你跳过 `.tmp` 文件等杂项,或按大小限制文件。
+在 Step 2(Advanced Settings)中,如果遇到错误或速度变慢,可以考虑降低文件传输数和 equality checker 数;RcloneView 建议对较慢的后端使用 4 个或更少的 equality checker。将 **Retry the entire operation if it fails this many times** 保留为默认值 3,这样临时错误不会导致作业结束。Step 3 可让你跳过 `.tmp` 文件等杂项,或按大小限制文件。
 
 运行作业并在 **Transferring** 选项卡中查看进度。大型资料库拆分为多个作业(每个顶级文件夹一个)会更容易管理,这样每个作业完成后都可以单独检查。
 

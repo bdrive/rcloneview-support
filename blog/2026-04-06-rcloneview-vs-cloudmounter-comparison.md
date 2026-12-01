@@ -32,7 +32,7 @@ import RvCta from '../src/components/RvCta';
 
 # RcloneView vs CloudMounter: Multi-Cloud Mounting and File Management Compared
 
-> CloudMounter is a polished macOS/Windows tool for mounting cloud drives. RcloneView goes further with sync, transfers, scheduling, and 70+ provider support — all for free.
+> CloudMounter is a polished macOS/Windows tool for mounting cloud drives. RcloneView goes further with sync, transfers, and 70+ provider support on its FREE license, plus job scheduling with PLUS.
 
 CloudMounter by Eltima (now part of Electronic Team) has earned a strong reputation among macOS users who want to mount cloud storage as local drives without syncing everything to disk. RcloneView takes a different philosophy: rather than just mounting, it provides a complete cloud file management platform built on rclone's engine. This comparison helps you understand when each tool makes sense.
 
@@ -55,7 +55,7 @@ CloudMounter by Eltima (now part of Electronic Team) has earned a strong reputat
 | **Real-time transfer monitoring** | Yes | No |
 | **Finder/Explorer integration** | Via mount | Native Finder integration |
 | **Platforms** | Windows, macOS, Linux | macOS, Windows |
-| **Pricing** | Free | $44.99 one-time or $29.99/year subscription |
+| **Pricing** | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | $44.99 one-time or $29.99/year subscription |
 | **Backend** | rclone (open source) | Proprietary |
 
 ## Mounting Capabilities
@@ -96,7 +96,7 @@ RcloneView includes a full two-pane file manager where you can browse two differ
 
 CloudMounter is a paid product. Eltima offers either a one-time purchase at $44.99 or an annual subscription at $29.99/year. The Setapp subscription bundle also includes CloudMounter for macOS users. There is no free tier beyond a limited trial.
 
-RcloneView is completely free with no feature restrictions, no device limits, and no subscription requirements. For teams or users managing multiple machines, this difference compounds quickly.
+RcloneView's FREE license covers mounting, sync, transfers, and folder compare with no subscription required; automation such as job scheduling needs a PLUS license. For teams or users managing multiple machines, this difference compounds quickly.
 
 ## Cross-Platform Support
 
@@ -136,13 +136,12 @@ RcloneView includes built-in job scheduling with support for recurring sync, cop
 3. **Mount drives** from the Mount Manager or the remote explorer.
 4. **Transfer and sync** files between clouds with real-time progress tracking.
 
-If mounting is all you need and you live on macOS, CloudMounter is a capable tool. If you need a broader cloud management platform with sync, scheduling, encryption, and 70+ providers, RcloneView covers far more ground — for free.
+If mounting is all you need and you live on macOS, CloudMounter is a capable tool. If you need a broader cloud management platform with sync, encryption, and 70+ providers, RcloneView covers far more ground on its FREE license, with job scheduling available on PLUS.
 
 ---
 
 **Related Guides:**
 
-- [RcloneView vs NetDrive](https://rcloneview.com/support/blog/rcloneview-vs-netdrive-comparison)
 - [RcloneView vs FreeFileSync](https://rcloneview.com/support/blog/rcloneview-vs-freefilesync-comparison)
 - [RcloneView vs GoodSync](https://rcloneview.com/support/blog/rcloneview-vs-goodsync-comparison)
 

@@ -47,7 +47,7 @@ Mega는 이메일과 비밀번호로 연결합니다. 작업이 첫 단계에서
 
 ## 작업의 동시 처리 수 낮추기
 
-백엔드에서 오류가 나기 시작할 때는 과도한 병렬 부하가 흔한 원인으로 의심됩니다. 작업을 편집하고 2단계 Advanced Settings를 여세요. **Number of file transfers**를 낮추고, 느린 백엔드라면 **Number of equality checkers**를 4 이하로 설정합니다. 일시적인 실패에 다시 기회를 주도록 **Retry entire sync if fails**는 기본값인 3으로 유지하세요.
+백엔드에서 오류가 나기 시작할 때는 과도한 병렬 부하가 흔한 원인으로 의심됩니다. 작업을 편집하고 2단계 Advanced Settings를 여세요. **Number of file transfers**를 낮추고, 느린 백엔드라면 **Number of equality checkers**를 4 이하로 설정합니다. 일시적인 실패에 다시 기회를 주도록 **Retry the entire operation if it fails this many times**는 기본값인 3으로 유지하세요.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="RcloneView에서 작업 고급 설정 편집하기" class="img-large img-center" />
 

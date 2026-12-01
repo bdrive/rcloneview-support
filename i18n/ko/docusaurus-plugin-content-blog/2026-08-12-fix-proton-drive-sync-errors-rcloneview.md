@@ -39,6 +39,8 @@ Proton Drive는 브라우저 OAuth 흐름이 아니라 이메일, 비밀번호, 
 
 Proton Drive 리모트 연결이 실패하면 먼저 Remote Manager에 입력된 이메일과 비밀번호를 다시 확인하세요 — OAuth 제공업체와 달리 브라우저 재로그인으로 대체할 방법이 없으므로, Proton 비밀번호가 변경되면 리모트를 수정하기 전까지 조용히 끊어진 상태로 남습니다. Proton 계정에서 2단계 인증이 활성화되어 있다면 코드를 신속하게 입력해야 합니다. 2FA 코드는 빠르게 만료되며, 만료된 코드는 잘못된 비밀번호와 동일한 일반적인 인증 오류를 발생시킵니다.
 
+> **Proton Drive 주의:** Proton Drive용 rclone 백엔드는 실험적(experimental) 기능입니다. Proton이 서비스를 변경하면 동작하지 않거나 동작 방식이 바뀔 수 있으므로, 중요한 파일은 별도 사본을 보관하고 전송 결과를 (예: Compare로) 확인한 뒤에 사용하세요.
+
 <img src="/support/images/en/blog/new-remote.png" alt="RcloneView Remote Manager에서 Proton Drive 자격 증명 편집하기" class="img-large img-center" />
 
 RcloneView는 Windows, macOS, Linux에서 동일한 창으로 Proton Drive를 마운트하고 동기화하므로, 자격 증명을 한 번 수정하면 플랫폼별로 다시 구성할 필요 없이 해당 리모트를 설정한 모든 곳에 적용됩니다.

@@ -46,7 +46,7 @@ RcloneView melakukan mount DAN sinkronisasi lebih dari 90 penyedia dari satu jen
 
 ## Merestart Proses Bawaan
 
-Buka tab Settings > Embedded Rclone dan gunakan kontrol restart di sana — ini akan menjalankan ulang binary bawaan tanpa perlu menutup dan membuka kembali RcloneView itu sendiri. Pekerjaan mana pun yang sedang dalam proses transfer saat crash terjadi akan ditampilkan sebagai Errored di Job History, bukan Completed, jadi periksa setelahnya dan jalankan ulang apa pun yang belum selesai; pengaturan Retry entire sync if fails milik RcloneView (terdapat pada langkah Advanced Settings di setiap pekerjaan) membantu menyerap gangguan semacam ini secara otomatis pada eksekusi berikutnya.
+Buka tab Settings > Embedded Rclone dan gunakan kontrol restart di sana — ini akan menjalankan ulang binary bawaan tanpa perlu menutup dan membuka kembali RcloneView itu sendiri. Pekerjaan mana pun yang sedang dalam proses transfer saat crash terjadi akan ditampilkan sebagai Errored di Job History, bukan Completed, jadi periksa setelahnya dan jalankan ulang apa pun yang belum selesai; pengaturan Retry the entire operation if it fails this many times milik RcloneView (terdapat pada langkah Advanced Settings di setiap pekerjaan) membantu menyerap gangguan semacam ini secara otomatis pada eksekusi berikutnya.
 
 Jika restart terus gagal, periksa jalur binary rclone di Settings > Embedded Rclone > Local Rclone location. Jalur yang mengarah ke binary yang telah dipindahkan, dihapus, atau dikarantina oleh antivirus akan mencegah proses berjalan bahkan setelah mengklik restart.
 
@@ -62,7 +62,7 @@ Pastikan juga kolom Global Rclone Flags pada bagian pengaturan yang sama tidak b
 
 ## Beralih ke Instance Rclone Eksternal
 
-Jika mesin bawaan terus mengalami crash pada mesin tertentu — umum terjadi pada perangkat keras dengan sumber daya terbatas — Anda dapat mengarahkan RcloneView ke instance rclone eksternal sebagai gantinya. Jalankan `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` dari terminal, lalu tambahkan di Settings > Connect Manager > New Connection menggunakan alamat dan kredensial tersebut. Ini memisahkan siklus hidup proses rclone dari aplikasi RcloneView, sehingga masalah pada GUI tidak dapat mematikan mesin transfer Anda, dan sebaliknya.
+Jika mesin bawaan terus mengalami crash pada mesin tertentu — umum terjadi pada perangkat keras dengan sumber daya terbatas — Anda dapat mengarahkan RcloneView ke instance rclone eksternal sebagai gantinya. Jalankan `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` dari terminal, lalu tambahkan di Settings > Rclone Connections > New Connection menggunakan alamat dan kredensial tersebut. Ini memisahkan siklus hidup proses rclone dari aplikasi RcloneView, sehingga masalah pada GUI tidak dapat mematikan mesin transfer Anda, dan sebaliknya.
 
 ## Memulai
 

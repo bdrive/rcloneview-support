@@ -39,7 +39,7 @@ import RvCta from '@site/src/components/RvCta';
 
 基于计划的同步是 PLUS 或终身许可证专属的功能。FREE 许可证不启用 crontab 计划功能，在 FREE 许可证下保存的任务，其计划会被静默地设为非激活状态。查看 RcloneView 窗口底部的页脚栏——它会显示 "FREE License" 或 "PLUS License"，以及 rclone 版本和连接信息。
 
-如果许可证显示为 FREE 或已过期，请前往 **Help → Activate License**，重新输入你的电子邮箱和许可证密钥。折扣优惠券每个邮箱只能使用一次，因此使用相同优惠券重复激活不会延长订阅期——如果密钥在最近续订后仍显示无效，请联系支持团队。
+如果许可证显示为 FREE 或已过期，请前往 **Help → Register License Key**，重新输入你的电子邮箱和许可证密钥。折扣优惠券每个邮箱只能使用一次，因此使用相同优惠券重复激活不会延长订阅期——如果密钥在最近续订后仍显示无效，请联系支持团队。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Verifying a sync job is configured and ready to run in RcloneView" class="img-large img-center" />
 

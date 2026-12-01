@@ -51,7 +51,7 @@ Before you move anything, right-click your top-level pCloud folders and use **Ge
 
 For a small set of folders, drag them from the pCloud panel to the Koofr panel. Dragging between different remotes performs a **Copy**, so your pCloud originals stay untouched.
 
-For a full migration, create a job instead. Click **Sync** in the Home tab, pick the pCloud folder as source and a Koofr folder as destination, and give the job a name such as `pcloud-to-koofr`. In Advanced Settings, enable **checksum** if you want files compared by hash and size, and keep **Retry entire sync if fails** at its default of 3 so a dropped connection does not stop the run.
+For a full migration, create a job instead. Click **Sync** in the Home tab, pick the pCloud folder as source and a Koofr folder as destination, and give the job a name such as `pcloud-to-koofr`. In Advanced Settings, enable **checksum** if you want files compared by hash and size, and keep **Retry the entire operation if it fails this many times** at its default of 3 so a dropped connection does not stop the run.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Cloud-to-cloud transfer from pCloud to Koofr in RcloneView" class="img-large img-center" />
 

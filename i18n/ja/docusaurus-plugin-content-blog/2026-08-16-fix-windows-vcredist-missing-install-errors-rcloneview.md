@@ -53,13 +53,13 @@ Microsoftから最新のVisual C++ 2015-2022再頒布可能パッケージ(x64)�
 
 ## インストールを確認し、最初のリモートを接続する
 
-RcloneViewが開いたら、フッターバーで組み込みrcloneのバージョンと接続ステータスを確認してください — これはアプリが正しく起動し、rcloneがデフォルトのローカルアドレスで動作していることを確認するものです。そこから**New Remote**を使って最初のクラウドアカウントを接続します。マウント専用のツールとは異なり、RcloneViewは同期やフォルダ比較も行えます — FREEライセンスでも利用できるため、アップグレードなしで同じインストールでファイルの参照、マウント、転送のスケジュールが可能です。
+RcloneViewが開いたら、フッターバーで組み込みrcloneのバージョンと接続ステータスを確認してください — これはアプリが正しく起動し、rcloneがデフォルトのローカルアドレスで動作していることを確認するものです。そこから**New Remote**を使って最初のクラウドアカウントを接続します。マウント専用のツールとは異なり、RcloneViewは同期やフォルダ比較も行えます — FREEライセンスでも利用できるため、アップグレードなしで同じインストールでファイルの参照、マウント、転送が可能です(転送のスケジュールにはPLUSが必要です)。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="WindowsでMount Managerからクラウドリモートをマウント" class="img-large img-center" />
 
 ## 今後のインストール問題を避ける
 
-RcloneViewのWindowsおよびLinux版は自動更新されません — 自動更新は組み込みのSparkleアップデーターを持つmacOSのみです — そのため、Windowsユーザーはアプリ内更新チェックで通知を受けた際に、公式サイトから新しいバージョンを手動でダウンロードする必要があります。VC++再頒布可能パッケージをRcloneViewのバージョンとあわせて最新に保つことで、今後のアップデート後に起動失敗が繰り返されるのを防げます。
+RcloneViewのWindows版はアプリ内の自動アップデーターで自動更新されます(macOSは組み込みのSparkleアップデーターを使用) — 自動更新がないのはLinux版のみで、Linuxでは公式サイトから新しいバージョンを手動でダウンロードする必要があります。VC++再頒布可能パッケージをRcloneViewのバージョンとあわせて最新に保つことで、今後のアップデート後に起動失敗が繰り返されるのを防げます。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="RcloneViewインストール後に完了した同期ジョブを表示するJob History" class="img-large img-center" />
 

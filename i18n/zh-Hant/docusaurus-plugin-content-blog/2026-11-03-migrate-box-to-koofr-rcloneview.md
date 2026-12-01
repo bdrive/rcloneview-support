@@ -55,7 +55,7 @@ Box 帳號中通常包含比您想保留的檔案更多的內容。同步精靈�
 
 ## 執行傳輸並查看進度
 
-啟動工作，並在 Transferring 分頁中追蹤：進度、速度與檔案數量都會即時顯示。對於大型檔案庫，可在第 2 步增加檔案傳輸數量，但若任一後端回應較慢，請將 equality checkers 數量維持在適中程度。"Retry entire sync if fails" 預設為 3，有助於應對暫時性網路錯誤。
+啟動工作，並在 Transferring 分頁中追蹤：進度、速度與檔案數量都會即時顯示。對於大型檔案庫，可在第 2 步增加檔案傳輸數量，但若任一後端回應較慢，請將 equality checkers 數量維持在適中程度。"Retry the entire operation if it fails this many times" 預設為 3，有助於應對暫時性網路錯誤。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="在 Transferring 分頁中監控從 Box 到 Koofr 的傳輸" class="img-large img-center" />
 

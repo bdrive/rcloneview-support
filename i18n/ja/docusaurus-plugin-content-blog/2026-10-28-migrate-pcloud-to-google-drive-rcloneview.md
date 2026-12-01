@@ -50,7 +50,7 @@ RcloneView ではどちらのサービスも OAuth のブラウザーログイ�
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="RcloneView での pCloud から Google Drive へのクラウド間転送" class="img-large img-center" />
 
-Advanced Settings では、Number of file transfers を控えめな値から始めるのが無難です。Google Drive は API 制限を適用するため、同時実行数が非常に高いと再試行が発生することがあります。短いネットワーク切断でジョブが終了しないよう、"Retry entire sync if fails" は既定値の 3 のままにしておきます。
+Advanced Settings では、Number of file transfers を控えめな値から始めるのが無難です。Google Drive は API 制限を適用するため、同時実行数が非常に高いと再試行が発生することがあります。短いネットワーク切断でジョブが終了しないよう、"Retry the entire operation if it fails this many times" は既定値の 3 のままにしておきます。
 
 ## Dry Run、フィルター、モニタリング
 

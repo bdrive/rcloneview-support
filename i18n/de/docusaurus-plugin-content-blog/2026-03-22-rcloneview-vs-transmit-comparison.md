@@ -58,7 +58,7 @@ Die Konfigurationstiefe von RcloneView spricht fortgeschrittene Nutzer an. Power
 | **GUI-Qualität** | Premium, minimalistisch | Funktionsreich, konfigurierbar |
 | **Batch-Übertragungen** | Einfache Mehrfachdateiauswahl | Erweiterte Job-Planung |
 | **Parallele Streams** | Begrenzt | Volle Kontrolle |
-| **Preise** | 45 USD, einmalig | Einzellizenz, alle Geräte |
+| **Preise** | 45 USD, einmalig | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) |
 | **Open Source** | Nein | Ja (rclone) |
 | **Lernkurve** | Flach | Moderat |
 | **Team-Zusammenarbeit** | Kosten pro Lizenz | Einmaliger Kauf |

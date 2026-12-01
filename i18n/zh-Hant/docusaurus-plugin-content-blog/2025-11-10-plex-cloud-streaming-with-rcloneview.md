@@ -79,7 +79,7 @@ Plex 會掃描一個本機路徑（例如 Windows 上的 `X:\Movies`，或 macOS
 4. 為 Plex 配置快取
 
 - 在掛載對話框的進階選項中，將 **Cache mode** 設為 `full`，以獲得最佳的 Plex 相容性。
-- 可選擇性設定 **Cache max size**（例如 10–50 GB）與 **Dir cache time**。
+- 可選擇性設定 **Maximum cache size**（例如 10–50 GB）與 **Folder listing cache time**。
 - 您也可以在內建 Rclone → **Global Rclone Flags** 中調整全域參數，例如 `--vfs-read-ahead`。參見：/support/howto/rcloneview-basic/general-settings
 
 5. 掛載並驗證

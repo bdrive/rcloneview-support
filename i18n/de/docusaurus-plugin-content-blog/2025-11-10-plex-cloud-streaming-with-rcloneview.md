@@ -79,7 +79,7 @@ Cloud verbinden, Mount erstellen und Plex darauf verweisen. Das war's.
 4. Cache für Plex konfigurieren
 
 - Setzen Sie im Mount-Dialog unter Advanced Options den **Cache mode** für beste Plex-Kompatibilität auf `full`.
-- Legen Sie optional **Cache max size** (z. B. 10–50 GB) und **Dir cache time** fest.
+- Legen Sie optional **Maximum cache size** (z. B. 10–50 GB) und **Folder listing cache time** fest.
 - Sie können außerdem globale Flags wie `--vfs-read-ahead` unter Embedded Rclone → **Global Rclone Flags** anpassen. Siehe: /support/howto/rcloneview-basic/general-settings
 
 5. Einbinden und überprüfen

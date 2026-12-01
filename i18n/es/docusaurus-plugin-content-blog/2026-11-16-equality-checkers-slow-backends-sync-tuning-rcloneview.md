@@ -62,7 +62,7 @@ El almacenamiento de objetos compatible con S3, como Amazon S3, Wasabi o Cloudfl
 
 ## Mide el cambio con Dry Run y Job History
 
-Cambia un ajuste cada vez. Ejecuta un Dry Run para confirmar el alcance del trabajo, luego lanza la sincronización y abre Job History, que registra Time Spent, Status y el número de archivos de cada ejecución. Comparar dos ejecuciones del mismo trabajo con valores de checkers diferentes muestra si el cambio ayudó. Si el ajuste de reintento (**Retry entire sync if fails**, predeterminado 3) se activa continuamente, es otra señal de que el backend necesita menos solicitudes en paralelo.
+Cambia un ajuste cada vez. Ejecuta un Dry Run para confirmar el alcance del trabajo, luego lanza la sincronización y abre Job History, que registra Time Spent, Status y el número de archivos de cada ejecución. Comparar dos ejecuciones del mismo trabajo con valores de checkers diferentes muestra si el cambio ayudó. Si el ajuste de reintento (**Retry the entire operation if it fails this many times**, predeterminado 3) se activa continuamente, es otra señal de que el backend necesita menos solicitudes en paralelo.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Comparing sync run durations in RcloneView Job History after changing the checker count" class="img-large img-center" />
 

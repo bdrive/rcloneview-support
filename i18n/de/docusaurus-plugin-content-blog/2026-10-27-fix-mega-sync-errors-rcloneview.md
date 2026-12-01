@@ -47,7 +47,7 @@ Sie können auch im integrierten Terminal-Tab mit `rclone about "mymega:"` teste
 
 ## Parallelität im Job reduzieren
 
-Hohe parallele Last ist ein häufiger Verdächtiger, wenn ein Backend Fehler meldet. Bearbeiten Sie den Job und öffnen Sie Schritt 2, Advanced Settings. Senken Sie **Number of file transfers** und setzen Sie **Number of equality checkers** bei einem langsamen Backend auf 4 oder weniger. Belassen Sie **Retry entire sync if fails** beim Standardwert 3, damit vorübergehende Fehler eine weitere Chance erhalten.
+Hohe parallele Last ist ein häufiger Verdächtiger, wenn ein Backend Fehler meldet. Bearbeiten Sie den Job und öffnen Sie Schritt 2, Advanced Settings. Senken Sie **Number of file transfers** und setzen Sie **Number of equality checkers** bei einem langsamen Backend auf 4 oder weniger. Belassen Sie **Retry the entire operation if it fails this many times** beim Standardwert 3, damit vorübergehende Fehler eine weitere Chance erhalten.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Erweiterte Job-Einstellungen in RcloneView bearbeiten" class="img-large img-center" />
 

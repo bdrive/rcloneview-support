@@ -46,7 +46,7 @@ RemoteタブからMount Managerを開き、マウントを編集します。キ�
 
 ## キャッシュサイズとディレクトリ時間の設定
 
-キャッシュ最大サイズのデフォルトは-1で、サイズ制限なしを意味し、小さなディスクを埋めてしまう可能性があります。空き容量に合った上限を設定し、cache max ageでキャッシュデータの有効期間を制御します。Dir cache timeはフォルダ一覧を記憶する期間を制御します。値を長くすると繰り返しのフォルダ参照が減りますが、他のユーザーによる変更が反映されるまで時間がかかります。
+Maximum cache sizeは既定で空欄(rcloneの既定値でサイズ制限なし)のため、小さなディスクを埋めてしまう可能性があります。空き容量に合った上限(例: `20G`)を設定し、Cache retention timeでキャッシュデータの有効期間を制御します。Folder listing cache timeはフォルダ一覧を記憶する期間を制御します。値を長くすると繰り返しのフォルダ参照が減りますが、他のユーザーによる変更が反映されるまで時間がかかります。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Explorerツールバーからリモートフォルダをマウント" class="img-large img-center" />
 
@@ -64,8 +64,8 @@ RemoteタブからMount Managerを開き、マウントを編集します。キ�
 
 1. **RcloneViewをダウンロード** [rcloneview.com](https://rcloneview.com/src/download.html)してください。
 2. Mount Managerを開き、遅いドライブをアンマウントして、Editをクリックします。
-3. 読み取り中心の作業ではキャッシュモードをfullに切り替え、キャッシュ最大サイズを設定します。
-4. 閲覧が遅い場合はdir cache timeを長くし、Saveして再度マウントします。
+3. 読み取り中心の作業ではキャッシュモードをfullに切り替え、Maximum cache sizeを設定します。
+4. 閲覧が遅い場合はFolder listing cache timeを長くし、Saveして再度マウントします。
 
 作業スタイルに合わせてキャッシュ設定を調整すれば、マウントしたクラウドドライブをワークフローに必要な形で使えます。
 

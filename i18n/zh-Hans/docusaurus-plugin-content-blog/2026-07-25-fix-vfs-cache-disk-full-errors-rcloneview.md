@@ -54,7 +54,7 @@ RcloneView 可以在同一个窗口中挂载并同步 90 多个服务商,覆盖 
 
 ## 设置缓存最大大小和最大有效期
 
-除了缓存模式本身,RcloneView 还允许你通过缓存最大大小(以字节为单位,-1 表示无限制)和缓存最大有效期来限制缓存,后者控制缓存数据在被清除之前的有效时长。设置一个明显低于可用磁盘空间的具体最大大小,即使在 "full" 模式下,也能防止单次大规模读取会话耗尽整个驱动器。如果你处理的文件在其他地方经常变动,可以搭配更短的最大有效期。
+除了缓存模式本身,RcloneView 还允许你通过Maximum cache size(大小格式如 `10G`,留空则为 rclone 默认值,即无限制)和 Cache retention time来限制缓存,后者控制缓存数据在被清除之前的有效时长。设置一个明显低于可用磁盘空间的具体最大大小,即使在 "full" 模式下,也能防止单次大规模读取会话耗尽整个驱动器。如果你处理的文件在其他地方经常变动,可以搭配更短的最大有效期。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Setting cache max size and cache max age for a mount in RcloneView" class="img-large img-center" />
 

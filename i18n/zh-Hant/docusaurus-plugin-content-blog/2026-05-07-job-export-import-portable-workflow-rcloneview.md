@@ -55,7 +55,7 @@ import RvCta from '@site/src/components/RvCta';
 
 對於管理多個雲端目的地的團隊來說，同步任務設定的一致性至關重要。如果每位團隊成員都各自手動設定任務，過濾規則或目的地路徑上的差異可能導致檔案遺漏或意外覆寫。透過維護一份主要任務匯出檔案，並將其匯入所有團隊機器，您可以確保每個人執行的都是完全相同的工作流程。
 
-匯出／匯入功能也可作為同步設定的輕量級災難復原機制。如果需要重新安裝 RcloneView 或更換機器，復原整套工作流程只需兩個步驟：匯入 rclone 遠端設定，以及匯入任務 JSON。RcloneView 的匯出／匯入功能在免費方案中即可使用——此功能不需要 PLUS 授權。
+匯出／匯入功能也可作為同步設定的輕量級災難復原機制。如果需要重新安裝 RcloneView 或更換機器，復原整套工作流程只需兩個步驟：匯入 rclone 遠端設定，以及匯入任務 JSON。自 RcloneView 1.7 起，任務匯出／匯入是 PLUS 功能；FREE 授權使用者可試用 7 天。
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Standardized sync jobs shared across team machines in RcloneView" class="img-large img-center" />
 

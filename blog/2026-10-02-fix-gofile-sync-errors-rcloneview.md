@@ -55,7 +55,7 @@ For deeper detail, enable rclone logging under Settings > Embedded Rclone, set t
 
 ## Isolate Upload Failures With a Dry Run
 
-If only some files fail, run a Dry Run first. It lists what would be copied or deleted without changing anything, so you can confirm the source and destination are what you expect. Then lower the number of file transfers in Step 2 of the sync wizard and keep "Retry entire sync if fails" at its default of 3. Fewer parallel transfers often clears intermittent upload errors.
+If only some files fail, run a Dry Run first. It lists what would be copied or deleted without changing anything, so you can confirm the source and destination are what you expect. Then lower the number of file transfers in Step 2 of the sync wizard and keep "Retry the entire operation if it fails this many times" at its default of 3. Fewer parallel transfers often clears intermittent upload errors.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Running a Gofile sync job after adjusting transfer settings in RcloneView" class="img-large img-center" />
 

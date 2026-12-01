@@ -39,7 +39,7 @@ Selectel Object Storage diakses melalui protokol kompatibel S3 milik rclone, yan
 
 ## Menghubungkan Selectel sebagai Remote yang Kompatibel dengan S3
 
-Menambahkan Selectel di RcloneView mengikuti alur input kredensial yang sama seperti untuk layanan kompatibel S3 lainnya: buka tab Remote > New Remote, pilih opsi kompatibel S3, lalu masukkan Access Key ID, Secret Access Key, dan endpoint Selectel. Connect Manager juga memungkinkan RcloneView mengarah ke instance rclone eksternal, jika integrasi Selectel Anda sudah berjalan melalui daemon rclone bersama di server, alih-alih menggunakan rclone bawaan.
+Menambahkan Selectel di RcloneView mengikuti alur input kredensial yang sama seperti untuk layanan kompatibel S3 lainnya: buka tab Remote > New Remote, pilih opsi kompatibel S3, lalu masukkan Access Key ID, Secret Access Key, dan endpoint Selectel. Settings > Rclone Connections juga memungkinkan RcloneView mengarah ke instance rclone eksternal, jika integrasi Selectel Anda sudah berjalan melalui daemon rclone bersama di server, alih-alih menggunakan rclone bawaan.
 
 Setelah disimpan, remote tersebut muncul sebagai tab tersendiri di panel Explorer, berdampingan dengan penyimpanan cloud atau lokal lain yang sudah dikonfigurasi. Remote Alias dapat memperpendek path bucket yang bertingkat dalam menjadi nama singkat yang lebih mudah dijelajahi sehari-hari.
 

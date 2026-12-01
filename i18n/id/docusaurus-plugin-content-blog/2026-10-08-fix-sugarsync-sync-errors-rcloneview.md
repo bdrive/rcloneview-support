@@ -54,7 +54,7 @@ Untuk melihat pesan persis per file, buka Settings > Embedded Rclone, aktifkan l
 
 ## Turunkan Konkurensi dan Pratinjau Eksekusi Ulang
 
-Kegagalan upload yang terputus-putus sering mereda ketika lebih sedikit file yang dipindahkan sekaligus. Pada langkah 2 wizard sinkronisasi, kurangi jumlah transfer file dan atur equality checkers menjadi 4 atau kurang, sesuai panduan untuk backend yang lambat. Biarkan "Retry entire sync if fails" di angka 3 agar kegagalan sementara dicoba ulang hingga tiga kali.
+Kegagalan upload yang terputus-putus sering mereda ketika lebih sedikit file yang dipindahkan sekaligus. Pada langkah 2 wizard sinkronisasi, kurangi jumlah transfer file dan atur equality checkers menjadi 4 atau kurang, sesuai panduan untuk backend yang lambat. Biarkan "Retry the entire operation if it fails this many times" di angka 3 agar kegagalan sementara dicoba ulang hingga tiga kali.
 
 Sebelum menjalankan ulang, gunakan Dry Run untuk meninjau file yang akan disalin atau dihapus, sehingga percobaan ulang tidak memberi kejutan.
 

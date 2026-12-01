@@ -37,10 +37,10 @@ La mise en mémoire tampon de Plex a de multiples causes possibles : disques len
 | Symptôme | Cause probable | À vérifier dans RcloneView |
 | --- | --- | --- |
 | Mise en mémoire tampon après 30–60 secondes | Le cache ne contient pas le fichier entier ou le cache est sur un disque lent | Détails du montage → Mode de cache (**Full**) et **Taille max du cache** suffisamment grande sur SSD |
-| Mise en mémoire tampon lors du changement de chapitre | Les données mises en cache expirent trop vite | Options de montage avancées → **Âge max du cache** plus long et **Dir cache time** (5–15 minutes) |
+| Mise en mémoire tampon lors du changement de chapitre | Les données mises en cache expirent trop vite | Options de montage avancées → **Âge max du cache** plus long et **Folder listing cache time** (5–15 minutes) |
 | Lecture fluide en local mais blocages à distance | Goulot d'étranglement réseau/FAI | Vérifiez que le montage est sur un stockage rapide ; vérifiez le LAN/FAI. Utilisez le gestionnaire de montages pour vérifier qu'il reste monté. |
-| Lecture SD fonctionne mais 4K échoue | Taille de cache trop petite pour les gros fichiers ou chemin de montage modifié | Options avancées → Augmentez la **Taille max du cache** et conservez une **Target** fixe ou un **Mount to local path** pour Plex |
-| Les scans de bibliothèque bloquent Plex | Récupérations répétées des répertoires | Options avancées → **Dir cache time** (par ex. 5–15 minutes) ; planifiez les scans en dehors des heures d'affluence |
+| Lecture SD fonctionne mais 4K échoue | Taille de cache trop petite pour les gros fichiers ou chemin de montage modifié | Options avancées → Augmentez la **Taille max du cache** et conservez une **Mount location** fixe pour Plex |
+| Les scans de bibliothèque bloquent Plex | Récupérations répétées des répertoires | Options avancées → **Folder listing cache time** (par ex. 5–15 minutes) ; planifiez les scans en dehors des heures d'affluence |
 
 Si le montage est le goulot d'étranglement, la solution se trouve dans RcloneView.
 
@@ -51,10 +51,10 @@ Si le montage est le goulot d'étranglement, la solution se trouve dans RcloneVi
 1. Ajoutez votre distant cloud (Google Drive, Dropbox, Wasabi, S3, etc.) dans **Explorer → + New Remote**. Besoin d'un rappel ? Consultez [/support/howto/remote-storage-connection-settings/add-oath-online-login](/howto/remote-storage-connection-settings/add-oath-online-login).
 2. Ouvrez **Mount Manager → Add Mount**.
 3. Choisissez le dossier distant qui contient les médias (`gdrive-media:Movies`) et définissez un chemin de montage visible par Plex (lettre de lecteur sous Windows ou `/Volumes/CloudMovies` sous macOS/Linux).
-4. Laissez **Target** sur `Auto` sauf si Plex a besoin d'une lettre de lecteur fixe. Pour la verrouiller, choisissez une lettre (Windows) ou activez **Mount to local path** et pointez vers un dossier persistant (Linux/macOS).
+4. Laissez **Mount location** sur `Auto` sauf si Plex a besoin d'une lettre de lecteur fixe. Pour la verrouiller, choisissez une lettre (Windows) ou indiquez le chemin d'un dossier persistant (Linux/macOS).
 5. Dans **Advanced**, laissez **Mount type** sur `cmount` pour Windows ; n'utilisez `nfsmount` que si vous dépendez déjà de NFS sous Linux/macOS. Cochez **Network drive** sous Windows pour que le service Plex voie le montage. Utilisez **Allow other** sous Linux lorsque Plex s'exécute sous un autre utilisateur. Laissez **Read only** désactivé si vous ajoutez des fichiers ou des sous-titres via le montage.
-6. Sous **Cache mode**, choisissez **Full** (idéal pour Plex). Définissez **Cache max size**, **Cache max age** et **Dir cache time** dans la même boîte de dialogue pour garder les gros médias en cache.
-7. Activez **Auto start on launch** pour que les montages reviennent après un redémarrage du serveur.
+6. Sous **Cache mode**, choisissez **Full** (idéal pour Plex). Définissez **Maximum cache size**, **Cache retention time** et **Folder listing cache time** dans la même boîte de dialogue pour garder les gros médias en cache.
+7. Activez **Auto mount** (PLUS — inclus dans l'essai gratuit de 14 jours) pour que les montages reviennent après un redémarrage du serveur.
 
   <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="mount from remote explorer" class="img-large img-center" />
 
@@ -67,33 +67,32 @@ Ces noms de champs correspondent à la boîte de dialogue Mount de RcloneView. L
 | --- | --- | --- |
 | Volume name | Étiquette affichée par l'OS/gestionnaire de fichiers. | Facultatif ; utilisez un nom clair comme `Plex Cloud`. |
 | Mount type | Moteur backend (`cmount` par défaut sous Windows, `nfsmount` surtout Linux/macOS). | Conservez `cmount` sauf si vous utilisez déjà NFS ; changer améliore rarement la mise en mémoire tampon. |
-| Target | Lettre de lecteur ou cible de montage assignée automatiquement. | `Auto` convient ; choisissez une lettre/chemin fixe si Plex s'exécute comme un service. |
-| Mount to local path | Emplacement de montage personnalisé. | À utiliser lorsque Plex attend un chemin Unix stable (par ex. `/mnt/plex-media`). |
+| Mount location | Lettre de lecteur ou cible de montage assignée automatiquement. | `Auto` convient ; choisissez une lettre/chemin fixe si Plex s'exécute comme un service. |
 | Network drive | Marque le montage comme lecteur réseau sous Windows. | Activez pour que les comptes de service Plex voient le montage. |
 | Read only | Bloque les écritures vers le distant. | Laissez désactivé pour permettre le téléchargement de sous-titres ou les modifications de métadonnées ; n'activez que pour les montages en lecture seule. |
 | Allow other | Permet à d'autres utilisateurs de l'OS d'accéder au montage (Linux). | Activez si Plex s'exécute sous un utilisateur différent de votre session. |
 | Cache mode | Comportement du cache VFS : `off`, `minimal`, `writes`, `full` (par défaut `writes`). | Utilisez **Full** pour Plex afin de garder les fichiers entiers en cache et accélérer les recherches. |
-| Cache max size | Taille maximale du cache VFS (en octets). `-1` = pas de limite. | Définissez une taille explicite (par ex. `75000000000` pour ~75 Go) pour préserver l'espace SSD. |
-| Cache max age | Durée pendant laquelle les données mises en cache restent valides (en nanosecondes). | 3600000000000 = 1h, 21600000000000 = 6h. Commencez avec 6–12h pour garder les fichiers 4K « chauds ». |
-| Dir cache time | Durée pendant laquelle les listages de répertoires restent en cache (en nanosecondes). | 300000000000 = 5m, 900000000000 = 15m. Adaptez à votre fréquence de scan (5–15m typiquement). |
+| Maximum cache size | Taille maximale du cache VFS au format de taille rclone (par ex. `75G`). Laissez vide pour la valeur par défaut de rclone (pas de limite). | Définissez une taille explicite (par ex. `75G` pour ~75 Go) pour préserver l'espace SSD. |
+| Cache retention time | Durée pendant laquelle les données mises en cache restent valides (format de durée rclone, par ex. `6h`). | `1h` = 1h, `6h` = 6h. Commencez avec 6–12h pour garder les fichiers 4K « chauds ». |
+| Folder listing cache time | Durée pendant laquelle les listages de répertoires restent en cache (format de durée rclone, par ex. `6h`). | `5m` = 5m, `15m` = 15m. Adaptez à votre fréquence de scan (5–15m typiquement). |
 
 ## Étape 2 — Ajuster la taille et la fraîcheur du cache VFS pour Plex
 
-RcloneView expose des réglages de cache qui affectent directement la lecture Plex. Saisissez les valeurs de temps en **nanosecondes**.
+RcloneView expose des réglages de cache qui affectent directement la lecture Plex. Saisissez les valeurs au format de durée et de taille de rclone (par exemple `6h`, `15m`, `100G`).
 
 - **Cache mode** : Utilisez **Full** pour Plex afin que le fichier entier reste en cache pour une navigation fluide. Si vous écrivez aussi des sous-titres/métadonnées via le montage, Full fonctionne toujours ; laissez **Read only** décoché pour autoriser les écritures.
-- **Cache max size** : Réservez suffisamment de SSD pour les flux simultanés (par ex. ~75–100 Go par utilisateur 4K actif). Exemple : `107374182400` ≈ 100 Go.
-- **Cache max age** : Gardez les médias en cache « chauds » pendant plusieurs heures pour éviter un nouveau téléchargement en revenant sur un épisode. Exemple : `21600000000000` = 6 heures ; `43200000000000` = 12 heures.
-- **Dir cache time** : Réduisez le renouvellement des répertoires pendant les scans Plex. Exemple : `300000000000` = 5 minutes ; `900000000000` = 15 minutes. Rafraîchissez manuellement après l'ajout de contenu.
-- RcloneView n'expose pas `VFS read ahead`, `buffer-size` ni `--tpslimit` ; concentrez-vous sur les champs de cache ci-dessus pour les meilleurs gains sur Plex.
+- **Maximum cache size** : Réservez suffisamment de SSD pour les flux simultanés (par ex. ~75–100 Go par utilisateur 4K actif). Exemple : `100G` ≈ 100 Go.
+- **Cache retention time** : Gardez les médias en cache « chauds » pendant plusieurs heures pour éviter un nouveau téléchargement en revenant sur un épisode. Exemple : `6h` = 6 heures ; `12h` = 12 heures.
+- **Folder listing cache time** : Réduisez le renouvellement des répertoires pendant les scans Plex. Exemple : `5m` = 5 minutes ; `15m` = 15 minutes. Rafraîchissez manuellement après l'ajout de contenu.
+- Depuis la version 1.7, la boîte de dialogue de montage affiche chaque option VFS de rclone sous forme de champ (y compris `--vfs-read-ahead`) ; commencez par les champs de cache ci-dessus pour les meilleurs gains sur Plex.
 
 ## Étape 3 — Adapter le débit de RcloneView à la demande de Plex
 
-- Conservez une **Target fixe ou Mount to local path** pour que les bibliothèques Plex ne perdent jamais leur chemin de montage après un redémarrage.
-- Utilisez **Auto start on launch** pour que les montages reviennent avant le démarrage des services Plex.
+- Conservez une **Mount location fixe** pour que les bibliothèques Plex ne perdent jamais leur chemin de montage après un redémarrage.
+- Utilisez **Auto mount** pour que les montages reviennent avant le démarrage des services Plex.
 - Sous Windows, activez **Network drive** ; sous Linux, activez **Allow other** pour que le compte de service Plex puisse voir le montage.
 - Surveillez le statut du **Mount Manager**. Si un montage passe à Unmounted, remontez-le depuis là ou depuis le menu de la barre système plutôt que de reconstruire les bibliothèques.
-- Pour les configurations multi-bibliothèques, créez des montages séparés (par ex. Films vs Séries) et définissez **Cache max size** par montage pour éviter qu'une bibliothèque n'évince le cache d'une autre.
+- Pour les configurations multi-bibliothèques, créez des montages séparés (par ex. Films vs Séries) et définissez **Maximum cache size** par montage pour éviter qu'une bibliothèque n'évince le cache d'une autre.
 
 ## Étape 4 — Renforcer les paramètres réseau et OS
 
@@ -107,19 +106,19 @@ RcloneView expose des réglages de cache qui affectent directement la lecture Pl
 
 | Problème | Solution |
 | --- | --- |
-| Mise en mémoire tampon après une période d'inactivité | Augmentez **Cache max age** (par ex. 6–12 heures) et gardez **Cache mode** sur Full pour que les blocs en cache restent « chauds » |
-| Mise en mémoire tampon avec plusieurs utilisateurs en streaming | Augmentez **Cache max size** pour contenir les fichiers 4K simultanés et assurez-vous que le SSD dispose d'espace libre |
-| Le lecteur se démonte pendant la nuit | Activez **Auto start on launch** et utilisez une **Target** fixe ou un **Mount to local path** |
+| Mise en mémoire tampon après une période d'inactivité | Augmentez **Cache retention time** (par ex. 6–12 heures) et gardez **Cache mode** sur Full pour que les blocs en cache restent « chauds » |
+| Mise en mémoire tampon avec plusieurs utilisateurs en streaming | Augmentez **Maximum cache size** pour contenir les fichiers 4K simultanés et assurez-vous que le SSD dispose d'espace libre |
+| Le lecteur se démonte pendant la nuit | Activez **Auto mount** et utilisez une **Mount location** fixe |
 | Plex ne voit pas le montage | Sous Windows, vérifiez **Network drive** et exécutez Plex avec les mêmes identifiants ; sous Linux, activez **Allow other** |
-| Les scans de bibliothèque sont lents | Augmentez **Dir cache time** à 5–15 minutes ; rafraîchissez le cache après l'ajout de nouveau contenu |
+| Les scans de bibliothèque sont lents | Augmentez **Folder listing cache time** à 5–15 minutes ; rafraîchissez le cache après l'ajout de nouveau contenu |
 
 ## Corrections concrètes de mise en mémoire tampon
 
 1. **Collectionneurs 4K HDR**
    - Cache Mode : Full
-   - Cache max size : 120 Go (SSD/NVMe)
-   - Cache max age : 12 heures (`43200000000000` ns)
-   - Dir cache time : 15 minutes (`900000000000` ns)
+   - Maximum cache size : 120 Go (SSD/NVMe)
+   - Cache retention time : 12 heures (`12h`)
+   - Folder listing cache time : 15 minutes (`15m`)
    Résultat : Changements de chapitre instantanés, mise en mémoire tampon &lt;1s pour les remux Dolby Vision.
 
 2. **Serveur familial avec mix 1080p/4K**

@@ -54,7 +54,7 @@ For the full migration, open **Job Manager** and add a new job. Set Zoho WorkDri
 
 ## Tune the Transfer and Monitor Progress
 
-Dropbox enforces API rate limits, so a modest number of concurrent file transfers is more reliable than pushing the setting high. Leave **Retry entire sync if fails** at its default of 3 so temporary errors recover on their own. If the workspace holds large video or design files, the multi-thread transfer setting (default 4) helps with individual big files.
+Dropbox enforces API rate limits, so a modest number of concurrent file transfers is more reliable than pushing the setting high. Leave **Retry the entire operation if it fails this many times** at its default of 3 so temporary errors recover on their own. If the workspace holds large video or design files, the multi-thread transfer setting (default 4) helps with individual big files.
 
 While the job runs, the **Transferring** tab shows progress, speed, and file counts. When it finishes, **Job History** records the status, total size, and number of files — useful evidence if a manager asks for proof the migration completed.
 

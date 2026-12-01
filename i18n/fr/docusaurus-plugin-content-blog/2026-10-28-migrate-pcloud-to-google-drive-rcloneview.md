@@ -50,7 +50,7 @@ Pour quelques dossiers, faites-les glisser du panneau pCloud vers le panneau Goo
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Transfert de cloud à cloud de pCloud vers Google Drive dans RcloneView" class="img-large img-center" />
 
-Dans Advanced Settings, une valeur modérée pour Number of file transfers est un bon point de départ ; Google Drive applique des limites d'API, une concurrence très élevée peut donc déclencher des nouvelles tentatives. Laissez "Retry entire sync if fails" à sa valeur par défaut de 3 pour que de brèves coupures réseau ne mettent pas fin au job.
+Dans Advanced Settings, une valeur modérée pour Number of file transfers est un bon point de départ ; Google Drive applique des limites d'API, une concurrence très élevée peut donc déclencher des nouvelles tentatives. Laissez "Retry the entire operation if it fails this many times" à sa valeur par défaut de 3 pour que de brèves coupures réseau ne mettent pas fin au job.
 
 ## Dry Run, filtres et surveillance
 

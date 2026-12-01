@@ -60,10 +60,10 @@ Mount Manager 会根据每个挂载的状态显示不同的操作。**Mounted** 
 编辑对话框是检查那些最常引发挂载问题的选项的好时机:
 
 - **Cache mode** — off、minimal、writes(默认)或 full。需要随机访问大文件的应用程序通常在 full 模式下表现更好。
-- **Cache max size** — 默认为 -1(无限制)。如果缓存占满了本地磁盘,请设置上限。
-- **Dir cache time** — 控制文件夹列表的可信时长;如果新的云文件显示得较晚,请调低此值。
+- **Maximum cache size** — 默认留空(使用 rclone 默认值,即无限制)。如果缓存占满了本地磁盘,请设置 `10G` 这样的上限。
+- **Folder listing cache time** — 控制文件夹列表的可信时长;如果新的云文件显示得较晚,请调低此值。
 - **Read only** — 适用于不应被修改的归档驱动器。
-- **Target / Mount to local path** — 在 Windows 上为盘符,在 macOS 和 Linux 上为自定义路径。
+- **Mount location** — 在 Windows 上为盘符,在 macOS 和 Linux 上为自定义路径。
 - **Auto mount** — 启动时重新挂载驱动器(PLUS 许可证)。
 
 <img src="/support/images/en/blog/new-remote.png" alt="Reviewing remote and mount configuration in RcloneView" class="img-large img-center" />

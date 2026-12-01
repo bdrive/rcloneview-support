@@ -54,7 +54,7 @@ Pour une migration complète, créez la tâche avec l'assistant en quatre étape
 
 ## Lancer la tâche et suivre la progression
 
-Démarrez la tâche et suivez-la dans l'onglet Transferring, qui affiche la progression, la vitesse et le nombre de fichiers. Pour une grande bibliothèque, gardez des transferts modérés à l'étape 2 et laissez « Retry entire sync if fails » à 3 afin que de brèves interruptions réseau ne mettent pas fin à l'exécution.
+Démarrez la tâche et suivez-la dans l'onglet Transferring, qui affiche la progression, la vitesse et le nombre de fichiers. Pour une grande bibliothèque, gardez des transferts modérés à l'étape 2 et laissez « Retry the entire operation if it fails this many times » à 3 afin que de brèves interruptions réseau ne mettent pas fin à l'exécution.
 
 Si vous prévoyez de migrer par étapes, utilisez l'étape de filtrage pour limiter par dossier, ancienneté des fichiers ou types prédéfinis comme Image ou Document.
 

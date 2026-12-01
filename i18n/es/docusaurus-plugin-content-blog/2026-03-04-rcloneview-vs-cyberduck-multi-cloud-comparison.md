@@ -54,7 +54,7 @@ Cuando buscas una herramienta para gestionar varias cuentas de almacenamiento en
 | **Terminal integrado** | Sí (v1.1) | No |
 | **Bloqueo de la app** | Sí | No |
 | **Plataformas** | Windows, macOS, Linux | Windows, macOS |
-| **Precio** | Gratis + planes Pro | Gratis (donationware) |
+| **Precio** | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) | Gratis (donationware) |
 
 ## Dónde destaca Cyberduck
 

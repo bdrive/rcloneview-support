@@ -54,7 +54,7 @@ Pour voir le message exact par fichier, allez dans Settings > Embedded Rclone, a
 
 ## Réduire la charge des transferts interrompus
 
-Les envois qui échouent par intermittence s'améliorent souvent lorsque moins de fichiers sont déplacés en même temps. À l'étape 2 de l'assistant de synchronisation, réduisez le nombre de transferts de fichiers et d'equality checkers (la recommandation pour les backends lents est de 4 ou moins). Laissez « Retry entire sync if fails » à 3 pour que les échecs transitoires soient automatiquement retentés.
+Les envois qui échouent par intermittence s'améliorent souvent lorsque moins de fichiers sont déplacés en même temps. À l'étape 2 de l'assistant de synchronisation, réduisez le nombre de transferts de fichiers et d'equality checkers (la recommandation pour les backends lents est de 4 ou moins). Laissez « Retry the entire operation if it fails this many times » à 3 pour que les échecs transitoires soient automatiquement retentés.
 
 Utilisez un Dry Run avant la nouvelle exécution pour confirmer que la liste des fichiers à copier ou à supprimer correspond à vos attentes.
 

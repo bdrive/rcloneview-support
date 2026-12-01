@@ -62,7 +62,7 @@ S3-kompatibler Object Storage wie Amazon S3, Wasabi oder Cloudflare R2 verkrafte
 
 ## Die Änderung mit Dry Run und Job History messen
 
-Ändern Sie immer nur eine Einstellung. Führen Sie einen Dry Run aus, um den Umfang des Jobs zu bestätigen, starten Sie dann die Synchronisation und öffnen Sie Job History, wo Time Spent, Status und Dateianzahl jedes Laufs festgehalten werden. Der Vergleich zweier Läufe desselben Jobs mit unterschiedlichen Checker-Werten zeigt, ob die Änderung geholfen hat. Greift die Wiederholungseinstellung (**Retry entire sync if fails**, Standard 3) immer wieder, ist das ein weiteres Zeichen, dass das Backend weniger parallele Anfragen verlangt.
+Ändern Sie immer nur eine Einstellung. Führen Sie einen Dry Run aus, um den Umfang des Jobs zu bestätigen, starten Sie dann die Synchronisation und öffnen Sie Job History, wo Time Spent, Status und Dateianzahl jedes Laufs festgehalten werden. Der Vergleich zweier Läufe desselben Jobs mit unterschiedlichen Checker-Werten zeigt, ob die Änderung geholfen hat. Greift die Wiederholungseinstellung (**Retry the entire operation if it fails this many times**, Standard 3) immer wieder, ist das ein weiteres Zeichen, dass das Backend weniger parallele Anfragen verlangt.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Comparing sync run durations in RcloneView Job History after changing the checker count" class="img-large img-center" />
 

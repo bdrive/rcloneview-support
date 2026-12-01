@@ -55,7 +55,7 @@ Box 계정에는 보관하려는 파일 외에도 더 많은 것이 들어 있�
 
 ## 전송 실행 및 진행 상황 확인
 
-작업을 시작하고 Transferring 탭에서 진행 상황을 확인하세요. 진행률, 속도, 파일 수가 실시간으로 표시됩니다. 대용량 라이브러리의 경우 2단계에서 파일 전송 수를 늘리되, 어느 한쪽 백엔드의 응답이 느리다면 equality checker 수는 적당하게 유지하세요. "Retry entire sync if fails"의 기본값은 3이며, 일시적인 네트워크 오류에 도움이 됩니다.
+작업을 시작하고 Transferring 탭에서 진행 상황을 확인하세요. 진행률, 속도, 파일 수가 실시간으로 표시됩니다. 대용량 라이브러리의 경우 2단계에서 파일 전송 수를 늘리되, 어느 한쪽 백엔드의 응답이 느리다면 equality checker 수는 적당하게 유지하세요. "Retry the entire operation if it fails this many times"의 기본값은 3이며, 일시적인 네트워크 오류에 도움이 됩니다.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Transferring 탭에서 Box에서 Koofr로의 전송 모니터링" class="img-large img-center" />
 

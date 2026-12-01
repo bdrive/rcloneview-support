@@ -58,7 +58,7 @@ Boxアップロードの失敗は、大きくいくつかのカテゴリーに�
 
 エラーの種類がわかったら、**Job Manager**で該当するジョブを開き、**Edit**をクリックします。Step 2（Advanced Settings）で、**Number of file transfers**を減らして同時リクエスト数を下げます — Boxの場合、2または3から始めるのが安全な基準です。また、**Number of equality checkers**を4以下に減らします。Boxはメタデータ側でも高い並列性に苦労することがあるためです。
 
-不安定なネットワーク状況に対しては、**Retry entire sync if fails**のカウントをデフォルトの3から5以上に増やしてください。RcloneViewのリトライロジックは、後続のパスで既に転送済みのファイルをスキップするため、リトライしても作業が重複することはありません — 前回の試行が終了した箇所から正確に再開します。データの整合性が重要な場合は**checksum**検証を有効にしてください。ただしこれはリクエスト量を増やすため、低い並行処理設定と組み合わせて使用してください。
+不安定なネットワーク状況に対しては、**Retry the entire operation if it fails this many times**のカウントをデフォルトの3から5以上に増やしてください。RcloneViewのリトライロジックは、後続のパスで既に転送済みのファイルをスキップするため、リトライしても作業が重複することはありません — 前回の試行が終了した箇所から正確に再開します。データの整合性が重要な場合は**checksum**検証を有効にしてください。ただしこれはリクエスト量を増やすため、低い並行処理設定と組み合わせて使用してください。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Configuring advanced transfer settings for Box in RcloneView" class="img-large img-center" />
 

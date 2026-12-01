@@ -31,7 +31,7 @@ import RvCta from '../src/components/RvCta';
 
 # RcloneView vs Arq Backup: Multi-Cloud Management Compared
 
-> Arq Backup excels at versioned, deduplicated backups to cloud storage. RcloneView is a full multi-cloud file manager with sync, transfers, mounting, and scheduling across 70+ providers — for free.
+> Arq Backup excels at versioned, deduplicated backups to cloud storage. RcloneView is a full multi-cloud file manager with sync, transfers, and mounting across 70+ providers on its FREE license, with job scheduling available on PLUS.
 
 Arq Backup and RcloneView both interact with cloud storage, but they solve different problems. Arq is a purpose-built backup application with versioning, deduplication, and retention policies. RcloneView is a multi-cloud file management platform built on rclone that handles sync, copy, move, mount, compare, and schedule operations across more than 70 cloud providers. Understanding where each tool excels helps you pick the right one — or decide to use both.
 
@@ -57,7 +57,7 @@ Arq Backup and RcloneView both interact with cloud storage, but they solve diffe
 | **Bandwidth throttling** | Yes | Yes |
 | **Real-time transfer monitoring** | Yes | Yes (progress display) |
 | **Platforms** | Windows, macOS, Linux | Windows, macOS |
-| **Pricing** | Free | $49.99 one-time (Arq 7) or Arq Premium $59.99/year (includes 1 TB storage) |
+| **Pricing** | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | $49.99 one-time (Arq 7) or Arq Premium $59.99/year (includes 1 TB storage) |
 | **Backend** | rclone (open source) | Proprietary |
 
 ## What Arq Backup Does Well
@@ -100,6 +100,8 @@ Arq supports approximately 10 storage destinations: Amazon S3, Google Cloud Stor
 
 RcloneView, through rclone, supports over 70 providers. In addition to everything Arq supports, RcloneView connects to Azure Blob Storage, Cloudflare R2, pCloud, Mega, Proton Drive, Jottacloud, Internet Archive, Hetzner Storage Box, OVH, Scaleway, and dozens more. If you use specialized or regional cloud providers, RcloneView is far more likely to support them.
 
+> **Proton Drive caution:** The rclone backend for Proton Drive is experimental. It may break or change when Proton updates its service, so keep a separate copy of important files and check the results (for example with Compare) before you rely on a transfer.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Open multiple cloud remotes in RcloneView" class="img-large img-center" />
 
 ## Encryption Approaches
@@ -114,7 +116,7 @@ Both tools provide strong encryption. Arq's encryption is tightly integrated wit
 
 **Arq 7** is available as a one-time purchase for $49.99, which covers one computer. **Arq Premium** is a subscription at $59.99/year that includes the software plus 1 TB of Arq-managed cloud storage. There is no free tier beyond a trial period.
 
-**RcloneView** is completely free with no feature restrictions, no device limits, and no subscription. It is built on rclone, which is open-source software. For teams or users with multiple machines, the cost difference adds up quickly.
+**RcloneView** has a FREE license that covers mounting, sync, transfers, and folder compare with no subscription; job scheduling and other automation features need a PLUS license. It is built on rclone, which is open-source software. For teams or users with multiple machines, the cost difference adds up quickly.
 
 ## Cross-Platform Support
 
@@ -156,7 +158,7 @@ For example, you might back up your local project folder to Backblaze B2 using A
 2. **Add your cloud remotes** — connect any of 70+ supported providers.
 3. **Browse, transfer, sync, and mount** your cloud storage through a visual interface.
 
-If you need dedicated backup with versioning and deduplication, Arq is a capable tool. If you need broad multi-cloud management with sync, mounting, scheduling, and cloud-to-cloud transfers, RcloneView covers far more ground — for free.
+If you need dedicated backup with versioning and deduplication, Arq is a capable tool. If you need broad multi-cloud management with sync, mounting, and cloud-to-cloud transfers, RcloneView covers far more ground on its FREE license, with job scheduling available on PLUS.
 
 ---
 

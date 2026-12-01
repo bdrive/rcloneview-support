@@ -39,7 +39,7 @@ Selectel Object Storage通过rclone的S3兼容协议进行访问,这意味着连
 
 ## 将Selectel连接为S3兼容远程存储
 
-在RcloneView中添加Selectel的流程,与用于其他S3兼容服务的凭证输入流程相同:打开Remote标签页 > New Remote,选择S3兼容选项,然后输入Access Key ID、Secret Access Key以及Selectel的端点。如果你的Selectel集成已经通过服务器上共享的rclone守护进程运行,Connect Manager还可以让RcloneView指向外部rclone实例,而不使用内置rclone。
+在RcloneView中添加Selectel的流程,与用于其他S3兼容服务的凭证输入流程相同:打开Remote标签页 > New Remote,选择S3兼容选项,然后输入Access Key ID、Secret Access Key以及Selectel的端点。如果你的Selectel集成已经通过服务器上共享的rclone守护进程运行,Settings > Rclone Connections 还可以让RcloneView指向外部rclone实例,而不使用内置rclone。
 
 保存后,该远程存储会在Explorer面板中以独立标签页的形式出现,与已配置的其他云端或本地存储并列。Alias远程可以将层级很深的存储桶路径缩短为易于日常浏览的短名称。
 

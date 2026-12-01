@@ -62,7 +62,7 @@ rclone was created specifically to bring rsync's philosophy to the cloud, and Rc
 | **Partial transfer resume** | Yes | Yes (--partial) |
 | **Exclude/include filters** | Yes | Yes (--exclude, --include, --filter) |
 | **Platforms** | Windows, macOS, Linux | Linux, macOS, BSD (Windows via WSL/Cygwin) |
-| **Pricing** | Free | Free (open source, GPL) |
+| **Pricing** | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | Free (open source, GPL) |
 
 ## The rsync Heritage
 

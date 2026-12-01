@@ -55,7 +55,7 @@ Put.io はブラウザベースの OAuth で接続します。ジョブが認証
 
 ## ジョブ設定を調整する
 
-リモートサービスでの転送失敗は、自分で招いていることが少なくありません。同期ウィザードの Advanced Settings で、**Number of file transfers** と **Number of equality checkers** を下げてください。低速なバックエンドでは checkers を 4 以下にすることが推奨されています。**Retry entire sync if fails** は既定値の 3 のままにしておくと、短い中断は自動的に回復します。非常に大きなファイルが原因の場合は、最大ファイルサイズのフィルターを使い、小さなファイルを先に処理して、残りを別に処理してください。
+リモートサービスでの転送失敗は、自分で招いていることが少なくありません。同期ウィザードの Advanced Settings で、**Number of file transfers** と **Number of equality checkers** を下げてください。低速なバックエンドでは checkers を 4 以下にすることが推奨されています。**Retry the entire operation if it fails this many times** は既定値の 3 のままにしておくと、短い中断は自動的に回復します。非常に大きなファイルが原因の場合は、最大ファイルサイズのフィルターを使い、小さなファイルを先に処理して、残りを別に処理してください。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="設定調整後に Put.io 同期ジョブを実行" class="img-large img-center" />
 

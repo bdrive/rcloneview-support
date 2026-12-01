@@ -43,6 +43,8 @@ Los datos rara vez viven en un solo lugar. Los equipos coeditan en **Google Driv
 - Enlaces para compartir y control de versiones sin perder el control  
 - Compatible en RcloneView a través del backend de Proton (explorar, copiar, sincronizar)
 
+> **Precaución sobre Proton Drive:** El backend de rclone para Proton Drive es experimental. Puede dejar de funcionar o cambiar cuando Proton actualice su servicio, así que conserva una copia aparte de tus archivos importantes y comprueba los resultados (por ejemplo, con Compare) antes de confiar en una transferencia.
+
 **Entendiendo las nubes de colaboración (Google Drive / OneDrive)**  
 - Edición de documentos y hojas de cálculo en tiempo real  
 - Compartición y búsqueda en toda la organización  

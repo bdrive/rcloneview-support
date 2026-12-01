@@ -45,6 +45,8 @@ Proton Driveは、Protonエコシステムの一部としてエンドツーエ�
 - **ハイブリッドプライバシー** — 機密ファイルはProton Driveに、共有ファイルはGoogle Driveに。
 - **アーカイブ** — 古いProton Driveのファイルをより安価なストレージ（B2、S3 Glacier）に移動する。
 
+> **Proton Driveに関する注意:** Proton Drive用のrcloneバックエンドは実験的(experimental)な機能です。Protonがサービスを更新すると動作しなくなったり挙動が変わったりする可能性があるため、重要なファイルは別のコピーを保管し、転送結果を(たとえばCompareで)確認してから利用してください。
+
 ## RcloneViewでのProton Driveの設定
 
 ### Proton Driveをリモートとして追加する

@@ -55,7 +55,7 @@ Untuk detailnya, aktifkan pencatatan log ke file di **Settings > Embedded Rclone
 
 ## Atur Pengaturan Job
 
-Kegagalan transfer pada layanan jarak jauh sering kali disebabkan oleh diri sendiri. Di Advanced Settings pada wizard sinkronisasi, kurangi **Number of file transfers** dan **Number of equality checkers**; untuk backend yang lambat, disarankan menjaga checkers di angka 4 atau kurang. Biarkan **Retry entire sync if fails** pada nilai default 3 agar gangguan singkat dapat pulih dengan sendirinya. Jika file yang sangat besar menjadi masalah, gunakan filter ukuran file maksimum untuk membagi pekerjaan menjadi tahap pertama untuk file yang lebih kecil dan tahap terpisah untuk sisanya.
+Kegagalan transfer pada layanan jarak jauh sering kali disebabkan oleh diri sendiri. Di Advanced Settings pada wizard sinkronisasi, kurangi **Number of file transfers** dan **Number of equality checkers**; untuk backend yang lambat, disarankan menjaga checkers di angka 4 atau kurang. Biarkan **Retry the entire operation if it fails this many times** pada nilai default 3 agar gangguan singkat dapat pulih dengan sendirinya. Jika file yang sangat besar menjadi masalah, gunakan filter ukuran file maksimum untuk membagi pekerjaan menjadi tahap pertama untuk file yang lebih kecil dan tahap terpisah untuk sisanya.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Menjalankan job sinkronisasi Put.io setelah pengaturan disesuaikan" class="img-large img-center" />
 

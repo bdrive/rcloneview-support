@@ -59,7 +59,7 @@ Für Google Drive verwenden Sie `--drive-chunk-size 128M` anstelle des S3-Flags.
 
 ## Wiederholungsversuche und Übertragungsfortsetzung aktivieren
 
-Aktivieren Sie **Retry entire sync if fails** in Schritt 2 des Sync-Assistenten (auf 3 oder 5 Wiederholungsversuche eingestellt). Die Retry-Logik von rclone versucht bei S3-kompatiblen Anbietern, Multipart-Uploads dort fortzusetzen, wo sie unterbrochen wurden, wodurch verschwendete Übertragungszeit minimiert wird. Bei Anbietern, die keine fortsetzbaren Uploads unterstützen (wie einfaches WebDAV), starten Wiederholungsversuche die Datei neu, aber der gesamte Job läuft weiter, ohne bereits abgeschlossene Dateien erneut zu übertragen.
+Aktivieren Sie **Retry the entire operation if it fails this many times** in Schritt 2 des Sync-Assistenten (auf 3 oder 5 Wiederholungsversuche eingestellt). Die Retry-Logik von rclone versucht bei S3-kompatiblen Anbietern, Multipart-Uploads dort fortzusetzen, wo sie unterbrochen wurden, wodurch verschwendete Übertragungszeit minimiert wird. Bei Anbietern, die keine fortsetzbaren Uploads unterstützen (wie einfaches WebDAV), starten Wiederholungsversuche die Datei neu, aber der gesamte Job läuft weiter, ohne bereits abgeschlossene Dateien erneut zu übertragen.
 
 Reduzieren Sie die gleichzeitigen Übertragungen bei Jobs mit großen Dateien. Das Setzen von **Number of file transfers** auf 2–4 verringert die maximale Bandbreitenanforderung und die Konkurrenz um Verbindungs-Slots — die zugrunde liegende Ursache vieler Timeout-Fehler in überlasteten Netzwerken.
 

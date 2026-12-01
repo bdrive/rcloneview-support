@@ -54,7 +54,7 @@ RcloneView melakukan mount dan sinkronisasi 90+ penyedia dari satu jendela, di W
 
 ## Mengatur Ukuran Maksimum Cache dan Usia Maksimum
 
-Selain mode cache itu sendiri, RcloneView memungkinkan Anda membatasi cache dengan Ukuran maksimum cache (dalam byte, atau -1 untuk tak terbatas) dan Usia maksimum cache, yang mengontrol berapa lama data yang di-cache tetap valid sebelum dihapus. Menetapkan ukuran maksimum yang konkret — misalnya, jauh di bawah ruang disk kosong Anda — mencegah satu sesi pembacaan besar menghabiskan seluruh drive, bahkan dalam mode "full". Gabungkan dengan usia maksimum yang lebih pendek jika Anda bekerja dengan berkas yang sering berubah di tempat lain.
+Selain mode cache itu sendiri, RcloneView memungkinkan Anda membatasi cache dengan Maximum cache size (ukuran seperti `10G`; kosong = default rclone, tanpa batas) dan Cache retention time, yang mengontrol berapa lama data yang di-cache tetap valid sebelum dihapus. Menetapkan ukuran maksimum yang konkret — misalnya, jauh di bawah ruang disk kosong Anda — mencegah satu sesi pembacaan besar menghabiskan seluruh drive, bahkan dalam mode "full". Gabungkan dengan usia maksimum yang lebih pendek jika Anda bekerja dengan berkas yang sering berubah di tempat lain.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Setting cache max size and cache max age for a mount in RcloneView" class="img-large img-center" />
 

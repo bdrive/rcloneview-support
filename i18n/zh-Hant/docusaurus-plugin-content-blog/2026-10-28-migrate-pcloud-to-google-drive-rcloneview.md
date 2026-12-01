@@ -50,7 +50,7 @@ import RvCta from '@site/src/components/RvCta';
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="在 RcloneView 中從 pCloud 到 Google Drive 的雲端對雲端傳輸" class="img-large img-center" />
 
-在 Advanced Settings 中,適中的 Number of file transfers 是合理的起點;Google Drive 會套用 API 限制,過高的並行數可能觸發重試。將 "Retry entire sync if fails" 保持預設值 3,這樣短暫的網路中斷不會使作業終止。
+在 Advanced Settings 中,適中的 Number of file transfers 是合理的起點;Google Drive 會套用 API 限制,過高的並行數可能觸發重試。將 "Retry the entire operation if it fails this many times" 保持預設值 3,這樣短暫的網路中斷不會使作業終止。
 
 ## Dry Run、篩選器與監控
 

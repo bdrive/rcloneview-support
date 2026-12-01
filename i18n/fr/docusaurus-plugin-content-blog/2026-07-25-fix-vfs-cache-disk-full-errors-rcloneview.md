@@ -54,7 +54,7 @@ RcloneView monte et synchronise plus de 90 fournisseurs depuis une seule fenêtr
 
 ## Définir la taille maximale et l'âge maximal du cache
 
-Au-delà du mode de cache lui-même, RcloneView vous permet de plafonner le cache grâce à une taille maximale du cache (en octets, ou -1 pour illimité) et un âge maximal du cache, qui détermine combien de temps les données mises en cache restent valides avant d'être évincées. Définir une taille maximale concrète — par exemple nettement inférieure à votre espace disque libre — empêche qu'une seule session de lecture volumineuse ne consomme jamais tout le disque, même en mode « full ». Associez cela à un âge maximal plus court si vous travaillez avec des fichiers qui changent fréquemment ailleurs.
+Au-delà du mode de cache lui-même, RcloneView vous permet de plafonner le cache grâce à Maximum cache size (une taille comme `10G` ; vide = valeur par défaut de rclone, sans limite) et Cache retention time, qui détermine combien de temps les données mises en cache restent valides avant d'être évincées. Définir une taille maximale concrète — par exemple nettement inférieure à votre espace disque libre — empêche qu'une seule session de lecture volumineuse ne consomme jamais tout le disque, même en mode « full ». Associez cela à un âge maximal plus court si vous travaillez avec des fichiers qui changent fréquemment ailleurs.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Setting cache max size and cache max age for a mount in RcloneView" class="img-large img-center" />
 

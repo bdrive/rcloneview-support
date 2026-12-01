@@ -32,7 +32,7 @@ import RvCta from '@site/src/components/RvCta';
 
 # RcloneView vs CloudMounter: マルチクラウドのマウントとファイル管理を徹底比較
 
-> CloudMounterは、クラウドドライブをマウントするための洗練されたmacOS/Windows向けツールです。RcloneViewはさらに一歩進んで、同期、転送、スケジューリング、70以上のプロバイダー対応を無料で提供します。
+> CloudMounterは、クラウドドライブをマウントするための洗練されたmacOS/Windows向けツールです。RcloneViewはさらに一歩進んで、同期、転送、70以上のプロバイダー対応をFREEライセンスで提供し、ジョブのスケジューリングはPLUSで利用できます。
 
 Eltima(現在はElectronic Teamの一部)によるCloudMounterは、すべてをディスクに同期することなくクラウドストレージをローカルドライブとしてマウントしたいmacOSユーザーの間で高い評価を得ています。RcloneViewは異なる哲学を持っています。単にマウントするだけでなく、rcloneのエンジン上に構築された完全なクラウドファイル管理プラットフォームを提供します。この比較では、それぞれのツールがどのような場合に適しているかを理解する助けになります。
 
@@ -55,7 +55,7 @@ Eltima(現在はElectronic Teamの一部)によるCloudMounterは、すべてを
 | **リアルタイム転送監視** | あり | なし |
 | **Finder/エクスプローラー統合** | マウント経由 | ネイティブFinder統合 |
 | **対応プラットフォーム** | Windows、macOS、Linux | macOS、Windows |
-| **価格** | 無料 | 買い切り$44.99またはサブスクリプション$29.99/年 |
+| **価格** | FREEライセンス。スケジュールなどのPLUS機能にはPLUSが必要(14日間トライアル) | 買い切り$44.99またはサブスクリプション$29.99/年 |
 | **バックエンド** | rclone(オープンソース) | 独自開発 |
 
 ## マウント機能
@@ -96,7 +96,7 @@ RcloneViewには完全なデュアルペインファイルマネージャーが�
 
 CloudMounterは有料製品です。Eltimaは$44.99の買い切り購入、または$29.99/年の年間サブスクリプションのいずれかを提供しています。SetappのサブスクリプションバンドルにもmacOSユーザー向けにCloudMounterが含まれています。限定的な体験版以外に無料プランはありません。
 
-RcloneViewは、機能制限なし、デバイス数の制限なし、サブスクリプション不要で完全無料です。複数台のマシンを管理するチームやユーザーにとって、この差は積み重なると大きなものになります。
+RcloneViewのFREEライセンスでは、マウント、同期、転送、フォルダ比較をサブスクリプション不要で利用できます。ジョブのスケジューリングなどの自動化にはPLUSライセンスが必要です。複数台のマシンを管理するチームやユーザーにとって、この差は積み重なると大きなものになります。
 
 ## クロスプラットフォーム対応
 
@@ -136,13 +136,12 @@ RcloneViewには、定期的な同期、コピー、移動操作に対応した�
 3. Mount Managerまたはリモートエクスプローラーから**ドライブをマウント**します。
 4. リアルタイムの進捗表示とともにクラウド間で**ファイルを転送・同期**します。
 
-マウントだけが必要で、macOSを使っているならCloudMounterは有力なツールです。同期、スケジューリング、暗号化、70以上のプロバイダー対応を備えたより広範なクラウド管理プラットフォームが必要なら、RcloneViewはより多くをカバーします — しかも無料です。
+マウントだけが必要で、macOSを使っているならCloudMounterは有力なツールです。同期、暗号化、70以上のプロバイダー対応を備えたより広範なクラウド管理プラットフォームが必要なら、RcloneViewはFREEライセンスでより多くをカバーします。ジョブのスケジューリングはPLUSで利用できます。
 
 ---
 
 **関連ガイド:**
 
-- [RcloneView vs NetDrive](https://rcloneview.com/support/blog/rcloneview-vs-netdrive-comparison)
 - [RcloneView vs FreeFileSync](https://rcloneview.com/support/blog/rcloneview-vs-freefilesync-comparison)
 - [RcloneView vs GoodSync](https://rcloneview.com/support/blog/rcloneview-vs-goodsync-comparison)
 

@@ -90,7 +90,7 @@ RcloneView 内置了一个 Embedded rclone 引擎，同时也可以连接到 Ext
 
 ## 分步操作：添加外部 rclone 连接
 
-1）打开 **设置 -> 连接管理器**。
+1）打开 **Settings -> Rclone Connections**。
 2）点击 **新建连接**。
 3）输入 `rclone rcd` 的远程地址。
 

@@ -45,6 +45,8 @@ import RvCta from '@site/src/components/RvCta';
 
 对 Proton Drive 重复相同的流程:从远程列表中选择 **Proton Drive**,输入您的 Proton 邮箱地址和密码。如果您启用了双重身份验证,请在提示时输入验证码。RcloneView 内置的 rclone 二进制文件原生支持 Proton Drive(需要 rclone v1.69 以上版本,该版本已内置)。添加两个远程后,它们会以标签页的形式显示在双栏文件浏览器中。
 
+> **Proton Drive 注意事项：** Proton Drive 的 rclone 后端仍处于实验阶段（experimental）。当 Proton 更新其服务时，它可能会失效或发生变化，因此请为重要文件另存一份副本，并在依赖某次传输之前先检查结果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Dropbox and Proton Drive as remotes in RcloneView" class="img-large img-center" />
 
 ## 使用文件夹比较规划迁移

@@ -50,6 +50,8 @@ import RvCta from '@site/src/components/RvCta';
 | **Amazon S3 / Wasabi / R2** | オブジェクトストレージのローカルバックアップ | 開発者、アーキビスト |
 | **Proton Drive** | 暗号化されたローカルミラー | プライバシーを重視するプロフェッショナル |
 
+> **Proton Driveに関する注意:** Proton Drive用のrcloneバックエンドは実験的(experimental)な機能です。Protonがサービスを更新すると動作しなくなったり挙動が変わったりする可能性があるため、重要なファイルは別のコピーを保管し、転送結果を(たとえばCompareで)確認してから利用してください。
+
 > RcloneViewを使えば、**外付けドライブ**をもう一つの作業スペースとして扱えます—閲覧、比較、同期をすべて並べて行えます。
 
 <!-- Obsidian note: CTA 컴포넌트 -->

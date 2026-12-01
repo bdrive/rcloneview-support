@@ -45,6 +45,8 @@ Proton Drive는 ProtonMail을 만든 스위스 회사 Proton의 암호화 클라
 
 Proton Drive의 웹 및 데스크톱 앱은 기본적인 파일 관리는 잘 처리하지만, 크로스 클라우드 작업은 지원하지 않습니다. RcloneView를 사용하면 Proton의 네이티브 도구가 제공할 수 없는 기능을 활용할 수 있습니다.
 
+> **Proton Drive 주의:** Proton Drive용 rclone 백엔드는 실험적(experimental) 기능입니다. Proton이 서비스를 변경하면 동작하지 않거나 동작 방식이 바뀔 수 있으므로, 중요한 파일은 별도 사본을 보관하고 전송 결과를 (예: Compare로) 확인한 뒤에 사용하세요.
+
 - **친숙한 2단 패널 파일 관리자에서 Proton Drive 스토리지 탐색** — 폴더를 탐색하고, 파일 크기를 확인하고, 암호화된 라이브러리를 시각적으로 관리합니다.
 - **Proton Drive를 Google Drive, OneDrive 또는 S3와 동기화** — 프라이버시 우선의 마스터 복사본을 유지하면서 협업 도구에는 작업용 복사본을 보관합니다.
 - **다른 클라우드에서 Proton Drive로 자동 백업 예약** — Proton Drive의 암호화를 안전한 백업 대상으로 활용합니다.

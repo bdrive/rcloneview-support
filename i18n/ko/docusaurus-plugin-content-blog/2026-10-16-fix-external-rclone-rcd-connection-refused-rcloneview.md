@@ -9,7 +9,7 @@ keywords:
   - RcloneView 외부 rclone
   - rclone 원격 제어 연결 안 됨
   - rclone rcd 포트 5572
-  - RcloneView 연결 관리자
+  - RcloneView Rclone Connections
   - rclone rcd 인증 실패
   - rclone rc 연결 해결
   - rclone rcd 방화벽
@@ -29,7 +29,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > RcloneView가 외부 rclone 서버에 접속하지 못하는 원인은 거의 항상 몇 분 안에 확인할 수 있는 다섯 가지 중 하나입니다.
 
-RcloneView에는 내장 rclone이 포함되어 있지만, 많은 사용자가 연결 관리자(Connect Manager)를 통해 NAS, VPS 또는 AWS EC2 인스턴스에서 실행 중인 외부 rclone에 접속합니다. 이 연결이 "connection refused", 시간 초과 또는 인증 오류로 실패하면 짧은 체크리스트로 원인을 찾을 수 있습니다.
+RcloneView에는 내장 rclone이 포함되어 있지만, 많은 사용자가 Settings > Rclone Connections를 통해 NAS, VPS 또는 AWS EC2 인스턴스에서 실행 중인 외부 rclone에 접속합니다. 이 연결이 "connection refused", 시간 초과 또는 인증 오류로 실패하면 짧은 체크리스트로 원인을 찾을 수 있습니다.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -51,9 +51,9 @@ rcd가 실행 중인데도 연결이 거부된다면 경로를 테스트하세�
 
 <img src="/support/images/en/blog/new-remote.png" alt="RcloneView에서 외부 연결 정보 입력" class="img-large img-center" />
 
-## 연결 관리자에서 설정 확인
+## Rclone Connections에서 설정 확인
 
-Settings > Connect Manager > New Connection을 열고 표시 이름, `http://<host>:5572` 형식의 주소, 자격 증명을 입력하세요. 서버가 자체 서명 인증서를 사용한다면 SSL 인증서 검증을 끄는 옵션으로 연결을 진행할 수 있습니다. 저장하기 전에 Test Connection을 눌러 결과를 바로 확인하세요.
+Settings > Rclone Connections > New Connection을 열고 표시 이름, `http://<host>:5572` 형식의 주소, 자격 증명을 입력하세요. 서버가 자체 서명 인증서를 사용한다면 SSL 인증서 검증을 끄는 옵션으로 연결을 진행할 수 있습니다. 저장하기 전에 Test Connection을 눌러 결과를 바로 확인하세요.
 
 그래도 실패하면 Settings > Embedded Rclone에서 rclone 로깅을 활성화하고 로그 수준을 DEBUG로 설정한 뒤 재시작하여 문제를 재현하고 로그를 수집하세요.
 
@@ -64,7 +64,7 @@ Settings > Connect Manager > New Connection을 열고 표시 이름, `http://<ho
 1. **RcloneView를 다운로드하세요.**  [rcloneview.com](https://rcloneview.com/src/download.html)에서 받을 수 있습니다.
 2. 서버에서 사용자, 비밀번호, 접근 가능한 주소를 지정하여 `rclone rcd`를 시작합니다.
 3. 방화벽 또는 보안 그룹에서 포트를 엽니다.
-4. 연결 관리자에서 연결을 추가하고 Test Connection을 누릅니다.
+4. Rclone Connections에서 연결을 추가하고 Test Connection을 누릅니다.
 
 연결이 안정되면 데스크톱에서 원격 서버의 클라우드 스토리지를 관리할 수 있습니다.
 
@@ -72,7 +72,7 @@ Settings > Connect Manager > New Connection을 열고 표시 이름, `http://<ho
 
 **관련 가이드:**
 
-- [RcloneView 연결 관리자 — 내장 및 외부](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView Rclone Connections — 내장 및 외부](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [SSL/TLS 인증서 오류 해결](https://rcloneview.com/support/blog/fix-ssl-tls-certificate-errors-cloud-rcloneview)
 - [SFTP 연결 거부 및 시간 초과 해결](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 

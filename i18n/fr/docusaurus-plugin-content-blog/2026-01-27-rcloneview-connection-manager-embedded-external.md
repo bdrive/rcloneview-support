@@ -90,7 +90,7 @@ Si une instance externe tombe en panne ou se comporte mal, revenez instantanéme
 
 ## Étape par étape : ajouter une connexion rclone externe
 
-1) Ouvrez **Settings -> Connection Manager**.
+1) Ouvrez **Settings -> Rclone Connections**.
 2) Cliquez sur **New Connection**.
 3) Saisissez l'adresse distante pour `rclone rcd`.
 

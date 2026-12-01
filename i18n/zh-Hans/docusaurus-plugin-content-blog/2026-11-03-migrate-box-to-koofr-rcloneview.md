@@ -55,7 +55,7 @@ Box 账户中通常包含比您想保留的文件更多的内容。同步向导�
 
 ## 运行传输并查看进度
 
-启动任务，并在 Transferring 选项卡中跟踪：进度、速度和文件数量都会实时显示。对于大型文件库，可在第 2 步中增加文件传输数量，但如果任一后端响应较慢，请将 equality checkers 数量保持在适中水平。"Retry entire sync if fails" 默认为 3，有助于应对暂时性网络错误。
+启动任务，并在 Transferring 选项卡中跟踪：进度、速度和文件数量都会实时显示。对于大型文件库，可在第 2 步中增加文件传输数量，但如果任一后端响应较慢，请将 equality checkers 数量保持在适中水平。"Retry the entire operation if it fails this many times" 默认为 3，有助于应对暂时性网络错误。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="在 Transferring 选项卡中监控从 Box 到 Koofr 的传输" class="img-large img-center" />
 

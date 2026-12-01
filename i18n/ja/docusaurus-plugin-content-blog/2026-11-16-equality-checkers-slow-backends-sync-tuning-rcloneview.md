@@ -62,7 +62,7 @@ Amazon S3、Wasabi、Cloudflare R2などのS3互換オブジェクトストレ�
 
 ## Dry RunとJob Historyで効果を測定する
 
-設定は一度に1つずつ変更します。Dry Runでジョブの範囲を確認してから同期を実行し、Job Historyを開きます。Job Historyには各実行のTime Spent、Status、ファイル数が記録されます。同じジョブを異なるcheckerの値で実行した2回分を比較すれば、変更が効果的だったかどうかがわかります。再試行設定（**Retry entire sync if fails**、デフォルト3）が何度も働く場合も、バックエンドがより少ない並列リクエストを求めているサインです。
+設定は一度に1つずつ変更します。Dry Runでジョブの範囲を確認してから同期を実行し、Job Historyを開きます。Job Historyには各実行のTime Spent、Status、ファイル数が記録されます。同じジョブを異なるcheckerの値で実行した2回分を比較すれば、変更が効果的だったかどうかがわかります。再試行設定（**Retry the entire operation if it fails this many times**、デフォルト3）が何度も働く場合も、バックエンドがより少ない並列リクエストを求めているサインです。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Comparing sync run durations in RcloneView Job History after changing the checker count" class="img-large img-center" />
 

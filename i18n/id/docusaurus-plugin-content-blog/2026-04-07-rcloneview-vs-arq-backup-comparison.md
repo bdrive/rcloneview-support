@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 # RcloneView vs Arq Backup: Perbandingan Manajemen Multi-Cloud
 
-> Arq Backup unggul dalam pencadangan bervarian versi dan terdeduplikasi ke penyimpanan cloud. RcloneView adalah pengelola file multi-cloud lengkap dengan sinkronisasi, transfer, mount, dan penjadwalan di lebih dari 70 provider — secara gratis.
+> Arq Backup unggul dalam pencadangan bervarian versi dan terdeduplikasi ke penyimpanan cloud. RcloneView adalah pengelola file multi-cloud lengkap dengan sinkronisasi, transfer, dan mount di lebih dari 70 provider pada lisensi FREE, dengan penjadwalan job tersedia di PLUS.
 
 Arq Backup dan RcloneView sama-sama berinteraksi dengan penyimpanan cloud, tetapi keduanya menyelesaikan masalah yang berbeda. Arq adalah aplikasi pencadangan yang dirancang khusus dengan fitur versioning, deduplikasi, dan kebijakan retensi. RcloneView adalah platform manajemen file multi-cloud yang dibangun di atas rclone dan menangani operasi sinkronisasi, salin, pindah, mount, bandingkan, dan penjadwalan di lebih dari 70 provider cloud. Memahami keunggulan masing-masing alat membantu Anda memilih yang tepat — atau memutuskan untuk menggunakan keduanya.
 
@@ -57,7 +57,7 @@ Arq Backup dan RcloneView sama-sama berinteraksi dengan penyimpanan cloud, tetap
 | **Pembatasan bandwidth** | Ya | Ya |
 | **Pemantauan transfer real-time** | Ya | Ya (tampilan progres) |
 | **Platform** | Windows, macOS, Linux | Windows, macOS |
-| **Harga** | Gratis | $49,99 sekali bayar (Arq 7) atau Arq Premium $59,99/tahun (termasuk penyimpanan 1 TB) |
+| **Harga** | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | $49,99 sekali bayar (Arq 7) atau Arq Premium $59,99/tahun (termasuk penyimpanan 1 TB) |
 | **Backend** | rclone (open source) | Proprietary |
 
 ## Keunggulan Arq Backup
@@ -100,6 +100,8 @@ Arq mendukung sekitar 10 tujuan penyimpanan: Amazon S3, Google Cloud Storage, Dr
 
 RcloneView, melalui rclone, mendukung lebih dari 70 provider. Selain semua yang didukung Arq, RcloneView terhubung ke Azure Blob Storage, Cloudflare R2, pCloud, Mega, Proton Drive, Jottacloud, Internet Archive, Hetzner Storage Box, OVH, Scaleway, dan puluhan lainnya. Jika Anda menggunakan provider cloud khusus atau regional, RcloneView jauh lebih mungkin mendukungnya.
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Open multiple cloud remotes in RcloneView" class="img-large img-center" />
 
 ## Pendekatan Enkripsi
@@ -114,7 +116,7 @@ Kedua alat menyediakan enkripsi yang kuat. Enkripsi Arq terintegrasi erat dengan
 
 **Arq 7** tersedia sebagai pembelian sekali bayar seharga $49,99, yang mencakup satu komputer. **Arq Premium** adalah langganan seharga $59,99/tahun yang mencakup perangkat lunak beserta penyimpanan cloud terkelola Arq sebesar 1 TB. Tidak ada tingkatan gratis selain masa uji coba.
 
-**RcloneView** sepenuhnya gratis tanpa batasan fitur, tanpa batas perangkat, dan tanpa langganan. Alat ini dibangun di atas rclone, yang merupakan perangkat lunak open-source. Untuk tim atau pengguna dengan banyak mesin, perbedaan biayanya bertambah dengan cepat.
+**RcloneView** memiliki lisensi FREE yang mencakup mounting, sinkronisasi, transfer, dan perbandingan folder tanpa langganan; penjadwalan job dan fitur otomatisasi lainnya memerlukan lisensi PLUS. Alat ini dibangun di atas rclone, yang merupakan perangkat lunak open-source. Untuk tim atau pengguna dengan banyak mesin, perbedaan biayanya bertambah dengan cepat.
 
 ## Dukungan Lintas Platform
 
@@ -156,7 +158,7 @@ Sebagai contoh, Anda dapat mencadangkan folder proyek lokal Anda ke Backblaze B2
 2. **Tambahkan remote cloud Anda** — hubungkan salah satu dari 70+ provider yang didukung.
 3. **Jelajahi, transfer, sinkronkan, dan mount** penyimpanan cloud Anda melalui antarmuka visual.
 
-Jika Anda memerlukan pencadangan khusus dengan versioning dan deduplikasi, Arq adalah alat yang mumpuni. Jika Anda memerlukan manajemen multi-cloud yang luas dengan sinkronisasi, mounting, penjadwalan, dan transfer cloud-ke-cloud, RcloneView mencakup jauh lebih banyak hal — secara gratis.
+Jika Anda memerlukan pencadangan khusus dengan versioning dan deduplikasi, Arq adalah alat yang mumpuni. Jika Anda memerlukan manajemen multi-cloud yang luas dengan sinkronisasi, mounting, dan transfer cloud-ke-cloud, RcloneView mencakup jauh lebih banyak hal pada lisensi FREE, dengan penjadwalan job tersedia di PLUS.
 
 ---
 

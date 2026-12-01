@@ -54,7 +54,7 @@ Rather than wiring up Windows Task Scheduler and rclone command-line flags separ
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Scheduling a backup job in RcloneView on Windows 10" class="img-large img-center" />
 
-One caveat worth flagging for Windows 10 users specifically: RcloneView's in-app auto-update currently only runs on macOS via Sparkle. On Windows, including Windows 10, checking for updates points to the download page rather than installing automatically, so periodically re-downloading the installer keeps the app current.
+A note for Windows 10 users: RcloneView's in-app auto-update works on Windows, including Windows 10, just as it does on macOS, so Check for Updates can install a new version for you without re-downloading the installer by hand.
 
 ## Getting Started
 

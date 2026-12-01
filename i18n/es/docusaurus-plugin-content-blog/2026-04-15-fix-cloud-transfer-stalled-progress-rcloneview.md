@@ -60,7 +60,7 @@ Para estancamientos persistentes en archivos grandes específicos hacia backends
 
 ## Prevenir futuros estancamientos
 
-Configura el número de reintentos en la configuración del trabajo (Paso 2: Advanced Settings > **Retry entire sync if fails**) a 3 o más — esto asegura que los problemas de red transitorios activen reintentos automáticos en lugar de un fallo inmediato del trabajo. Para transferencias en conexiones lentas o inestables (VPN, hotspot móvil), reducir el **Number of file transfers** (transferencias concurrentes) disminuye la contención en el enlace.
+Configura el número de reintentos en la configuración del trabajo (Paso 2: Advanced Settings > **Retry the entire operation if it fails this many times**) a 3 o más — esto asegura que los problemas de red transitorios activen reintentos automáticos en lugar de un fallo inmediato del trabajo. Para transferencias en conexiones lentas o inestables (VPN, hotspot móvil), reducir el **Number of file transfers** (transferencias concurrentes) disminuye la contención en el enlace.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Job history showing recovered transfers after stall resolution in RcloneView" class="img-large img-center" />
 

@@ -49,7 +49,7 @@ Mountain Duck 把一件事做得很好:将云端和远程服务器位置挂载�
 
 ## RcloneView — 在所有操作系统上免费挂载与同步
 
-RcloneView 是构建于 rclone 之上的 GUI 工具,可在 Windows、macOS 和 Linux 上运行。与仅支持挂载的工具不同,RcloneView 在 FREE 授权下也能同步和比较文件夹 — 因此挂载的磁盘并不是移动文件的唯一方式。它可连接 90 多个提供商,并且对 Amazon S3、Azure、Backblaze B2 的读写访问在免费版中即可使用,且不含广告。其多面板文件浏览器可同时打开多个远程连接以便比较或迁移,而 Dry Run 会在实际写入前准确预览同步将改变的内容。计划同步、多窗口和批处理操作(测试版)仅限 PLUS 授权,而挂载、同步和比较则始终保持免费。
+RcloneView 是构建于 rclone 之上的 GUI 工具,可在 Windows、macOS 和 Linux 上运行。与仅支持挂载的工具不同,RcloneView 在 FREE 授权下也能同步和比较文件夹 — 因此挂载的磁盘并不是移动文件的唯一方式。它可连接 90 多个提供商,并且对 Amazon S3、Azure、Backblaze B2 的读写访问在免费版中即可使用,且不含广告。其多面板文件浏览器可同时打开多个远程连接以便比较或迁移,而 Dry Run 会在实际写入前准确预览同步将改变的内容。计划同步、多窗口和批处理操作仅限 PLUS 授权,而挂载、同步和比较则始终保持免费。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="在 RcloneView 中将云存储挂载为本地磁盘" class="img-large img-center" />
 

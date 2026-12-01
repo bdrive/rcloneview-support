@@ -39,7 +39,7 @@ Outscale 对象存储通过 rclone 兼容 S3 的协议进行访问，这意味�
 
 ## 将 Outscale 作为兼容 S3 的远程连接
 
-在 RcloneView 中添加 Outscale 的流程与其他兼容 S3 的服务相同：打开 Remote 标签页 > New Remote，选择 S3-compatible 类型，然后输入 Access Key ID、Secret Access Key 以及 Outscale 的 endpoint。如果你的 Outscale 集成已经通过服务器上共享的 rclone 守护进程运行，Connect Manager 还可以让 RcloneView 指向一个外部 rclone 实例。
+在 RcloneView 中添加 Outscale 的流程与其他兼容 S3 的服务相同：打开 Remote 标签页 > New Remote，选择 S3-compatible 类型，然后输入 Access Key ID、Secret Access Key 以及 Outscale 的 endpoint。如果你的 Outscale 集成已经通过服务器上共享的 rclone 守护进程运行，Settings > Rclone Connections 还可以让 RcloneView 指向一个外部 rclone 实例。
 
 远程连接保存后，会以独立标签页的形式出现在 Explorer 面板中，与其他已配置的云端或本地存储并列显示。你可以使用 Alias 远程为该连接重命名，将深层嵌套的存储桶路径简化为更便于日常导航的名称。
 

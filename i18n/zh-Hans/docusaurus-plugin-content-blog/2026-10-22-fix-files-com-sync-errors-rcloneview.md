@@ -52,7 +52,7 @@ Files.com 同步因含糊的错误而中断，或结束后文件夹看起来不�
 
 ## 降低并发并预览重新运行
 
-间歇性失败通常会在同时移动的文件减少时缓解。在同步向导的第 2 步中，减少文件传输数量，并将 equality checkers 设置为 4 或更低，这是针对慢速后端的建议。将 "Retry entire sync if fails" 保持为 3，这样临时性失败最多会重试三次。
+间歇性失败通常会在同时移动的文件减少时缓解。在同步向导的第 2 步中，减少文件传输数量，并将 equality checkers 设置为 4 或更低，这是针对慢速后端的建议。将 "Retry the entire operation if it fails this many times" 保持为 3，这样临时性失败最多会重试三次。
 
 重新运行之前，使用 Dry Run 查看将要复制或删除的文件，避免重试带来意外。
 

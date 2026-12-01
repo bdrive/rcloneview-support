@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 # RcloneView 與 Arq Backup 比較:多雲管理工具評比
 
-> Arq Backup 擅長對雲端儲存進行版本化、去重複的備份。RcloneView 則是一套完整的多雲檔案管理工具,支援跨 70 多個供應商的同步、傳輸、掛載與排程 — 完全免費。
+> Arq Backup 擅長對雲端儲存進行版本化、去重複的備份。RcloneView 則是一套完整的多雲檔案管理工具,在 FREE 授權下支援跨 70 多個供應商的同步、傳輸與掛載,工作排程則需 PLUS 授權。
 
 Arq Backup 與 RcloneView 都會與雲端儲存互動,但兩者解決的是不同的問題。Arq 是一款專為備份設計的應用程式,具備版本控制、去重複與保留原則。RcloneView 則是建構在 rclone 之上的多雲檔案管理平台,可跨 70 多個雲端供應商執行同步、複製、移動、掛載、比較與排程操作。了解每個工具的優勢,能幫助你選出合適的工具 — 或決定兩者並用。
 
@@ -57,7 +57,7 @@ Arq Backup 與 RcloneView 都會與雲端儲存互動,但兩者解決的是不�
 | **頻寬節流** | 支援 | 支援 |
 | **即時傳輸監控** | 支援 | 支援(進度顯示) |
 | **平台** | Windows、macOS、Linux | Windows、macOS |
-| **價格** | 免費 | 一次性 $49.99(Arq 7)或 Arq Premium $59.99/年(含 1 TB 儲存空間) |
+| **價格** | FREE 授權；排程等 PLUS 功能需要 PLUS（14 天試用） | 一次性 $49.99(Arq 7)或 Arq Premium $59.99/年(含 1 TB 儲存空間) |
 | **後端** | rclone(開源) | 專有 |
 
 ## Arq Backup 的優勢
@@ -100,6 +100,8 @@ Arq 支援大約 10 個儲存目的地:Amazon S3、Google Cloud Storage、Dropbo
 
 RcloneView 透過 rclone,支援超過 70 個供應商。除了 Arq 支援的所有項目外,RcloneView 還能連接 Azure Blob Storage、Cloudflare R2、pCloud、Mega、Proton Drive、Jottacloud、Internet Archive、Hetzner Storage Box、OVH、Scaleway 等數十種服務。如果你使用較為特殊或區域性的雲端供應商,RcloneView 更有可能支援它們。
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Open multiple cloud remotes in RcloneView" class="img-large img-center" />
 
 ## 加密方式
@@ -114,7 +116,7 @@ RcloneView 透過 rclone,支援超過 70 個供應商。除了 Arq 支援的所�
 
 **Arq 7** 提供一次性購買方案,價格為 $49.99,涵蓋一台電腦。**Arq Premium** 則是每年 $59.99 的訂閱方案,包含軟體本身以及 1 TB 由 Arq 管理的雲端儲存空間。除試用期外,沒有免費方案。
 
-**RcloneView** 完全免費,沒有功能限制、沒有裝置數量限制,也不需要訂閱。它建構於開源軟體 rclone 之上。對於團隊或擁有多台機器的使用者來說,成本差異會迅速累積。
+**RcloneView** 的 FREE 授權無需訂閱即可使用掛載、同步、傳輸與資料夾比較;工作排程等自動化功能需要 PLUS 授權。它建構於開源軟體 rclone 之上。對於團隊或擁有多台機器的使用者來說,成本差異會迅速累積。
 
 ## 跨平台支援
 
@@ -156,7 +158,7 @@ Arq 與 RcloneView 並非互斥。實務上可以搭配使用:用 Arq 對關鍵�
 2. **新增雲端遠端** — 連接 70 多個支援供應商中的任何一個。
 3. 透過視覺化介面**瀏覽、傳輸、同步並掛載**你的雲端儲存。
 
-如果你需要具備版本控制與去重複的專屬備份工具,Arq 是一款強大的選擇。如果你需要涵蓋同步、掛載、排程與雲端對雲端傳輸的廣泛多雲管理功能,RcloneView 涵蓋的範圍更廣 — 而且完全免費。
+如果你需要具備版本控制與去重複的專屬備份工具,Arq 是一款強大的選擇。如果你需要涵蓋同步、掛載與雲端對雲端傳輸的廣泛多雲管理功能,RcloneView 在 FREE 授權下涵蓋的範圍更廣,工作排程則可透過 PLUS 使用。
 
 ---
 

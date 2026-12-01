@@ -40,6 +40,8 @@ Proton Drive로 통합하기로 한 많은 Jottacloud 사용자가 모든 파일
 
 **Remote** 탭을 열고 **New Remote**를 클릭해 먼저 Jottacloud를 추가하고, 계정에 대한 안내를 따릅니다. 그다음 Proton Drive를 추가합니다. Proton 이메일과 비밀번호를 사용하며, 계정에 2단계 인증이 활성화되어 있다면 선택적으로 2FA 코드를 입력합니다. Proton Drive 지원에는 rclone v1.69 이상이 필요합니다. RcloneView에 포함된 embedded rclone은 이 조건을 충족하며, 하단 바에서 버전을 확인할 수 있습니다.
 
+> **Proton Drive 주의:** Proton Drive용 rclone 백엔드는 실험적(experimental) 기능입니다. Proton이 서비스를 변경하면 동작하지 않거나 동작 방식이 바뀔 수 있으므로, 중요한 파일은 별도 사본을 보관하고 전송 결과를 (예: Compare로) 확인한 뒤에 사용하세요.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Jottacloud and Proton Drive remotes in RcloneView" class="img-large img-center" />
 
 두 리모트를 저장했으면 두 개의 Explorer 패널에서 엽니다. 최상위 Jottacloud 폴더에 **Get Size**를 사용해 옮길 데이터 양을 확인하고, Proton Drive에 `Jottacloud-Import` 같은 대상 폴더를 만들어 마이그레이션한 콘텐츠가 기존 콘텐츠와 분리되도록 하세요.
@@ -54,7 +56,7 @@ Home 탭에서 **Sync**를 클릭합니다. Step 1에서 Jottacloud 폴더를 �
 
 ## 조정 후 전송 실행하기
 
-Step 2(Advanced Settings)에서 오류나 속도 저하가 보이면 파일 전송 수와 equality checker 수를 낮추는 것을 고려하세요. RcloneView는 느린 백엔드에 대해 equality checker를 4개 이하로 권장합니다. **Retry entire sync if fails**는 기본값 3으로 두어 일시적인 오류로 작업이 끝나지 않도록 하세요. Step 3에서는 `.tmp` 파일 같은 불필요한 항목을 건너뛰거나 크기로 파일을 제한할 수 있습니다.
+Step 2(Advanced Settings)에서 오류나 속도 저하가 보이면 파일 전송 수와 equality checker 수를 낮추는 것을 고려하세요. RcloneView는 느린 백엔드에 대해 equality checker를 4개 이하로 권장합니다. **Retry the entire operation if it fails this many times**는 기본값 3으로 두어 일시적인 오류로 작업이 끝나지 않도록 하세요. Step 3에서는 `.tmp` 파일 같은 불필요한 항목을 건너뛰거나 크기로 파일을 제한할 수 있습니다.
 
 작업을 실행하고 **Transferring** 탭에서 진행 상황을 확인합니다. 큰 라이브러리는 최상위 폴더마다 하나씩 여러 작업으로 나누면 각 작업이 끝나는 대로 개별적으로 확인할 수 있어 관리하기 쉽습니다.
 

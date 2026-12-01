@@ -46,7 +46,7 @@ Edit y Delete están deshabilitados mientras una unidad está montada, así que 
 
 ## Define el tamaño de caché y el tiempo de directorios
 
-El tamaño máximo de caché es -1 de forma predeterminada, es decir, sin límite de tamaño, lo que puede llenar un disco pequeño. Establece un límite acorde con tu espacio libre y usa cache max age para controlar cuánto tiempo siguen siendo válidos los datos en caché. Dir cache time controla cuánto tiempo se recuerdan los listados de carpetas: un valor mayor reduce las consultas repetidas de carpetas, pero los cambios hechos por otros tardan más en aparecer.
+Maximum cache size está vacío de forma predeterminada, es decir, usa el valor de rclone sin límite de tamaño, lo que puede llenar un disco pequeño. Establece un límite acorde con tu espacio libre (por ejemplo, `20G`) y usa Cache retention time para controlar cuánto tiempo siguen siendo válidos los datos en caché. Folder listing cache time controla cuánto tiempo se recuerdan los listados de carpetas: un valor mayor reduce las consultas repetidas de carpetas, pero los cambios hechos por otros tardan más en aparecer.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Montaje de una carpeta remota desde la barra de herramientas del Explorer" class="img-large img-center" />
 
@@ -64,8 +64,8 @@ Si los problemas persisten, activa el registro de rclone en Ajustes, establece e
 
 1. **Descarga RcloneView** desde [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Abre Mount Manager, desmonta la unidad lenta y haz clic en Edit.
-3. Cambia el modo de caché a full para trabajo con muchas lecturas y establece un tamaño máximo de caché.
-4. Aumenta dir cache time si la navegación es lenta, luego haz clic en Save y vuelve a montar.
+3. Cambia el modo de caché a full para trabajo con muchas lecturas y establece un Maximum cache size.
+4. Aumenta Folder listing cache time si la navegación es lenta, luego haz clic en Save y vuelve a montar.
 
 Con ajustes de caché adaptados a tu forma de trabajar, una unidad en la nube montada puede comportarse como necesita tu flujo de trabajo.
 

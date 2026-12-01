@@ -62,7 +62,7 @@ rclone 的诞生正是为了将 rsync 的理念带入云端，而 RcloneView 则
 | **断点续传** | 是 | 是（--partial） |
 | **排除/包含过滤器** | 是 | 是（--exclude、--include、--filter） |
 | **支持平台** | Windows、macOS、Linux | Linux、macOS、BSD（Windows 需通过 WSL/Cygwin） |
-| **价格** | 免费 | 免费（开源，GPL） |
+| **价格** | FREE 授权；定时任务等 PLUS 功能需要 PLUS（14 天试用） | 免费（开源，GPL） |
 
 ## rsync 的传承
 

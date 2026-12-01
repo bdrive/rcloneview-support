@@ -42,6 +42,8 @@ Proton Drive 的端對端加密使其成為注重隱私使用者信賴的儲存�
 
 新增 Proton Drive 作為遠端需要 rclone v1.69 或更新版本——RcloneView 內建的 rclone 預設已符合此需求。前往「遠端」分頁 > 新增遠端，選擇 Proton Drive，並輸入您的 Proton 帳號電子郵件與密碼。若您已啟用兩步驟驗證，系統也會提示您輸入 2FA 驗證碼。
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 對於 Google Drive，選擇 Google Drive 並完成 OAuth 瀏覽器授權流程。設定完成後，兩個遠端都會出現在 RcloneView 的檔案總管中。在雙面板檢視中並排開啟 Proton Drive 與 Google Drive，以評估遷移範圍。
 
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and Google Drive remotes in RcloneView" class="img-large img-center" />

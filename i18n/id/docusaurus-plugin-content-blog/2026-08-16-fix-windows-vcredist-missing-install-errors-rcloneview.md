@@ -53,13 +53,13 @@ Jika aplikasi masih tidak mau terbuka, hapus RcloneView sepenuhnya melalui Windo
 
 ## Memverifikasi Instalasi dan Menghubungkan Remote Pertama Anda
 
-Setelah RcloneView terbuka, periksa bilah footer untuk melihat versi rclone bawaan dan status koneksi — ini memastikan aplikasi berhasil dijalankan dan rclone berjalan di alamat lokal defaultnya. Dari sana, gunakan **New Remote** untuk menghubungkan akun cloud pertama Anda. Berbeda dengan alat khusus mount, RcloneView juga menyinkronkan dan membandingkan folder — tersedia dengan lisensi FREE, sehingga instalasi yang sama memungkinkan Anda menelusuri, me-mount, dan menjadwalkan transfer tanpa perlu upgrade.
+Setelah RcloneView terbuka, periksa bilah footer untuk melihat versi rclone bawaan dan status koneksi — ini memastikan aplikasi berhasil dijalankan dan rclone berjalan di alamat lokal defaultnya. Dari sana, gunakan **New Remote** untuk menghubungkan akun cloud pertama Anda. Berbeda dengan alat khusus mount, RcloneView juga menyinkronkan dan membandingkan folder — tersedia dengan lisensi FREE, sehingga instalasi yang sama memungkinkan Anda menelusuri, me-mount, dan menjalankan transfer tanpa perlu upgrade (penjadwalan memerlukan PLUS).
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Me-mount remote cloud dari Mount Manager di Windows" class="img-large img-center" />
 
 ## Menghindari Masalah Instalasi di Masa Depan
 
-Build Windows dan Linux RcloneView tidak melakukan pembaruan otomatis — hanya macOS yang melakukannya melalui updater Sparkle bawaannya — sehingga pengguna Windows perlu mengunduh versi baru secara manual dari situs resmi saat diminta oleh pemeriksaan pembaruan dalam aplikasi. Menjaga VC++ Redistributable tetap terbaru bersama versi RcloneView Anda menghindari kegagalan peluncuran berulang setelah pembaruan di masa depan.
+Build Windows RcloneView memperbarui dirinya sendiri melalui updater otomatis dalam aplikasi (macOS menggunakan updater Sparkle bawaannya); hanya build Linux yang tidak melakukan pembaruan otomatis sehingga versi baru perlu diunduh secara manual dari situs resmi. Menjaga VC++ Redistributable tetap terbaru bersama versi RcloneView Anda menghindari kegagalan peluncuran berulang setelah pembaruan di masa depan.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Job History menampilkan pekerjaan sinkronisasi yang selesai setelah instalasi RcloneView" class="img-large img-center" />
 

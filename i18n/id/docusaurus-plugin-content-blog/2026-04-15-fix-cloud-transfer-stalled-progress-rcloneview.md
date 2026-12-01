@@ -60,7 +60,7 @@ Untuk kemacetan yang terus terjadi pada file besar tertentu ke backend yang komp
 
 ## Mencegah Kemacetan di Masa Mendatang
 
-Atur jumlah percobaan ulang di pengaturan Job (Step 2: Advanced Settings > **Retry entire sync if fails**) menjadi 3 atau lebih — ini memastikan masalah jaringan yang bersifat sementara memicu percobaan ulang otomatis alih-alih kegagalan pekerjaan secara langsung. Untuk transfer melalui koneksi yang lambat atau tidak stabil (VPN, hotspot seluler), mengurangi **Number of file transfers** (jumlah transfer bersamaan) mengurangi kontensi pada koneksi tersebut.
+Atur jumlah percobaan ulang di pengaturan Job (Step 2: Advanced Settings > **Retry the entire operation if it fails this many times**) menjadi 3 atau lebih — ini memastikan masalah jaringan yang bersifat sementara memicu percobaan ulang otomatis alih-alih kegagalan pekerjaan secara langsung. Untuk transfer melalui koneksi yang lambat atau tidak stabil (VPN, hotspot seluler), mengurangi **Number of file transfers** (jumlah transfer bersamaan) mengurangi kontensi pada koneksi tersebut.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Job history showing recovered transfers after stall resolution in RcloneView" class="img-large img-center" />
 

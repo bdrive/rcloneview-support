@@ -90,7 +90,7 @@ Si una instancia externa falla o se comporta mal, vuelve a la instancia Integrad
 
 ## Paso a paso: añadir una conexión de rclone Externo
 
-1) Abre **Settings -> Connection Manager**.
+1) Abre **Settings -> Rclone Connections**.
 2) Haz clic en **New Connection**.
 3) Introduce la dirección remota para `rclone rcd`.
 

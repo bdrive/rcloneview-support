@@ -53,7 +53,7 @@ Lalu jalankan Dry Run. Fitur ini mencantumkan setiap berkas yang akan disalin at
 
 ## Jalankan Transfer dan Pantau
 
-Mulai job dan ikuti di tab Transferring, yang menampilkan progres, kecepatan, dan jumlah berkas. Pada Langkah 2, Anda dapat menaikkan jumlah transfer berkas untuk arsip besar; pertahankan equality checkers pada tingkat sedang jika sisi Zoho merespons lambat. "Retry entire sync if fails" bernilai default 3, yang mencakup kesalahan jaringan sementara.
+Mulai job dan ikuti di tab Transferring, yang menampilkan progres, kecepatan, dan jumlah berkas. Pada Langkah 2, Anda dapat menaikkan jumlah transfer berkas untuk arsip besar; pertahankan equality checkers pada tingkat sedang jika sisi Zoho merespons lambat. "Retry the entire operation if it fails this many times" bernilai default 3, yang mencakup kesalahan jaringan sementara.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Memantau transfer dari Zoho WorkDrive ke Wasabi" class="img-large img-center" />
 

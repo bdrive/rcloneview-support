@@ -39,7 +39,7 @@ Outscale Object Storageはrcloneが提供するS3互換プロトコルを通じ�
 
 ## OutscaleをS3互換リモートとして接続する
 
-RcloneViewでOutscaleを追加する手順は、他のS3互換サービスと同じ認証情報入力フローに従います。Remoteタブ > New Remoteを開き、S3-compatibleタイプを選択して、Access Key ID、Secret Access Key、Outscaleのエンドポイントを入力します。Connect Managerを使えば、すでにサーバー上の共有rcloneデーモンを通じてOutscale連携を運用している場合に、RcloneViewを外部のrcloneインスタンスに向けることもできます。
+RcloneViewでOutscaleを追加する手順は、他のS3互換サービスと同じ認証情報入力フローに従います。Remoteタブ > New Remoteを開き、S3-compatibleタイプを選択して、Access Key ID、Secret Access Key、Outscaleのエンドポイントを入力します。Settings > Rclone Connectionsを使えば、すでにサーバー上の共有rcloneデーモンを通じてOutscale連携を運用している場合に、RcloneViewを外部のrcloneインスタンスに向けることもできます。
 
 リモートが保存されると、Explorerパネル内に独立したタブとして表示され、すでに設定済みの他のクラウドやローカルストレージと並んで表示されます。Aliasリモートを使って接続に名前を付ければ、深くネストしたバケットパスを日々のナビゲーションで扱いやすい表記に短縮できます。
 

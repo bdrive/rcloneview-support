@@ -46,11 +46,11 @@ Entscheidend ist zu verstehen, dass Synchronisationsjobs in RcloneView idempoten
 
 Öffnen Sie in RcloneView Ihren Synchronisationsjob und wechseln Sie zu Schritt 2 (Übertragungsoptionen). Suchen Sie nach den Wiederholungseinstellungen:
 
-- **Retry entire sync if fails**: Aktivieren Sie diese Option, um die gesamte Synchronisation automatisch erneut auszuführen, wenn Übertragungen fehlschlagen. Der Standardwert sind 3 Wiederholungen.
+- **Retry the entire operation if it fails this many times**: Aktivieren Sie diese Option, um die gesamte Synchronisation automatisch erneut auszuführen, wenn Übertragungen fehlschlagen. Der Standardwert sind 3 Wiederholungen.
 - **Low level retries**: Steuert, wie oft einzelne Dateiübertragungen wiederholt werden, bevor sie als fehlgeschlagen markiert werden (Standard: 10)
 - **Retry on failure**: Stellt sicher, dass vorübergehende Fehler (einschließlich Netzwerk-Timeouts) automatische Wiederholungen mit Backoff auslösen
 
-Für Synchronisationsjobs über instabile Verbindungen bietet das Setzen von **Retry entire sync** auf 5 bei gleichzeitigem Belassen von **Low level retries** auf 10 eine erhebliche Ausfallsicherheit.
+Für Synchronisationsjobs über instabile Verbindungen bietet das Setzen von **Retry the entire operation if it fails this many times** auf 5 bei gleichzeitigem Belassen von **Low level retries** auf 10 eine erhebliche Ausfallsicherheit.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Configuring retry settings in RcloneView job options" class="img-large img-center" />
 
@@ -73,7 +73,7 @@ Bei Übertragungen sehr großer einzelner Dateien (mehrere GB) bedeutet ein Netz
 ## Erste Schritte
 
 1. **Laden Sie RcloneView herunter** von [rcloneview.com](https://rcloneview.com/src/download.html).
-2. Öffnen Sie die Einstellungen Ihres Synchronisationsjobs und aktivieren Sie **Retry entire sync if fails** mit 3–5 Wiederholungen.
+2. Öffnen Sie die Einstellungen Ihres Synchronisationsjobs und aktivieren Sie **Retry the entire operation if it fails this many times** mit 3–5 Wiederholungen.
 3. Gehen Sie nach einem durch einen Netzwerkabbruch unterbrochenen Job zu **Job History** und verwenden Sie **Re-run**, um fortzusetzen.
 4. Verwenden Sie **Dry Run**, um den verbleibenden Übertragungsumfang vor dem abschließenden erneuten Lauf zu überprüfen.
 

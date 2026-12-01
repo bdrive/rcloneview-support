@@ -42,6 +42,8 @@ import RvCta from '@site/src/components/RvCta';
 
 接著，使用你的 Proton 電子郵件與密碼新增 Proton Drive；若帳戶啟用了 2FA，還需輸入 2FA 驗證碼。Proton Drive 支援需要 rclone v1.69 或更新版本；RcloneView 內建的嵌入式 rclone 符合此要求，底部列會顯示目前使用的版本。
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="在 RcloneView 中新增 Box 與 Proton Drive 遠端" class="img-large img-center" />
 
 ## 規劃傳輸

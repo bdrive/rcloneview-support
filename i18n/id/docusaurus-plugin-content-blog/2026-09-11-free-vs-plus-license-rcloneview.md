@@ -38,7 +38,7 @@ Memilih antara lisensi FREE dan PLUS seharusnya tidak memerlukan tebakan. Rclone
 
 ## Yang Sudah Termasuk dalam Lisensi FREE
 
-Lisensi FREE bukan versi uji coba yang dipangkas — ini adalah kumpulan alat lengkap untuk penggunaan sehari-hari. Mount dan unmount drive cloud, operasi penjelajah file lengkap (salin, pindah, hapus, ganti nama), Folder Compare dasar, dan seluruh sistem Sync & Job Management semuanya disertakan tanpa biaya. Itu berarti sinkronisasi 1:N (satu sumber dicerminkan ke banyak tujuan), Job History dengan log terperinci, pratinjau Dry Run sebelum menjalankan sinkronisasi, dan Export/Import konfigurasi pekerjaan semuanya berfungsi di FREE.
+Lisensi FREE bukan versi uji coba yang dipangkas — ini adalah kumpulan alat lengkap untuk penggunaan sehari-hari. Mount dan unmount drive cloud, operasi penjelajah file lengkap (salin, pindah, hapus, ganti nama), Folder Compare dasar, dan seluruh sistem Sync & Job Management semuanya disertakan tanpa biaya. Itu berarti sinkronisasi 1:N (satu sumber dicerminkan ke banyak tujuan), Job History dengan log terperinci, dan pratinjau Dry Run sebelum menjalankan sinkronisasi semuanya berfungsi di FREE. Export/Import konfigurasi pekerjaan menjadi fitur PLUS sejak versi 1.7, dengan uji coba 7 hari di FREE.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="RcloneView job history showing completed sync jobs on the FREE license" class="img-large img-center" />
 
@@ -63,7 +63,7 @@ Jika Anda memicu transfer secara manual, menjelajahi penyimpanan cloud seperti p
 1. **Unduh RcloneView** dari [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Siapkan remote Anda dan jalankan sinkronisasi atau mount manual untuk memastikan kumpulan fitur FREE sesuai dengan penggunaan harian Anda.
 3. Jika Anda mendapati diri mengulangi transfer yang sama pada waktu yang sama setiap hari, coba buat jadwal untuk melihat apakah penjadwalan PLUS cocok.
-4. Aktifkan kunci lisensi di Help > Activate License setelah Anda memutuskan tingkatan mana yang sesuai dengan alur kerja Anda.
+4. Aktifkan kunci lisensi di Help > Register License Key setelah Anda memutuskan tingkatan mana yang sesuai dengan alur kerja Anda.
 
 Mencocokkan lisensi dengan kebiasaan Anda yang sebenarnya — bukan sebaliknya — membuat pengaturan penyimpanan cloud Anda tetap sederhana dan dapat diprediksi.
 

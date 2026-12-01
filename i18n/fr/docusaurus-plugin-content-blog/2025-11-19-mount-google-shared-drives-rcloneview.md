@@ -85,23 +85,23 @@ Ces étapes reprennent ce que les administrateurs font déjà en CLI, mais dans 
 1. Accédez à **Mount Manager** (ou cliquez sur l'icône de montage dans Remote Explorer).
 2. Sélectionnez le remote du Drive partagé et choisissez le dossier à monter (racine ou sous-dossier).
 3. Définissez les cibles et options de montage :
-   - **Target** : conservez `Auto` ou attribuez une lettre de lecteur/chemin de montage fixe via **Mount to local path**.
+   - **Mount location** : conservez `Auto` ou attribuez une lettre de lecteur/chemin de montage fixe.
    - **Auto mount** : activez cette option pour que RcloneView remonte le drive au lancement (à associer avec Launch at login dans Réglages).
    - **Advanced options** : définissez **Volume name** (libellé facultatif), **Mount type** (`cmount` par défaut), **Network drive** (Windows), **Allow other** (Linux), et **Read only** si vous souhaitez bloquer les écritures.
-   - **Cache options** : choisissez **Cache mode** (`full` pour une compatibilité optimale), définissez **Cache max size**, **Cache max age**, et **Dir cache time** en utilisant les valeurs en nanosecondes indiquées dans la boîte de dialogue.
+   - **Cache options** : choisissez **Cache mode** (`full` pour une compatibilité optimale), définissez **Maximum cache size**, **Cache retention time**, et **Folder listing cache time** au format de durée et de taille de rclone (par exemple `1h`, `10G`).
 
 ### Étape 4 -- Lancez et vérifiez
 
 1. Cliquez sur **Save & Mount**. Le badge de statut passe au vert dès que le montage est actif.
-2. Dans l'Explorateur de fichiers ou le Finder, ouvrez le nouveau lecteur. Vous devriez voir les dossiers du Drive partagé ; les répertoires volumineux peuvent prendre un instant pendant le remplissage du cache de répertoire selon votre réglage **Dir cache time**.
+2. Dans l'Explorateur de fichiers ou le Finder, ouvrez le nouveau lecteur. Vous devriez voir les dossiers du Drive partagé ; les répertoires volumineux peuvent prendre un instant pendant le remplissage du cache de répertoire selon votre réglage **Folder listing cache time**.
 3. Utilisez Mount Manager pour démonter, ouvrir le dossier monté, ou modifier les réglages.
 
 ## Conseils de performance et d'accès
 
-- Réglez **Cache mode** sur **Full** et augmentez généreusement **Cache max size** pour l'expérience d'édition la plus fluide.
+- Réglez **Cache mode** sur **Full** et augmentez généreusement **Maximum cache size** pour l'expérience d'édition la plus fluide.
 - Utilisez **Read only** pour les drives finance/juridique afin d'éviter les suppressions accidentelles ; créez un montage en écriture séparé si nécessaire.
-- Ajustez **Dir cache time** en fonction de la fréquence des changements (plus court pour les drives actifs, plus long pour les archives).
-- Réutilisez un **Target** ou un **Mount to local path** fixe afin que les scripts et applications retrouvent toujours le même point de montage.
+- Ajustez **Folder listing cache time** en fonction de la fréquence des changements (plus court pour les drives actifs, plus long pour les archives).
+- Réutilisez un **Mount location** fixe afin que les scripts et applications retrouvent toujours le même point de montage.
 
 ## Automatiser, partager et sécuriser l'accès
 
@@ -116,7 +116,7 @@ RcloneView vous permet de garder les montages de Drives partagés cohérents ent
 | Symptôme | Cause probable | Solution |
 | --- | --- | --- |
 | Le lecteur disparaît après la mise en veille | Le système d'exploitation a démonté WinFsp/macFUSE | Activez **Auto mount** et **Launch at login** pour que RcloneView remonte le drive au démarrage. |
-| Ouverture de fichier lente | Cache trop petit ou situé sur un disque lent | Augmentez **Cache max size** et laissez **Cache mode** sur Full. |
+| Ouverture de fichier lente | Cache trop petit ou situé sur un disque lent | Augmentez **Maximum cache size** et laissez **Cache mode** sur Full. |
 | Erreur de permissions sur macOS | FUSE ne dispose pas de l'accès complet au disque | Accordez à RcloneView et macFUSE l'accès complet au disque (Full Disk Access), puis redémarrez le montage (menu Apple -> Réglages Système -> Confidentialité et sécurité). |
 | `too many open files` | Limite ulimit par défaut de macOS fixée à 256 | Appliquez l'ajustement de plist décrit dans [/support/howto/FAQ/increase-file-handle-limit-on-macos](/howto/FAQ/increase-file-handle-limit-on-macos). |
 | Liste des Drives partagés vide | L'administrateur Workspace a désactivé l'API Drive | Réactivez l'API Drive dans Google Admin ou demandez un accès délégué au Drive partagé. |

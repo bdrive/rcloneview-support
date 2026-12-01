@@ -60,7 +60,7 @@ Remote 탭에서 Mount Manager를 열고 새 마운트를 만들거나 기존 �
 
 ## 시작하기
 
-1. [rcloneview.com](https://rcloneview.com/src/download.html)에서 **RcloneView 다운로드** 후 Help > Activate License에서 PLUS 라이선스가 활성화되어 있는지 확인하세요.
+1. [rcloneview.com](https://rcloneview.com/src/download.html)에서 **RcloneView 다운로드** 후 Help > Register License Key에서 PLUS 라이선스가 활성화되어 있는지 확인하세요.
 2. Mount Manager를 열고 자동으로 다시 연결할 마운트를 선택하세요.
 3. 해당 마운트 설정에서 자동 마운트 토글을 활성화하고 저장하세요.
 4. 일반 설정에서 "로그인 시 실행"을 켜서 RcloneView와 자동 마운트된 드라이브가 자리에 앉기 전에 준비되도록 하세요.

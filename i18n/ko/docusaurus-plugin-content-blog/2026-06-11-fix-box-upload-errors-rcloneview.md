@@ -58,7 +58,7 @@ Box 업로드 실패는 대체로 몇 가지 범주로 나뉩니다. **API 요�
 
 오류 유형을 파악했다면 **Job Manager**에서 해당 작업을 열고 **Edit**를 클릭합니다. Step 2 (Advanced Settings)에서 **Number of file transfers**를 줄여 동시 요청 수를 낮추세요 — Box의 경우 2~3부터 시작하는 것이 안전한 기준입니다. **Number of equality checkers**도 4개 이하로 줄이는 것이 좋은데, Box는 메타데이터 측면에서도 높은 병렬 처리에 어려움을 겪을 수 있기 때문입니다.
 
-불안정한 네트워크 환경에서는 **Retry entire sync if fails** 횟수를 기본값인 3에서 5 이상으로 늘리세요. RcloneView의 재시도 로직은 이후 시도에서 이미 전송된 파일을 건너뛰므로, 재시도해도 작업이 중복되지 않고 이전 시도가 멈춘 지점부터 정확히 이어서 진행됩니다. 데이터 무결성이 중요하다면 **checksum** 검증을 활성화하세요. 다만 이는 요청 수를 늘리므로 동시성 설정을 낮추는 것과 함께 사용하세요.
+불안정한 네트워크 환경에서는 **Retry the entire operation if it fails this many times** 횟수를 기본값인 3에서 5 이상으로 늘리세요. RcloneView의 재시도 로직은 이후 시도에서 이미 전송된 파일을 건너뛰므로, 재시도해도 작업이 중복되지 않고 이전 시도가 멈춘 지점부터 정확히 이어서 진행됩니다. 데이터 무결성이 중요하다면 **checksum** 검증을 활성화하세요. 다만 이는 요청 수를 늘리므로 동시성 설정을 낮추는 것과 함께 사용하세요.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Configuring advanced transfer settings for Box in RcloneView" class="img-large img-center" />
 

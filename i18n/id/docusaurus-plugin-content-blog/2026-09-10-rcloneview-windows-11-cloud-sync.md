@@ -53,7 +53,7 @@ Windows 11 menggunakan tipe mount `cmount` secara default. Anda juga dapat mengo
 
 ## Sinkronisasi dan Pencadangan File
 
-Selain mounting, wizard Sync RcloneView memungkinkan Anda mengonfigurasi tugas sinkronisasi satu arah antara dua remote yang terhubung, atau antara folder lokal Windows 11 dan penyedia cloud. Hubungkan S3, Azure, atau Backblaze B2 dengan akses baca/tulis penuh pada lisensi FREE, lalu atur tugas pencadangan terjadwal agar folder Documents atau proyek Anda otomatis dicerminkan ke penyimpanan cloud.
+Selain mounting, wizard Sync RcloneView memungkinkan Anda mengonfigurasi tugas sinkronisasi satu arah antara dua remote yang terhubung, atau antara folder lokal Windows 11 dan penyedia cloud. Hubungkan S3, Azure, atau Backblaze B2 dengan akses baca/tulis penuh pada lisensi FREE, lalu atur tugas pencadangan terjadwal agar folder Documents atau proyek Anda otomatis dicerminkan ke penyimpanan cloud. Job terjadwal adalah fitur PLUS, termasuk dalam uji coba gratis 14 hari.
 
 Wizard sinkronisasi empat langkah ini mencakup pemilihan sumber dan tujuan, konkurensi transfer, aturan pemfilteran (ukuran file, usia file, kedalaman folder), dan — pada lisensi PLUS — penjadwalan bergaya crontab. Opsi Dry Run menampilkan pratinjau persis apa yang akan disalin atau dihapus sebelum perubahan sebenarnya terjadi.
 

@@ -50,7 +50,7 @@ Mountain Duck (dari pembuat Cyberduck) mengkhususkan diri dalam me-mount penyimp
 | Enkripsi | Remote crypt | Vault Cryptomator |
 | Dukungan kompatibel S3 | Endpoint S3 apa pun | Provider utama |
 | Platform | Windows, macOS, Linux | Windows, macOS |
-| Harga | Gratis | ~$39 (satu kali bayar) |
+| Harga | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | ~$39 (satu kali bayar) |
 
 ## Keunggulan Mountain Duck
 

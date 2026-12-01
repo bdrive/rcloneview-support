@@ -50,7 +50,7 @@ Resilio Sync（前身為 BitTorrent Sync）使用點對點（peer-to-peer）技�
 | 雲端對雲端 | 是 | 否 |
 | 資料夾比對 | 是 | 否 |
 | 掛載為磁碟機 | 是 | 否 |
-| 定價 | 免費 | 免費（專業版：一次性 $60） |
+| 定價 | FREE 授權；排程等 PLUS 功能需要 PLUS（14 天試用） | 免費（專業版：一次性 $60） |
 
 ## Resilio Sync 的優勢
 

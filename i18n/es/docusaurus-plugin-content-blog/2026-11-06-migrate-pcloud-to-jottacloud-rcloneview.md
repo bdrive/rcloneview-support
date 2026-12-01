@@ -54,7 +54,7 @@ Ejecuta un Dry Run antes del trabajo real. Muestra la lista de archivos que se c
 
 ## Ejecutar la transferencia y seguir el progreso
 
-Inicia el trabajo y síguelo en la pestaña Transferring, que muestra el progreso, la velocidad y el número de archivos. Para una biblioteca grande, aumenta el número de transferencias de archivos en el paso 2, pero mantén moderado el número de verificadores de igualdad si alguno de los backends responde con lentitud. "Retry entire sync if fails" tiene un valor predeterminado de 3, que absorbe los errores de red transitorios.
+Inicia el trabajo y síguelo en la pestaña Transferring, que muestra el progreso, la velocidad y el número de archivos. Para una biblioteca grande, aumenta el número de transferencias de archivos en el paso 2, pero mantén moderado el número de verificadores de igualdad si alguno de los backends responde con lentitud. "Retry the entire operation if it fails this many times" tiene un valor predeterminado de 3, que absorbe los errores de red transitorios.
 
 Si una sesión no es suficiente, guarda el trabajo en Job Manager y vuelve a ejecutarlo más tarde. Un trabajo Copy solo transfiere los archivos que faltan o son diferentes, así que las ejecuciones repetidas continúan donde se detuvo la anterior.
 

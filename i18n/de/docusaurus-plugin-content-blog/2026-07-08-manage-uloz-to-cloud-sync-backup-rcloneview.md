@@ -74,7 +74,6 @@ Uloz.to in einen ordentlichen Dateiverwaltungs-Workflow einzubinden bedeutet wen
 
 **Verwandte Anleitungen:**
 
-- [Linkbox-Speicher verwalten — Dateien synchronisieren und sichern mit RcloneView](https://rcloneview.com/support/blog/manage-linkbox-cloud-sync-backup-rcloneview)
 - [Pixeldrain Cloud-Synchronisation verwalten — Dateien sichern mit RcloneView](https://rcloneview.com/support/blog/manage-pixeldrain-cloud-sync-rcloneview)
 
 <CloudSupportGrid />

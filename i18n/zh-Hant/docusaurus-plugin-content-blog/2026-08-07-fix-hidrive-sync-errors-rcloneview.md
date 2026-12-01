@@ -47,7 +47,7 @@ HiDrive 透過 OAuth 瀏覽器登入連線至 RcloneView，大多數同步錯誤
 
 ## 重新驗證並調整重試行為
 
-當 HiDrive 工作階段過期時，透過遠端管理員（Remote Manager）重新新增該遠端並再次完成瀏覽器登入，即可還原連線而不會刪除現有的工作設定。重新連線後，回到同步精靈的**第 2 步：進階設定（Advanced Settings）**，確認**失敗時重試整個同步（Retry entire sync if fails）**設定在 1 以上——預設值 3 會自動重試失敗的工作，而不是讓它停留在錯誤狀態。
+當 HiDrive 工作階段過期時，透過遠端管理員（Remote Manager）重新新增該遠端並再次完成瀏覽器登入，即可還原連線而不會刪除現有的工作設定。重新連線後，回到同步精靈的**第 2 步：進階設定（Advanced Settings）**，確認**失敗時重試整個同步（Retry the entire operation if it fails this many times）**設定在 1 以上——預設值 3 會自動重試失敗的工作，而不是讓它停留在錯誤狀態。
 
 對於包含大量小檔案的資料夾，也應將**相等性檢查器數量（Number of equality checkers）**降低到 4 或以下，因為像 HiDrive 這類較慢的後端，在 RcloneView 同時檢查過多檔案時可能會逾時。啟用**校驗碼（checksum）**比對，而非僅依賴修改時間，也能避免觸發不必要重新上傳的誤判「檔案已變更」錯誤。
 

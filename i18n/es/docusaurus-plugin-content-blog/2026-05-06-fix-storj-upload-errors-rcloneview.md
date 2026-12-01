@@ -62,7 +62,7 @@ Si estás usando el endpoint compatible con S3, verifica que tu Access Key ID y 
 
 La arquitectura descentralizada de Storj implica que los nodos de almacenamiento individuales pueden quedar temporalmente no disponibles. Rclone maneja esto de forma adecuada reintentando las subidas hacia nodos alternativos, pero si demasiados nodos no están disponibles simultáneamente en una región, las subidas pueden fallar repetidamente.
 
-En los ajustes avanzados del trabajo de sincronización de RcloneView, aumenta el conteo de **Retry entire sync if fails** del valor predeterminado de 3 a 5 o más. Esto le da a la red de Storj más tiempo para enrutar alrededor de los nodos no disponibles. Además, reduce el número de transferencias concurrentes a 4 — una concurrencia menor reduce la carga simultánea de la API en la red de Storj y puede mejorar las tasas de éxito durante periodos de alta congestión de la red.
+En los ajustes avanzados del trabajo de sincronización de RcloneView, aumenta el conteo de **Retry the entire operation if it fails this many times** del valor predeterminado de 3 a 5 o más. Esto le da a la red de Storj más tiempo para enrutar alrededor de los nodos no disponibles. Además, reduce el número de transferencias concurrentes a 4 — una concurrencia menor reduce la carga simultánea de la API en la red de Storj y puede mejorar las tasas de éxito durante periodos de alta congestión de la red.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Configuring retry settings for Storj uploads in RcloneView" class="img-large img-center" />
 

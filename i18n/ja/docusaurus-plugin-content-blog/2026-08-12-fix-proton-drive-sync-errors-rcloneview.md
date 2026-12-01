@@ -39,6 +39,8 @@ Proton Drive はブラウザの OAuth フローではなく、メールアドレ
 
 Proton Drive リモートの接続に失敗した場合は、まず Remote Manager に入力されたメールアドレスとパスワードを確認してください — OAuth プロバイダーと異なり、ブラウザでの再ログインに頼ることはできないため、Proton のパスワードが変更されると編集するまでリモートは静かに壊れたままになります。Proton アカウントで二要素認証が有効になっている場合は、コードを速やかに入力してください。2FA コードはすぐに失効し、期限切れのコードはパスワード誤りと同じ一般的な認証エラーを引き起こします。
 
+> **Proton Driveに関する注意:** Proton Drive用のrcloneバックエンドは実験的(experimental)な機能です。Protonがサービスを更新すると動作しなくなったり挙動が変わったりする可能性があるため、重要なファイルは別のコピーを保管し、転送結果を(たとえばCompareで)確認してから利用してください。
+
 <img src="/support/images/en/blog/new-remote.png" alt="RcloneView の Remote Manager で Proton Drive の資格情報を編集する" class="img-large img-center" />
 
 RcloneView は Windows、macOS、Linux で同じウィンドウから Proton Drive をマウント・同期するため、資格情報を一度修正すれば、プラットフォームごとに再設定することなく、そのリモートを設定したすべての場所に反映されます。

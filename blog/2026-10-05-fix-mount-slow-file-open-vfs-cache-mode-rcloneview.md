@@ -46,7 +46,7 @@ Edit and Delete are disabled while a drive is mounted, so unmount first, change 
 
 ## Size the Cache and Directory Time
 
-Cache max size defaults to -1, meaning no size limit, which can fill a small disk. Set a limit that fits your free space, and use cache max age to control how long cached data stays valid. Dir cache time controls how long folder listings are remembered: a longer value reduces repeated folder lookups, but changes made by others take longer to appear.
+Maximum cache size is empty by default, which means rclone's default of no size limit and can fill a small disk. Set a limit that fits your free space (a size such as `20G`), and use Cache retention time to control how long cached data stays valid. Folder listing cache time controls how long folder listings are remembered: a longer value reduces repeated folder lookups, but changes made by others take longer to appear.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Mounting a remote folder from the Explorer toolbar" class="img-large img-center" />
 
@@ -64,8 +64,8 @@ If problems persist, enable rclone logging under Settings, set the level to DEBU
 
 1. **Download RcloneView** from [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Open Mount Manager, unmount the slow drive, and click Edit.
-3. Switch cache mode to full for read-heavy work and set a cache max size.
-4. Raise dir cache time if browsing is slow, then Save and mount again.
+3. Switch cache mode to full for read-heavy work and set a Maximum cache size.
+4. Raise Folder listing cache time if browsing is slow, then Save and mount again.
 
 With cache settings matched to how you work, a mounted cloud drive can behave the way your workflow needs.
 

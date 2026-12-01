@@ -46,11 +46,11 @@ import RvCta from '@site/src/components/RvCta';
 
 RcloneView에서 동기화 작업을 열고 2단계(전송 옵션)로 이동합니다. 재시도 설정을 확인하세요:
 
-- **실패 시 전체 동기화 재시도(Retry entire sync if fails)**: 전송이 실패하면 전체 동기화를 자동으로 다시 실행하도록 이 옵션을 활성화합니다. 기본값은 3회 재시도입니다.
+- **Retry the entire operation if it fails this many times**: 전송이 실패하면 전체 동기화를 자동으로 다시 실행하도록 이 옵션을 활성화합니다. 기본값은 3회 재시도입니다.
 - **로우레벨 재시도(Low level retries)**: 개별 파일 전송을 실패로 표시하기 전에 몇 번 재시도할지를 제어합니다(기본값: 10)
 - **실패 시 재시도(Retry on failure)**: 네트워크 타임아웃을 포함한 일시적 오류에 대해 백오프와 함께 자동 재시도가 실행되도록 보장합니다
 
-불안정한 연결을 통한 동기화 작업의 경우, **전체 동기화 재시도**를 5회로 설정하고 **로우레벨 재시도**를 10으로 유지하면 상당한 복원력을 확보할 수 있습니다.
+불안정한 연결을 통한 동기화 작업의 경우, **Retry the entire operation if it fails this many times**를 5회로 설정하고 **로우레벨 재시도**를 10으로 유지하면 상당한 복원력을 확보할 수 있습니다.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Configuring retry settings in RcloneView job options" class="img-large img-center" />
 
@@ -73,7 +73,7 @@ RcloneView에서 동기화 작업을 열고 2단계(전송 옵션)로 이동합�
 ## 시작하기
 
 1. [rcloneview.com](https://rcloneview.com/src/download.html)에서 **RcloneView를 다운로드**합니다.
-2. 동기화 작업 설정을 열고 **실패 시 전체 동기화 재시도**를 3~5회로 활성화합니다.
+2. 동기화 작업 설정을 열고 **Retry the entire operation if it fails this many times**를 3~5회로 활성화합니다.
 3. 네트워크 중단으로 실패한 작업 후, **작업 기록**으로 이동하여 **다시 실행**으로 재개합니다.
 4. 최종 재실행 전에 **Dry Run**을 사용하여 남은 전송 범위를 확인합니다.
 

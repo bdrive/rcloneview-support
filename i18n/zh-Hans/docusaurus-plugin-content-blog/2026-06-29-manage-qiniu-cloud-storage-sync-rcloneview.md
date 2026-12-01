@@ -42,7 +42,7 @@ import RvCta from '@site/src/components/RvCta';
 
 要添加七牛 Kodo，打开 **Remote** 标签页并点击 **New Remote**。从服务商列表中选择 S3 协议，然后选择 **Qiniu** 作为 S3 提供商。你需要从七牛云控制台获取三项凭据：**Access Key**、**Secret Key**，以及存储桶所在区域的**区域端点（regional endpoint）**。输入完成后，RcloneView 会将配置保存到本地 rclone 配置文件中，该远程会立即出现在资源管理面板中。
 
-无需单独安装 rclone — RcloneView 内置了嵌入式 rclone 二进制文件，负责处理所有 API 通信。如果你已经在外部管理 rclone，也可以通过 Settings > Connect Manager 将 RcloneView 连接到该实例。
+无需单独安装 rclone — RcloneView 内置了嵌入式 rclone 二进制文件，负责处理所有 API 通信。如果你已经在外部管理 rclone，也可以通过 Settings > Rclone Connections 将 RcloneView 连接到该实例。
 
 <img src="/support/images/en/blog/new-remote.png" alt="Adding a new Qiniu Cloud S3 remote in RcloneView" class="img-large img-center" />
 

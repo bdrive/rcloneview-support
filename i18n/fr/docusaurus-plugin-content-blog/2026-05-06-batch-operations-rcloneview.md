@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > La fonctionnalité Opérations par lot de RcloneView vous permet d'enchaîner des tâches cloud — créer des dossiers, copier des fichiers, synchroniser, vérifier, déplacer et nettoyer — en un seul workflow automatisé qui s'exécute du début à la fin.
 
-La plupart des tâches de gestion cloud ne sont pas des opérations en une seule étape. Un workflow typique de traitement de fichiers peut impliquer la création d'un dossier de transit, la copie des fichiers source dans celui-ci, l'exécution d'une synchronisation vers un bucket de production, la vérification du transfert, puis la suppression du contenu de transit. Effectuer chaque étape manuellement dans l'ordre est fastidieux et sujet aux erreurs. La fonctionnalité Opérations par lot (Bêta) de RcloneView automatise précisément ce type de workflow en plusieurs étapes en enchaînant des opérations selon une séquence définie, avec transmission de variables entre les étapes.
+La plupart des tâches de gestion cloud ne sont pas des opérations en une seule étape. Un workflow typique de traitement de fichiers peut impliquer la création d'un dossier de transit, la copie des fichiers source dans celui-ci, l'exécution d'une synchronisation vers un bucket de production, la vérification du transfert, puis la suppression du contenu de transit. Effectuer chaque étape manuellement dans l'ordre est fastidieux et sujet aux erreurs. La fonctionnalité Opérations par lot (PLUS) de RcloneView automatise précisément ce type de workflow en plusieurs étapes en enchaînant des opérations selon une séquence définie, avec transmission de variables entre les étapes.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -79,9 +79,9 @@ Le suivi de la progression étape par étape indique quelle étape est en cours 
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Monitoring batch operation step-by-step progress in RcloneView" class="img-large img-center" />
 
-## Remarque importante : statut Bêta
+## Remarque importante : fonctionnalité PLUS
 
-Les Opérations par lot sont une fonctionnalité Bêta de RcloneView. Bien que la fonctionnalité principale soit confirmée et disponible dans l'application, la stabilité peut varier pour les workflows complexes en plusieurs étapes. Testez minutieusement les workflows par lot dans des environnements hors production avant de les déployer pour des pipelines de données critiques.
+Les Opérations par lot (Batch Jobs dans l'application) ont quitté la Bêta avec RcloneView 1.7 et sont désormais une fonctionnalité PLUS ; avec la licence FREE, vous pouvez les essayer pendant 7 jours. Comme pour toute automatisation, testez minutieusement les workflows par lot dans des environnements hors production avant de les déployer pour des pipelines de données critiques.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Reviewing batch operation execution status in RcloneView" class="img-large img-center" />
 

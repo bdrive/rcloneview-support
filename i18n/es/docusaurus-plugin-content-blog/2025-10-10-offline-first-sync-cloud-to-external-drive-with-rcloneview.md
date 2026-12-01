@@ -50,6 +50,8 @@ Cuando estás en movimiento —viajando, tomando fotos, trabajando de forma remo
 | **Amazon S3 / Wasabi / R2** | Copias de seguridad locales de almacenamiento de objetos | Desarrolladores, archivistas |
 | **Proton Drive** | Espejos locales cifrados | Profesionales preocupados por la privacidad |
 
+> **Precaución sobre Proton Drive:** El backend de rclone para Proton Drive es experimental. Puede dejar de funcionar o cambiar cuando Proton actualice su servicio, así que conserva una copia aparte de tus archivos importantes y comprueba los resultados (por ejemplo, con Compare) antes de confiar en una transferencia.
+
 > Con RcloneView, puedes tratar tu **disco externo** como otro espacio de trabajo más: navega, compara y sincroniza en paralelo.
 
 <!-- Obsidian note: CTA 컴포넌트 -->

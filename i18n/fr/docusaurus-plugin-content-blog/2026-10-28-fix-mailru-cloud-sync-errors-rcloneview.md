@@ -44,7 +44,7 @@ Si un job qui fonctionnait la semaine dernière échoue maintenant immédiatemen
 
 ## Délais d'attente et transferts bloqués
 
-Des transferts lents ou interrompus signifient généralement trop de concurrence pour la connexion. Dans les Advanced Settings du job, diminuez Number of file transfers et réglez Number of equality checkers sur 4 ou moins, car les backends plus lents gèrent mieux un nombre réduit de vérifications parallèles. Augmentez "Retry entire sync if fails" au-delà de sa valeur par défaut de 3 pour les jobs longs afin que les coupures réseau passagères se rétablissent automatiquement. Surveillez l'onglet Transferring pour confirmer que la vitesse se stabilise.
+Des transferts lents ou interrompus signifient généralement trop de concurrence pour la connexion. Dans les Advanced Settings du job, diminuez Number of file transfers et réglez Number of equality checkers sur 4 ou moins, car les backends plus lents gèrent mieux un nombre réduit de vérifications parallèles. Augmentez "Retry the entire operation if it fails this many times" au-delà de sa valeur par défaut de 3 pour les jobs longs afin que les coupures réseau passagères se rétablissent automatiquement. Surveillez l'onglet Transferring pour confirmer que la vitesse se stabilise.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Surveillance d'un transfert Mail.ru Cloud dans l'onglet Transferring" class="img-large img-center" />
 

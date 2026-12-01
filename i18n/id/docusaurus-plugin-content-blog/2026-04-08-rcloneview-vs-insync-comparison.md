@@ -54,7 +54,7 @@ RcloneView mendukung lebih dari 70 provider, termasuk ketiga provider yang diduk
 
 Insync menggunakan model pembelian sekali bayar, tetapi bukan gratis. Satu lisensi berharga sekitar $30 per akun Google atau OneDrive, dengan biaya tambahan untuk fitur Teams atau enterprise. Jika Anda mengelola banyak akun di berbagai provider, biayanya akan terus bertambah.
 
-RcloneView gratis. Aplikasi ini dibangun di atas rclone, yang merupakan perangkat lunak open-source. Tidak ada biaya per akun, tidak ada biaya langganan, dan tidak ada pembatasan fitur. Setiap kemampuan -- mulai dari dukungan mount hingga penjadwalan job hingga enkripsi -- tersedia tanpa biaya.
+RcloneView menyediakan lisensi FREE. Aplikasi ini dibangun di atas rclone, yang merupakan perangkat lunak open-source. Tidak ada biaya per akun, dan kemampuan inti -- mulai dari dukungan mount hingga sinkronisasi hingga enkripsi -- tersedia tanpa biaya. Penjadwalan job dan fitur otomatisasi lainnya memerlukan lisensi PLUS.
 
 ## Fitur Sinkronisasi
 
@@ -106,7 +106,7 @@ RcloneView menawarkan file explorer dua panel yang mirip dengan file manager kla
 | Penjadwalan job | Ya | Tidak |
 | Dukungan S3/object storage | Ya | Tidak |
 | Enkripsi | Ya (crypt remote) | Tidak |
-| Harga | Gratis | ~$30 per akun |
+| Harga | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | ~$30 per akun |
 | Explorer dua panel | Ya | Tidak |
 | Pemantauan transfer real-time | Ya | Terbatas |
 | Dukungan platform | Windows, macOS, Linux | Windows, macOS, Linux |

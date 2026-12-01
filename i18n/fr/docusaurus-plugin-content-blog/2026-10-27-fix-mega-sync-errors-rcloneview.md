@@ -47,7 +47,7 @@ Vous pouvez aussi tester depuis l'onglet Terminal intégré avec `rclone about "
 
 ## Réduire la concurrence dans la tâche
 
-Une forte charge parallèle est un suspect fréquent lorsqu'un backend se met à renvoyer des erreurs. Modifiez la tâche et ouvrez l'étape 2, Advanced Settings. Réduisez **Number of file transfers** et réglez **Number of equality checkers** sur 4 ou moins pour un backend lent. Conservez **Retry entire sync if fails** à sa valeur par défaut de 3 afin que les échecs transitoires aient une nouvelle chance.
+Une forte charge parallèle est un suspect fréquent lorsqu'un backend se met à renvoyer des erreurs. Modifiez la tâche et ouvrez l'étape 2, Advanced Settings. Réduisez **Number of file transfers** et réglez **Number of equality checkers** sur 4 ou moins pour un backend lent. Conservez **Retry the entire operation if it fails this many times** à sa valeur par défaut de 3 afin que les échecs transitoires aient une nouvelle chance.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Modification des paramètres avancés d'une tâche dans RcloneView" class="img-large img-center" />
 

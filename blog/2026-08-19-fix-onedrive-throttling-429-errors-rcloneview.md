@@ -50,7 +50,7 @@ The most direct fix is reducing how many requests RcloneView sends to OneDrive a
 
 ## Letting Retries Do Their Job
 
-RcloneView's sync jobs include a "Retry entire sync if fails" setting, defaulted to 3 attempts, which is often enough to ride out a temporary throttling window since OneDrive's rate limits reset after a short cooldown period. Avoid setting this to 1 (disabling retry) on any OneDrive job that moves a large number of files, since a single 429 response would otherwise fail the whole job instead of automatically retrying. RcloneView mounts and syncs 90+ providers from one window on Windows, macOS, and Linux, so if OneDrive is only one of several remotes in your workflow, you can stagger jobs against different providers to avoid concentrating requests on the one backend most prone to throttling.
+RcloneView's sync jobs include a "Retry the entire operation if it fails this many times" setting, defaulted to 3 attempts, which is often enough to ride out a temporary throttling window since OneDrive's rate limits reset after a short cooldown period. Avoid setting this to 1 (disabling retry) on any OneDrive job that moves a large number of files, since a single 429 response would otherwise fail the whole job instead of automatically retrying. RcloneView mounts and syncs 90+ providers from one window on Windows, macOS, and Linux, so if OneDrive is only one of several remotes in your workflow, you can stagger jobs against different providers to avoid concentrating requests on the one backend most prone to throttling.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Scheduling a OneDrive sync job to run at off-peak times" class="img-large img-center" />
 

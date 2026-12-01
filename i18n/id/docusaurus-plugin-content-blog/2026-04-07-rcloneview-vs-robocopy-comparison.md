@@ -59,7 +59,7 @@ Robocopy (Robust File Copy) telah menjadi bagian dari Windows sejak Vista dan te
 | **Pembatasan bandwidth** | Ya | Tidak (namun ada /IPG inter-packet gap) |
 | **Pemantauan transfer real-time** | Ya (progres visual) | Output log berbasis teks |
 | **Platform** | Windows, macOS, Linux | Hanya Windows |
-| **Harga** | Gratis | Gratis (bawaan Windows) |
+| **Harga** | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | Gratis (bawaan Windows) |
 
 ## Kelebihan Robocopy
 

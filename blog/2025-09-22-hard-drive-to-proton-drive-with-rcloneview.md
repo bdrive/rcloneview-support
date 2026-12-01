@@ -39,6 +39,8 @@ If your photos, creative projects, or work archives live only on a single disk, 
 - Cross-platform access with share links and file versioning  
 - Supported by rclone’s Proton backend, so you can browse, copy, and sync through RcloneView
 
+> **Proton Drive caution:** The rclone backend for Proton Drive is experimental. It may break or change when Proton updates its service, so keep a separate copy of important files and check the results (for example with Compare) before you rely on a transfer.
+
 **Understanding your hard drive**  
 - Large folders, nested structures, and multiple versions are common  
 - Reliable tools (resume, compare, selective copy) make migrations smoother

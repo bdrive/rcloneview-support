@@ -62,7 +62,7 @@ Amazon S3, Wasabi, Cloudflare R2 같은 S3 호환 오브젝트 스토리지는 �
 
 ## Dry Run과 Job History로 변화 측정하기
 
-한 번에 하나의 설정만 바꾸세요. Dry Run으로 작업 범위를 확인한 다음 동기화를 실행하고 Job History를 여세요. Job History는 각 실행의 Time Spent, Status, 파일 수를 기록합니다. 같은 작업을 서로 다른 checker 값으로 두 번 실행한 결과를 비교하면 변경이 도움이 되었는지 알 수 있습니다. 재시도 설정(**Retry entire sync if fails**, 기본값 3)이 계속 작동한다면, 이 역시 백엔드가 더 적은 병렬 요청을 원한다는 신호입니다.
+한 번에 하나의 설정만 바꾸세요. Dry Run으로 작업 범위를 확인한 다음 동기화를 실행하고 Job History를 여세요. Job History는 각 실행의 Time Spent, Status, 파일 수를 기록합니다. 같은 작업을 서로 다른 checker 값으로 두 번 실행한 결과를 비교하면 변경이 도움이 되었는지 알 수 있습니다. 재시도 설정(**Retry the entire operation if it fails this many times**, 기본값 3)이 계속 작동한다면, 이 역시 백엔드가 더 적은 병렬 요청을 원한다는 신호입니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Comparing sync run durations in RcloneView Job History after changing the checker count" class="img-large img-center" />
 

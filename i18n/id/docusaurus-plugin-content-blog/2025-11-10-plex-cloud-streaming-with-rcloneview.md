@@ -79,7 +79,7 @@ Hubungkan cloud, buat mount, dan arahkan Plex ke sana. Selesai.
 4. Konfigurasikan cache untuk Plex
 
 - Di Advanced Options pada dialog Mount, atur **Cache mode** ke `full` untuk kompatibilitas terbaik dengan Plex.
-- Secara opsional atur **Cache max size** (misalnya, 10–50 GB) dan **Dir cache time**.
+- Secara opsional atur **Maximum cache size** (misalnya, 10–50 GB) dan **Folder listing cache time**.
 - Anda juga bisa menyesuaikan flag global seperti `--vfs-read-ahead` di Embedded Rclone → **Global Rclone Flags**. Lihat: /support/howto/rcloneview-basic/general-settings
 
 5. Mount dan verifikasi

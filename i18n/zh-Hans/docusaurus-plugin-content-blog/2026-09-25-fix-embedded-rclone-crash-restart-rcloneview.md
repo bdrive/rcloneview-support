@@ -46,7 +46,7 @@ RcloneView 可以在一个窗口中跨 Windows、macOS 和 Linux 挂载并同步
 
 ## 重启内置进程
 
-前往 Settings 标签页 > Embedded Rclone，使用其中的重启控件 —— 这会重新启动内置的二进制文件，而无需退出并重新打开 RcloneView 本身。崩溃发生时正在传输中的任务，会在 Job History 中显示为 Errored 而不是 Completed，因此之后请检查并重新运行任何未完成的任务；RcloneView 的 Retry entire sync if fails 设置（位于每个作业的 Advanced Settings 步骤中）有助于在以后的运行中自动吸收此类中断。
+前往 Settings 标签页 > Embedded Rclone，使用其中的重启控件 —— 这会重新启动内置的二进制文件，而无需退出并重新打开 RcloneView 本身。崩溃发生时正在传输中的任务，会在 Job History 中显示为 Errored 而不是 Completed，因此之后请检查并重新运行任何未完成的任务；RcloneView 的 Retry the entire operation if it fails this many times 设置（位于每个作业的 Advanced Settings 步骤中）有助于在以后的运行中自动吸收此类中断。
 
 如果重启持续失败，请检查 Settings > Embedded Rclone > Local Rclone location 下的 rclone 二进制文件路径。指向已移动、已删除或被杀毒软件隔离的二进制文件的路径，即使点击重启按钮，也会阻止进程启动。
 
@@ -62,7 +62,7 @@ RcloneView 可以在一个窗口中跨 Windows、macOS 和 Linux 挂载并同步
 
 ## 回退到外部 Rclone 实例
 
-如果内置引擎在某台机器上持续崩溃 —— 通常发生在资源受限的硬件上 —— 你可以让 RcloneView 改为连接到外部 rclone 实例。在终端中运行 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572`，然后使用该地址和凭据在 Settings 标签页 > Connect Manager > New Connection 下添加它。这样可以将 rclone 进程的生命周期与 RcloneView 应用解耦，使 GUI 问题不会拖垮你的传输引擎，反之亦然。
+如果内置引擎在某台机器上持续崩溃 —— 通常发生在资源受限的硬件上 —— 你可以让 RcloneView 改为连接到外部 rclone 实例。在终端中运行 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572`，然后使用该地址和凭据在 Settings 标签页 > Rclone Connections > New Connection 下添加它。这样可以将 rclone 进程的生命周期与 RcloneView 应用解耦，使 GUI 问题不会拖垮你的传输引擎，反之亦然。
 
 ## 快速上手
 

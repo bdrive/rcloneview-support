@@ -78,7 +78,7 @@ Mounting S3 buckets or Cloudflare R2 onto your workstation, NAS, or media server
 
 Additional cache knobs in the mount modal:
 
-- Cache max size: start with 10-50 GB on SSD; raise if you stream large libraries.  
+- Maximum cache size: start with 10-50 GB on SSD; raise if you stream large libraries.  
 - `--vfs-read-ahead`: set 32M-128M so players pre-buffer without pause.  
 - `--buffer-size`: 8M-32M per file keeps TCP windows full on high-latency links.  
 - `--dir-cache-time`: 5m-30m to cut LIST calls on deep buckets; pair with `--poll-interval` (e.g., 30s) so updates still propagate.

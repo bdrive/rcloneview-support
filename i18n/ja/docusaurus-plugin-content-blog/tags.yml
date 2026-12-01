@@ -23,6 +23,11 @@ amazon-s3:
   permalink: /amazon-s3
   description: Amazon S3に関する投稿です。
 
+android:
+  label: Android
+  permalink: /android
+  description: Androidに関する投稿です。
+
 api:
   label: API
   permalink: /api
@@ -453,6 +458,11 @@ internet-archive:
   permalink: /internet-archive
   description: Internet Archiveに関する投稿です。
 
+ios:
+  label: iOS
+  permalink: /ios
+  description: iOSに関する投稿です。
+
 job-history:
   label: ジョブ履歴
   permalink: /job-history
@@ -517,6 +527,11 @@ minio:
   label: MinIO
   permalink: /minio
   description: MinIOに関する投稿です。
+
+mobile:
+  label: RcloneView Mobile
+  permalink: /mobile
+  description: RcloneView Mobileに関する投稿です。
 
 monitoring:
   label: モニタリング
@@ -737,11 +752,6 @@ sftp:
   label: SFTP
   permalink: /sftp
   description: SFTPに関する投稿です。
-
-sharefile:
-  label: ShareFile
-  permalink: /sharefile
-  description: ShareFileに関する投稿です。
 
 sharepoint:
   label: SharePoint

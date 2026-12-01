@@ -60,7 +60,7 @@ For persistent stalls on specific large files to S3-compatible backends, increas
 
 ## Preventing Future Stalls
 
-Set the retry count in Job settings (Step 2: Advanced Settings > **Retry entire sync if fails**) to 3 or higher — this ensures transient network issues trigger automatic retries rather than immediate job failure. For transfers over slow or unstable connections (VPN, mobile hotspot), reducing the **Number of file transfers** (concurrent transfers) reduces contention on the link.
+Set the retry count in Job settings (Step 2: Advanced Settings > **Retry the entire operation if it fails this many times**) to 3 or higher — this ensures transient network issues trigger automatic retries rather than immediate job failure. For transfers over slow or unstable connections (VPN, mobile hotspot), reducing the **Number of file transfers** (concurrent transfers) reduces contention on the link.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Job history showing recovered transfers after stall resolution in RcloneView" class="img-large img-center" />
 

@@ -54,7 +54,7 @@ Windows 작업 스케줄러와 rclone 명령줄 플래그를 별도로 설정하
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Windows 10에서 RcloneView로 백업 작업 예약하기" class="img-large img-center" />
 
-Windows 10 사용자에게 특별히 언급할 만한 한 가지 유의 사항이 있습니다: RcloneView의 인앱 자동 업데이트는 현재 macOS의 Sparkle을 통해서만 동작합니다. Windows 10을 포함한 Windows에서는 업데이트 확인 시 자동 설치 대신 다운로드 페이지로 연결되므로, 주기적으로 설치 프로그램을 다시 받아 앱을 최신 상태로 유지해야 합니다.
+Windows 10 사용자를 위한 참고 사항: RcloneView의 인앱 자동 업데이트는 macOS와 마찬가지로 Windows 10을 포함한 Windows에서도 동작하므로, 설치 프로그램을 직접 다시 받을 필요 없이 Check for Updates에서 새 버전을 설치할 수 있습니다.
 
 ## 시작하기
 

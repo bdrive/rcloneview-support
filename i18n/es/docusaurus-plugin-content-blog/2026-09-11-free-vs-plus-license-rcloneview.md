@@ -38,7 +38,7 @@ Elegir entre la licencia FREE y PLUS no debería requerir adivinar. RcloneView d
 
 ## Lo que la licencia FREE ya incluye
 
-La licencia FREE no es una versión de prueba reducida — es un conjunto de herramientas completo para el uso diario. Montar y desmontar unidades en la nube, operaciones completas del explorador de archivos (copiar, mover, eliminar, renombrar), Folder Compare básico, y todo el sistema de Sync & Job Management están incluidos sin costo. Eso significa que la sincronización 1:N (una fuente reflejada en múltiples destinos), el Job History con registros detallados, las vistas previas de Dry Run antes de ejecutar una sincronización, y la exportación/importación de configuraciones de trabajos funcionan todos en FREE.
+La licencia FREE no es una versión de prueba reducida — es un conjunto de herramientas completo para el uso diario. Montar y desmontar unidades en la nube, operaciones completas del explorador de archivos (copiar, mover, eliminar, renombrar), Folder Compare básico, y todo el sistema de Sync & Job Management están incluidos sin costo. Eso significa que la sincronización 1:N (una fuente reflejada en múltiples destinos), el Job History con registros detallados y las vistas previas de Dry Run antes de ejecutar una sincronización funcionan todos en FREE. La exportación/importación de configuraciones de trabajos pasó a PLUS en la versión 1.7, con una prueba de 7 días en FREE.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="RcloneView job history showing completed sync jobs on the FREE license" class="img-large img-center" />
 
@@ -63,7 +63,7 @@ Si activas las transferencias manualmente, navegas por el almacenamiento en la n
 1. **Descarga RcloneView** desde [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Configura tus remotos y ejecuta una sincronización o montaje manual para confirmar que el conjunto de funciones de FREE se ajusta a tu uso diario.
 3. Si notas que repites la misma transferencia a la misma hora cada día, prueba a crear una programación para ver si la programación de PLUS se ajusta a tus necesidades.
-4. Activa una clave de licencia en Help > Activate License una vez que hayas decidido qué nivel se ajusta a tu flujo de trabajo.
+4. Activa una clave de licencia en Help > Register License Key una vez que hayas decidido qué nivel se ajusta a tu flujo de trabajo.
 
 Ajustar la licencia a tus hábitos reales — y no al revés — mantiene tu configuración de almacenamiento en la nube simple y predecible.
 

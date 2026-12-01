@@ -44,7 +44,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 超时和停滞的传输
 
-传输缓慢或中断通常意味着相对于网络连接而言并发过高。在作业的 Advanced Settings 中,降低 Number of file transfers,并将 Number of equality checkers 设置为 4 或更低,因为较慢的后端在并行检查较少时表现更好。对于长时间运行的作业,将 "Retry entire sync if fails" 提高到默认值 3 以上,使临时的网络中断可以自动恢复。观察 Transferring 标签页,确认速度趋于稳定。
+传输缓慢或中断通常意味着相对于网络连接而言并发过高。在作业的 Advanced Settings 中,降低 Number of file transfers,并将 Number of equality checkers 设置为 4 或更低,因为较慢的后端在并行检查较少时表现更好。对于长时间运行的作业,将 "Retry the entire operation if it fails this many times" 提高到默认值 3 以上,使临时的网络中断可以自动恢复。观察 Transferring 标签页,确认速度趋于稳定。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="在 Transferring 标签页中监控 Mail.ru Cloud 传输" class="img-large img-center" />
 

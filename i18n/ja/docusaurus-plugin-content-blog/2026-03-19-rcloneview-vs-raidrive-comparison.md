@@ -51,7 +51,7 @@ RaiDriveは、クラウドストレージをローカルのドライブレター
 | 暗号化 | Cryptリモート | 非対応 |
 | S3互換 | 任意のエンドポイント | AWS S3、GCSのみ |
 | 対応プラットフォーム | Windows、macOS、Linux | Windowsのみ |
-| 価格 | 無料 | 無料（Pro: 約$3/月） |
+| 価格 | FREEライセンス。スケジュールなどのPLUS機能にはPLUSが必要(14日間トライアル) | 無料（Pro: 約$3/月） |
 
 ## RaiDriveが優れている点
 
@@ -93,9 +93,9 @@ RcloneViewはWindows、macOS、Linuxで動作します。RaiDriveはWindows専�
 
 RcloneViewは、任意のS3互換エンドポイント、セルフホスト型クラウド、ニッチなサービスを含む70以上のクラウドプロバイダーに対応しています。
 
-### 制限なしの完全無料
+### コア機能はFREEライセンスで無料
 
-RcloneViewは完全に無料です。RaiDriveの無料プランには制限があり、Pro機能にはサブスクリプションが必要です。
+RcloneViewのFREEライセンスでマウント、同期、転送を利用でき、PLUSではスケジューリングと自動化が加わります。RaiDriveの無料プランには制限があり、Pro機能にはサブスクリプションが必要です。
 
 ## RcloneViewを始める
 

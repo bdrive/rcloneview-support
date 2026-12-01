@@ -39,7 +39,7 @@ La sincronización basada en programación es una de las funciones PLUS más pr�
 
 La sincronización basada en programación es exclusivamente una función de licencia PLUS o Lifetime. La licencia FREE no habilita la programación mediante crontab, y un trabajo guardado con una licencia FREE tendrá su programación inactiva de forma silenciosa. Revisa la barra inferior de la ventana de RcloneView — muestra "FREE License" o "PLUS License" junto a la versión de rclone y la información de conexión.
 
-Si la licencia aparece como FREE o caducada, ve a **Help → Activate License** y vuelve a introducir tu dirección de correo electrónico y tu clave de licencia. Los cupones de descuento son de un solo uso por dirección de correo electrónico, así que un intento de activación duplicado con el mismo cupón no ampliará la suscripción — contacta con soporte si la clave parece inválida después de una renovación reciente.
+Si la licencia aparece como FREE o caducada, ve a **Help → Register License Key** y vuelve a introducir tu dirección de correo electrónico y tu clave de licencia. Los cupones de descuento son de un solo uso por dirección de correo electrónico, así que un intento de activación duplicado con el mismo cupón no ampliará la suscripción — contacta con soporte si la clave parece inválida después de una renovación reciente.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Verifying a sync job is configured and ready to run in RcloneView" class="img-large img-center" />
 

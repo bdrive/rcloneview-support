@@ -51,7 +51,7 @@ RaiDrive 是一款熱門的 Windows 工具，能將雲端儲存掛載為本機�
 | 加密 | Crypt 遠端 | 不支援 |
 | 相容 S3 | 任意端點 | 僅限 AWS S3、GCS |
 | 平台 | Windows、macOS、Linux | 僅限 Windows |
-| 價格 | 免費 | 免費（Pro：約 $3/月） |
+| 價格 | FREE 授權；排程等 PLUS 功能需要 PLUS（14 天試用） | 免費（Pro：約 $3/月） |
 
 ## RaiDrive 的優勢
 
@@ -93,9 +93,9 @@ RcloneView 支援 Windows、macOS 與 Linux。RaiDrive 僅限 Windows。
 
 RcloneView 支援超過 70 個雲端服務商，包括任意相容 S3 的端點、自架雲端服務，以及小眾服務。
 
-### 完全免費、無限制
+### 核心功能 FREE 授權免費
 
-RcloneView 完全免費。RaiDrive 的免費方案有其限制；Pro 功能則需要訂閱付費。
+RcloneView 的 FREE 授權涵蓋掛載、同步與傳輸；PLUS 則加入排程與自動化功能。RaiDrive 的免費方案有其限制；Pro 功能則需要訂閱付費。
 
 ## 開始使用 RcloneView
 

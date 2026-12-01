@@ -39,6 +39,8 @@ Jika foto, proyek kreatif, atau arsip kerja Anda hanya tersimpan di satu disk, s
 - Akses lintas platform dengan tautan berbagi dan pemversian file  
 - Didukung oleh backend Proton milik rclone, sehingga Anda dapat menjelajah, menyalin, dan menyinkronkan melalui RcloneView
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 **Memahami hard drive Anda**  
 - Folder besar, struktur bertingkat, dan berbagai versi adalah hal yang umum  
 - Alat yang andal (resume, bandingkan, salin selektif) membuat migrasi lebih lancar

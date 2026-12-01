@@ -44,7 +44,7 @@ Mail.ru Cloud 작업이 멈추거나 오류가 보고될 때 원인이 수수께
 
 ## 타임아웃 및 멈춘 전송
 
-전송이 느리거나 끊긴다면 대개 연결에 비해 동시성이 너무 높다는 뜻입니다. 작업의 Advanced Settings에서 Number of file transfers를 낮추고 Number of equality checkers를 4 이하로 설정하세요. 느린 백엔드는 병렬 검사 수가 적을 때 더 잘 동작합니다. 긴 작업에서는 일시적인 네트워크 끊김이 자동으로 복구되도록 "Retry entire sync if fails"를 기본값인 3보다 높게 설정하세요. Transferring 탭에서 속도가 안정되는지 확인합니다.
+전송이 느리거나 끊긴다면 대개 연결에 비해 동시성이 너무 높다는 뜻입니다. 작업의 Advanced Settings에서 Number of file transfers를 낮추고 Number of equality checkers를 4 이하로 설정하세요. 느린 백엔드는 병렬 검사 수가 적을 때 더 잘 동작합니다. 긴 작업에서는 일시적인 네트워크 끊김이 자동으로 복구되도록 "Retry the entire operation if it fails this many times"를 기본값인 3보다 높게 설정하세요. Transferring 탭에서 속도가 안정되는지 확인합니다.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Transferring 탭에서 Mail.ru Cloud 전송 모니터링" class="img-large img-center" />
 

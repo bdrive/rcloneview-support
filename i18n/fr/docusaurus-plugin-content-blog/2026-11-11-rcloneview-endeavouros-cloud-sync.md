@@ -49,7 +49,7 @@ RcloneView est une application de bureau Flutter, pas une application Qt. Elle n
 
 <img src="/support/images/en/blog/new-remote.png" alt="Ajouter un nouveau distant cloud dans RcloneView sur EndeavourOS" class="img-large img-center" />
 
-Comme l'AppImage est autonome, un `pacman -Syu` en publication continue ne la remplacera pas. La mise à jour automatique n'existe que sur macOS : pour mettre à jour sous Linux, téléchargez la nouvelle AppImage depuis la même page.
+Comme l'AppImage est autonome, un `pacman -Syu` en publication continue ne la remplacera pas. Linux ne dispose pas de mise à jour automatique intégrée (seuls Windows et macOS en ont une) : pour mettre à jour sous Linux, téléchargez la nouvelle AppImage depuis la même page.
 
 ## Connecter des distants et monter des lecteurs
 
@@ -65,7 +65,7 @@ Imaginez un poste de développeur avec `~/Projects` et `~/Documents`. Créez une
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Suivi du transfert en direct dans RcloneView pendant une sauvegarde sous Linux" class="img-large img-center" />
 
-Avec une licence PLUS, le Step 4 ajoute une planification de type crontab : la tâche s'exécute chaque nuit pendant que RcloneView reste dans la zone de notification. RcloneView a besoin de votre session de bureau pour fonctionner et ne peut pas tourner comme service systemd. Sur un serveur Arch sans interface graphique, lancez `rclone rcd` sur ce serveur et connectez-vous-y depuis votre bureau via Connect Manager.
+Avec une licence PLUS, le Step 4 ajoute une planification de type crontab : la tâche s'exécute chaque nuit pendant que RcloneView reste dans la zone de notification. RcloneView a besoin de votre session de bureau pour fonctionner et ne peut pas tourner comme service systemd. Sur un serveur Arch sans interface graphique, lancez `rclone rcd` sur ce serveur et connectez-vous-y depuis votre bureau via Settings > Rclone Connections.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Créer une tâche de synchronisation planifiée dans RcloneView" class="img-large img-center" />
 

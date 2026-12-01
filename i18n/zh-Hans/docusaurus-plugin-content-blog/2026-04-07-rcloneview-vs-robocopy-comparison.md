@@ -59,7 +59,7 @@ Robocopy(Robust File Copy)自 Vista 起就已内置于 Windows 中,一直是系�
 | **带宽限速** | 支持 | 不支持(但有 /IPG 数据包间隔) |
 | **实时传输监控** | 支持(可视化进度) | 基于文本的日志输出 |
 | **平台** | Windows、macOS、Linux | 仅限 Windows |
-| **价格** | 免费 | 免费(Windows 内置) |
+| **价格** | FREE 授权；定时任务等 PLUS 功能需要 PLUS（14 天试用） | 免费(Windows 内置) |
 
 ## Robocopy 的优势所在
 

@@ -49,7 +49,7 @@ RaiDrive는 한 가지를 잘 해냅니다—Windows에서 클라우드 스토�
 
 ## RcloneView — 모든 OS에서 무료로 마운트와 동기화
 
-RcloneView는 rclone을 기반으로 만들어진 GUI로, Windows, macOS, Linux에서 실행됩니다. 클라우드 스토리지를 로컬 또는 가상 드라이브로 마운트*하면서* 단방향 동기화와 폴더 비교 기능도 FREE 라이선스에서 제공합니다. 90개 이상의 제공업체를 연결할 수 있으며, Amazon S3, Azure, Backblaze B2에 대한 읽기/쓰기 접근이 광고 없이 무료로 제공됩니다. 멀티 패널 탐색기를 통해 동일 제공업체의 여러 계정을 나란히 열 수 있습니다. 예약 동기화, 다중 창, 배치 작업(베타)과 같은 고급 추가 기능은 PLUS 라이선스 전용이며, 그 외 모든 기능은 무료입니다.
+RcloneView는 rclone을 기반으로 만들어진 GUI로, Windows, macOS, Linux에서 실행됩니다. 클라우드 스토리지를 로컬 또는 가상 드라이브로 마운트*하면서* 단방향 동기화와 폴더 비교 기능도 FREE 라이선스에서 제공합니다. 90개 이상의 제공업체를 연결할 수 있으며, Amazon S3, Azure, Backblaze B2에 대한 읽기/쓰기 접근이 광고 없이 무료로 제공됩니다. 멀티 패널 탐색기를 통해 동일 제공업체의 여러 계정을 나란히 열 수 있습니다. 예약 동기화, 다중 창, 배치 작업과 같은 고급 추가 기능은 PLUS 라이선스 전용이며, 그 외 모든 기능은 무료입니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Mounting cloud storage as a local drive in RcloneView" class="img-large img-center" />
 

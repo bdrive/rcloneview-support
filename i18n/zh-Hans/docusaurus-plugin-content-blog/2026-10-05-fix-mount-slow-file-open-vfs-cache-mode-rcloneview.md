@@ -46,7 +46,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 设置缓存大小和目录时间
 
-缓存最大大小默认为 -1，表示没有大小限制，这可能会占满较小的磁盘。请设置一个与可用空间相匹配的上限，并使用 cache max age 控制缓存数据的有效时长。Dir cache time 控制文件夹列表的记忆时长：数值越大，重复的文件夹查询越少，但其他人所做的更改需要更长时间才会显示。
+Maximum cache size 默认留空，即使用 rclone 默认值（没有大小限制），这可能会占满较小的磁盘。请设置一个与可用空间相匹配的上限（例如 `20G`），并使用 Cache retention time 控制缓存数据的有效时长。Folder listing cache time 控制文件夹列表的记忆时长：数值越大，重复的文件夹查询越少，但其他人所做的更改需要更长时间才会显示。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="从 Explorer 工具栏挂载远程文件夹" class="img-large img-center" />
 
@@ -64,8 +64,8 @@ import RvCta from '@site/src/components/RvCta';
 
 1. **下载 RcloneView** [rcloneview.com](https://rcloneview.com/src/download.html)。
 2. 打开 Mount Manager，卸载速度慢的驱动器，然后点击 Edit。
-3. 对于以读取为主的工作，将缓存模式切换为 full，并设置缓存最大大小。
-4. 如果浏览缓慢，请增大 dir cache time，然后 Save 并重新挂载。
+3. 对于以读取为主的工作，将缓存模式切换为 full，并设置 Maximum cache size。
+4. 如果浏览缓慢，请增大 Folder listing cache time，然后 Save 并重新挂载。
 
 根据您的工作方式调整缓存设置后，已挂载的云盘就能按照您的工作流程所需的方式运行。
 

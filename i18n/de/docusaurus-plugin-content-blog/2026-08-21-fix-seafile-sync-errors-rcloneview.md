@@ -44,7 +44,7 @@ Der häufigste Fehler ist ein Synchronisationsauftrag, der bei bestimmten Ordner
 
 ## Verbindungs-Timeouts bei selbst gehosteten Instanzen
 
-Selbst gehostete Seafile-Server hinter einem Reverse-Proxy oder mit langsamerer Verbindung können mitten in der Synchronisation ein Timeout erleiden, besonders bei einer großen Anzahl kleiner Dateien. Verringern Sie in den Advanced Settings des Sync-Auftrags die Anzahl der Dateiübertragungen und die Anzahl der Gleichheitsprüfer — die Spezifikation empfiehlt für langsamere Backends 4 oder weniger Gleichheitsprüfer —, um die gleichzeitige Last auf dem Server zu reduzieren. Auch eine Erhöhung von Retry entire sync if fails über den Standardwert von 3 hinaus hilft Aufträgen, sich automatisch von vorübergehenden Netzwerkabbrüchen zu erholen, statt vollständig zu scheitern.
+Selbst gehostete Seafile-Server hinter einem Reverse-Proxy oder mit langsamerer Verbindung können mitten in der Synchronisation ein Timeout erleiden, besonders bei einer großen Anzahl kleiner Dateien. Verringern Sie in den Advanced Settings des Sync-Auftrags die Anzahl der Dateiübertragungen und die Anzahl der Gleichheitsprüfer — die Spezifikation empfiehlt für langsamere Backends 4 oder weniger Gleichheitsprüfer —, um die gleichzeitige Last auf dem Server zu reduzieren. Auch eine Erhöhung von Retry the entire operation if it fails this many times über den Standardwert von 3 hinaus hilft Aufträgen, sich automatisch von vorübergehenden Netzwerkabbrüchen zu erholen, statt vollständig zu scheitern.
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Adjusting sync settings to fix Seafile connection timeouts" class="img-large img-center" />
 

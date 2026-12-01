@@ -42,6 +42,8 @@ Teams und Freiberufler starten oft wegen der Kollaborationsfunktionen mit Box un
 
 Fügen Sie anschließend Proton Drive mit Ihrer Proton-E-Mail-Adresse und Ihrem Passwort hinzu, plus einem 2FA-Code, falls Ihr Konto 2FA aktiviert hat. Die Unterstützung von Proton Drive erfordert rclone v1.69 oder neuer; das in RcloneView enthaltene eingebettete rclone erfüllt diese Anforderung, und die Fußzeile zeigt die verwendete Version an.
 
+> **Hinweis zu Proton Drive:** Das rclone-Backend für Proton Drive ist experimentell. Es kann ausfallen oder sich ändern, wenn Proton seinen Dienst aktualisiert. Bewahren Sie daher eine separate Kopie wichtiger Dateien auf und prüfen Sie die Ergebnisse (zum Beispiel mit Compare), bevor Sie sich auf eine Übertragung verlassen.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Hinzufügen von Box- und Proton-Drive-Remotes in RcloneView" class="img-large img-center" />
 
 ## Die Übertragung planen

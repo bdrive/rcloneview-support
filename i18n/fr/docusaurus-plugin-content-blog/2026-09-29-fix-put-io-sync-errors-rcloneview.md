@@ -55,7 +55,7 @@ Pour plus de détails, activez la journalisation dans un fichier sous **Settings
 
 ## Ajuster les paramètres de la tâche
 
-Les échecs de transfert vers des services distants sont souvent auto-infligés. Dans les Advanced Settings de l'assistant de synchronisation, réduisez **Number of file transfers** et **Number of equality checkers** ; pour les backends lents, il est recommandé de garder les checkers à 4 ou moins. Laissez **Retry entire sync if fails** à sa valeur par défaut de 3 pour que les brèves interruptions se résorbent d'elles-mêmes. Si ce sont de très gros fichiers qui posent problème, utilisez le filtre de taille maximale de fichier pour scinder le travail en une première passe avec les petits fichiers et une passe séparée pour le reste.
+Les échecs de transfert vers des services distants sont souvent auto-infligés. Dans les Advanced Settings de l'assistant de synchronisation, réduisez **Number of file transfers** et **Number of equality checkers** ; pour les backends lents, il est recommandé de garder les checkers à 4 ou moins. Laissez **Retry the entire operation if it fails this many times** à sa valeur par défaut de 3 pour que les brèves interruptions se résorbent d'elles-mêmes. Si ce sont de très gros fichiers qui posent problème, utilisez le filtre de taille maximale de fichier pour scinder le travail en une première passe avec les petits fichiers et une passe séparée pour le reste.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Exécution d'une tâche de synchronisation Put.io après ajustement des paramètres" class="img-large img-center" />
 

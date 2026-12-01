@@ -50,7 +50,7 @@ OneDrive는 Microsoft Graph API에 요청 속도 제한을 적용하며, 수천 
 
 ## 재시도가 제 역할을 하도록 두기
 
-RcloneView의 동기화 작업에는 기본값이 3회 시도로 설정된 "Retry entire sync if fails" 설정이 있으며, 이는 OneDrive의 속도 제한이 짧은 쿨다운 기간 후 초기화되므로 일시적인 스로틀링 구간을 견뎌내기에 충분한 경우가 많습니다. 많은 수의 파일을 이동하는 OneDrive 작업에서는 이 값을 1(재시도 비활성화)로 설정하지 마세요. 그렇지 않으면 단 한 번의 429 응답이 자동으로 재시도되는 대신 전체 작업을 실패시킬 수 있습니다. RcloneView는 하나의 창에서 Windows, macOS, Linux 전반에 걸쳐 90개 이상의 공급자를 마운트하고 동기화하므로, OneDrive가 워크플로에서 여러 리모트 중 하나일 뿐이라면 서로 다른 공급자에 작업을 분산시켜 스로틀링이 가장 잘 발생하는 백엔드 하나에 요청이 집중되지 않도록 할 수 있습니다.
+RcloneView의 동기화 작업에는 기본값이 3회 시도로 설정된 "Retry the entire operation if it fails this many times" 설정이 있으며, 이는 OneDrive의 속도 제한이 짧은 쿨다운 기간 후 초기화되므로 일시적인 스로틀링 구간을 견뎌내기에 충분한 경우가 많습니다. 많은 수의 파일을 이동하는 OneDrive 작업에서는 이 값을 1(재시도 비활성화)로 설정하지 마세요. 그렇지 않으면 단 한 번의 429 응답이 자동으로 재시도되는 대신 전체 작업을 실패시킬 수 있습니다. RcloneView는 하나의 창에서 Windows, macOS, Linux 전반에 걸쳐 90개 이상의 공급자를 마운트하고 동기화하므로, OneDrive가 워크플로에서 여러 리모트 중 하나일 뿐이라면 서로 다른 공급자에 작업을 분산시켜 스로틀링이 가장 잘 발생하는 백엔드 하나에 요청이 집중되지 않도록 할 수 있습니다.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Scheduling a OneDrive sync job to run at off-peak times" class="img-large img-center" />
 

@@ -45,6 +45,8 @@ Proton Drive는 Proton 생태계의 일부로 종단간 암호화 스토리지�
 - **하이브리드 프라이버시** — 민감한 파일은 Proton Drive에, 공유 파일은 Google Drive에.
 - **아카이브** — 오래된 Proton Drive 파일을 더 저렴한 스토리지(B2, S3 Glacier)로 이동.
 
+> **Proton Drive 주의:** Proton Drive용 rclone 백엔드는 실험적(experimental) 기능입니다. Proton이 서비스를 변경하면 동작하지 않거나 동작 방식이 바뀔 수 있으므로, 중요한 파일은 별도 사본을 보관하고 전송 결과를 (예: Compare로) 확인한 뒤에 사용하세요.
+
 ## RcloneView에서 Proton Drive 설정하기
 
 ### Proton Drive를 리모트로 추가하기

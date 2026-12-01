@@ -58,7 +58,7 @@ Alternativamente, revisa la pestaña **Log** en la parte inferior de la interfaz
 
 Una vez que conozcas el tipo de error, abre el trabajo afectado en **Job Manager** y haz clic en **Edit**. En el Paso 2 (Advanced Settings), reduce **Number of file transfers** para disminuir el número de solicitudes simultáneas — comenzar con 2 o 3 es una base segura para Box. Reduce también **Number of equality checkers** a 4 o menos, ya que Box también puede tener dificultades con un alto paralelismo en el lado de los metadatos.
 
-Aumenta el contador **Retry entire sync if fails** del valor predeterminado de 3 a 5 o más para condiciones de red inestables. La lógica de reintento de RcloneView omite los archivos ya transferidos en pasadas posteriores, por lo que reintentar no duplica el trabajo — retoma exactamente donde quedó el intento anterior. Habilita la verificación **checksum** si la integridad de los datos es crítica, aunque esto aumenta el volumen de solicitudes, por lo que conviene combinarlo con una concurrencia más baja.
+Aumenta el contador **Retry the entire operation if it fails this many times** del valor predeterminado de 3 a 5 o más para condiciones de red inestables. La lógica de reintento de RcloneView omite los archivos ya transferidos en pasadas posteriores, por lo que reintentar no duplica el trabajo — retoma exactamente donde quedó el intento anterior. Habilita la verificación **checksum** si la integridad de los datos es crítica, aunque esto aumenta el volumen de solicitudes, por lo que conviene combinarlo con una concurrencia más baja.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Configuring advanced transfer settings for Box in RcloneView" class="img-large img-center" />
 

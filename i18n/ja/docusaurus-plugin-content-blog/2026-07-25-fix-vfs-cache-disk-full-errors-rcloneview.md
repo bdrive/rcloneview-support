@@ -54,7 +54,7 @@ RcloneViewは1つのウィンドウでWindows、macOS、Linuxにまたがる90�
 
 ## キャッシュ最大サイズと最大保持期間の設定
 
-キャッシュモード自体に加えて、RcloneViewではキャッシュ最大サイズ(バイト単位、無制限は-1)と、キャッシュされたデータが破棄されるまでの有効期間を制御するキャッシュ最大保持期間でキャッシュに上限を設けられます。空きディスク容量より十分に低い具体的な最大サイズを設定しておけば、「full」モードであっても1回の大規模な読み取りセッションでドライブ全体が消費されることを防げます。他の場所で頻繁に変更されるファイルを扱っている場合は、より短い最大保持期間と組み合わせてください。
+キャッシュモード自体に加えて、RcloneViewではMaximum cache size(`10G`のようなサイズ形式、空欄ならrcloneの既定値で無制限)と、キャッシュされたデータが破棄されるまでの有効期間を制御するCache retention timeでキャッシュに上限を設けられます。空きディスク容量より十分に低い具体的な最大サイズを設定しておけば、「full」モードであっても1回の大規模な読み取りセッションでドライブ全体が消費されることを防げます。他の場所で頻繁に変更されるファイルを扱っている場合は、より短い最大保持期間と組み合わせてください。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Setting cache max size and cache max age for a mount in RcloneView" class="img-large img-center" />
 

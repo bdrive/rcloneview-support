@@ -44,7 +44,7 @@ Si un trabajo que funcionaba la semana pasada ahora falla de inmediato, las cred
 
 ## Tiempos de espera y transferencias detenidas
 
-Las transferencias lentas o interrumpidas suelen indicar demasiada concurrencia para la conexión. En Advanced Settings del trabajo, reduce Number of file transfers y establece Number of equality checkers en 4 o menos, ya que los backends más lentos funcionan mejor con menos comprobaciones en paralelo. Aumenta "Retry entire sync if fails" por encima de su valor predeterminado de 3 en trabajos largos para que las caídas de red transitorias se recuperen automáticamente. Observa la pestaña Transferring para confirmar que la velocidad se estabiliza.
+Las transferencias lentas o interrumpidas suelen indicar demasiada concurrencia para la conexión. En Advanced Settings del trabajo, reduce Number of file transfers y establece Number of equality checkers en 4 o menos, ya que los backends más lentos funcionan mejor con menos comprobaciones en paralelo. Aumenta "Retry the entire operation if it fails this many times" por encima de su valor predeterminado de 3 en trabajos largos para que las caídas de red transitorias se recuperen automáticamente. Observa la pestaña Transferring para confirmar que la velocidad se estabiliza.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Supervisión de una transferencia de Mail.ru Cloud en la pestaña Transferring" class="img-large img-center" />
 

@@ -53,13 +53,13 @@ Windows 版 RcloneView 以僅支援 64 位元系統建置的 Inno Setup 安裝�
 
 ## 驗證安裝並連接第一個遠端
 
-RcloneView 開啟後,請在頁尾列檢查內建 rclone 版本與連線狀態 —— 這能確認應用程式已正確啟動,且 rclone 正在其預設本機位址上執行。接下來,使用 **New Remote(新增遠端)**連接你的第一個雲端帳戶。與僅支援掛載的工具不同,RcloneView 也支援同步與資料夾比較 —— 在 FREE 授權下即可使用,因此同一次安裝無需升級即可瀏覽、掛載並排程傳輸工作。
+RcloneView 開啟後,請在頁尾列檢查內建 rclone 版本與連線狀態 —— 這能確認應用程式已正確啟動,且 rclone 正在其預設本機位址上執行。接下來,使用 **New Remote(新增遠端)**連接你的第一個雲端帳戶。與僅支援掛載的工具不同,RcloneView 也支援同步與資料夾比較 —— 在 FREE 授權下即可使用,因此同一次安裝無需升級即可瀏覽、掛載並執行傳輸工作(排程傳輸需要 PLUS)。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="在 Windows 上透過 Mount Manager 掛載雲端遠端" class="img-large img-center" />
 
 ## 避免未來的安裝問題
 
-RcloneView 的 Windows 與 Linux 版本不會自動更新 —— 只有 macOS 透過其內建的 Sparkle 更新程式自動更新 —— 因此 Windows 使用者在應用程式內更新檢查提示時,需要從官方網站手動下載新版本。將 VC++ 可轉散發套件與 RcloneView 版本一併保持最新,可避免未來更新後再次發生啟動失敗的問題。
+RcloneView 的 Windows 版本會透過應用程式內自動更新程式自行更新(macOS 使用其內建的 Sparkle 更新程式)—— 只有 Linux 版本不會自動更新,需要從官方網站手動下載新版本。將 VC++ 可轉散發套件與 RcloneView 版本一併保持最新,可避免未來更新後再次發生啟動失敗的問題。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="安裝 RcloneView 後顯示已完成同步工作的 Job History" class="img-large img-center" />
 

@@ -42,6 +42,8 @@ Proton Driveのエンドツーエンド暗号化は、プライバシーを重�
 
 Proton Driveをリモートとして追加するにはrclone v1.69以降が必要です — RcloneViewに組み込まれたrcloneはデフォルトでこれを満たしています。「Remote」タブ > 「New Remote」に移動し、Proton Driveを選択して、Protonアカウントのメールアドレスとパスワードを入力します。二要素認証を有効にしている場合は、2FAコードの入力も求められます。
 
+> **Proton Driveに関する注意:** Proton Drive用のrcloneバックエンドは実験的(experimental)な機能です。Protonがサービスを更新すると動作しなくなったり挙動が変わったりする可能性があるため、重要なファイルは別のコピーを保管し、転送結果を(たとえばCompareで)確認してから利用してください。
+
 Google Driveの場合は、Google Driveを選択してOAuthのブラウザフローを完了させます。設定が完了すると、両方のリモートがRcloneViewのファイルエクスプローラーに表示されます。デュアルパネルビューでProton DriveとGoogle Driveを並べて開き、移行の範囲を確認しましょう。
 
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and Google Drive remotes in RcloneView" class="img-large img-center" />

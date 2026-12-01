@@ -51,7 +51,7 @@ Bevor Sie etwas verschieben, klicken Sie mit der rechten Maustaste auf Ihre ober
 
 Bei wenigen Ordnern ziehen Sie diese einfach vom pCloud-Panel in das Koofr-Panel. Ziehen zwischen verschiedenen Remotes führt ein **Copy** aus, sodass Ihre pCloud-Originale unverändert bleiben.
 
-Für eine vollständige Migration erstellen Sie stattdessen einen Job. Klicken Sie im Home-Tab auf **Sync**, wählen Sie den pCloud-Ordner als Quelle und einen Koofr-Ordner als Ziel und geben Sie dem Job einen Namen wie `pcloud-to-koofr`. Aktivieren Sie in den Advanced Settings **checksum**, wenn Dateien per Hash und Größe verglichen werden sollen, und belassen Sie **Retry entire sync if fails** auf dem Standardwert 3, damit eine abgebrochene Verbindung den Lauf nicht stoppt.
+Für eine vollständige Migration erstellen Sie stattdessen einen Job. Klicken Sie im Home-Tab auf **Sync**, wählen Sie den pCloud-Ordner als Quelle und einen Koofr-Ordner als Ziel und geben Sie dem Job einen Namen wie `pcloud-to-koofr`. Aktivieren Sie in den Advanced Settings **checksum**, wenn Dateien per Hash und Größe verglichen werden sollen, und belassen Sie **Retry the entire operation if it fails this many times** auf dem Standardwert 3, damit eine abgebrochene Verbindung den Lauf nicht stoppt.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Cloud-zu-Cloud-Übertragung von pCloud zu Koofr in RcloneView" class="img-large img-center" />
 

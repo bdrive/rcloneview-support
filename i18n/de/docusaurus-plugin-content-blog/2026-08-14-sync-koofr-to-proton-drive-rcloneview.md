@@ -40,6 +40,8 @@ Koofr ist ein europäischer Cloud-Speicherdienst, der auch andere Konten aggregi
 
 Fügen Sie Koofr über den Remote Manager mit den Kontozugangsdaten als Remote hinzu und wiederholen Sie den Vorgang für Proton Drive, das sich mit Ihrer Proton-E-Mail-Adresse, Ihrem Passwort und optional einem Zwei-Faktor-Code authentifiziert. Beide Remotes erscheinen als separate Tabs im Explorer, sodass Sie Koofr in einem Panel und Proton Drive im anderen öffnen können, um sie direkt nebeneinander zu vergleichen, bevor Sie eine Übertragung einrichten.
 
+> **Hinweis zu Proton Drive:** Das rclone-Backend für Proton Drive ist experimentell. Es kann ausfallen oder sich ändern, wenn Proton seinen Dienst aktualisiert. Bewahren Sie daher eine separate Kopie wichtiger Dateien auf und prüfen Sie die Ergebnisse (zum Beispiel mit Compare), bevor Sie sich auf eine Übertragung verlassen.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Koofr und Proton Drive als Remotes in RcloneView hinzufügen" class="img-large img-center" />
 
 Auch S3, Azure oder Backblaze B2 lassen sich mit voller Lese-/Schreibberechtigung bereits mit der FREE-Lizenz verbinden, sodass eine Koofr-zu-Proton-Drive-Synchronisation neben allen Object-Storage-Backups steht, die Sie bereits betreiben — alles aus demselben Fenster.

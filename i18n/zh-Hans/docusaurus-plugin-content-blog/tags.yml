@@ -23,6 +23,11 @@ amazon-s3:
   permalink: /amazon-s3
   description: 关于 Amazon S3 的文章。
 
+android:
+  label: Android
+  permalink: /android
+  description: 关于Android的文章。
+
 api:
   label: API
   permalink: /api
@@ -453,6 +458,11 @@ internet-archive:
   permalink: /internet-archive
   description: 关于 Internet Archive 的文章。
 
+ios:
+  label: iOS
+  permalink: /ios
+  description: 关于iOS的文章。
+
 job-history:
   label: 任务历史
   permalink: /job-history
@@ -517,6 +527,11 @@ minio:
   label: MinIO
   permalink: /minio
   description: 关于 MinIO 的文章。
+
+mobile:
+  label: RcloneView Mobile
+  permalink: /mobile
+  description: 关于RcloneView Mobile的文章。
 
 monitoring:
   label: 监控
@@ -737,11 +752,6 @@ sftp:
   label: SFTP
   permalink: /sftp
   description: 关于 SFTP 的文章。
-
-sharefile:
-  label: ShareFile
-  permalink: /sharefile
-  description: 关于 ShareFile 的文章。
 
 sharepoint:
   label: SharePoint

@@ -39,6 +39,8 @@ Pasar de Proton Drive a Dropbox suele deberse a la colaboración: carpetas compa
 
 Proton Drive usa credenciales: añade un nuevo remoto, elige Proton Drive e introduce tu correo y contraseña, además de un código 2FA si tienes activada la verificación en dos pasos. La compatibilidad con Proton Drive requiere rclone v1.69 o posterior. RcloneView incluye un rclone integrado, así que revisa la versión en el pie de página si el remoto no se puede crear.
 
+> **Precaución sobre Proton Drive:** El backend de rclone para Proton Drive es experimental. Puede dejar de funcionar o cambiar cuando Proton actualice su servicio, así que conserva una copia aparte de tus archivos importantes y comprueba los resultados (por ejemplo, con Compare) antes de confiar en una transferencia.
+
 Dropbox usa OAuth en el navegador. RcloneView abre una página de inicio de sesión, apruebas el acceso y el remoto se conecta automáticamente.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Añadir los remotos de Proton Drive y Dropbox en RcloneView" class="img-large img-center" />

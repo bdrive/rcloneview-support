@@ -53,7 +53,7 @@ Windows 11 utilise par défaut le type de montage `cmount`. Vous pouvez aussi co
 
 ## Synchroniser et sauvegarder des fichiers
 
-Au-delà du montage, l'assistant de synchronisation de RcloneView vous permet de configurer des tâches de synchronisation à sens unique entre deux distants connectés, ou entre un dossier local Windows 11 et un fournisseur cloud. Connectez S3, Azure ou Backblaze B2 avec un accès complet en lecture/écriture sur la licence FREE, puis configurez une tâche de sauvegarde planifiée pour que vos dossiers Documents ou de projets soient automatiquement reflétés vers le stockage cloud.
+Au-delà du montage, l'assistant de synchronisation de RcloneView vous permet de configurer des tâches de synchronisation à sens unique entre deux distants connectés, ou entre un dossier local Windows 11 et un fournisseur cloud. Connectez S3, Azure ou Backblaze B2 avec un accès complet en lecture/écriture sur la licence FREE, puis configurez une tâche de sauvegarde planifiée pour que vos dossiers Documents ou de projets soient automatiquement reflétés vers le stockage cloud. Les tâches planifiées sont une fonction PLUS, incluse dans l'essai gratuit de 14 jours.
 
 L'assistant de synchronisation en quatre étapes couvre la sélection de la source et de la destination, la concurrence des transferts, les règles de filtrage (taille de fichier, ancienneté, profondeur de dossier) et, sur la licence PLUS, une planification de type crontab. Une option Dry Run permet de prévisualiser exactement ce qui sera copié ou supprimé avant qu'aucun changement réel ne survienne.
 

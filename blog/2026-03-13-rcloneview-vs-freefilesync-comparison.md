@@ -50,7 +50,7 @@ FreeFileSync has been a go-to open-source tool for file synchronization for year
 | Encryption | Crypt remotes (zero-knowledge) | Not built-in |
 | Mount as drive | Yes (FUSE mount) | No |
 | Folder comparison | Yes (cross-cloud) | Yes (local/network) |
-| Price | Free | Free (donation edition available) |
+| Price | FREE license; scheduling and other PLUS features need PLUS (14-day trial) | Free (donation edition available) |
 
 ## Where FreeFileSync Excels
 

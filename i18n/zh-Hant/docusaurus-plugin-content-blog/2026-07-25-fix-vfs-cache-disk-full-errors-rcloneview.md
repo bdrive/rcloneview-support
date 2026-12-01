@@ -54,7 +54,7 @@ RcloneView 可在同一個視窗中掛載並同步 90 多個服務供應商,涵�
 
 ## 設定快取最大容量與最大有效期
 
-除了快取模式本身,RcloneView 還讓你能透過快取最大容量(以位元組為單位,-1 代表無限制)與快取最大有效期來限制快取,後者控制快取資料在被清除前的有效時長。設定一個明顯低於可用磁碟空間的具體最大容量,即使在「full」模式下,也能避免單次大量讀取工作階段耗盡整個硬碟。若你處理的檔案在其他地方經常變動,可搭配更短的最大有效期使用。
+除了快取模式本身,RcloneView 還讓你能透過Maximum cache size(大小格式如 `10G`,留空則為 rclone 預設值,即無限制)與 Cache retention time來限制快取,後者控制快取資料在被清除前的有效時長。設定一個明顯低於可用磁碟空間的具體最大容量,即使在「full」模式下,也能避免單次大量讀取工作階段耗盡整個硬碟。若你處理的檔案在其他地方經常變動,可搭配更短的最大有效期使用。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Setting cache max size and cache max age for a mount in RcloneView" class="img-large img-center" />
 

@@ -49,7 +49,7 @@ CloudMounter把一件事做得很好:将云端、FTP和WebDAV位置挂载为本�
 
 ## RcloneView — 在所有操作系统上免费挂载与同步
 
-RcloneView是基于rclone构建的图形界面工具,可在Windows、macOS和Linux上运行。它不仅能将云存储挂载为本地或虚拟磁盘,*还*在FREE授权下提供单向同步与文件夹比较功能。它可连接90多个服务商,并且对Amazon S3、Azure、Backblaze B2的读写访问完全免费,不显示任何广告。其多面板Explorer可以并排打开同一服务商的多个账户,方便比较或迁移。计划同步、多窗口、批量操作(测试版)等高级功能仅限PLUS授权,而挂载、同步和比较则始终免费。
+RcloneView是基于rclone构建的图形界面工具,可在Windows、macOS和Linux上运行。它不仅能将云存储挂载为本地或虚拟磁盘,*还*在FREE授权下提供单向同步与文件夹比较功能。它可连接90多个服务商,并且对Amazon S3、Azure、Backblaze B2的读写访问完全免费,不显示任何广告。其多面板Explorer可以并排打开同一服务商的多个账户,方便比较或迁移。计划同步、多窗口、批量操作等高级功能仅限PLUS授权,而挂载、同步和比较则始终免费。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Mounting cloud storage as a local drive in RcloneView" class="img-large img-center" />
 

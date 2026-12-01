@@ -55,7 +55,7 @@ Dieser Workflow ist besonders wertvoll nach einer Computer-Migration. Anstatt ei
 
 Für Teams, die mehrere Cloud-Ziele verwalten, ist Konsistenz bei der Konfiguration von Synchronisations-Jobs entscheidend. Wenn jedes Teammitglied seine Jobs manuell konfiguriert, können Abweichungen bei Filterregeln oder Zielpfaden zu fehlenden Dateien oder unbeabsichtigten Überschreibungen führen. Indem Sie eine Master-Job-Exportdatei pflegen und sie auf allen Team-Rechnern importieren, stellen Sie sicher, dass alle mit identischen Workflows arbeiten.
 
-Die Export-/Import-Funktion dient außerdem als leichtgewichtiger Mechanismus zur Notfallwiederherstellung Ihrer Synchronisationskonfiguration. Muss RcloneView neu installiert oder ein Rechner ersetzt werden, ist die Wiederherstellung Ihres gesamten Workflows ein zweistufiger Prozess: Importieren Sie die rclone-Remote-Konfiguration und importieren Sie das Job-JSON. Der Export/Import von RcloneView ist in der kostenlosen Version verfügbar — für diese Funktion ist keine PLUS-Lizenz erforderlich.
+Die Export-/Import-Funktion dient außerdem als leichtgewichtiger Mechanismus zur Notfallwiederherstellung Ihrer Synchronisationskonfiguration. Muss RcloneView neu installiert oder ein Rechner ersetzt werden, ist die Wiederherstellung Ihres gesamten Workflows ein zweistufiger Prozess: Importieren Sie die rclone-Remote-Konfiguration und importieren Sie das Job-JSON. Job-Export und -Import ist seit RcloneView 1.7 eine PLUS-Funktion; mit der FREE-Lizenz können Sie sie 7 Tage lang testen.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Standardized sync jobs shared across team machines in RcloneView" class="img-large img-center" />
 

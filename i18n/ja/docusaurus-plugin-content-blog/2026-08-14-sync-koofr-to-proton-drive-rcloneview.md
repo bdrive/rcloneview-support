@@ -40,6 +40,8 @@ Koofrは他のアカウントを統合できるヨーロッパのクラウドス
 
 Remote Managerからアカウント資格情報を使ってKoofrをリモートとして追加し、続けてProtonのメールアドレス、パスワード、任意の二要素認証コードで認証するProton Driveについても同じ手順を行います。両方のリモートはエクスプローラーに個別のタブとして表示されるため、転送を設定する前に一方のパネルでKoofr、もう一方でProton Driveを開いて直接見比べることができます。
 
+> **Proton Driveに関する注意:** Proton Drive用のrcloneバックエンドは実験的(experimental)な機能です。Protonがサービスを更新すると動作しなくなったり挙動が変わったりする可能性があるため、重要なファイルは別のコピーを保管し、転送結果を(たとえばCompareで)確認してから利用してください。
+
 <img src="/support/images/en/blog/new-remote.png" alt="RcloneViewでKoofrとProton Driveをリモートとして追加する" class="img-large img-center" />
 
 FREEライセンスでもS3、Azure、Backblaze B2をフルの読み書きで接続できるため、Koofrからの同期は、すでに実行しているオブジェクトストレージのバックアップと並んで、すべて同じウィンドウの中で行えます。

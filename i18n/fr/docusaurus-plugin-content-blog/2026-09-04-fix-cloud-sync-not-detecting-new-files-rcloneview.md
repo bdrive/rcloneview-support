@@ -54,7 +54,7 @@ RcloneView monte ET synchronise plus de 90 fournisseurs depuis une seule fenêtr
 
 ## Écarter les délais de cache du répertoire de montage
 
-Si les fichiers « manquants » se trouvent derrière un lecteur monté plutôt que via une exploration directe du distant, le paramètre Dir Cache Time de votre configuration de montage en est généralement la cause. Un temps de cache de répertoire long accélère la navigation, mais signifie aussi que la vue montée ne reflétera pas les fichiers ajoutés ailleurs tant que ce cache n'a pas expiré. Réduisez Dir Cache Time dans Mount Manager pour les distants où la fraîcheur importe plus que la vitesse de navigation brute, ou démontez et remontez manuellement pour forcer une actualisation immédiate.
+Si les fichiers « manquants » se trouvent derrière un lecteur monté plutôt que via une exploration directe du distant, le paramètre Folder listing cache time de votre configuration de montage en est généralement la cause. Un temps de cache de répertoire long accélère la navigation, mais signifie aussi que la vue montée ne reflétera pas les fichiers ajoutés ailleurs tant que ce cache n'a pas expiré. Réduisez Folder listing cache time dans Mount Manager pour les distants où la fraîcheur importe plus que la vitesse de navigation brute, ou démontez et remontez manuellement pour forcer une actualisation immédiate.
 
 Exécutez ensuite un Dry Run sur la tâche de synchronisation — il liste exactement les fichiers désormais considérés comme nouveaux, afin que vous puissiez confirmer la correction avant de vous engager dans un transfert réel.
 
@@ -65,7 +65,7 @@ Exécutez ensuite un Dry Run sur la tâche de synchronisation — il liste exact
 1. **Téléchargez RcloneView** depuis [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Forcez un Reload (F5) sur le distant source pour écarter une vue Explorer obsolète.
 3. Ouvrez Edit Job et vérifiez Filtering Settings pour un Max File Age ou une règle personnalisée excluant les nouveaux fichiers.
-4. Pour les distants montés, réduisez Dir Cache Time dans Mount Manager, puis remontez et relancez la tâche avec Dry Run pour confirmer.
+4. Pour les distants montés, réduisez Folder listing cache time dans Mount Manager, puis remontez et relancez la tâche avec Dry Run pour confirmer.
 
 La plupart des problèmes de synchronisation de « fichier manquant » proviennent d'une liste mise en cache ou d'un filtre négligé plutôt que d'un véritable échec de transfert, et Dry Run et Job History de RcloneView vous offrent un moyen rapide de confirmer que la correction a fonctionné.
 

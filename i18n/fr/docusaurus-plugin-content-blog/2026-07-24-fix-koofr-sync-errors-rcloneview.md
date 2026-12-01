@@ -53,7 +53,7 @@ Une tâche qui copie certains fichiers puis s'arrête, ou qui affiche le statut 
 
 **Comment résoudre le problème :**
 
-Ouvrez Job History et filtrez par « Errored » pour voir précisément quelle exécution a échoué et quand. Augmentez le compteur « Retry entire sync if fails » à l'étape 2 de l'assistant de tâche — la valeur par défaut de 3 gère automatiquement la plupart des incidents réseau temporaires. Si le même fichier échoue systématiquement, utilisez une règle de filtre personnalisée à l'étape 3 pour l'exclure temporairement et confirmez que le reste de la synchronisation se termine correctement.
+Ouvrez Job History et filtrez par « Errored » pour voir précisément quelle exécution a échoué et quand. Augmentez le compteur « Retry the entire operation if it fails this many times » à l'étape 2 de l'assistant de tâche — la valeur par défaut de 3 gère automatiquement la plupart des incidents réseau temporaires. Si le même fichier échoue systématiquement, utilisez une règle de filtre personnalisée à l'étape 3 pour l'exclure temporairement et confirmez que le reste de la synchronisation se termine correctement.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Adjusting retry and advanced sync settings in RcloneView" class="img-large img-center" />
 

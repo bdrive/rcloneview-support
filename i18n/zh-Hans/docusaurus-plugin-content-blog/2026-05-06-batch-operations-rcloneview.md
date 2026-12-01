@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > RcloneView 的批量操作功能可将多个云任务——创建文件夹、复制文件、同步、验证、移动和清理——串联成一个从头到尾自动运行的工作流。
 
-大多数云管理任务并非单一步骤操作。一个典型的文件处理工作流可能包括：创建暂存文件夹、将源文件复制进去、将其同步到生产存储桶、验证传输结果，然后清除暂存内容。按顺序手动完成每个步骤既繁琐又容易出错。RcloneView 的批量操作功能（测试版）正是通过在步骤之间使用变量传递、按定义顺序链接操作，来自动化此类多步骤工作流。
+大多数云管理任务并非单一步骤操作。一个典型的文件处理工作流可能包括：创建暂存文件夹、将源文件复制进去、将其同步到生产存储桶、验证传输结果，然后清除暂存内容。按顺序手动完成每个步骤既繁琐又容易出错。RcloneView 的批量操作功能（PLUS）正是通过在步骤之间使用变量传递、按定义顺序链接操作，来自动化此类多步骤工作流。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -79,9 +79,9 @@ import RvCta from '@site/src/components/RvCta';
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Monitoring batch operation step-by-step progress in RcloneView" class="img-large img-center" />
 
-## 重要提示：测试版状态
+## 重要提示：PLUS 功能
 
-批量操作是 RcloneView 中的一项测试版功能。虽然核心功能已经确认可用并已在应用程序中提供，但对于复杂的多步骤工作流，其稳定性可能有所差异。在将批量工作流部署到关键数据管道之前，请务必在非生产环境中充分测试。
+批量操作（应用中称为 Batch Jobs）已在 RcloneView 1.7 中结束测试版阶段，现为 PLUS 功能；FREE 授权用户可通过 7 天试用体验。与任何自动化一样，在将批量工作流部署到关键数据管道之前，请务必在非生产环境中充分测试。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Reviewing batch operation execution status in RcloneView" class="img-large img-center" />
 

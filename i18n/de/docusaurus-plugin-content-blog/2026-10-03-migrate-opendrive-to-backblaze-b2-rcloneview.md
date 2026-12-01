@@ -55,7 +55,7 @@ Sollen bestimmte Dateitypen zurückbleiben, können Sie in Schritt 3 des Sync-As
 
 Erstellen Sie einen Job mit OpenDrive als Quelle und Ihrem B2-Bucket als Ziel. Für eine Migration ist ein Copy-Job die sicherere Wahl, da er die Quelle unangetastet lässt; ein Sync-Job kann Dateien am Ziel löschen, um sie an die Quelle anzugleichen. Führen Sie zuerst einen Dry Run aus, um die Liste der zu kopierenden Dateien zu sehen.
 
-Belassen Sie in Schritt 2 „Retry entire sync if fails“ beim Standardwert 3 und erwägen Sie, die gleichzeitigen Übertragungen zu verringern, falls die Quelle drosselt. Starten Sie dann den Job und beobachten Sie Fortschritt, Geschwindigkeit und Dateianzahl im Transferring-Tab.
+Belassen Sie in Schritt 2 „Retry the entire operation if it fails this many times“ beim Standardwert 3 und erwägen Sie, die gleichzeitigen Übertragungen zu verringern, falls die Quelle drosselt. Starten Sie dann den Job und beobachten Sie Fortschritt, Geschwindigkeit und Dateianzahl im Transferring-Tab.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Ausführen des Jobs von OpenDrive zu B2 in RcloneView" class="img-large img-center" />
 

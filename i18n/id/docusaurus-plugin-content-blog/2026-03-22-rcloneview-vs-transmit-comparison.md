@@ -58,7 +58,7 @@ Kedalaman konfigurasi RcloneView menarik bagi pengguna tingkat lanjut. Pengguna 
 | **Kualitas GUI** | Premium, minimalis | Kaya fitur, dapat dikonfigurasi |
 | **Transfer Massal** | Multi-file dasar | Penjadwalan tugas lanjutan |
 | **Aliran Paralel** | Terbatas | Kontrol penuh |
-| **Harga** | $45 sekali bayar | Satu lisensi, semua perangkat |
+| **Harga** | $45 sekali bayar | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) |
 | **Open Source** | Tidak | Ya (rclone) |
 | **Kurva Belajar** | Rendah | Sedang |
 | **Kolaborasi Tim** | Biaya per lisensi | Pembelian tunggal |

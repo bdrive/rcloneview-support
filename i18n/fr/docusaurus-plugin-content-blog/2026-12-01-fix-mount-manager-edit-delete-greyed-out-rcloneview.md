@@ -60,10 +60,10 @@ Si Unmount échoue parce qu'un fichier est encore ouvert, fermez l'application q
 La boîte de dialogue de modification est le bon moment pour vérifier les options à l'origine de la plupart des problèmes de montage :
 
 - **Cache mode** — off, minimal, writes (par défaut) ou full. Les applications qui ont besoin d'un accès aléatoire à de gros fichiers fonctionnent souvent mieux avec full.
-- **Cache max size** — par défaut -1 (illimité). Définissez une limite si le cache remplit votre disque local.
-- **Dir cache time** — détermine combien de temps les listes de dossiers sont considérées comme valides ; réduisez-le si les nouveaux fichiers cloud apparaissent en retard.
+- **Maximum cache size** — vide par défaut (valeur par défaut de rclone, illimité). Définissez une taille comme `10G` si le cache remplit votre disque local.
+- **Folder listing cache time** — détermine combien de temps les listes de dossiers sont considérées comme valides ; réduisez-le si les nouveaux fichiers cloud apparaissent en retard.
 - **Read only** — utile pour les lecteurs d'archives qui ne doivent jamais être modifiés.
-- **Target / Mount to local path** — une lettre de lecteur sous Windows, ou un chemin personnalisé sous macOS et Linux.
+- **Mount location** — une lettre de lecteur sous Windows, ou un chemin personnalisé sous macOS et Linux.
 - **Auto mount** — remonte le lecteur au démarrage (licence PLUS).
 
 <img src="/support/images/en/blog/new-remote.png" alt="Reviewing remote and mount configuration in RcloneView" class="img-large img-center" />

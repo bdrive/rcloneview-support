@@ -54,7 +54,7 @@ Pour les tâches déclenchées par le planificateur, échelonnez-les tout au lon
 
 Les plafonds Backblaze B2 se réinitialisent quotidiennement à minuit, heure du Pacifique. Si une tâche échoue en raison d'un dépassement de plafond, la synchronisation de RcloneView est idempotente — lorsque vous relancez la même tâche après la réinitialisation, elle reprendra là où elle s'était arrêtée, en ignorant les fichiers déjà transférés. La fonctionnalité de comparaison de dossiers (Folder Compare) permet de vérifier quels fichiers ont été transférés avant l'échec en comparant la source à la destination.
 
-Par précaution, activez **Retry entire sync if fails** à l'étape 2 de l'assistant de tâche (réglé sur 3 tentatives), et assurez-vous que l'intervalle de nouvelle tentative soit suffisamment long pour permettre au plafond de se réinitialiser. Consultez régulièrement l'onglet Job History pour détecter rapidement les échecs et vérifiez l'état du plafond avant de planifier de nouveaux transferts.
+Par précaution, activez **Retry the entire operation if it fails this many times** à l'étape 2 de l'assistant de tâche (réglé sur 3 tentatives), et assurez-vous que l'intervalle de nouvelle tentative soit suffisamment long pour permettre au plafond de se réinitialiser. Consultez régulièrement l'onglet Job History pour détecter rapidement les échecs et vérifiez l'état du plafond avant de planifier de nouveaux transferts.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Reviewing Backblaze B2 job failure history in RcloneView" class="img-large img-center" />
 

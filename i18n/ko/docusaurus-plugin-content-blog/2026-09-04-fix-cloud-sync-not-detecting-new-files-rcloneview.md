@@ -54,7 +54,7 @@ RcloneView는 Windows, macOS, Linux에서 하나의 창으로 90개 이상의 �
 
 ## 마운트 디렉토리 캐시 지연 배제하기
 
-"누락된" 파일이 직접 리모트를 탐색하는 대신 마운트된 드라이브 뒤에 있다면, 마운트 설정의 Dir Cache Time 설정이 보통의 원인입니다. 디렉토리 캐시 시간이 길면 탐색 속도는 빨라지지만, 해당 캐시가 만료될 때까지 마운트된 보기가 다른 곳에서 추가된 파일을 반영하지 않는다는 의미이기도 합니다. 최신 상태가 원시 탐색 속도보다 중요한 리모트의 경우 Mount Manager에서 Dir Cache Time을 낮추거나, 수동으로 마운트를 해제했다가 다시 마운트하여 즉시 새로고침을 강제하세요.
+"누락된" 파일이 직접 리모트를 탐색하는 대신 마운트된 드라이브 뒤에 있다면, 마운트 설정의 Folder listing cache time 설정이 보통의 원인입니다. 디렉토리 캐시 시간이 길면 탐색 속도는 빨라지지만, 해당 캐시가 만료될 때까지 마운트된 보기가 다른 곳에서 추가된 파일을 반영하지 않는다는 의미이기도 합니다. 최신 상태가 원시 탐색 속도보다 중요한 리모트의 경우 Mount Manager에서 Folder listing cache time을 낮추거나, 수동으로 마운트를 해제했다가 다시 마운트하여 즉시 새로고침을 강제하세요.
 
 그 후 동기화 작업에서 Dry Run을 실행하세요 — 이제 새 파일로 인식되는 파일 목록이 정확히 표시되므로, 실제 전송을 진행하기 전에 수정 사항을 확인할 수 있습니다.
 
@@ -65,7 +65,7 @@ RcloneView는 Windows, macOS, Linux에서 하나의 창으로 90개 이상의 �
 1. [rcloneview.com](https://rcloneview.com/src/download.html)에서 **RcloneView 다운로드**.
 2. 소스 리모트에서 강제로 Reload(F5)하여 오래된 Explorer 보기를 배제하세요.
 3. Edit Job을 열고 Filtering Settings에서 새 파일을 제외하는 Max File Age나 사용자 지정 규칙이 있는지 확인하세요.
-4. 마운트된 리모트의 경우 Mount Manager에서 Dir Cache Time을 낮춘 다음 다시 마운트하고 Dry Run으로 작업을 다시 실행하여 확인하세요.
+4. 마운트된 리모트의 경우 Mount Manager에서 Folder listing cache time을 낮춘 다음 다시 마운트하고 Dry Run으로 작업을 다시 실행하여 확인하세요.
 
 대부분의 "파일 누락" 동기화 문제는 실제 전송 실패가 아니라 캐시된 목록이나 간과된 필터에서 비롯됩니다. RcloneView의 Dry Run과 Job History를 사용하면 수정 사항이 제대로 작동했는지 빠르게 확인할 수 있습니다.
 

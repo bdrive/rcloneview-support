@@ -50,7 +50,7 @@ ExpanDriveは、Windows、macOS、Linux上でクラウドストレージをネ�
 | 暗号化 | Cryptリモート | 組み込みなし |
 | S3互換 | 任意のエンドポイント | 主要プロバイダーのみ |
 | Linuxサポート | あり | あり |
-| 価格 | 無料 | 約$49.95/年 |
+| 価格 | FREEライセンス。スケジュールなどのPLUS機能にはPLUSが必要(14日間トライアル) | 約$49.95/年 |
 
 ## ExpanDriveが優れている点
 
@@ -88,7 +88,7 @@ ExpanDriveはファイル操作をキューに入れてバックグラウンド�
 
 ### コストゼロ
 
-RcloneViewは無料です。ExpanDriveは年間約$50かかります。
+RcloneViewはFREEライセンスでマウント、同期、転送を利用でき、スケジュールなどのPLUS機能にはPLUSが必要です(14日間トライアル)。ExpanDriveは年間約$50かかります。
 
 ## ユースケースマトリクス
 
@@ -101,7 +101,7 @@ RcloneViewは無料です。ExpanDriveは年間約$50かかります。
 | スケジュールされたバックアップと同期 | RcloneView |
 | データの整合性を検証 | RcloneView |
 | S3互換／セルフホスト | RcloneView |
-| コストを重視する場合 | RcloneView（無料） |
+| コストを重視する場合 | RcloneView（FREEライセンス） |
 
 ## RcloneViewを始める
 

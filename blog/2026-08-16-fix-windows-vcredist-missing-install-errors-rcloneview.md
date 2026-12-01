@@ -53,13 +53,13 @@ If the app still won't open, uninstall RcloneView completely via Windows Setting
 
 ## Verify the Install and Connect Your First Remote
 
-Once RcloneView opens, check the footer bar for your embedded rclone version and connection status — this confirms the app launched correctly and rclone is running on its default local address. From there, use **New Remote** to connect your first cloud account. Unlike mount-only tools, RcloneView also syncs and compares folders — on the FREE license, so the same install lets you browse, mount, and schedule transfers without upgrading.
+Once RcloneView opens, check the footer bar for your embedded rclone version and connection status — this confirms the app launched correctly and rclone is running on its default local address. From there, use **New Remote** to connect your first cloud account. Unlike mount-only tools, RcloneView also syncs and compares folders — on the FREE license, so the same install lets you browse, mount, and run transfers without upgrading (scheduling them requires PLUS).
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Mounting a cloud remote from Mount Manager on Windows" class="img-large img-center" />
 
 ## Avoid Future Install Issues
 
-Windows and Linux builds of RcloneView don't auto-update — only macOS does via its built-in Sparkle updater — so Windows users need to manually download new versions from the official site when prompted by the in-app update check. Keeping the VC++ Redistributable current alongside your RcloneView version avoids repeat launch failures after future updates.
+RcloneView's Windows build updates itself through the in-app auto-updater (macOS uses its built-in Sparkle updater); only Linux builds don't auto-update and need new versions downloaded manually from the official site. Keeping the VC++ Redistributable current alongside your RcloneView version avoids repeat launch failures after future updates.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Job History showing completed sync jobs after RcloneView installation" class="img-large img-center" />
 

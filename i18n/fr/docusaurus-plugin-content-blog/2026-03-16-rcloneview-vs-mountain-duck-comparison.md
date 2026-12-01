@@ -50,7 +50,7 @@ Mountain Duck (créé par les auteurs de Cyberduck) est spécialisé dans le mon
 | Chiffrement | Distants Crypt | Coffres Cryptomator |
 | Support S3-compatible | Tout point de terminaison S3 | Principaux fournisseurs |
 | Plateformes | Windows, macOS, Linux | Windows, macOS |
-| Tarification | Gratuit | ~39 $ (paiement unique) |
+| Tarification | Licence FREE ; la planification et les autres fonctions PLUS nécessitent PLUS (essai de 14 jours) | ~39 $ (paiement unique) |
 
 ## Là où Mountain Duck excelle
 

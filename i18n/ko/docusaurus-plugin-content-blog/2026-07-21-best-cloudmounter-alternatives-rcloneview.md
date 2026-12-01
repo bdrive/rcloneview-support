@@ -49,7 +49,7 @@ CloudMounter는 한 가지 역할을 잘 수행합니다: 클라우드, FTP, Web
 
 ## RcloneView — 모든 OS에서 무료로 마운트와 동기화
 
-RcloneView는 rclone 기반으로 만들어진 GUI로 Windows, macOS, Linux에서 실행됩니다. 클라우드 스토리지를 로컬 또는 가상 드라이브로 마운트*할 뿐 아니라* FREE 라이선스에서 단방향 동기화와 폴더 비교 기능도 제공합니다. 90개 이상의 프로바이더에 연결할 수 있으며, Amazon S3, Azure, Backblaze B2에 대한 읽기/쓰기 액세스가 무료로 제공되고 광고도 표시되지 않습니다. 멀티 패널 Explorer에서는 동일한 프로바이더의 여러 계정을 나란히 열어 비교하거나 마이그레이션할 수 있습니다. 예약 동기화, 멀티 윈도우, 배치 작업(베타)과 같은 고급 기능은 PLUS 라이선스로 제공되며, 마운트·동기화·비교 기능은 무료로 유지됩니다.
+RcloneView는 rclone 기반으로 만들어진 GUI로 Windows, macOS, Linux에서 실행됩니다. 클라우드 스토리지를 로컬 또는 가상 드라이브로 마운트*할 뿐 아니라* FREE 라이선스에서 단방향 동기화와 폴더 비교 기능도 제공합니다. 90개 이상의 프로바이더에 연결할 수 있으며, Amazon S3, Azure, Backblaze B2에 대한 읽기/쓰기 액세스가 무료로 제공되고 광고도 표시되지 않습니다. 멀티 패널 Explorer에서는 동일한 프로바이더의 여러 계정을 나란히 열어 비교하거나 마이그레이션할 수 있습니다. 예약 동기화, 멀티 윈도우, 배치 작업과 같은 고급 기능은 PLUS 라이선스로 제공되며, 마운트·동기화·비교 기능은 무료로 유지됩니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Mounting cloud storage as a local drive in RcloneView" class="img-large img-center" />
 

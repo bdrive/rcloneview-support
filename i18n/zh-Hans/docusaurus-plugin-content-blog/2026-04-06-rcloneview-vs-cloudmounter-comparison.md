@@ -32,7 +32,7 @@ import RvCta from '@site/src/components/RvCta';
 
 # RcloneView 与 CloudMounter 对比:多云挂载与文件管理评测
 
-> CloudMounter 是一款成熟的 macOS/Windows 云盘挂载工具。RcloneView 更进一步,提供同步、传输、调度以及 70 多个服务商支持——而且完全免费。
+> CloudMounter 是一款成熟的 macOS/Windows 云盘挂载工具。RcloneView 更进一步,在 FREE 授权下提供同步、传输以及 70 多个服务商支持,任务调度则需 PLUS 授权。
 
 Eltima(现隶属于 Electronic Team)开发的 CloudMounter,在希望将云存储挂载为本地磁盘而无需将所有内容同步到磁盘的 macOS 用户中口碑颇佳。RcloneView 采取了不同的理念:它不仅仅是挂载,而是基于 rclone 引擎构建的完整云文件管理平台。本文对比将帮助你了解每款工具各自适用的场景。
 
@@ -55,7 +55,7 @@ Eltima(现隶属于 Electronic Team)开发的 CloudMounter,在希望将云存储
 | **实时传输监控** | 支持 | 不支持 |
 | **Finder/资源管理器集成** | 通过挂载实现 | 原生 Finder 集成 |
 | **支持平台** | Windows、macOS、Linux | macOS、Windows |
-| **定价** | 免费 | 一次性 $44.99 或订阅 $29.99/年 |
+| **定价** | FREE 授权；定时任务等 PLUS 功能需要 PLUS（14 天试用） | 一次性 $44.99 或订阅 $29.99/年 |
 | **后端引擎** | rclone(开源) | 专有 |
 
 ## 挂载能力
@@ -96,7 +96,7 @@ RcloneView 提供完整的双栏文件管理器,你可以并排浏览两个不�
 
 CloudMounter 是一款付费产品。Eltima 提供一次性购买($44.99)或年度订阅($29.99/年)两种方案。Setapp 订阅套装也为 macOS 用户包含了 CloudMounter。除有限的试用期外,没有免费版本。
 
-RcloneView 完全免费,没有功能限制、设备数量限制,也不需要订阅。对于管理多台设备的团队或用户而言,这一差异会迅速累积。
+RcloneView 的 FREE 授权无需订阅即可使用挂载、同步、传输和文件夹比较;任务调度等自动化功能需要 PLUS 授权。对于管理多台设备的团队或用户而言,这一差异会迅速累积。
 
 ## 跨平台支持
 
@@ -136,13 +136,12 @@ RcloneView 内置任务调度功能,支持周期性的同步、复制和移动�
 3. **挂载磁盘**,可通过挂载管理器或远程资源管理器完成。
 4. **传输和同步**文件,并实时查看云端之间的进度跟踪。
 
-如果你只需要挂载功能且使用的是 macOS,CloudMounter 是一款出色的工具。如果你需要一个更全面的云管理平台,涵盖同步、调度、加密以及 70 多个服务商支持,RcloneView 能提供更全面的能力——而且完全免费。
+如果你只需要挂载功能且使用的是 macOS,CloudMounter 是一款出色的工具。如果你需要一个更全面的云管理平台,涵盖同步、加密以及 70 多个服务商支持,RcloneView 在 FREE 授权下就能提供更全面的能力,任务调度则可通过 PLUS 使用。
 
 ---
 
 **相关指南:**
 
-- [RcloneView 与 NetDrive 对比](https://rcloneview.com/support/blog/rcloneview-vs-netdrive-comparison)
 - [RcloneView 与 FreeFileSync 对比](https://rcloneview.com/support/blog/rcloneview-vs-freefilesync-comparison)
 - [RcloneView 与 GoodSync 对比](https://rcloneview.com/support/blog/rcloneview-vs-goodsync-comparison)
 

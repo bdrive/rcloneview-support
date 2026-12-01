@@ -46,7 +46,7 @@ Edit und Delete sind deaktiviert, solange ein Laufwerk eingebunden ist. Hängen 
 
 ## Cache-Größe und Verzeichniszeit festlegen
 
-Die maximale Cache-Größe ist standardmäßig -1, also ohne Größenbeschränkung, wodurch ein kleiner Datenträger volllaufen kann. Legen Sie ein Limit fest, das zu Ihrem freien Speicherplatz passt, und steuern Sie mit cache max age, wie lange zwischengespeicherte Daten gültig bleiben. Dir cache time legt fest, wie lange Ordnerlisten gespeichert werden: Ein höherer Wert verringert wiederholte Ordnerabfragen, aber Änderungen anderer Nutzer erscheinen später.
+Maximum cache size ist standardmäßig leer, also gilt der rclone-Standard ohne Größenbeschränkung, wodurch ein kleiner Datenträger volllaufen kann. Legen Sie ein Limit fest, das zu Ihrem freien Speicherplatz passt (z. B. `20G`), und steuern Sie mit Cache retention time, wie lange zwischengespeicherte Daten gültig bleiben. Folder listing cache time legt fest, wie lange Ordnerlisten gespeichert werden: Ein höherer Wert verringert wiederholte Ordnerabfragen, aber Änderungen anderer Nutzer erscheinen später.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Einen Remote-Ordner über die Explorer-Symbolleiste einbinden" class="img-large img-center" />
 
@@ -64,8 +64,8 @@ Wenn die Probleme weiterbestehen, aktivieren Sie unter Einstellungen die rclone-
 
 1. **RcloneView herunterladen** von [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Öffnen Sie den Mount Manager, hängen Sie das langsame Laufwerk aus und klicken Sie auf Edit.
-3. Stellen Sie den Cache-Modus für leselastige Arbeit auf full und legen Sie eine maximale Cache-Größe fest.
-4. Erhöhen Sie die Dir cache time, wenn das Durchsuchen langsam ist, und wählen Sie dann Save und binden Sie erneut ein.
+3. Stellen Sie den Cache-Modus für leselastige Arbeit auf full und legen Sie eine Maximum cache size fest.
+4. Erhöhen Sie die Folder listing cache time, wenn das Durchsuchen langsam ist, und wählen Sie dann Save und binden Sie erneut ein.
 
 Mit Cache-Einstellungen, die zu Ihrer Arbeitsweise passen, kann sich ein eingebundenes Cloud-Laufwerk so verhalten, wie Ihr Workflow es braucht.
 

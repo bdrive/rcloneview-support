@@ -55,7 +55,7 @@ For details, turn on file logging under **Settings > Embedded Rclone**, set the 
 
 ## Tune the Job Settings
 
-Transfer failures on remote services are often self-inflicted. In the sync wizard's Advanced Settings, lower **Number of file transfers** and **Number of equality checkers**; the defaults suggest keeping checkers at 4 or fewer for slow backends. Leave **Retry entire sync if fails** at its default of 3 so brief interruptions recover on their own. If very large files are the problem, use the max file size filter to split the work into a first pass of smaller files and a separate pass for the rest.
+Transfer failures on remote services are often self-inflicted. In the sync wizard's Advanced Settings, lower **Number of file transfers** and **Number of equality checkers**; the defaults suggest keeping checkers at 4 or fewer for slow backends. Leave **Retry the entire operation if it fails this many times** at its default of 3 so brief interruptions recover on their own. If very large files are the problem, use the max file size filter to split the work into a first pass of smaller files and a separate pass for the rest.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Running a Put.io sync job after adjusting settings" class="img-large img-center" />
 

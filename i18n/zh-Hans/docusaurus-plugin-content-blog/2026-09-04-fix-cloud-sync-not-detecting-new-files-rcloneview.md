@@ -54,7 +54,7 @@ RcloneView可在Windows、macOS和Linux上通过一个窗口挂载并同步90多
 
 ## 排除挂载目录缓存延迟
 
-如果"缺失"的文件位于挂载驱动器之后，而不是直接浏览远程，那么挂载配置中的Dir Cache Time设置通常是罪魁祸首。较长的目录缓存时间可以加快浏览速度，但也意味着在该缓存过期之前，挂载视图不会反映其他地方添加的文件。对于新鲜度比原始浏览速度更重要的远程，请在Mount Manager中降低Dir Cache Time，或手动卸载并重新挂载以强制立即刷新。
+如果"缺失"的文件位于挂载驱动器之后，而不是直接浏览远程，那么挂载配置中的Folder listing cache time设置通常是罪魁祸首。较长的目录缓存时间可以加快浏览速度，但也意味着在该缓存过期之前，挂载视图不会反映其他地方添加的文件。对于新鲜度比原始浏览速度更重要的远程，请在Mount Manager中降低Folder listing cache time，或手动卸载并重新挂载以强制立即刷新。
 
 之后在同步任务上运行Dry Run——它会准确列出现在被视为新文件的文件，以便你在进行实际传输之前确认修复效果。
 
@@ -65,7 +65,7 @@ RcloneView可在Windows、macOS和Linux上通过一个窗口挂载并同步90多
 1. 从[rcloneview.com](https://rcloneview.com/src/download.html)**下载RcloneView**。
 2. 在源远程上强制Reload（F5），以排除Explorer视图过期的可能性。
 3. 打开Edit Job，在Filtering Settings中检查是否有排除新文件的Max File Age或自定义规则。
-4. 对于已挂载的远程，在Mount Manager中降低Dir Cache Time，然后重新挂载并使用Dry Run重新运行任务以确认。
+4. 对于已挂载的远程，在Mount Manager中降低Folder listing cache time，然后重新挂载并使用Dry Run重新运行任务以确认。
 
 大多数"文件缺失"同步问题都可以追溯到缓存列表或被忽略的过滤器，而不是真正的传输失败，RcloneView的Dry Run和Job History能让你快速确认修复是否生效。
 

@@ -90,7 +90,7 @@ Connection Manager 讓你能夠：
 
 ## 逐步操作：新增外部 rclone 連線
 
-1) 開啟 **Settings -> Connection Manager**。
+1) 開啟 **Settings -> Rclone Connections**。
 2) 點選 **New Connection**。
 3) 輸入 `rclone rcd` 的遠端位址。
 

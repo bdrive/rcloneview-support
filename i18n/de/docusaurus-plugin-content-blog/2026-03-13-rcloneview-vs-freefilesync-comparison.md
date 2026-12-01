@@ -50,7 +50,7 @@ FreeFileSync ist seit Jahren ein bewährtes Open-Source-Tool für die Dateisynch
 | Verschlüsselung | Crypt-Remotes (Zero-Knowledge) | Nicht integriert |
 | Als Laufwerk einbinden | Ja (FUSE-Mount) | Nein |
 | Ordnervergleich | Ja (Cloud-übergreifend) | Ja (lokal/Netzwerk) |
-| Preis | Kostenlos | Kostenlos (Spendenedition verfügbar) |
+| Preis | FREE-Lizenz; Zeitplanung und andere PLUS-Funktionen erfordern PLUS (14-tägige Testversion) | Kostenlos (Spendenedition verfügbar) |
 
 ## Wo FreeFileSync glänzt
 

@@ -44,7 +44,7 @@ Kegagalan paling umum adalah tugas sinkronisasi yang menampilkan kesalahan pada 
 
 ## Waktu Habis Koneksi pada Instans Self-Hosted
 
-Server Seafile self-hosted di belakang reverse proxy, atau dengan koneksi yang lebih lambat, dapat mengalami waktu habis di tengah sinkronisasi, terutama dengan banyak file kecil. Pada Advanced Settings tugas Sync, turunkan Number of file transfers dan Number of equality checkers — spesifikasi merekomendasikan 4 atau kurang equality checker untuk backend yang lebih lambat — untuk mengurangi beban bersamaan pada server. Menaikkan Retry entire sync if fails di atas nilai default 3 juga membantu tugas pulih secara otomatis dari gangguan jaringan sementara, alih-alih gagal total.
+Server Seafile self-hosted di belakang reverse proxy, atau dengan koneksi yang lebih lambat, dapat mengalami waktu habis di tengah sinkronisasi, terutama dengan banyak file kecil. Pada Advanced Settings tugas Sync, turunkan Number of file transfers dan Number of equality checkers — spesifikasi merekomendasikan 4 atau kurang equality checker untuk backend yang lebih lambat — untuk mengurangi beban bersamaan pada server. Menaikkan Retry the entire operation if it fails this many times di atas nilai default 3 juga membantu tugas pulih secara otomatis dari gangguan jaringan sementara, alih-alih gagal total.
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Adjusting sync settings to fix Seafile connection timeouts" class="img-large img-center" />
 

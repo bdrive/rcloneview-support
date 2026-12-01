@@ -50,7 +50,7 @@ FreeFileSync telah menjadi alat open-source andalan untuk sinkronisasi file sela
 | Enkripsi | Crypt remotes (zero-knowledge) | Tidak tersedia secara bawaan |
 | Mount sebagai drive | Ya (FUSE mount) | Tidak |
 | Perbandingan folder | Ya (lintas cloud) | Ya (lokal/network) |
-| Harga | Gratis | Gratis (tersedia edisi donasi) |
+| Harga | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | Gratis (tersedia edisi donasi) |
 
 ## Di Mana FreeFileSync Unggul
 

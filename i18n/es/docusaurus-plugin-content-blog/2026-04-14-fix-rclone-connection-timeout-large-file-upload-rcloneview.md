@@ -59,7 +59,7 @@ Para Google Drive, usa `--drive-chunk-size 128M` en lugar del flag de S3. Para B
 
 ## Habilitar reintentos y reanudación de transferencias
 
-Habilita **Retry entire sync if fails** en el Paso 2 del asistente de sincronización (configúralo en 3 o 5 reintentos). La lógica de reintentos de rclone intenta reanudar las subidas multipart desde donde se quedaron para proveedores compatibles con S3, minimizando el tiempo de transferencia desperdiciado. Para proveedores que no admiten subidas reanudables (como WebDAV básico), los reintentos vuelven a iniciar el archivo, pero el trabajo en general continúa sin volver a transferir los archivos ya completados.
+Habilita **Retry the entire operation if it fails this many times** en el Paso 2 del asistente de sincronización (configúralo en 3 o 5 reintentos). La lógica de reintentos de rclone intenta reanudar las subidas multipart desde donde se quedaron para proveedores compatibles con S3, minimizando el tiempo de transferencia desperdiciado. Para proveedores que no admiten subidas reanudables (como WebDAV básico), los reintentos vuelven a iniciar el archivo, pero el trabajo en general continúa sin volver a transferir los archivos ya completados.
 
 Reduce las transferencias simultáneas en trabajos de archivos grandes. Establecer **Number of file transfers** en 2–4 reduce la demanda máxima de ancho de banda y la contención de conexiones, que es la causa subyacente de muchos errores de tiempo de espera agotado en redes congestionadas.
 

@@ -97,7 +97,7 @@ RcloneView proporciona monitorización de transferencias en tiempo real con esta
 
 MEGA ofrece 20 GB de almacenamiento gratuito, uno de los niveles gratuitos más generosos disponibles. Los planes de pago comienzan alrededor de $5.50/mes por 400 GB. MEGAsync en sí es gratuito para usar con cualquier cuenta de MEGA.
 
-RcloneView es completamente gratuito independientemente de los proveedores que conectes. Al ser una herramienta de gestión y no un proveedor de almacenamiento, tus costos de almacenamiento dependen de los proveedores que elijas. Podrías conectar los 20 GB gratuitos de MEGA junto con el almacenamiento de bajo costo de Backblaze B2 y el nivel gratuito de 15 GB de Google Drive, combinando efectivamente varios niveles gratuitos en una sola interfaz.
+La licencia FREE de RcloneView funciona independientemente de los proveedores que conectes. Al ser una herramienta de gestión y no un proveedor de almacenamiento, tus costos de almacenamiento dependen de los proveedores que elijas. Podrías conectar los 20 GB gratuitos de MEGA junto con el almacenamiento de bajo costo de Backblaze B2 y el nivel gratuito de 15 GB de Google Drive, combinando efectivamente varios niveles gratuitos en una sola interfaz.
 
 ## Resumen comparativo de funciones
 
@@ -111,7 +111,7 @@ RcloneView es completamente gratuito independientemente de los proveedores que c
 | Soporte de S3/almacenamiento de objetos | Sí | No |
 | Explorador de dos paneles | Sí | No |
 | Almacenamiento gratuito incluido | Depende del proveedor | 20 GB con MEGA |
-| Precio | Gratis | Gratis (con cuenta de MEGA) |
+| Precio | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) | Gratis (con cuenta de MEGA) |
 | Soporte de plataformas | Windows, macOS, Linux | Windows, macOS, Linux |
 
 ## Primeros pasos

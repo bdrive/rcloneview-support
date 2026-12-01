@@ -38,7 +38,7 @@ Die Wahl zwischen der FREE- und der PLUS-Lizenz sollte kein Rätselraten erforde
 
 ## Was die FREE-Lizenz bereits enthält
 
-Die FREE-Lizenz ist kein abgespecktes Testangebot — sie ist ein vollständiges Werkzeugset für den täglichen Gebrauch. Einbinden und Trennen von Cloud-Laufwerken, vollständige Dateiexplorer-Vorgänge (Kopieren, Verschieben, Löschen, Umbenennen), grundlegender Folder Compare und das gesamte Sync & Job Management System sind allesamt kostenlos enthalten. Das bedeutet, dass 1:N-Synchronisation (eine Quelle wird auf mehrere Ziele gespiegelt), Job History mit detaillierten Protokollen, Dry-Run-Vorschauen vor der Ausführung einer Synchronisation sowie Export/Import von Job-Konfigurationen alle mit FREE funktionieren.
+Die FREE-Lizenz ist kein abgespecktes Testangebot — sie ist ein vollständiges Werkzeugset für den täglichen Gebrauch. Einbinden und Trennen von Cloud-Laufwerken, vollständige Dateiexplorer-Vorgänge (Kopieren, Verschieben, Löschen, Umbenennen), grundlegender Folder Compare und das gesamte Sync & Job Management System sind allesamt kostenlos enthalten. Das bedeutet, dass 1:N-Synchronisation (eine Quelle wird auf mehrere Ziele gespiegelt), Job History mit detaillierten Protokollen und Dry-Run-Vorschauen vor der Ausführung einer Synchronisation alle mit FREE funktionieren. Export/Import von Job-Konfigurationen ist seit Version 1.7 eine PLUS-Funktion, die Sie mit FREE 7 Tage lang testen können.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="RcloneView job history showing completed sync jobs on the FREE license" class="img-large img-center" />
 
@@ -63,7 +63,7 @@ Wenn Sie Übertragungen manuell auslösen, Cloud-Speicher wie in einem Dateimana
 1. **RcloneView herunterladen** von [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Richten Sie Ihre Remotes ein und führen Sie eine manuelle Synchronisation oder Einbindung aus, um zu prüfen, ob der FREE-Funktionsumfang zu Ihrer täglichen Nutzung passt.
 3. Wenn Sie feststellen, dass Sie dieselbe Übertragung täglich zur gleichen Zeit wiederholen, versuchen Sie, einen Zeitplan zu erstellen, um zu sehen, ob die PLUS-Zeitplanung passt.
-4. Aktivieren Sie einen Lizenzschlüssel unter Help > Activate License, sobald Sie sich für die passende Stufe entschieden haben.
+4. Aktivieren Sie einen Lizenzschlüssel unter Help > Register License Key, sobald Sie sich für die passende Stufe entschieden haben.
 
 Die Lizenz an Ihre tatsächlichen Gewohnheiten anzupassen — und nicht umgekehrt — hält Ihre Cloud-Speicher-Einrichtung einfach und vorhersehbar.
 

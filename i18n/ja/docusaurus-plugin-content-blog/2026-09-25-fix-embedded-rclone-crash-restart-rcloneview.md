@@ -46,7 +46,7 @@ RcloneViewはWindows、macOS、Linuxにまたがる90以上のプロバイダー
 
 ## 組み込みプロセスを再起動する
 
-Settingsタブ > Embedded Rcloneに移動し、そこにある再起動コントロールを使用してください — RcloneView自体を終了して再度開くことなく、バンドルされたバイナリを再起動します。クラッシュ発生時に転送中だったジョブはJob HistoryでCompletedではなくErroredと表示されるため、その後確認して未完了のものを再実行してください。RcloneViewのRetry entire sync if fails設定(各ジョブのAdvanced Settingsステップにあります)は、今後の実行でこの種の中断を自動的に吸収するのに役立ちます。
+Settingsタブ > Embedded Rcloneに移動し、そこにある再起動コントロールを使用してください — RcloneView自体を終了して再度開くことなく、バンドルされたバイナリを再起動します。クラッシュ発生時に転送中だったジョブはJob HistoryでCompletedではなくErroredと表示されるため、その後確認して未完了のものを再実行してください。RcloneViewのRetry the entire operation if it fails this many times設定(各ジョブのAdvanced Settingsステップにあります)は、今後の実行でこの種の中断を自動的に吸収するのに役立ちます。
 
 再起動が失敗し続ける場合は、Settings > Embedded Rclone > Local Rclone locationでrcloneバイナリのパスを確認してください。移動、削除、またはウイルス対策ソフトによって隔離されたバイナリを指すパスは、再起動ボタンをクリックしてもプロセスの起動を妨げます。
 
@@ -62,7 +62,7 @@ Settingsタブ > Embedded Rcloneに移動し、そこにある再起動コント
 
 ## 外部Rcloneインスタンスへのフォールバック
 
-特定のマシンで組み込みエンジンが繰り返しクラッシュする場合 — 多くはリソースが限られたハードウェアで発生します — 代わりにRcloneViewを外部rcloneインスタンスに接続できます。ターミナルで `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` を実行し、そのアドレスと認証情報を使ってSettingsタブ > Connect Manager > New Connectionに追加してください。これにより、rcloneプロセスのライフサイクルがRcloneViewアプリから切り離され、GUI側の問題が転送エンジンを道連れにすることがなくなり、その逆も同様です。
+特定のマシンで組み込みエンジンが繰り返しクラッシュする場合 — 多くはリソースが限られたハードウェアで発生します — 代わりにRcloneViewを外部rcloneインスタンスに接続できます。ターミナルで `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` を実行し、そのアドレスと認証情報を使ってSettingsタブ > Rclone Connections > New Connectionに追加してください。これにより、rcloneプロセスのライフサイクルがRcloneViewアプリから切り離され、GUI側の問題が転送エンジンを道連れにすることがなくなり、その逆も同様です。
 
 ## はじめに
 

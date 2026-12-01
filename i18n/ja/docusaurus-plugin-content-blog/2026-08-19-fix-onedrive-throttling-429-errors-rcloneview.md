@@ -50,7 +50,7 @@ OneDriveはMicrosoft Graph APIにリクエストレート制限を課してお�
 
 ## リトライに仕事をさせる
 
-RcloneViewの同期ジョブにはデフォルトで3回に設定された「Retry entire sync if fails」設定があり、OneDriveのレート制限は短いクールダウン期間の後にリセットされるため、一時的なスロットリング期間を乗り切るには十分なことが多いです。多数のファイルを移動するOneDriveジョブでは、この値を1(リトライを無効化)に設定しないでください。そうしないと、1回の429レスポンスだけでジョブ全体が自動リトライされずに失敗してしまいます。RcloneViewはWindows、macOS、Linuxを問わず一つのウィンドウから90以上のプロバイダーをマウント・同期できるため、OneDriveがワークフロー内の複数リモートのうちの一つに過ぎないなら、異なるプロバイダーにジョブを分散させることで、最もスロットリングが起きやすいバックエンドへのリクエストの集中を避けられます。
+RcloneViewの同期ジョブにはデフォルトで3回に設定された「Retry the entire operation if it fails this many times」設定があり、OneDriveのレート制限は短いクールダウン期間の後にリセットされるため、一時的なスロットリング期間を乗り切るには十分なことが多いです。多数のファイルを移動するOneDriveジョブでは、この値を1(リトライを無効化)に設定しないでください。そうしないと、1回の429レスポンスだけでジョブ全体が自動リトライされずに失敗してしまいます。RcloneViewはWindows、macOS、Linuxを問わず一つのウィンドウから90以上のプロバイダーをマウント・同期できるため、OneDriveがワークフロー内の複数リモートのうちの一つに過ぎないなら、異なるプロバイダーにジョブを分散させることで、最もスロットリングが起きやすいバックエンドへのリクエストの集中を避けられます。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Scheduling a OneDrive sync job to run at off-peak times" class="img-large img-center" />
 

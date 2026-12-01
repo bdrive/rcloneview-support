@@ -58,7 +58,7 @@ Box 上傳失敗大致可分為幾個類別。**API 速率限制**是最常見�
 
 確認錯誤類型後，在 **Job Manager** 中開啟受影響的工作並點擊 **Edit**。在第 2 步（Advanced Settings）中，降低 **Number of file transfers** 以減少並行請求數量 — 對 Box 而言，從 2 或 3 開始是安全的基準值。同時將 **Number of equality checkers** 降至 4 或更少，因為 Box 在中繼資料方面對高並行度也可能吃力。
 
-將 **Retry entire sync if fails** 的次數從預設的 3 提高到 5 或更高，以應對不穩定的網路狀況。RcloneView 的重試邏輯會在後續執行中略過已傳輸的檔案，因此重試不會重複工作 — 它會從上次嘗試中斷的地方繼續。若資料完整性至關重要，可啟用 **checksum** 驗證，不過這會增加請求量，因此應搭配較低的並行設定一起使用。
+將 **Retry the entire operation if it fails this many times** 的次數從預設的 3 提高到 5 或更高，以應對不穩定的網路狀況。RcloneView 的重試邏輯會在後續執行中略過已傳輸的檔案，因此重試不會重複工作 — 它會從上次嘗試中斷的地方繼續。若資料完整性至關重要，可啟用 **checksum** 驗證，不過這會增加請求量，因此應搭配較低的並行設定一起使用。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Configuring advanced transfer settings for Box in RcloneView" class="img-large img-center" />
 

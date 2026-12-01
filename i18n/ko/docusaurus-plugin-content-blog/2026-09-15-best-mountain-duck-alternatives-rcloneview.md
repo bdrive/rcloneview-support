@@ -49,7 +49,7 @@ Mountain Duck은 한 가지 역할을 잘 수행합니다: 클라우드 및 원�
 
 ## RcloneView — 모든 OS에서 무료로 마운트하고 동기화
 
-RcloneView는 rclone 위에 구축된 GUI로 Windows, macOS, Linux에서 실행됩니다. 마운트 전용 도구와 달리, RcloneView는 FREE 라이선스에서도 폴더를 동기화하고 비교할 수 있어 마운트된 드라이브가 파일을 이동하는 유일한 방법이 아닙니다. 90개 이상의 제공업체에 연결되며, Amazon S3, Azure, Backblaze B2에 대한 읽기/쓰기 액세스가 광고 없이 무료로 제공됩니다. 멀티 패널 탐색기는 여러 리모트를 동시에 열어 비교하거나 마이그레이션할 수 있으며, Dry Run은 실제로 변경되기 전에 동기화가 무엇을 바꿀지 정확히 미리 보여줍니다. 예약 동기화, 멀티 윈도우, 배치 작업(베타)은 PLUS 라이선스 전용이며, 마운트, 동기화, 비교는 무료로 유지됩니다.
+RcloneView는 rclone 위에 구축된 GUI로 Windows, macOS, Linux에서 실행됩니다. 마운트 전용 도구와 달리, RcloneView는 FREE 라이선스에서도 폴더를 동기화하고 비교할 수 있어 마운트된 드라이브가 파일을 이동하는 유일한 방법이 아닙니다. 90개 이상의 제공업체에 연결되며, Amazon S3, Azure, Backblaze B2에 대한 읽기/쓰기 액세스가 광고 없이 무료로 제공됩니다. 멀티 패널 탐색기는 여러 리모트를 동시에 열어 비교하거나 마이그레이션할 수 있으며, Dry Run은 실제로 변경되기 전에 동기화가 무엇을 바꿀지 정확히 미리 보여줍니다. 예약 동기화, 멀티 윈도우, 배치 작업은 PLUS 라이선스 전용이며, 마운트, 동기화, 비교는 무료로 유지됩니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="RcloneView에서 클라우드 스토리지를 로컬 드라이브로 마운트하기" class="img-large img-center" />
 

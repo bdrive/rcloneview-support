@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > Fitur Operasi Batch RcloneView memungkinkan Anda merangkai tugas-tugas cloud — membuat folder, menyalin file, sinkronisasi, verifikasi, memindahkan, dan membersihkan — menjadi satu alur kerja otomatis yang berjalan dari awal hingga akhir.
 
-Sebagian besar tugas manajemen cloud bukanlah operasi satu langkah. Alur kerja pemrosesan file yang khas mungkin melibatkan pembuatan folder staging, penyalinan file sumber ke dalamnya, menjalankan sinkronisasi ke bucket produksi, memverifikasi transfer, lalu menghapus konten staging. Melakukan setiap langkah secara manual secara berurutan itu melelahkan dan rawan kesalahan. Fitur Operasi Batch (Beta) RcloneView mengotomatiskan tepat jenis alur kerja multi-langkah ini dengan merangkai operasi dalam urutan yang ditentukan, lengkap dengan variable piping antar langkah.
+Sebagian besar tugas manajemen cloud bukanlah operasi satu langkah. Alur kerja pemrosesan file yang khas mungkin melibatkan pembuatan folder staging, penyalinan file sumber ke dalamnya, menjalankan sinkronisasi ke bucket produksi, memverifikasi transfer, lalu menghapus konten staging. Melakukan setiap langkah secara manual secara berurutan itu melelahkan dan rawan kesalahan. Fitur Operasi Batch (PLUS) RcloneView mengotomatiskan tepat jenis alur kerja multi-langkah ini dengan merangkai operasi dalam urutan yang ditentukan, lengkap dengan variable piping antar langkah.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -79,9 +79,9 @@ Pelacakan progres langkah demi langkah menunjukkan langkah mana yang sedang diek
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Monitoring batch operation step-by-step progress in RcloneView" class="img-large img-center" />
 
-## Catatan Penting: Status Beta
+## Catatan Penting: Fitur PLUS
 
-Operasi Batch adalah fitur Beta di RcloneView. Meskipun fungsionalitas intinya sudah terkonfirmasi dan tersedia di aplikasi, stabilitas dapat bervariasi untuk alur kerja multi-langkah yang kompleks. Uji alur kerja batch secara menyeluruh di lingkungan non-produksi sebelum menerapkannya untuk pipeline data yang kritis.
+Operasi Batch (Batch Jobs di aplikasi) telah keluar dari status Beta sejak RcloneView 1.7 dan kini merupakan fitur PLUS; pengguna lisensi FREE dapat mencobanya dengan uji coba 7 hari. Seperti otomatisasi lainnya, uji alur kerja batch secara menyeluruh di lingkungan non-produksi sebelum menerapkannya untuk pipeline data penting.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Reviewing batch operation execution status in RcloneView" class="img-large img-center" />
 

@@ -55,7 +55,7 @@ import RvCta from '@site/src/components/RvCta';
 
 对于管理多个云目标的团队而言，同步作业配置的一致性至关重要。如果每个团队成员都自行手动配置作业，过滤规则或目标路径的差异可能导致文件遗漏或意外覆盖。通过维护一份主作业导出文件，并将其导入到所有团队设备，您可以确保每个人运行的都是完全相同的工作流。
 
-导出/导入功能还可以作为同步配置的轻量级灾难恢复机制。如果需要重新安装 RcloneView 或更换设备，恢复整个工作流只需两步：导入 rclone 远程配置，再导入作业 JSON。RcloneView 的导出/导入功能在免费版中即可使用 — 此功能无需 PLUS 许可证。
+导出/导入功能还可以作为同步配置的轻量级灾难恢复机制。如果需要重新安装 RcloneView 或更换设备，恢复整个工作流只需两步：导入 rclone 远程配置，再导入作业 JSON。自 RcloneView 1.7 起，作业导出/导入是 PLUS 功能；FREE 授权用户可试用 7 天。
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Standardized sync jobs shared across team machines in RcloneView" class="img-large img-center" />
 

@@ -55,7 +55,7 @@ Remote タブを開き、New Remote を選択します。OpenDrive を 1 つ目�
 
 OpenDrive をソース、B2 バケットを転送先としてジョブを作成します。移行では、ソースに手を加えない Copy ジョブのほうが安全です。Sync ジョブは、ソースに合わせるために転送先のファイルを削除することがあります。まず Dry Run を実行して、コピーされるファイルの一覧を確認します。
 
-ステップ 2 では、「Retry entire sync if fails」を既定値の 3 のままにし、ソース側でスロットリングされる場合は同時転送数を下げることを検討してください。その後ジョブを実行し、Transferring タブで進行状況、速度、ファイル数を確認します。
+ステップ 2 では、「Retry the entire operation if it fails this many times」を既定値の 3 のままにし、ソース側でスロットリングされる場合は同時転送数を下げることを検討してください。その後ジョブを実行し、Transferring タブで進行状況、速度、ファイル数を確認します。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="RcloneView で OpenDrive から B2 へのジョブを実行" class="img-large img-center" />
 

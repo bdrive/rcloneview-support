@@ -54,7 +54,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 降低中断传输的负载
 
-间歇性失败的上传通常在同时传输的文件减少后得到改善。在同步向导的第 2 步中，降低文件传输数和 equality checker 数(对于较慢的后端，建议不超过 4)。将 "Retry entire sync if fails" 保持为 3，这样临时性失败会自动重试。
+间歇性失败的上传通常在同时传输的文件减少后得到改善。在同步向导的第 2 步中，降低文件传输数和 equality checker 数(对于较慢的后端，建议不超过 4)。将 "Retry the entire operation if it fails this many times" 保持为 3，这样临时性失败会自动重试。
 
 重新运行之前，先使用 Dry Run 确认将要复制或删除的文件列表符合预期。
 

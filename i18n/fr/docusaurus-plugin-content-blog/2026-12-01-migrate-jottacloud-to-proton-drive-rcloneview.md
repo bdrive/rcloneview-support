@@ -40,6 +40,8 @@ De nombreux utilisateurs de Jottacloud qui décident de tout regrouper sur Proto
 
 Ouvrez l'onglet **Remote** et cliquez sur **New Remote** pour ajouter d'abord Jottacloud, en suivant les instructions pour votre compte. Ajoutez ensuite Proton Drive : il utilise votre adresse e-mail et votre mot de passe Proton, avec un code 2FA facultatif si l'authentification à deux facteurs est activée sur votre compte. La prise en charge de Proton Drive nécessite rclone v1.69 ou ultérieur — le rclone embarqué fourni avec RcloneView répond à cette exigence, et vous pouvez vérifier la version dans la barre inférieure.
 
+> **Mise en garde concernant Proton Drive :** le backend rclone pour Proton Drive est expérimental. Il peut cesser de fonctionner ou changer lorsque Proton met à jour son service : conservez donc une copie séparée de vos fichiers importants et vérifiez les résultats (par exemple avec Compare) avant de vous fier à un transfert.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Jottacloud and Proton Drive remotes in RcloneView" class="img-large img-center" />
 
 Une fois les deux distants enregistrés, ouvrez-les dans deux panneaux Explorer. Utilisez **Get Size** sur vos dossiers Jottacloud de premier niveau pour connaître le volume de données à déplacer, et créez dans Proton Drive un dossier de destination tel que `Jottacloud-Import` afin de séparer le contenu migré de ce qui s'y trouve déjà.
@@ -54,7 +56,7 @@ Avant l'exécution réelle, utilisez **Dry Run**. Il liste les fichiers qui sera
 
 ## Ajuster et lancer le transfert
 
-À l'étape Step 2 (Advanced Settings), envisagez de réduire le nombre de transferts de fichiers et d'equality checkers si vous constatez des erreurs ou des ralentissements ; RcloneView suggère 4 equality checkers ou moins pour les backends lents. Laissez **Retry entire sync if fails** à sa valeur par défaut de 3 afin qu'une erreur temporaire n'interrompe pas la tâche. L'étape Step 3 vous permet d'ignorer le superflu comme les fichiers `.tmp` ou de limiter les fichiers par taille.
+À l'étape Step 2 (Advanced Settings), envisagez de réduire le nombre de transferts de fichiers et d'equality checkers si vous constatez des erreurs ou des ralentissements ; RcloneView suggère 4 equality checkers ou moins pour les backends lents. Laissez **Retry the entire operation if it fails this many times** à sa valeur par défaut de 3 afin qu'une erreur temporaire n'interrompe pas la tâche. L'étape Step 3 vous permet d'ignorer le superflu comme les fichiers `.tmp` ou de limiter les fichiers par taille.
 
 Lancez la tâche et suivez la progression dans l'onglet **Transferring**. Les grandes bibliothèques sont plus faciles à gérer lorsqu'elles sont réparties en plusieurs tâches — une par dossier de premier niveau — afin que chacune se termine et puisse être vérifiée séparément.
 

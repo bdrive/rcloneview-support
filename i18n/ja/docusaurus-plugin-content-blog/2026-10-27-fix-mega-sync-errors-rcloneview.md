@@ -47,7 +47,7 @@ Megaはメールアドレスとパスワードで接続します。ジョブが�
 
 ## ジョブの同時実行数を下げる
 
-バックエンドでエラーが出始めたときは、過度な並列負荷がよくある原因の一つです。ジョブを編集し、ステップ2のAdvanced Settingsを開きます。**Number of file transfers**を下げ、低速なバックエンドでは**Number of equality checkers**を4以下に設定してください。一時的な失敗に再試行の機会を与えるため、**Retry entire sync if fails**は既定値の3のままにします。
+バックエンドでエラーが出始めたときは、過度な並列負荷がよくある原因の一つです。ジョブを編集し、ステップ2のAdvanced Settingsを開きます。**Number of file transfers**を下げ、低速なバックエンドでは**Number of equality checkers**を4以下に設定してください。一時的な失敗に再試行の機会を与えるため、**Retry the entire operation if it fails this many times**は既定値の3のままにします。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="RcloneViewでジョブの詳細設定を編集する" class="img-large img-center" />
 

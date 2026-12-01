@@ -90,7 +90,7 @@ RcloneView에는 내장(Embedded) rclone 엔진이 포함되어 있지만, 외�
 
 ## 단계별 안내: 외부 rclone 연결 추가하기
 
-1) **설정 -> 연결 관리자**를 엽니다.
+1) **Settings -> Rclone Connections**를 엽니다.
 2) **새 연결**을 클릭합니다.
 3) `rclone rcd`의 원격 주소를 입력합니다.
 

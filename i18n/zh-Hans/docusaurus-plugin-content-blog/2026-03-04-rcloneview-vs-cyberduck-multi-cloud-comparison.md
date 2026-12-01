@@ -54,7 +54,7 @@ import RvCta from '@site/src/components/RvCta';
 | **内置终端** | 是（v1.1） | 否 |
 | **应用锁定** | 是 | 否 |
 | **平台** | Windows、macOS、Linux | Windows、macOS |
-| **价格** | 免费 + Pro 方案 | 免费（捐赠制） |
+| **价格** | FREE 授权；定时任务等 PLUS 功能需要 PLUS（14 天试用） | 免费（捐赠制） |
 
 ## Cyberduck 的优势所在
 

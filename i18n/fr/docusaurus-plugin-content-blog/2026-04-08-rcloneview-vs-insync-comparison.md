@@ -54,7 +54,7 @@ RcloneView prend en charge plus de 70 fournisseurs, incluant les trois pris en c
 
 Insync utilise un modèle d'achat unique, mais ce n'est pas gratuit. Une licence unique coûte environ 30 $ par compte Google ou OneDrive, avec des coûts supplémentaires pour les fonctionnalités Teams ou entreprise. Si vous gérez plusieurs comptes sur plusieurs fournisseurs, le coût s'accumule rapidement.
 
-RcloneView est gratuit. Il est construit sur rclone, un logiciel open-source. Il n'y a pas de frais par compte, pas de frais d'abonnement et pas de fonctionnalités verrouillées. Chaque capacité -- du support de montage à la planification de tâches en passant par le chiffrement -- est disponible gratuitement.
+RcloneView propose une licence FREE. Il est construit sur rclone, un logiciel open-source. Il n'y a pas de frais par compte, et les capacités principales -- du support de montage à la synchronisation en passant par le chiffrement -- sont disponibles gratuitement. La planification de tâches et les autres fonctions d'automatisation nécessitent une licence PLUS.
 
 ## Fonctionnalités de synchronisation
 
@@ -106,7 +106,7 @@ RcloneView offre un explorateur de fichiers à deux volets similaire aux gestion
 | Planification de tâches | Oui | Non |
 | Support du stockage objet S3 | Oui | Non |
 | Chiffrement | Oui (remote crypt) | Non |
-| Prix | Gratuit | ~30 $ par compte |
+| Prix | Licence FREE ; la planification et les autres fonctions PLUS nécessitent PLUS (essai de 14 jours) | ~30 $ par compte |
 | Explorateur à deux volets | Oui | Non |
 | Suivi des transferts en temps réel | Oui | Limité |
 | Plateformes prises en charge | Windows, macOS, Linux | Windows, macOS, Linux |

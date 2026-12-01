@@ -41,6 +41,8 @@ Proton Drive 以隐私保护和端到端加密著称，但一些组织需要 Mic
 
 在移动文件之前，先评估你现有的内容：文件夹结构、共享权限、版本历史和访问控制。RcloneView 在迁移过程中会保留元数据和时间戳。像 Proton Drive 的端到端加密这样的部分功能无法迁移过去——请改为规划适配 OneDrive 的安全模型。
 
+> **Proton Drive 注意事项：** Proton Drive 的 rclone 后端仍处于实验阶段（experimental）。当 Proton 更新其服务时，它可能会失效或发生变化，因此请为重要文件另存一份副本，并在依赖某次传输之前先检查结果（例如使用 Compare）。
+
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and OneDrive as remotes in RcloneView" class="img-large img-center" />
 
 ## 设置 Proton Drive 和 OneDrive

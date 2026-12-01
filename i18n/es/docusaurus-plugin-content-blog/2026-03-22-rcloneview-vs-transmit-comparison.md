@@ -58,7 +58,7 @@ La profundidad de configuración de RcloneView atrae a los usuarios avanzados. L
 | **Calidad de la interfaz** | Premium, minimalista | Rica en funciones, configurable |
 | **Transferencias por lotes** | Multiarchivo básico | Programación de tareas avanzada |
 | **Flujos en paralelo** | Limitados | Control total |
-| **Precio** | 45 USD, pago único | Licencia única, todos los dispositivos |
+| **Precio** | 45 USD, pago único | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) |
 | **Código abierto** | No | Sí (rclone) |
 | **Curva de aprendizaje** | Suave | Moderada |
 | **Colaboración en equipo** | Costo por licencia | Compra única |

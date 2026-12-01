@@ -46,11 +46,11 @@ La clave está en entender que los trabajos de sincronización de RcloneView son
 
 En RcloneView, abre tu trabajo de sincronización y ve al paso 2 (opciones de transferencia). Busca la configuración de reintentos:
 
-- **Reintentar toda la sincronización si falla**: activa esta opción para volver a ejecutar automáticamente toda la sincronización si alguna transferencia falla. El valor predeterminado es 3 reintentos.
+- **Retry the entire operation if it fails this many times**: activa esta opción para volver a ejecutar automáticamente toda la sincronización si alguna transferencia falla. El valor predeterminado es 3 reintentos.
 - **Reintentos de bajo nivel**: controla cuántas veces se reintentan las transferencias de archivos individuales antes de marcarlas como fallidas (predeterminado: 10)
 - **Reintentar en caso de fallo**: garantiza que los errores transitorios (incluidos los tiempos de espera de red) activen reintentos automáticos con backoff
 
-Para trabajos de sincronización en conexiones inestables, establecer **Reintentar toda la sincronización** en 5 y mantener **Reintentos de bajo nivel** en 10 proporciona una resiliencia considerable.
+Para trabajos de sincronización en conexiones inestables, establecer **Retry the entire operation if it fails this many times** en 5 y mantener **Reintentos de bajo nivel** en 10 proporciona una resiliencia considerable.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Configuring retry settings in RcloneView job options" class="img-large img-center" />
 
@@ -73,7 +73,7 @@ En transferencias de archivos individuales muy grandes (varios GB), una caída d
 ## Cómo empezar
 
 1. **Descarga RcloneView** desde [rcloneview.com](https://rcloneview.com/src/download.html).
-2. Abre la configuración de tu trabajo de sincronización y activa **Reintentar toda la sincronización si falla** con 3-5 reintentos.
+2. Abre la configuración de tu trabajo de sincronización y activa **Retry the entire operation if it fails this many times** con 3-5 reintentos.
 3. Tras un trabajo interrumpido por la red, ve a **Historial de trabajos** y usa **Reejecutar** para reanudar.
 4. Usa **Dry Run** para verificar el alcance restante de la transferencia antes de la reejecución final.
 

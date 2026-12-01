@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > RcloneView 的批次操作功能可讓您將雲端任務——建立資料夾、複製檔案、同步、驗證、移動與清理——串連成一個從頭到尾自動執行的單一工作流程。
 
-大多數雲端管理任務都不是單一步驟的操作。典型的檔案處理工作流程可能包含：建立暫存資料夾、將來源檔案複製進去、將其同步至正式環境的儲存桶、驗證傳輸結果，然後移除暫存內容。手動依序完成每個步驟既繁瑣又容易出錯。RcloneView 的批次操作功能（Beta）正是透過在定義好的順序中串連操作、並在步驟之間傳遞變數，來自動化這類多步驟工作流程。
+大多數雲端管理任務都不是單一步驟的操作。典型的檔案處理工作流程可能包含：建立暫存資料夾、將來源檔案複製進去、將其同步至正式環境的儲存桶、驗證傳輸結果，然後移除暫存內容。手動依序完成每個步驟既繁瑣又容易出錯。RcloneView 的批次操作功能（PLUS）正是透過在定義好的順序中串連操作、並在步驟之間傳遞變數，來自動化這類多步驟工作流程。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -79,9 +79,9 @@ import RvCta from '@site/src/components/RvCta';
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Monitoring batch operation step-by-step progress in RcloneView" class="img-large img-center" />
 
-## 重要提醒：Beta 狀態
+## 重要提醒：PLUS 功能
 
-批次操作是 RcloneView 中的 Beta 功能。雖然核心功能已確認可用並存在於應用程式中，但對於複雜的多步驟工作流程，其穩定性可能有所差異。在將批次工作流程部署於關鍵資料管線之前，請先在非正式環境中充分測試。
+批次操作（應用程式中稱為 Batch Jobs）已在 RcloneView 1.7 結束 Beta 階段，現為 PLUS 功能；FREE 授權使用者可透過 7 天試用體驗。與任何自動化一樣，在將批次工作流程部署於關鍵資料管線之前，請先在非正式環境中充分測試。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Reviewing batch operation execution status in RcloneView" class="img-large img-center" />
 

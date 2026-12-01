@@ -39,7 +39,7 @@ Zeitgesteuerte Synchronisation ist eine der praktischsten PLUS-Funktionen von Rc
 
 Zeitgesteuerte Synchronisation ist ausschließlich eine Funktion der PLUS- oder Lifetime-Lizenz. Die FREE-Lizenz aktiviert keine Crontab-Planung, und ein unter einer FREE-Lizenz gespeicherter Job hat seinen Zeitplan stillschweigend deaktiviert. Prüfen Sie die Fußzeile am unteren Rand des RcloneView-Fensters — sie zeigt entweder „FREE License" oder „PLUS License" zusammen mit der rclone-Version und den Verbindungsinformationen an.
 
-Wenn die Lizenz als FREE oder abgelaufen angezeigt wird, gehen Sie zu **Help → Activate License** und geben Sie Ihre E-Mail-Adresse und Ihren Lizenzschlüssel erneut ein. Rabattcoupons können pro E-Mail-Adresse nur einmal verwendet werden, sodass ein wiederholter Aktivierungsversuch mit demselben Coupon das Abonnement nicht verlängert — wenden Sie sich an den Support, wenn der Schlüssel nach einer kürzlichen Verlängerung ungültig erscheint.
+Wenn die Lizenz als FREE oder abgelaufen angezeigt wird, gehen Sie zu **Help → Register License Key** und geben Sie Ihre E-Mail-Adresse und Ihren Lizenzschlüssel erneut ein. Rabattcoupons können pro E-Mail-Adresse nur einmal verwendet werden, sodass ein wiederholter Aktivierungsversuch mit demselben Coupon das Abonnement nicht verlängert — wenden Sie sich an den Support, wenn der Schlüssel nach einer kürzlichen Verlängerung ungültig erscheint.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Verifying a sync job is configured and ready to run in RcloneView" class="img-large img-center" />
 

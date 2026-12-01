@@ -45,6 +45,8 @@ La contrapartida es que Proton Drive funciona de forma algo independiente respec
 
 Las aplicaciones web y de escritorio de Proton Drive gestionan bien la administración básica de archivos, pero no admiten operaciones entre nubes. Con RcloneView desbloqueas capacidades que las herramientas nativas de Proton no pueden ofrecer:
 
+> **Precaución sobre Proton Drive:** El backend de rclone para Proton Drive es experimental. Puede dejar de funcionar o cambiar cuando Proton actualice su servicio, así que conserva una copia aparte de tus archivos importantes y comprueba los resultados (por ejemplo, con Compare) antes de confiar en una transferencia.
+
 - **Explora el almacenamiento de Proton Drive** en un gestor de archivos de dos paneles familiar: navega por carpetas, comprueba el tamaño de los archivos y gestiona tu biblioteca cifrada visualmente.
 - **Sincroniza Proton Drive con Google Drive, OneDrive o S3**: mantén copias de trabajo en herramientas de colaboración mientras conservas una copia maestra centrada en la privacidad.
 - **Programa copias de seguridad automatizadas** desde otras nubes hacia Proton Drive, aprovechando su cifrado como destino seguro de copia de seguridad.

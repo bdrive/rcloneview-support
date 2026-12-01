@@ -37,23 +37,23 @@ Saat me-mount remote sebagai drive lokal, RcloneView tidak mendaftar ulang setia
 
 ## Memahami Dir Cache Time
 
-Konfigurasi mount RcloneView mencakup pengaturan **Dir cache time**, yang mengontrol berapa lama daftar folder tetap dianggap valid sebelum mount memeriksa ulang perubahan pada remote. Ini berbeda dari pengaturan VFS **Cache mode** (off / minimal / writes / full), yang mengatur cache konten file, bukan struktur direktori. Dir cache time yang singkat membuat mount mencerminkan perubahan remote hampir seketika, tetapi mengirim lebih banyak permintaan daftar ke penyedia; Dir cache time yang panjang mengurangi panggilan API dengan konsekuensi keterlambatan lebih lama sebelum file baru atau yang dihapus muncul.
+Konfigurasi mount RcloneView mencakup pengaturan **Folder listing cache time**, yang mengontrol berapa lama daftar folder tetap dianggap valid sebelum mount memeriksa ulang perubahan pada remote. Ini berbeda dari pengaturan VFS **Cache mode** (off / minimal / writes / full), yang mengatur cache konten file, bukan struktur direktori. Folder listing cache time yang singkat membuat mount mencerminkan perubahan remote hampir seketika, tetapi mengirim lebih banyak permintaan daftar ke penyedia; Folder listing cache time yang panjang mengurangi panggilan API dengan konsekuensi keterlambatan lebih lama sebelum file baru atau yang dihapus muncul.
 
-<img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Opsi konfigurasi mount termasuk Dir cache time di RcloneView" class="img-large img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Opsi konfigurasi mount termasuk Folder listing cache time di RcloneView" class="img-large img-center" />
 
 Jika Anda me-mount remote yang ditulis secara bersamaan oleh beberapa orang atau perangkat — misalnya folder Google Drive bersama — jendela cache default dapat membuatnya terlihat seolah RcloneView "melewatkan" file yang sebenarnya baru ditambahkan beberapa detik lalu dari lokasi lain. Tidak ada yang terlewat; mount hanya belum menyegarkan daftar folder tersebut.
 
 ## Mengatasi Mount yang Tidak Menampilkan File Baru
 
-Mulailah dengan menyegarkan secara manual sebelum menganggap ada masalah nyata. Di panel Explorer atau penjelajah file OS yang menunjuk ke mount, memaksa folder untuk memuat ulang (F5, atau keluar lalu masuk kembali ke direktori) sering langsung menampilkan perubahan tanpa menunggu cache kedaluwarsa sendiri. Jika file masih tidak muncul setelah penyegaran manual, mount itu sendiri mungkin perlu di-unmount dan di-mount ulang melalui **Mount Manager**, karena proses VFS rclone yang macet terkadang dapat menyimpan daftar yang bahkan lebih usang daripada yang disarankan oleh Dir cache time yang dikonfigurasi.
+Mulailah dengan menyegarkan secara manual sebelum menganggap ada masalah nyata. Di panel Explorer atau penjelajah file OS yang menunjuk ke mount, memaksa folder untuk memuat ulang (F5, atau keluar lalu masuk kembali ke direktori) sering langsung menampilkan perubahan tanpa menunggu cache kedaluwarsa sendiri. Jika file masih tidak muncul setelah penyegaran manual, mount itu sendiri mungkin perlu di-unmount dan di-mount ulang melalui **Mount Manager**, karena proses VFS rclone yang macet terkadang dapat menyimpan daftar yang bahkan lebih usang daripada yang disarankan oleh Folder listing cache time yang dikonfigurasi.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Menyegarkan daftar folder remote yang di-mount di RcloneView" class="img-large img-center" />
 
-Untuk remote yang visibilitas mendekati real-time lebih penting daripada efisiensi API mentah, turunkan nilai Dir cache time di pengaturan Edit mount sebelum menyimpan dan me-mount ulang. Ada trade-off di sini: menyetel nilai ini terlalu rendah pada remote yang sibuk meningkatkan jumlah permintaan daftar yang dikirim RcloneView, yang dapat memicu pembatasan tingkat sisi penyedia pada layanan yang membatasi jumlah panggilan API per menit.
+Untuk remote yang visibilitas mendekati real-time lebih penting daripada efisiensi API mentah, turunkan nilai Folder listing cache time di pengaturan Edit mount sebelum menyimpan dan me-mount ulang. Ada trade-off di sini: menyetel nilai ini terlalu rendah pada remote yang sibuk meningkatkan jumlah permintaan daftar yang dikirim RcloneView, yang dapat memicu pembatasan tingkat sisi penyedia pada layanan yang membatasi jumlah panggilan API per menit.
 
 ## Memilih Cache Mode Bersamaan dengan Dir Cache Time
 
-Dir cache time dan VFS Cache mode menyelesaikan masalah yang berbeda, sehingga memperbaiki satu tanpa memeriksa yang lain sering membuat masalah yang mendasarinya hanya terselesaikan separuh. Jika file yang sudah dihapus masih terlihat dapat diakses di mount (bukan file baru yang gagal muncul), itu lebih mungkin merupakan gejala Cache mode — default **writes** menyimpan cache konten file yang baru ditulis secara lokal, sementara **full** juga menyimpan cache konten yang dibaca, dan pada kedua kasus salinan yang di-cache secara lokal dapat bertahan lebih lama daripada status remote saat ini hingga cache tervalidasi. Memadukan Dir cache time yang lebih singkat dengan Cache mode yang sesuai dengan cara remote benar-benar digunakan menyelesaikan sebagian besar keluhan daftar yang usang.
+Folder listing cache time dan VFS Cache mode menyelesaikan masalah yang berbeda, sehingga memperbaiki satu tanpa memeriksa yang lain sering membuat masalah yang mendasarinya hanya terselesaikan separuh. Jika file yang sudah dihapus masih terlihat dapat diakses di mount (bukan file baru yang gagal muncul), itu lebih mungkin merupakan gejala Cache mode — default **writes** menyimpan cache konten file yang baru ditulis secara lokal, sementara **full** juga menyimpan cache konten yang dibaca, dan pada kedua kasus salinan yang di-cache secara lokal dapat bertahan lebih lama daripada status remote saat ini hingga cache tervalidasi. Memadukan Folder listing cache time yang lebih singkat dengan Cache mode yang sesuai dengan cara remote benar-benar digunakan menyelesaikan sebagian besar keluhan daftar yang usang.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Menyesuaikan pengaturan cache mount untuk sebuah remote di RcloneView" class="img-large img-center" />
 
@@ -62,8 +62,8 @@ RcloneView me-mount dan sinkronisasi lebih dari 90 penyedia dari jendela yang sa
 ## Memulai
 
 1. **Unduh RcloneView** dari [rcloneview.com](https://rcloneview.com/src/download.html).
-2. Buka **Mount Manager**, pilih mount yang terpengaruh, dan periksa nilai Dir cache time saat ini.
-3. Turunkan Dir cache time untuk remote yang sering berubah dari berbagai sumber, lalu unmount/mount ulang untuk menerapkannya.
+2. Buka **Mount Manager**, pilih mount yang terpengaruh, dan periksa nilai Folder listing cache time saat ini.
+3. Turunkan Folder listing cache time untuk remote yang sering berubah dari berbagai sumber, lalu unmount/mount ulang untuk menerapkannya.
 4. Tinjau juga pengaturan Cache mode jika konten file yang usang, bukan hanya daftar yang usang, adalah gejala sebenarnya.
 
 Mount yang mencerminkan cloud secara akurat, dengan jadwal yang sesuai dengan cara remote sebenarnya digunakan, lebih baik daripada menebak-nebak "mengapa ini tidak tersinkronisasi" setiap saat.

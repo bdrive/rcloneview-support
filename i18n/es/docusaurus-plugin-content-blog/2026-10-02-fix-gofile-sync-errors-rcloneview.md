@@ -55,7 +55,7 @@ Para más detalle, activa el registro de rclone en Settings > Embedded Rclone, e
 
 ## Aísla los fallos de subida con un Dry Run
 
-Si solo fallan algunos archivos, ejecuta primero un Dry Run. Enumera lo que se copiaría o eliminaría sin cambiar nada, para que confirmes que el origen y el destino son los esperados. Después reduce el número de transferencias de archivos en el paso 2 del asistente de sincronización y mantén "Retry entire sync if fails" en su valor predeterminado de 3. Menos transferencias en paralelo suelen resolver los errores de subida intermitentes.
+Si solo fallan algunos archivos, ejecuta primero un Dry Run. Enumera lo que se copiaría o eliminaría sin cambiar nada, para que confirmes que el origen y el destino son los esperados. Después reduce el número de transferencias de archivos en el paso 2 del asistente de sincronización y mantén "Retry the entire operation if it fails this many times" en su valor predeterminado de 3. Menos transferencias en paralelo suelen resolver los errores de subida intermitentes.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Ejecución de un trabajo de sincronización de Gofile tras ajustar la configuración de transferencia en RcloneView" class="img-large img-center" />
 

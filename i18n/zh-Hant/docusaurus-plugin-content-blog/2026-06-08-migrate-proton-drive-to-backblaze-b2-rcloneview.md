@@ -40,6 +40,8 @@ Proton Drive 提供強大的端對端加密與隱私優先的儲存服務,是儲
 
 在開始遷移之前,請先在 RcloneView 中設定好兩個雲端遠端。首先新增您的 Proton Drive 帳號:前往選單列中的 Remote 分頁,點選 New Remote。從供應商清單中選擇 Proton Drive,並輸入您的 Proton 帳號電子郵件與密碼。如果您已啟用雙重驗證,RcloneView 會在設定過程中提示您輸入 2FA 驗證碼。Proton Drive 支援需要 rclone v1.69 或更新版本 — RcloneView 內建的 rclone 會自動處理這項需求。
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 接著,新增您的 Backblaze B2 遠端。再次點選 New Remote,並選擇 Backblaze B2。您需要準備從 Backblaze B2 主控台 App Keys 頁面產生的 Application Key ID 與 Application Key。您可以將金鑰的權限範圍限定於作為遷移目的地的特定儲存桶,或是若您打算在設定過程中建立新的儲存桶,則授予帳號層級的存取權限。
 
 <img src="/support/images/en/blog/new-remote.png" alt="Adding Proton Drive and Backblaze B2 remotes in RcloneView" class="img-large img-center" />

@@ -54,7 +54,7 @@ Windowsタスクスケジューラとrcloneのコマンドラインフラグを�
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Windows 10でRcloneViewを使ってバックアップジョブをスケジュールする" class="img-large img-center" />
 
-Windows 10ユーザーに向けて特に注意しておきたい点が一つあります:RcloneViewのアプリ内自動アップデートは、現時点ではmacOSのSparkle経由でのみ動作します。Windows 10を含むWindowsでは、アップデートの確認を行うと自動インストールではなくダウンロードページへ案内されるため、定期的にインストーラーを再ダウンロードしてアプリを最新の状態に保つ必要があります。
+Windows 10ユーザー向けの補足です:RcloneViewのアプリ内自動アップデートはmacOSと同様にWindows(Windows 10を含む)でも動作するため、Check for Updatesで新しいバージョンが見つかれば、インストーラーを手動で再ダウンロードしなくてもインストールできます。
 
 ## はじめに
 

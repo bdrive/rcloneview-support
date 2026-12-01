@@ -39,6 +39,8 @@ Si vos photos, projets créatifs ou archives professionnelles ne vivent que sur 
 - Accès multiplateforme avec liens de partage et versionnage des fichiers  
 - Pris en charge par le backend Proton de rclone, vous pouvez donc parcourir, copier et synchroniser via RcloneView
 
+> **Mise en garde concernant Proton Drive :** le backend rclone pour Proton Drive est expérimental. Il peut cesser de fonctionner ou changer lorsque Proton met à jour son service : conservez donc une copie séparée de vos fichiers importants et vérifiez les résultats (par exemple avec Compare) avant de vous fier à un transfert.
+
 **Comprendre votre disque dur**  
 - Les grands dossiers, structures imbriquées et versions multiples sont courants  
 - Des outils fiables (reprise, comparaison, copie sélective) facilitent les migrations

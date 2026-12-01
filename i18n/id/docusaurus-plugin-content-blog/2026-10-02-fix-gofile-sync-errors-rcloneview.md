@@ -55,7 +55,7 @@ Untuk detail lebih dalam, aktifkan pencatatan log rclone di Settings > Embedded 
 
 ## Isolasi Kegagalan Unggahan dengan Dry Run
 
-Jika hanya sebagian file yang gagal, jalankan Dry Run terlebih dahulu. Dry Run mencantumkan apa yang akan disalin atau dihapus tanpa mengubah apa pun, sehingga Anda dapat memastikan sumber dan tujuan sudah sesuai. Lalu kurangi jumlah transfer file di Langkah 2 wizard sinkronisasi dan biarkan "Retry entire sync if fails" pada nilai bawaan 3. Mengurangi transfer paralel sering kali mengatasi error unggahan yang muncul sesekali.
+Jika hanya sebagian file yang gagal, jalankan Dry Run terlebih dahulu. Dry Run mencantumkan apa yang akan disalin atau dihapus tanpa mengubah apa pun, sehingga Anda dapat memastikan sumber dan tujuan sudah sesuai. Lalu kurangi jumlah transfer file di Langkah 2 wizard sinkronisasi dan biarkan "Retry the entire operation if it fails this many times" pada nilai bawaan 3. Mengurangi transfer paralel sering kali mengatasi error unggahan yang muncul sesekali.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Menjalankan job sinkronisasi Gofile setelah menyesuaikan pengaturan transfer di RcloneView" class="img-large img-center" />
 

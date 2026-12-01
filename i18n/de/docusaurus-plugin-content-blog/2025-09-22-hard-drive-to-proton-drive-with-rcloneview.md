@@ -39,6 +39,8 @@ Wenn Ihre Fotos, Kreativprojekte oder Arbeitsarchive nur auf einer einzigen Fest
 - Plattformübergreifender Zugriff mit Freigabelinks und Dateiversionierung  
 - Unterstützt durch das Proton-Backend von rclone, sodass Sie über RcloneView browsen, kopieren und synchronisieren können
 
+> **Hinweis zu Proton Drive:** Das rclone-Backend für Proton Drive ist experimentell. Es kann ausfallen oder sich ändern, wenn Proton seinen Dienst aktualisiert. Bewahren Sie daher eine separate Kopie wichtiger Dateien auf und prüfen Sie die Ergebnisse (zum Beispiel mit Compare), bevor Sie sich auf eine Übertragung verlassen.
+
 **Ihre Festplatte im Überblick**  
 - Große Ordner, verschachtelte Strukturen und mehrere Versionen sind üblich  
 - Zuverlässige Werkzeuge (Fortsetzen, Vergleichen, selektives Kopieren) erleichtern die Migration

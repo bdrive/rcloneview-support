@@ -62,7 +62,7 @@ If you're using the S3-compatible endpoint, verify your Access Key ID and Secret
 
 Storj's decentralized network means individual storage nodes can become temporarily unavailable. Rclone handles this gracefully by retrying uploads to alternative nodes, but if too many nodes are simultaneously unavailable in a region, uploads may fail repeatedly.
 
-In RcloneView's sync job advanced settings, increase the **Retry entire sync if fails** count from the default 3 to 5 or higher. This gives Storj's network more time to route around unavailable nodes. Also, reduce the concurrent transfer count to 4 — lower concurrency reduces simultaneous API load on the Storj network and can improve success rates during periods of high network congestion.
+In RcloneView's sync job advanced settings, increase the **Retry the entire operation if it fails this many times** count from the default 3 to 5 or higher. This gives Storj's network more time to route around unavailable nodes. Also, reduce the concurrent transfer count to 4 — lower concurrency reduces simultaneous API load on the Storj network and can improve success rates during periods of high network congestion.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Configuring retry settings for Storj uploads in RcloneView" class="img-large img-center" />
 

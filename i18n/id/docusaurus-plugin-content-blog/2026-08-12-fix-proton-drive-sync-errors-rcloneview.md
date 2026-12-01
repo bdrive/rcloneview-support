@@ -39,6 +39,8 @@ Proton Drive terhubung ke RcloneView menggunakan email, kata sandi, dan kode dua
 
 Jika remote Proton Drive gagal terhubung, periksa kembali email dan kata sandi yang dimasukkan di Remote Manager terlebih dahulu — tidak seperti penyedia OAuth, tidak ada login ulang lewat browser sebagai cadangan, sehingga kata sandi Proton yang berubah akan membuat remote gagal secara diam-diam sampai Anda mengeditnya. Jika autentikasi dua faktor diaktifkan pada akun Proton Anda, pastikan kode dimasukkan dengan cepat, karena kode 2FA cepat kedaluwarsa dan kode yang sudah kedaluwarsa menghasilkan kesalahan autentikasi umum yang sama seperti kata sandi yang salah.
 
+> **Perhatian untuk Proton Drive:** Backend rclone untuk Proton Drive masih bersifat eksperimental. Backend ini bisa rusak atau berubah saat Proton memperbarui layanannya, jadi simpan salinan terpisah dari file penting dan periksa hasilnya (misalnya dengan Compare) sebelum Anda mengandalkan sebuah transfer.
+
 <img src="/support/images/en/blog/new-remote.png" alt="Mengedit kredensial Proton Drive di Remote Manager RcloneView" class="img-large img-center" />
 
 RcloneView me-mount dan menyinkronkan Proton Drive dari jendela yang sama di Windows, macOS, dan Linux — sehingga perbaikan kredensial berlaku di mana pun remote tersebut telah dikonfigurasi, tanpa perlu mengonfigurasi ulang per platform.

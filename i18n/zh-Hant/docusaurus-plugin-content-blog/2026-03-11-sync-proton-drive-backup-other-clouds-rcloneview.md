@@ -45,6 +45,8 @@ Proton Drive 作為 Proton 生態系的一部分，提供端對端加密儲存�
 - **混合隱私策略** — 敏感檔案放在 Proton Drive，共享檔案放在 Google Drive。
 - **封存** — 將舊的 Proton Drive 檔案移到更便宜的儲存空間（B2、S3 Glacier）。
 
+> **Proton Drive 注意事項：** Proton Drive 的 rclone 後端仍處於實驗階段（experimental）。當 Proton 更新其服務時，它可能會失效或發生變化，因此請為重要檔案另存一份副本，並在依賴某次傳輸之前先檢查結果（例如使用 Compare）。
+
 ## 在 RcloneView 中設定 Proton Drive
 
 ### 新增 Proton Drive 遠端

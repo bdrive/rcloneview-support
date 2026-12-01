@@ -46,11 +46,11 @@ import RvCta from '@site/src/components/RvCta';
 
 RcloneViewで同期ジョブを開き、ステップ2(転送オプション)に進みます。リトライ設定を確認してください。
 
-- **失敗時に同期全体をリトライ**: このオプションを有効にすると、転送に失敗した場合に同期全体を自動的に再実行します。デフォルトは3回のリトライです。
+- **Retry the entire operation if it fails this many times**: このオプションを有効にすると、転送に失敗した場合に同期全体を自動的に再実行します。デフォルトは3回のリトライです。
 - **低レベルリトライ**: 個々のファイル転送を失敗と判定するまでに何回再試行するかを制御します(デフォルト: 10回)
 - **失敗時のリトライ**: 一時的なエラー(ネットワークタイムアウトを含む)が発生した際に、バックオフを伴う自動リトライをトリガーします
 
-不安定な接続での同期ジョブでは、**同期全体をリトライ**を5回に設定し、**低レベルリトライ**を10回のままにしておくことで、大幅な耐障害性が得られます。
+不安定な接続での同期ジョブでは、**Retry the entire operation if it fails this many times**を5回に設定し、**低レベルリトライ**を10回のままにしておくことで、大幅な耐障害性が得られます。
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Configuring retry settings in RcloneView job options" class="img-large img-center" />
 
@@ -73,7 +73,7 @@ RcloneViewで同期ジョブを開き、ステップ2(転送オプション)に�
 ## はじめに
 
 1. [rcloneview.com](https://rcloneview.com/src/download.html)から**RcloneViewをダウンロード**します。
-2. 同期ジョブの設定を開き、**失敗時に同期全体をリトライ**を有効にして、リトライ回数を3〜5回に設定します。
+2. 同期ジョブの設定を開き、**Retry the entire operation if it fails this many times**を有効にして、リトライ回数を3〜5回に設定します。
 3. ネットワーク中断が発生したジョブについては、**ジョブ履歴**に移動し、**再実行**を使って再開します。
 4. 最終的な再実行の前に、**Dry Run**を使って残りの転送範囲を確認します。
 

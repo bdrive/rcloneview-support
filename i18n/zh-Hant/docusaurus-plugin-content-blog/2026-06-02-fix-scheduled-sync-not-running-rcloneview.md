@@ -39,7 +39,7 @@ import RvCta from '@site/src/components/RvCta';
 
 以排程為基礎的同步是 PLUS 或 Lifetime 授權專屬的功能。FREE 授權不啟用 crontab 排程功能，在 FREE 授權下儲存的工作，其排程會被靜默停用。請查看 RcloneView 視窗底部的頁尾列——它會顯示「FREE License」或「PLUS License」，以及 rclone 版本與連線資訊。
 
-如果授權顯示為 FREE 或已過期，請前往 **Help → Activate License**，重新輸入您的電子郵件地址與授權金鑰。折扣優惠券每個電子郵件地址僅能使用一次，因此使用相同優惠券重複啟用不會延長訂閱期限——如果金鑰在最近續訂後仍顯示無效，請聯絡客服。
+如果授權顯示為 FREE 或已過期，請前往 **Help → Register License Key**，重新輸入您的電子郵件地址與授權金鑰。折扣優惠券每個電子郵件地址僅能使用一次，因此使用相同優惠券重複啟用不會延長訂閱期限——如果金鑰在最近續訂後仍顯示無效，請聯絡客服。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Verifying a sync job is configured and ready to run in RcloneView" class="img-large img-center" />
 

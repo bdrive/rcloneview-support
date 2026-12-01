@@ -58,7 +58,7 @@ RcloneView's configuration depth appeals to advanced users. Power users access d
 | **GUI Quality** | Premium, minimal | Feature-rich, configurable |
 | **Batch Transfers** | Basic multi-file | Advanced job scheduling |
 | **Parallel Streams** | Limited | Full control |
-| **Pricing** | $45 one-time | Single license, all devices |
+| **Pricing** | $45 one-time | FREE license; scheduling and other PLUS features need PLUS (14-day trial) |
 | **Open Source** | No | Yes (rclone) |
 | **Learning Curve** | Shallow | Moderate |
 | **Team Collaboration** | Per-license cost | Single purchase |

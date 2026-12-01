@@ -52,7 +52,7 @@ Files.com 同步因含糊的錯誤而中斷，或結束後資料夾看起來不�
 
 ## 降低並行數並預覽重新執行
 
-間歇性失敗通常會在同時移動的檔案減少時緩解。在同步精靈的第 2 步中，減少檔案傳輸數量，並將 equality checkers 設為 4 或更低，這是針對慢速後端的建議。將 "Retry entire sync if fails" 保持為 3，暫時性失敗最多會重試三次。
+間歇性失敗通常會在同時移動的檔案減少時緩解。在同步精靈的第 2 步中，減少檔案傳輸數量，並將 equality checkers 設為 4 或更低，這是針對慢速後端的建議。將 "Retry the entire operation if it fails this many times" 保持為 3，暫時性失敗最多會重試三次。
 
 重新執行之前，使用 Dry Run 檢視將要複製或刪除的檔案，避免重試帶來意外。
 

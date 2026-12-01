@@ -50,7 +50,7 @@ Mountain Duck (de los creadores de Cyberduck) se especializa en montar el almace
 | Cifrado | Remotos crypt | Bóvedas Cryptomator |
 | Compatibilidad con S3 | Cualquier endpoint S3 | Proveedores principales |
 | Plataformas | Windows, macOS, Linux | Windows, macOS |
-| Precio | Gratis | ~39 $ (pago único) |
+| Precio | Licencia FREE; la programación y otras funciones PLUS requieren PLUS (prueba de 14 días) | ~39 $ (pago único) |
 
 ## Dónde destaca Mountain Duck
 

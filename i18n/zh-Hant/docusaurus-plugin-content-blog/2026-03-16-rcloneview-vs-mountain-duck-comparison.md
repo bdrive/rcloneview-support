@@ -50,7 +50,7 @@ Mountain Duck（由 Cyberduck 的開發團隊打造）專精於在 Windows 與 m
 | 加密 | Crypt 遠端 | Cryptomator 保管庫 |
 | S3 相容支援 | 任意 S3 端點 | 主要服務供應商 |
 | 支援平台 | Windows、macOS、Linux | Windows、macOS |
-| 定價 | 免費 | 約 39 美元（一次性付費） |
+| 定價 | FREE 授權；排程等 PLUS 功能需要 PLUS（14 天試用） | 約 39 美元（一次性付費） |
 
 ## Mountain Duck 的優勢
 

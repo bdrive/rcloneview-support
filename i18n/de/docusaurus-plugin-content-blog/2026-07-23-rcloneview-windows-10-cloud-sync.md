@@ -54,7 +54,7 @@ Statt den Windows-Taskplaner und rclone-Kommandozeilenflags getrennt einzurichte
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Planen eines Backup-Jobs in RcloneView unter Windows 10" class="img-large img-center" />
 
-Ein Hinweis, der speziell für Windows-10-Nutzer erwähnenswert ist: Das In-App-Auto-Update von RcloneView läuft derzeit nur unter macOS über Sparkle. Unter Windows, einschließlich Windows 10, führt die Update-Prüfung zur Download-Seite statt zu einer automatischen Installation, sodass regelmäßiges erneutes Herunterladen des Installers die App aktuell hält.
+Ein Hinweis für Windows-10-Nutzer: Das In-App-Auto-Update von RcloneView funktioniert unter Windows, einschließlich Windows 10, ebenso wie unter macOS, sodass Check for Updates eine neue Version für Sie installieren kann, ohne dass Sie den Installer manuell erneut herunterladen müssen.
 
 ## Erste Schritte
 

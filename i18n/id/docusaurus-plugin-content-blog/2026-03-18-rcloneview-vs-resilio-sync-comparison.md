@@ -50,7 +50,7 @@ Resilio Sync (sebelumnya BitTorrent Sync) menggunakan teknologi peer-to-peer unt
 | Cloud-to-cloud | Ya | Tidak |
 | Perbandingan folder | Ya | Tidak |
 | Mount sebagai drive | Ya | Tidak |
-| Harga | Gratis | Gratis (Pro: $60 sekali bayar) |
+| Harga | Lisensi FREE; penjadwalan dan fitur PLUS lainnya memerlukan PLUS (uji coba 14 hari) | Gratis (Pro: $60 sekali bayar) |
 
 ## Keunggulan Resilio Sync
 
