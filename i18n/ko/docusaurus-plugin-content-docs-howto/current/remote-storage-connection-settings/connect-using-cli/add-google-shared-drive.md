@@ -72,11 +72,11 @@ name> mySharedDrive
 Storage> 20
 ```
 
-- **client_id와 client_secret**: 별도의 자격 증명이 없다면 비워 둡니다.
+- **client_id와 client_secret**: 직접 만든 클라이언트 ID와 클라이언트 시크릿을 여기에 입력합니다. 비워 두면 rclone은 공용 클라이언트 ID를 사용하며, 느리거나 403 오류로 실패할 수 있습니다. [Google Drive 자체 클라이언트 ID 사용하기](../google-drive-own-client-id.md)를 참고하세요.
 
 ```
-client_id> (press Enter)
-client_secret> (press Enter)
+client_id> (paste your client ID)
+client_secret> (paste your client secret)
 ```
 
 - **Scope**: Google Drive에 대한 전체 액세스 권한을 부여하려면 `1`을 입력합니다.

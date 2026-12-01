@@ -72,11 +72,11 @@ name> mySharedDrive
 Storage> 20
 ```
 
-- **client_id 和 client_secret**:除非你有特定的凭据,否则请留空。
+- **client_id 和 client_secret**:在此输入你自己创建的客户端 ID 和客户端密钥。如果留空,rclone 会使用共享客户端 ID,可能会变慢或因 403 错误而失败。请参阅 [使用你自己的 Google Drive 客户端 ID](../google-drive-own-client-id.md)。
 
 ```
-client_id> (press Enter)
-client_secret> (press Enter)
+client_id> (paste your client ID)
+client_secret> (paste your client secret)
 ```
 
 - **范围(Scope)**:输入 `1` 以授予对你的 Google Drive 的完全访问权限。

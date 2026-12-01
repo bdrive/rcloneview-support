@@ -72,11 +72,11 @@ name> mySharedDrive
 Storage> 20
 ```
 
-- **client_id 與 client_secret**：除非您有特定的憑證，否則請保留空白。
+- **client_id 與 client_secret**：在此輸入您自己建立的用戶端 ID 與用戶端密鑰。如果保留空白，rclone 會使用共用用戶端 ID，可能會變慢或因 403 錯誤而失敗。請參閱 [使用您自己的 Google Drive 用戶端 ID](../google-drive-own-client-id.md)。
 
 ```
-client_id> (press Enter)
-client_secret> (press Enter)
+client_id> (paste your client ID)
+client_secret> (paste your client secret)
 ```
 
 - **範圍（Scope）**：輸入 `1` 以授予對您 Google Drive 的完整存取權限。
