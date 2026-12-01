@@ -67,7 +67,7 @@ author: Jay
 
 在 RcloneView 中打开一个**`新窗口`**，或使用当前会话连接到你托管在 EC2 上的 Rclone：
 
-- 打开 `设置` -> **`连接管理器`**，创建一个连接到你 EC2 托管 Rclone 的新连接，或者连接到已配置的现有连接。
+- 打开 `设置` -> **`Rclone Connections`**，创建一个连接到你 EC2 托管 Rclone 的新连接，或者连接到已配置的现有连接。
 
 👉 了解更多：[连接外部 Rclone](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 👉 了解更多：[新窗口功能](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)

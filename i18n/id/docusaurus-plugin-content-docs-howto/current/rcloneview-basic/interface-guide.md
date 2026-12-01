@@ -76,7 +76,7 @@ Toolbar berubah secara dinamis sesuai dengan tab menu yang dipilih:
 
 | Tombol             | Deskripsi                                                                                                  |
 | ------------------ | ------------------------------------------------------------------------------------------------------------ |
-| `Connect Manager`  | Mengelola dan beralih antara koneksi Rclone daemon internal atau eksternal                                     |
+| `Rclone Connections` | Mengelola dan beralih antara koneksi Rclone daemon internal atau eksternal                                     |
 | `General settings` | Mengonfigurasi bahasa aplikasi, jalur file, tema, perilaku drag-and-drop, opsi Rclone internal, dan lainnya. |
 | `Layout`           | Beralih antara tata letak panel horizontal dan vertikal untuk tampilan folder tree dan daftar file                   |
 | `View count`       | Beralih antara tampilan file explorer satu panel dan dua panel                                                 |

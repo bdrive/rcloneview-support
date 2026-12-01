@@ -67,7 +67,7 @@ author: Jay
 
 開啟 **`新視窗`**，或使用目前的 RcloneView 工作階段連線至你在 EC2 上代管的 Rclone：
 
-- 開啟 `設定` -> **`連線管理器`**，可建立新的連線以連接你在 EC2 上代管的 Rclone，或連線至已設定好的既有連線。
+- 開啟 `設定` -> **`Rclone Connections`**，可建立新的連線以連接你在 EC2 上代管的 Rclone，或連線至已設定好的既有連線。
 
 👉 深入了解：[連接外部 Rclone](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 👉 深入了解：[新視窗功能](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)

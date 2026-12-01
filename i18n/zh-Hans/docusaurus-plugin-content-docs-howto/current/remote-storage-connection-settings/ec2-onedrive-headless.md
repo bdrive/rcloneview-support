@@ -59,7 +59,7 @@ author: Jay
 
 打开一个**新窗口**,或使用当前会话在 RcloneView 中连接到你托管在 EC2 上的 Rclone:
 
-- 打开 `设置` -> **`连接管理器`**,新建一个到你 EC2 托管的 Rclone 的连接,或者如果已经配置好,连接到现有连接。
+- 打开 `设置` -> **`Rclone Connections`**,新建一个到你 EC2 托管的 Rclone 的连接,或者如果已经配置好,连接到现有连接。
 
 👉 了解更多:[连接外部 Rclone](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 👉 了解更多:[新窗口功能](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)
@@ -90,7 +90,7 @@ author: Jay
 ## 相关链接
 
 - [如何在 AWS EC2 上运行 Rclone 引擎](/howto/cloud-storage-setting/run-rclone-on-aws-ec2)  
-- [连接管理器](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
+- [Rclone Connections](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 - [多窗口用法](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)  
 - [创建同步任务](/howto/rcloneview-basic/create-sync-jobs)  
 - [执行与管理任务](/howto/rcloneview-basic/execute-manage-job)  

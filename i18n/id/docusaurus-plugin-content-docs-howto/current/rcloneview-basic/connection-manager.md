@@ -1,6 +1,6 @@
 ---
 sidebar_position: 9
-description: Pelajari cara mengonfigurasi dan beralih antara instance Embedded dan External Rclone menggunakan Connection Manager RcloneView.
+description: Pelajari cara mengonfigurasi dan beralih antara instance Embedded dan External Rclone menggunakan Rclone Connections di RcloneView.
 keywords:
   - rcloneview
   - connection
@@ -31,18 +31,18 @@ import TabItem from '@theme/TabItem';
 
 RcloneView adalah pengelola file berbasis GUI untuk penyimpanan cloud yang berkomunikasi dengan **Rclone** melalui Remote Control (RC) API-nya. Secara default, aplikasi ini dilengkapi dengan instance **Embedded Rclone** bawaan, tetapi juga mendukung koneksi ke instance Rclone eksternal (**External Rclone**).
 
-Panduan ini menjelaskan cara mengelola koneksi tersebut menggunakan **Connection Manager**.
+Panduan ini menjelaskan cara mengelola koneksi tersebut di **Rclone Connections**, yang Anda buka dari tab **Settings**.
 
-## Gambaran Umum Connection Manager
+## Gambaran Umum Rclone Connections
 
 RcloneView berkomunikasi dengan Rclone dalam dua mode:
 
 - **Embedded Rclone** (default, bawaan)
 - **External Rclone** (dikonfigurasi pengguna, terhubung jaringan)
 
-**Connection Manager** memungkinkan Anda melihat, beralih, dan mengelola instance Rclone tersebut.
+**Rclone Connections** memungkinkan Anda melihat, beralih, dan mengelola instance Rclone tersebut.
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="connection manager with embedded rclone only" class="img-medium img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone only" class="img-medium img-center" />
 
 ### Embedded Rclone
 
@@ -84,7 +84,7 @@ Setiap entri menampilkan:
 
 ### Indikator Pilihan Saat Ini
 
-Di bagian atas dialog Connection Manager:
+Di bagian atas dialog Rclone Connections:
 
 - `Selected: Embedded Rclone` – instance bawaan default sedang aktif  
 - `Selected: aws-rclone` – instance eksternal khusus sedang digunakan
@@ -110,7 +110,7 @@ Untuk terhubung ke server `rclone rcd` yang sedang berjalan:
 
 <img src="/support/images/en/howto/rcloneview-basic/new-connection-form.png" alt="new connection form" class="img-medium img-center" />
 
-1. Klik **New Connection** di bagian bawah Connection Manager.
+1. Klik **New Connection** di bagian bawah dialog Rclone Connections.
 2. Isi formulir:
 
 | Field | Deskripsi |

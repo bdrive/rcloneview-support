@@ -1,6 +1,6 @@
 ---
 sidebar_position: 9
-description: Learn how to configure and switch between Embedded and External Rclone instances using the RcloneView Connection Manager.
+description: Learn how to configure and switch between Embedded and External Rclone instances using Rclone Connections in RcloneView.
 keywords:
   - rcloneview
   - connection
@@ -31,18 +31,18 @@ import TabItem from '@theme/TabItem';
 
 RcloneView is a GUI-based file manager for cloud storage that communicates with **Rclone** via its Remote Control (RC) API. By default, it comes bundled with an **Embedded Rclone** instance but also supports connecting to external Rclone instances (**External Rclone**).
 
-This guide explains how to manage these connections using the **Connection Manager**.
+This guide explains how to manage these connections in **Rclone Connections**, which you open from the **Settings** tab.
 
-## Connection Manager Overview
+## Rclone Connections Overview
 
 RcloneView communicates with Rclone in two modes:
 
 - **Embedded Rclone** (default, built-in)
 - **External Rclone** (user-configured, network-connected)
 
-The **Connection Manager** allows you to view, switch, and manage these Rclone instances.
+**Rclone Connections** lets you view, switch, and manage these Rclone instances.
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="connection manager with embedded rclone only" class="img-medium img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone only" class="img-medium img-center" />
 
 ### Embedded Rclone
 
@@ -84,7 +84,7 @@ Each entry displays:
 
 ### Current Selection Indicator
 
-At the top of the Connection Manager dialog:
+At the top of the Rclone Connections dialog:
 
 - `Selected: Embedded Rclone` – the default built-in instance is active  
 - `Selected: aws-rclone` – a custom external instance is in use
@@ -110,7 +110,7 @@ To connect to a running `rclone rcd` server:
 
 <img src="/support/images/en/howto/rcloneview-basic/new-connection-form.png" alt="new connection form" class="img-medium img-center" />
 
-1. Click **New Connection** at the bottom of the Connection Manager.
+1. Click **New Connection** at the bottom of the Rclone Connections dialog.
 2. Fill in the form:
 
 | Field | Description |

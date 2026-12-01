@@ -47,7 +47,7 @@ RcloneView 提供两种许可证类型以支持不同程度的使用需求：**�
 ## 如何激活 Plus 许可证
 
 1. 访问[定价页面](https://rcloneview.com/src/pricing.html)并购买许可证。
-2. 在 RcloneView 中，前往 **帮助 > 激活许可证**。
+2. 在 RcloneView 中，前往 **Help > Register License Key**。
 3. 输入您的**电子邮箱**和提供的**许可证密钥**。
 
 激活后，高级功能将自动解锁。

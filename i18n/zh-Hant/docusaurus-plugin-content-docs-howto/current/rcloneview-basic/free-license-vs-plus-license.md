@@ -7,7 +7,7 @@ keywords:
   - free license
   - plus license
   - license comparison
-  - activate license
+  - register license key
   - premium features
 tags:
   - RcloneView
@@ -47,7 +47,7 @@ RcloneView 提供兩種授權類型，以支援不同使用需求：**免費版*
 ## 如何啟用 Plus 授權
 
 1. 造訪[定價頁面](https://rcloneview.com/src/pricing.html)並購買授權。
-2. 在 RcloneView 中，前往 **Help > Activate License**。
+2. 在 RcloneView 中，前往 **Help > Register License Key**。
 3. 輸入您的**電子郵件**與提供的**授權金鑰**。
 
 啟用後，進階功能將會自動解鎖。

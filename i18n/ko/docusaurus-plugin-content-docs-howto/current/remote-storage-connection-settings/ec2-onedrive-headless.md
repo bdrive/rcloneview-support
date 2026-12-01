@@ -59,7 +59,7 @@ author: Jay
 
 RcloneView에서 **새 창**을 열거나 현재 세션을 그대로 사용하여 EC2에서 호스팅되는 Rclone에 연결합니다.
 
-- `Settings` -> **`Connection Manager`**를 열어 EC2에서 호스팅되는 Rclone에 대한 새 연결을 만들거나, 이미 구성된 연결이 있다면 해당 연결에 접속합니다.
+- `Settings` -> **`Rclone Connections`**를 열어 EC2에서 호스팅되는 Rclone에 대한 새 연결을 만들거나, 이미 구성된 연결이 있다면 해당 연결에 접속합니다.
 
 👉 자세히 알아보기: [외부 Rclone 연결하기](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 👉 자세히 알아보기: [새 창 기능](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)
@@ -90,7 +90,7 @@ RcloneView에서 아래와 같은 오류 메시지가 표시되더라도 안전�
 ## 관련 링크
 
 - [AWS EC2에서 Rclone 엔진 실행하기](/howto/cloud-storage-setting/run-rclone-on-aws-ec2)  
-- [연결 관리자](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
+- [Rclone Connections](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 - [멀티 윈도우 사용법](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)  
 - [동기화 작업 생성](/howto/rcloneview-basic/create-sync-jobs)  
 - [작업 실행 및 관리](/howto/rcloneview-basic/execute-manage-job)  

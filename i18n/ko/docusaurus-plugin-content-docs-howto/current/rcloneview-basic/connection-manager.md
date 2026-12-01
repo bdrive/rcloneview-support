@@ -1,6 +1,6 @@
 ---
 sidebar_position: 9
-description: "RcloneView 연결 관리자를 사용하여 내장 Rclone과 외부 Rclone 인스턴스를 구성하고 전환하는 방법을 알아봅니다."
+description: "RcloneView의 Rclone Connections를 사용하여 내장 Rclone과 외부 Rclone 인스턴스를 구성하고 전환하는 방법을 알아봅니다."
 keywords:
   - rcloneview
   - connection
@@ -31,18 +31,18 @@ import TabItem from '@theme/TabItem';
 
 RcloneView는 Rclone의 Remote Control(RC) API를 통해 통신하는 클라우드 스토리지용 GUI 기반 파일 관리자입니다. 기본적으로 **내장 Rclone(Embedded Rclone)** 인스턴스가 함께 제공되지만, 외부 Rclone 인스턴스(**External Rclone**)에 연결하는 것도 지원합니다.
 
-이 가이드에서는 **연결 관리자(Connection Manager)**를 사용하여 이러한 연결을 관리하는 방법을 설명합니다.
+이 가이드에서는 **Settings** 탭에서 여는 **Rclone Connections**에서 이러한 연결을 관리하는 방법을 설명합니다.
 
-## 연결 관리자 개요
+## Rclone Connections 개요
 
 RcloneView는 두 가지 모드로 Rclone과 통신합니다:
 
 - **내장 Rclone** (기본, 내장)
 - **외부 Rclone** (사용자 구성, 네트워크 연결)
 
-**연결 관리자**를 사용하면 이러한 Rclone 인스턴스를 조회하고, 전환하고, 관리할 수 있습니다.
+**Rclone Connections**에서 이러한 Rclone 인스턴스를 조회하고, 전환하고, 관리할 수 있습니다.
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="connection manager with embedded rclone only" class="img-medium img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone only" class="img-medium img-center" />
 
 ### 내장 Rclone
 
@@ -84,7 +84,7 @@ RcloneView에는 **내장 Rclone**이라는 사전 설치된 Rclone 바이너리
 
 ### 현재 선택 표시기
 
-연결 관리자 대화상자 상단에는 다음이 표시됩니다:
+Rclone Connections 대화상자 상단에는 다음이 표시됩니다:
 
 - `Selected: Embedded Rclone` – 기본 내장 인스턴스가 활성화되어 있음
 - `Selected: aws-rclone` – 사용자 지정 외부 인스턴스가 사용 중임
@@ -110,7 +110,7 @@ RcloneView에는 **내장 Rclone**이라는 사전 설치된 Rclone 바이너리
 
 <img src="/support/images/en/howto/rcloneview-basic/new-connection-form.png" alt="new connection form" class="img-medium img-center" />
 
-1. 연결 관리자 하단의 **New Connection**을 클릭합니다.
+1. Rclone Connections 대화상자 하단의 **New Connection**을 클릭합니다.
 2. 양식을 작성합니다:
 
 | 필드 | 설명 |

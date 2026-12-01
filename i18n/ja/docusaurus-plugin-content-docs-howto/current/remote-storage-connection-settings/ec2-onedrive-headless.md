@@ -59,7 +59,7 @@ EC2の完全なセットアップ手順が必要な場合は、👉 [AWS EC2でR
 
 RcloneViewで**新しいウィンドウ**を開くか、現在のセッションを使って、EC2にホストされたRcloneに接続します。
 
-- `Settings` -> **`Connection Manager`** を開き、EC2にホストされたRcloneへの新しい接続を作成するか、既に設定済みの接続がある場合はそれに接続します。
+- `Settings` -> **`Rclone Connections`** を開き、EC2にホストされたRcloneへの新しい接続を作成するか、既に設定済みの接続がある場合はそれに接続します。
 
 👉 詳しくはこちら:[外部Rcloneへの接続](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 👉 詳しくはこちら:[新しいウィンドウ機能](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)

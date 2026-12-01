@@ -59,7 +59,7 @@ Prosesnya: hasilkan token OAuth OneDrive di mesin yang memiliki browser, lalu te
 
 Buka **jendela baru** atau gunakan sesi Anda saat ini di RcloneView untuk terhubung ke Rclone yang di-hosting di EC2:
 
-- Buka `Settings` -> **`Connection Manager`** untuk membuat koneksi baru ke Rclone yang di-hosting di EC2, atau terhubung ke koneksi yang sudah ada jika sudah dikonfigurasi.
+- Buka `Settings` -> **`Rclone Connections`** untuk membuat koneksi baru ke Rclone yang di-hosting di EC2, atau terhubung ke koneksi yang sudah ada jika sudah dikonfigurasi.
 
 👉 Pelajari lebih lanjut: [Connect External Rclone](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 👉 Pelajari lebih lanjut: [New Window Feature](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)
@@ -90,7 +90,7 @@ Setelah dikonfigurasi, Rclone berbasis EC2 Anda kini dapat mengakses OneDrive ba
 ## Tautan terkait
 
 - [Cara Menjalankan Rclone Engine di AWS EC2](/howto/cloud-storage-setting/run-rclone-on-aws-ec2)  
-- [Connection Manager](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
+- [Rclone Connections](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 - [Multi-Window Usage](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)  
 - [Create Sync Jobs](/howto/rcloneview-basic/create-sync-jobs)  
 - [Execute and Manage Jobs](/howto/rcloneview-basic/execute-manage-job)  

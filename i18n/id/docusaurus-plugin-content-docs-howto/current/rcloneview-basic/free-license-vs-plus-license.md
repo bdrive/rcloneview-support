@@ -7,7 +7,7 @@ keywords:
   - free license
   - plus license
   - license comparison
-  - activate license
+  - register license key
   - premium features
 tags:
   - RcloneView
@@ -47,7 +47,7 @@ Tabel berikut membandingkan fitur dan batasan yang tersedia pada masing-masing p
 ## Cara Mengaktifkan Lisensi Plus
 
 1. Kunjungi [Halaman Harga](https://rcloneview.com/src/pricing.html) dan beli lisensi.
-2. Di RcloneView, buka **Help > Activate License**.
+2. Di RcloneView, buka **Help > Register License Key**.
 3. Masukkan **email** Anda dan **license key** yang diberikan.
 
 Setelah diaktifkan, fitur premium akan terbuka secara otomatis.

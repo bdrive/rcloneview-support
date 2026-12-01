@@ -1,6 +1,6 @@
 ---
 sidebar_position: 9
-description: "RcloneView接続マネージャーを使用して、内蔵Rcloneインスタンスと外部Rcloneインスタンスを設定・切り替える方法を学びます。"
+description: "RcloneViewのRclone Connectionsを使用して、内蔵Rcloneインスタンスと外部Rcloneインスタンスを設定・切り替える方法を学びます。"
 keywords:
   - rcloneview
   - 接続
@@ -31,18 +31,18 @@ import TabItem from '@theme/TabItem';
 
 RcloneViewは、Remote Control(RC)APIを介して**Rclone**と通信する、クラウドストレージ向けのGUIベースのファイルマネージャーです。デフォルトでは**内蔵Rclone**インスタンスが同梱されていますが、外部のRcloneインスタンス(**外部Rclone**)への接続もサポートしています。
 
-このガイドでは、**接続マネージャー**を使用してこれらの接続を管理する方法を説明します。
+このガイドでは、**Settings** タブから開く **Rclone Connections** でこれらの接続を管理する方法を説明します。
 
-## 接続マネージャーの概要
+## Rclone Connectionsの概要
 
 RcloneViewは2つのモードでRcloneと通信します。
 
 - **内蔵Rclone**(デフォルト、組み込み)
 - **外部Rclone**(ユーザー設定、ネットワーク接続)
 
-**接続マネージャー**を使用すると、これらのRcloneインスタンスを表示、切り替え、管理できます。
+**Rclone Connections**では、これらのRcloneインスタンスを表示、切り替え、管理できます。
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="connection manager with embedded rclone only" class="img-medium img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone only" class="img-medium img-center" />
 
 ### 内蔵Rclone
 
@@ -84,7 +84,7 @@ RcloneViewには、自動的に起動する**内蔵Rclone**と呼ばれるプリ
 
 ### 現在の選択インジケーター
 
-接続マネージャーダイアログの上部には以下が表示されます。
+Rclone Connectionsダイアログの上部には以下が表示されます。
 
 - `Selected: Embedded Rclone` – デフォルトの内蔵インスタンスがアクティブ
 - `Selected: aws-rclone` – カスタムの外部インスタンスが使用中
@@ -110,7 +110,7 @@ RcloneViewには、自動的に起動する**内蔵Rclone**と呼ばれるプリ
 
 <img src="/support/images/en/howto/rcloneview-basic/new-connection-form.png" alt="new connection form" class="img-medium img-center" />
 
-1. 接続マネージャーの下部にある**New Connection**をクリックします。
+1. Rclone Connectionsダイアログの下部にある**New Connection**をクリックします。
 2. フォームに入力します。
 
 | フィールド | 説明 |

@@ -59,7 +59,7 @@ The process: generate a OneDrive OAuth token on a machine with a browser, then p
 
 Open a **new window** or use your current session in RcloneView to connect to your EC2-hosted Rclone:
 
-- Open `Settings` -> **`Connection Manager`** to either create a new connection to your EC2-hosted Rclone or connect to an existing one if already configured.
+- Open `Settings` -> **`Rclone Connections`** to either create a new connection to your EC2-hosted Rclone or connect to an existing one if already configured.
 
 👉 Learn more: [Connect External Rclone](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 👉 Learn more: [New Window Feature](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)
@@ -90,7 +90,7 @@ Once configured, your EC2-based Rclone can now access OneDrive even without brow
 ## Related links
 
 - [How to Run Rclone Engine on AWS EC2](/howto/cloud-storage-setting/run-rclone-on-aws-ec2)  
-- [Connection Manager](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
+- [Rclone Connections](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 - [Multi-Window Usage](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)  
 - [Create Sync Jobs](/howto/rcloneview-basic/create-sync-jobs)  
 - [Execute and Manage Jobs](/howto/rcloneview-basic/execute-manage-job)  

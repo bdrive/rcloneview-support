@@ -67,7 +67,7 @@ Le processus : générer un jeton OAuth Google Drive sur une machine disposant d
 
 Ouvrez une **`nouvelle fenêtre`** ou utilisez votre session actuelle dans RcloneView pour vous connecter à votre Rclone hébergé sur EC2 :
 
-- Ouvrez `Paramètres` -> **`Gestionnaire de connexions`** pour créer une nouvelle connexion vers votre Rclone hébergé sur EC2, ou vous connecter à une connexion existante déjà configurée.
+- Ouvrez `Paramètres` -> **`Rclone Connections`** pour créer une nouvelle connexion vers votre Rclone hébergé sur EC2, ou vous connecter à une connexion existante déjà configurée.
 
 👉 En savoir plus : [Connecter un Rclone externe](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 👉 En savoir plus : [Fonctionnalité Nouvelle fenêtre](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)
