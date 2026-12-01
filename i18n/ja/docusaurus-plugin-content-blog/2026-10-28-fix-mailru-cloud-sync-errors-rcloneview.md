@@ -44,7 +44,7 @@ Mail.ru Cloud のジョブが止まったりエラーを報告したりしても
 
 ## タイムアウトと停滞した転送
 
-転送が遅い、または中断される場合は、たいてい接続に対して同時実行数が多すぎます。ジョブの Advanced Settings で Number of file transfers を下げ、Number of equality checkers を 4 以下に設定してください。低速なバックエンドは並列チェック数が少ないほうがうまく動作します。長時間のジョブでは、一時的なネットワーク切断から自動的に回復できるよう、"Retry entire sync if fails" をデフォルトの 3 より大きくします。Transferring タブで速度が安定することを確認しましょう。
+転送が遅い、または中断される場合は、たいてい接続に対して同時実行数が多すぎます。ジョブの Advanced Settings で Number of file transfers を下げ、Number of equality checkers を 4 以下に設定してください。低速なバックエンドは並列チェック数が少ないほうがうまく動作します。長時間のジョブでは、一時的なネットワーク切断から自動的に回復できるよう、"Retry the entire operation if it fails this many times" をデフォルトの 3 より大きくします。Transferring タブで速度が安定することを確認しましょう。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Transferring タブで Mail.ru Cloud の転送を監視する" class="img-large img-center" />
 

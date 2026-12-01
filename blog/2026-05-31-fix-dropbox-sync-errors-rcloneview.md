@@ -50,7 +50,7 @@ For Dropbox for Business accounts, verify the remote configuration includes `dro
 
 Dropbox enforces API rate limits that cause sync operations to stall or fail when too many concurrent requests are made. In RcloneView's sync job wizard (Step 2: Advanced Settings), reduce the **Number of file transfers** to 2 or 4 when working with large Dropbox folders. This paces API requests within Dropbox's acceptable thresholds and prevents batch failures.
 
-The **Retry entire sync if fails** setting (default: 3 retries) handles transient network errors and temporary rate-limit responses automatically. For jobs syncing hundreds of files, keeping this at 3 means RcloneView will reattempt the full job before reporting failure. If errors persist across all retries, the **Log tab** in the bottom Info View shows timestamped rclone output with specific error codes — making it straightforward to distinguish between an authentication failure, a network timeout, or a file-level conflict.
+The **Retry the entire operation if it fails this many times** setting (default: 3 retries) handles transient network errors and temporary rate-limit responses automatically. For jobs syncing hundreds of files, keeping this at 3 means RcloneView will reattempt the full job before reporting failure. If errors persist across all retries, the **Log tab** in the bottom Info View shows timestamped rclone output with specific error codes — making it straightforward to distinguish between an authentication failure, a network timeout, or a file-level conflict.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Running a Dropbox sync job with adjusted transfer settings in RcloneView" class="img-large img-center" />
 

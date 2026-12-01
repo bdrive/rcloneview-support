@@ -44,7 +44,7 @@ Seafile 以資料庫為基礎的架構——包含加密資料庫、共用資料
 
 ## 自架執行個體的連線逾時
 
-架設在反向代理伺服器後方，或連線速度較慢的自架 Seafile 伺服器，在小檔案數量眾多時，可能會在同步過程中逾時。請在 Sync 工作的 Advanced Settings 中降低檔案傳輸數量與等價性檢查器數量——規格文件建議在較慢的後端服務中，將等價性檢查器設為 4 個以下——藉此降低伺服器的並行負載。將 Retry entire sync if fails 設定為高於預設值 3，也有助於工作在暫時性網路中斷時自動復原，而非直接失敗。
+架設在反向代理伺服器後方，或連線速度較慢的自架 Seafile 伺服器，在小檔案數量眾多時，可能會在同步過程中逾時。請在 Sync 工作的 Advanced Settings 中降低檔案傳輸數量與等價性檢查器數量——規格文件建議在較慢的後端服務中，將等價性檢查器設為 4 個以下——藉此降低伺服器的並行負載。將 Retry the entire operation if it fails this many times 設定為高於預設值 3，也有助於工作在暫時性網路中斷時自動復原，而非直接失敗。
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Adjusting sync settings to fix Seafile connection timeouts" class="img-large img-center" />
 

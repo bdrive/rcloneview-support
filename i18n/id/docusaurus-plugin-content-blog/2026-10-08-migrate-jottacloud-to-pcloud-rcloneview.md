@@ -54,7 +54,7 @@ Untuk migrasi penuh, buat job di wizard empat langkah, pilih folder sumber dan t
 
 ## Jalankan Job dan Pantau Progres
 
-Mulai job dan ikuti di tab Transferring, yang menampilkan progres, kecepatan, dan jumlah file. Untuk pustaka besar, jaga transfer tetap moderat di langkah 2 dan biarkan "Retry entire sync if fails" di angka 3 agar gangguan jaringan singkat tidak mengakhiri proses.
+Mulai job dan ikuti di tab Transferring, yang menampilkan progres, kecepatan, dan jumlah file. Untuk pustaka besar, jaga transfer tetap moderat di langkah 2 dan biarkan "Retry the entire operation if it fails this many times" di angka 3 agar gangguan jaringan singkat tidak mengakhiri proses.
 
 Jika Anda berencana bermigrasi bertahap, gunakan langkah pemfilteran untuk membatasi berdasarkan folder, usia file, atau tipe bawaan seperti Image atau Document.
 

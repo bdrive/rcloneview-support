@@ -46,7 +46,7 @@ RcloneView mounts AND syncs 90+ providers from one window, on Windows, macOS, an
 
 ## Restarting the Embedded Process
 
-Go to Settings tab > Embedded Rclone and use the restart control there — this relaunches the bundled binary without requiring you to quit and reopen RcloneView itself. Any jobs that were mid-transfer when the crash happened will show as Errored in Job History rather than Completed, so check there afterward and re-run anything that didn't finish; RcloneView's Retry entire sync if fails setting (found in each job's Advanced Settings step) helps absorb this kind of interruption automatically on future runs.
+Go to Settings tab > Embedded Rclone and use the restart control there — this relaunches the bundled binary without requiring you to quit and reopen RcloneView itself. Any jobs that were mid-transfer when the crash happened will show as Errored in Job History rather than Completed, so check there afterward and re-run anything that didn't finish; RcloneView's Retry the entire operation if it fails this many times setting (found in each job's Advanced Settings step) helps absorb this kind of interruption automatically on future runs.
 
 If restarts keep failing, check the rclone binary path under Settings > Embedded Rclone > Local Rclone location. A path pointing at a moved, deleted, or antivirus-quarantined binary will prevent the process from launching even after a restart click.
 

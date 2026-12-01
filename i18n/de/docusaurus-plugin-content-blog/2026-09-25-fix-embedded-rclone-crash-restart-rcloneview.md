@@ -46,7 +46,7 @@ RcloneView bindet und synchronisiert 90+ Anbieter aus einem einzigen Fenster unt
 
 ## Den eingebetteten Prozess neu starten
 
-Gehen Sie zum Reiter Settings > Embedded Rclone und verwenden Sie dort die Neustart-Funktion — dadurch wird die mitgelieferte Binärdatei neu gestartet, ohne dass Sie RcloneView selbst beenden und wieder öffnen müssen. Aufträge, die zum Zeitpunkt des Absturzes gerade übertragen wurden, erscheinen in der Job History als Errored statt als Completed. Prüfen Sie diese also anschließend und wiederholen Sie alles Unvollständige; die Einstellung Retry entire sync if fails von RcloneView (im Schritt Advanced Settings jedes Auftrags zu finden) hilft, solche Unterbrechungen bei zukünftigen Läufen automatisch abzufangen.
+Gehen Sie zum Reiter Settings > Embedded Rclone und verwenden Sie dort die Neustart-Funktion — dadurch wird die mitgelieferte Binärdatei neu gestartet, ohne dass Sie RcloneView selbst beenden und wieder öffnen müssen. Aufträge, die zum Zeitpunkt des Absturzes gerade übertragen wurden, erscheinen in der Job History als Errored statt als Completed. Prüfen Sie diese also anschließend und wiederholen Sie alles Unvollständige; die Einstellung Retry the entire operation if it fails this many times von RcloneView (im Schritt Advanced Settings jedes Auftrags zu finden) hilft, solche Unterbrechungen bei zukünftigen Läufen automatisch abzufangen.
 
 Schlagen Neustarts weiterhin fehl, prüfen Sie den rclone-Binärpfad unter Settings > Embedded Rclone > Local Rclone location. Ein Pfad, der auf eine verschobene, gelöschte oder von einem Antivirenprogramm unter Quarantäne gestellte Binärdatei zeigt, verhindert den Start des Prozesses selbst nach einem Klick auf Neustart.
 

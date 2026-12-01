@@ -55,7 +55,7 @@ Before running anything, use Dry Run. It lists the files that would be copied an
 
 ## Run the Transfer and Watch Progress
 
-Start the job and follow it in the Transferring tab: progress, speed, and file counts are shown live. For a large library, raise the number of file transfers in Step 2, but keep the equality checkers modest if either backend responds slowly. "Retry entire sync if fails" defaults to 3, which helps with transient network errors.
+Start the job and follow it in the Transferring tab: progress, speed, and file counts are shown live. For a large library, raise the number of file transfers in Step 2, but keep the equality checkers modest if either backend responds slowly. "Retry the entire operation if it fails this many times" defaults to 3, which helps with transient network errors.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitoring a Box to Koofr transfer in the Transferring tab" class="img-large img-center" />
 

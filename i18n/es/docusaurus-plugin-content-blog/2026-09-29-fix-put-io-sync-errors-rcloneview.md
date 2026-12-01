@@ -55,7 +55,7 @@ Para más detalles, activa el registro en archivo en **Settings > Embedded Rclon
 
 ## Ajusta la configuración del trabajo
 
-Los fallos de transferencia en servicios remotos suelen ser autoinfligidos. En Advanced Settings del asistente de sincronización, reduce **Number of file transfers** y **Number of equality checkers**; para backends lentos se recomienda mantener los checkers en 4 o menos. Deja **Retry entire sync if fails** en su valor predeterminado de 3 para que las interrupciones breves se recuperen solas. Si el problema son los archivos muy grandes, usa el filtro de tamaño máximo de archivo para dividir el trabajo en una primera pasada con archivos más pequeños y otra aparte para el resto.
+Los fallos de transferencia en servicios remotos suelen ser autoinfligidos. En Advanced Settings del asistente de sincronización, reduce **Number of file transfers** y **Number of equality checkers**; para backends lentos se recomienda mantener los checkers en 4 o menos. Deja **Retry the entire operation if it fails this many times** en su valor predeterminado de 3 para que las interrupciones breves se recuperen solas. Si el problema son los archivos muy grandes, usa el filtro de tamaño máximo de archivo para dividir el trabajo en una primera pasada con archivos más pequeños y otra aparte para el resto.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Ejecución de un trabajo de sincronización de Put.io tras ajustar la configuración" class="img-large img-center" />
 

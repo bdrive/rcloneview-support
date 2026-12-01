@@ -55,7 +55,7 @@ Gofile 使用帳戶 API 權杖而不是瀏覽器登入進行驗證,因此錯誤�
 
 ## 透過 Dry Run 找出上傳失敗原因
 
-如果只有部分檔案失敗,請先執行 Dry Run。它會列出將被複製或刪除的內容而不做任何變更,因此您可以確認來源和目的地是否符合預期。然後在同步精靈的第 2 步中降低檔案傳輸數量,並將 "Retry entire sync if fails" 保持為預設值 3。減少並行傳輸通常能消除間歇性的上傳錯誤。
+如果只有部分檔案失敗,請先執行 Dry Run。它會列出將被複製或刪除的內容而不做任何變更,因此您可以確認來源和目的地是否符合預期。然後在同步精靈的第 2 步中降低檔案傳輸數量,並將 "Retry the entire operation if it fails this many times" 保持為預設值 3。減少並行傳輸通常能消除間歇性的上傳錯誤。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="在 RcloneView 中調整傳輸設定後執行 Gofile 同步工作" class="img-large img-center" />
 

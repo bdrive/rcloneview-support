@@ -53,7 +53,7 @@ Koofr 是相當出色的歐洲雲端儲存選擇,但和任何服務供應商一�
 
 **修復方法:**
 
-開啟 Job History 並以「Errored」篩選,確切查看哪次執行在何時失敗。在工作精靈第 2 步中增加「Retry entire sync if fails」的次數 — 預設值 3 可自動處理大多數暫時性網路問題。若同一個檔案反覆失敗,可在第 3 步使用自訂篩選規則暫時排除它,並確認其餘同步能順利完成。
+開啟 Job History 並以「Errored」篩選,確切查看哪次執行在何時失敗。在工作精靈第 2 步中增加「Retry the entire operation if it fails this many times」的次數 — 預設值 3 可自動處理大多數暫時性網路問題。若同一個檔案反覆失敗,可在第 3 步使用自訂篩選規則暫時排除它,並確認其餘同步能順利完成。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Adjusting retry and advanced sync settings in RcloneView" class="img-large img-center" />
 

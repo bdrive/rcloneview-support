@@ -53,7 +53,7 @@ Untuk detail lebih lanjut, aktifkan logging rclone di Settings > Embedded Rclone
 
 ## Atur Transfer dan Percobaan Ulang
 
-Error pada eksekusi besar sering disebabkan oleh konkurensi yang terlalu tinggi. Di Advanced Settings job, kurangi jumlah transfer file dan equality checker (disarankan 4 checker atau kurang untuk backend yang lambat). Biarkan "Retry entire sync if fails" pada nilai default 3 agar gangguan jaringan sesaat pulih dengan sendirinya. Bagi fotografer yang menyinkronkan ribuan file RAW semalaman, menurunkan konkurensi adalah penyesuaian pertama yang masuk akal saat error muncul.
+Error pada eksekusi besar sering disebabkan oleh konkurensi yang terlalu tinggi. Di Advanced Settings job, kurangi jumlah transfer file dan equality checker (disarankan 4 checker atau kurang untuk backend yang lambat). Biarkan "Retry the entire operation if it fails this many times" pada nilai default 3 agar gangguan jaringan sesaat pulih dengan sendirinya. Bagi fotografer yang menyinkronkan ribuan file RAW semalaman, menurunkan konkurensi adalah penyesuaian pertama yang masuk akal saat error muncul.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Memantau transfer secara langsung di tab Transferring RcloneView" class="img-large img-center" />
 

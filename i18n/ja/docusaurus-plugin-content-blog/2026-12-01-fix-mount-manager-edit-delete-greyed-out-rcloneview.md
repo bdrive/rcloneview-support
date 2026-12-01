@@ -60,10 +60,10 @@ Mount Managerは、各マウントの状態に応じて異なる操作を表示�
 編集ダイアログは、マウントに関する不満の多くを引き起こすオプションを見直す良い機会です。
 
 - **Cache mode** — off、minimal、writes(デフォルト)、full。大きなファイルへのランダムアクセスが必要なアプリは、fullのほうがうまく動作することがよくあります。
-- **Cache max size** — デフォルトは-1(無制限)。キャッシュがローカルディスクを圧迫している場合は上限を設定してください。
-- **Dir cache time** — フォルダ一覧をどれだけの間信頼するかを制御します。新しいクラウドファイルの表示が遅い場合は値を下げてください。
+- **Maximum cache size** — デフォルトは-1(無制限)。キャッシュがローカルディスクを圧迫している場合は上限を設定してください。
+- **Folder listing cache time** — フォルダ一覧をどれだけの間信頼するかを制御します。新しいクラウドファイルの表示が遅い場合は値を下げてください。
 - **Read only** — 変更されてはならないアーカイブ用ドライブに便利です。
-- **Target / Mount to local path** — Windowsではドライブ文字、macOSとLinuxではカスタムパスです。
+- **Mount location** — Windowsではドライブ文字、macOSとLinuxではカスタムパスです。
 - **Auto mount** — 起動時にドライブを再マウントします(PLUSライセンス)。
 
 <img src="/support/images/en/blog/new-remote.png" alt="Reviewing remote and mount configuration in RcloneView" class="img-large img-center" />

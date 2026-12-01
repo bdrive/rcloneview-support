@@ -46,11 +46,11 @@ The key is understanding that RcloneView sync jobs are idempotent: re-running a 
 
 In RcloneView, open your sync job and navigate to step 2 (transfer options). Look for retry settings:
 
-- **Retry entire sync if fails**: enable this option to automatically re-run the full sync if any transfers fail. The default is 3 retries.
+- **Retry the entire operation if it fails this many times**: enable this option to automatically re-run the full sync if any transfers fail. The default is 3 retries.
 - **Low level retries**: controls how many times individual file transfers are retried before marking them as failed (default: 10)
 - **Retry on failure**: ensures that transient errors (including network timeouts) trigger automatic retries with backoff
 
-For sync jobs over unstable connections, setting **Retry entire sync** to 5 and keeping **Low level retries** at 10 provides substantial resilience.
+For sync jobs over unstable connections, setting **Retry the entire operation if it fails this many times** to 5 and keeping **Low level retries** at 10 provides substantial resilience.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Configuring retry settings in RcloneView job options" class="img-large img-center" />
 
@@ -73,7 +73,7 @@ For transfers of very large individual files (multi-GB), a mid-file network drop
 ## Getting Started
 
 1. **Download RcloneView** from [rcloneview.com](https://rcloneview.com/src/download.html).
-2. Open your sync job settings and enable **Retry entire sync if fails** with 3–5 retries.
+2. Open your sync job settings and enable **Retry the entire operation if it fails this many times** with 3–5 retries.
 3. After a network-interrupted job, go to **Job History** and use **Re-run** to resume.
 4. Use **Dry Run** to verify the remaining transfer scope before the final re-run.
 

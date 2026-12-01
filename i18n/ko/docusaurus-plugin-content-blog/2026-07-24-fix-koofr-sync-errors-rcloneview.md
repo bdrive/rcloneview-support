@@ -53,7 +53,7 @@ Remote Manager를 열고 Koofr 리모트를 선택한 뒤 자격 증명을 다�
 
 **수정 방법:**
 
-Job History를 열고 "Errored"로 필터링하여 정확히 어떤 실행이 언제 실패했는지 확인하세요. 작업 마법사 2단계에서 "Retry entire sync if fails" 횟수를 늘리세요 — 기본값 3은 대부분의 일시적인 네트워크 문제를 자동으로 처리합니다. 동일한 파일이 계속 실패한다면, 3단계에서 사용자 지정 필터 규칙을 사용해 일시적으로 제외하고 나머지 동기화가 깔끔하게 완료되는지 확인하세요.
+Job History를 열고 "Errored"로 필터링하여 정확히 어떤 실행이 언제 실패했는지 확인하세요. 작업 마법사 2단계에서 "Retry the entire operation if it fails this many times" 횟수를 늘리세요 — 기본값 3은 대부분의 일시적인 네트워크 문제를 자동으로 처리합니다. 동일한 파일이 계속 실패한다면, 3단계에서 사용자 지정 필터 규칙을 사용해 일시적으로 제외하고 나머지 동기화가 깔끔하게 완료되는지 확인하세요.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Adjusting retry and advanced sync settings in RcloneView" class="img-large img-center" />
 

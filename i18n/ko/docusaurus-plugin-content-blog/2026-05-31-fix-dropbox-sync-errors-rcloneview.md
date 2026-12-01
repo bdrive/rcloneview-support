@@ -50,7 +50,7 @@ Dropbox for Business 계정의 경우, 고급 설정에서 리모트 구성에 `
 
 Dropbox는 동시 요청이 너무 많을 때 동기화 작업이 멈추거나 실패하게 만드는 API 속도 제한을 적용합니다. RcloneView의 동기화 작업 마법사(2단계: 고급 설정)에서 대용량 Dropbox 폴더로 작업할 때 **Number of file transfers**를 2 또는 4로 줄이세요. 이렇게 하면 API 요청 속도가 Dropbox의 허용 임계값 내로 조절되어 배치 실패를 방지할 수 있습니다.
 
-**Retry entire sync if fails** 설정(기본값: 3회 재시도)은 일시적인 네트워크 오류와 임시 속도 제한 응답을 자동으로 처리합니다. 수백 개의 파일을 동기화하는 작업의 경우, 이 값을 3으로 유지하면 RcloneView가 실패를 보고하기 전에 전체 작업을 다시 시도합니다. 모든 재시도에도 오류가 지속되면 하단 Info View의 **Log 탭**에서 타임스탬프가 찍힌 rclone 출력과 구체적인 오류 코드를 확인할 수 있어, 인증 실패인지 네트워크 타임아웃인지 파일 수준의 충돌인지 쉽게 구분할 수 있습니다.
+**Retry the entire operation if it fails this many times** 설정(기본값: 3회 재시도)은 일시적인 네트워크 오류와 임시 속도 제한 응답을 자동으로 처리합니다. 수백 개의 파일을 동기화하는 작업의 경우, 이 값을 3으로 유지하면 RcloneView가 실패를 보고하기 전에 전체 작업을 다시 시도합니다. 모든 재시도에도 오류가 지속되면 하단 Info View의 **Log 탭**에서 타임스탬프가 찍힌 rclone 출력과 구체적인 오류 코드를 확인할 수 있어, 인증 실패인지 네트워크 타임아웃인지 파일 수준의 충돌인지 쉽게 구분할 수 있습니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Running a Dropbox sync job with adjusted transfer settings in RcloneView" class="img-large img-center" />
 

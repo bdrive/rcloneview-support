@@ -54,7 +54,7 @@ Untuk melihat pesan persis per file, buka Settings > Embedded Rclone, aktifkan l
 
 ## Kurangi Beban pada Transfer yang Terputus
 
-Upload yang gagal secara sporadis sering membaik ketika lebih sedikit file yang dipindahkan sekaligus. Pada Langkah 2 wizard sinkronisasi, turunkan jumlah transfer file dan equality checker (panduan untuk backend yang lambat adalah 4 atau kurang). Biarkan "Retry entire sync if fails" di angka 3 agar kegagalan sementara dicoba ulang secara otomatis.
+Upload yang gagal secara sporadis sering membaik ketika lebih sedikit file yang dipindahkan sekaligus. Pada Langkah 2 wizard sinkronisasi, turunkan jumlah transfer file dan equality checker (panduan untuk backend yang lambat adalah 4 atau kurang). Biarkan "Retry the entire operation if it fails this many times" di angka 3 agar kegagalan sementara dicoba ulang secara otomatis.
 
 Gunakan Dry Run sebelum menjalankan ulang untuk memastikan daftar file yang akan disalin atau dihapus sesuai harapan Anda.
 

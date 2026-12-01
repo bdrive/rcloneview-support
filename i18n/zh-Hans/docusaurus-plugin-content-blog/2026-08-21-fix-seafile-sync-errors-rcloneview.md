@@ -44,7 +44,7 @@ Seafile 基于资料库的结构——包括加密资料库、共享资料库和
 
 ## 自建实例的连接超时
 
-位于反向代理之后或网络较慢的自建 Seafile 服务器,在文件数量较多且体积较小时,可能在同步过程中超时。在 Sync 任务的 Advanced Settings 中降低文件传输数量和等价性检查器数量——官方规范建议对速度较慢的后端将等价性检查器设为 4 个或更少——以减少服务器上的并发负载。将 Retry entire sync if fails 设置为高于默认值 3,也有助于任务在遭遇临时网络中断时自动恢复,而不是直接失败。
+位于反向代理之后或网络较慢的自建 Seafile 服务器,在文件数量较多且体积较小时,可能在同步过程中超时。在 Sync 任务的 Advanced Settings 中降低文件传输数量和等价性检查器数量——官方规范建议对速度较慢的后端将等价性检查器设为 4 个或更少——以减少服务器上的并发负载。将 Retry the entire operation if it fails this many times 设置为高于默认值 3,也有助于任务在遭遇临时网络中断时自动恢复,而不是直接失败。
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Adjusting sync settings to fix Seafile connection timeouts" class="img-large img-center" />
 

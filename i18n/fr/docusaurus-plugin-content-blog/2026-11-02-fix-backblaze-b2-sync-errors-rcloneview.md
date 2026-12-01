@@ -53,7 +53,7 @@ Pour plus de détails, activez la journalisation rclone dans Settings > Embedded
 
 ## Ajuster les transferts et les nouvelles tentatives
 
-Les erreurs lors de longues exécutions proviennent souvent d'une concurrence trop élevée. Dans les Advanced Settings du job, réduisez le nombre de transferts de fichiers et d'equality checkers (4 checkers ou moins sont recommandés pour les backends lents). Conservez « Retry entire sync if fails » à sa valeur par défaut de 3 afin que les coupures réseau transitoires se résorbent d'elles-mêmes. Pour un photographe qui synchronise des milliers de fichiers RAW pendant la nuit, réduire la concurrence est un premier ajustement raisonnable lorsque des erreurs apparaissent.
+Les erreurs lors de longues exécutions proviennent souvent d'une concurrence trop élevée. Dans les Advanced Settings du job, réduisez le nombre de transferts de fichiers et d'equality checkers (4 checkers ou moins sont recommandés pour les backends lents). Conservez « Retry the entire operation if it fails this many times » à sa valeur par défaut de 3 afin que les coupures réseau transitoires se résorbent d'elles-mêmes. Pour un photographe qui synchronise des milliers de fichiers RAW pendant la nuit, réduire la concurrence est un premier ajustement raisonnable lorsque des erreurs apparaissent.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Suivi en direct des transferts dans l'onglet Transferring de RcloneView" class="img-large img-center" />
 

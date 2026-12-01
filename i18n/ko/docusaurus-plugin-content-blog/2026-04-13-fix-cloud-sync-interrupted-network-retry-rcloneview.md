@@ -46,7 +46,7 @@ import RvCta from '@site/src/components/RvCta';
 
 RcloneView에서 동기화 작업을 열고 2단계(전송 옵션)로 이동합니다. 재시도 설정을 확인하세요:
 
-- **실패 시 전체 동기화 재시도(Retry entire sync if fails)**: 전송이 실패하면 전체 동기화를 자동으로 다시 실행하도록 이 옵션을 활성화합니다. 기본값은 3회 재시도입니다.
+- **실패 시 전체 동기화 재시도(Retry the entire operation if it fails this many times)**: 전송이 실패하면 전체 동기화를 자동으로 다시 실행하도록 이 옵션을 활성화합니다. 기본값은 3회 재시도입니다.
 - **로우레벨 재시도(Low level retries)**: 개별 파일 전송을 실패로 표시하기 전에 몇 번 재시도할지를 제어합니다(기본값: 10)
 - **실패 시 재시도(Retry on failure)**: 네트워크 타임아웃을 포함한 일시적 오류에 대해 백오프와 함께 자동 재시도가 실행되도록 보장합니다
 

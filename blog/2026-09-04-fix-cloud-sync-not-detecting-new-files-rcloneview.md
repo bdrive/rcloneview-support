@@ -54,7 +54,7 @@ RcloneView mounts AND syncs 90+ providers from one window, on Windows, macOS, an
 
 ## Rule Out Mount Directory Cache Delays
 
-If the "missing" files live behind a mounted drive rather than a direct remote browse, the Dir Cache Time setting in your mount configuration is the usual culprit. A long directory cache time speeds up browsing but also means the mounted view won't reflect files added elsewhere until that cache expires. Lower the Dir Cache Time in Mount Manager for remotes where freshness matters more than raw browsing speed, or manually unmount and remount to force an immediate refresh.
+If the "missing" files live behind a mounted drive rather than a direct remote browse, the Folder listing cache time setting in your mount configuration is the usual culprit. A long directory cache time speeds up browsing but also means the mounted view won't reflect files added elsewhere until that cache expires. Lower the Folder listing cache time in Mount Manager for remotes where freshness matters more than raw browsing speed, or manually unmount and remount to force an immediate refresh.
 
 Run a Dry Run on the sync job afterward — it lists exactly which files it now sees as new, so you can confirm the fix before committing to a real transfer.
 
@@ -65,7 +65,7 @@ Run a Dry Run on the sync job afterward — it lists exactly which files it now 
 1. **Download RcloneView** from [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Force a Reload (F5) on the source remote to rule out a stale explorer view.
 3. Open Edit Job and check Filtering Settings for a Max File Age or custom rule excluding the new files.
-4. For mounted remotes, lower Dir Cache Time in Mount Manager, then remount and re-run the job with Dry Run to confirm.
+4. For mounted remotes, lower Folder listing cache time in Mount Manager, then remount and re-run the job with Dry Run to confirm.
 
 Most "missing file" sync problems trace back to a cached listing or an overlooked filter rather than a real transfer failure, and RcloneView's Dry Run and Job History give you a fast way to confirm the fix worked.
 

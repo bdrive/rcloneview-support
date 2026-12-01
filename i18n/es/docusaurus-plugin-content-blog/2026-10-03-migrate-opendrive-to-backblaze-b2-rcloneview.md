@@ -55,7 +55,7 @@ Si algunos tipos de archivo deben quedarse atrás, el paso 3 del asistente de si
 
 Crea un trabajo con OpenDrive como origen y tu bucket de B2 como destino. Para una migración, un trabajo Copy es la opción más segura porque deja el origen intacto; un trabajo Sync puede eliminar archivos en el destino para igualarlos al origen. Ejecuta primero un Dry Run para ver la lista de archivos que se copiarían.
 
-En el paso 2, mantén "Retry entire sync if fails" en su valor predeterminado de 3 y considera reducir las transferencias simultáneas si el origen limita la velocidad. Después ejecuta el trabajo y observa el progreso, la velocidad y el número de archivos en la pestaña Transferring.
+En el paso 2, mantén "Retry the entire operation if it fails this many times" en su valor predeterminado de 3 y considera reducir las transferencias simultáneas si el origen limita la velocidad. Después ejecuta el trabajo y observa el progreso, la velocidad y el número de archivos en la pestaña Transferring.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Ejecución del trabajo de OpenDrive a B2 en RcloneView" class="img-large img-center" />
 

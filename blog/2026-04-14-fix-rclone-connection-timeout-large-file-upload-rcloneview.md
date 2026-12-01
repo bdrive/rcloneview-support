@@ -59,7 +59,7 @@ For Google Drive, use `--drive-chunk-size 128M` instead of the S3 flag. For Back
 
 ## Enabling Retries and Transfer Resumption
 
-Enable **Retry entire sync if fails** in the sync wizard's Step 2 (set to 3 or 5 retries). Rclone's retry logic attempts to resume multipart uploads where they left off for S3-compatible providers, minimizing wasted transfer time. For providers that don't support resumable uploads (like basic WebDAV), retries restart the file but the overall job continues without re-transferring already-completed files.
+Enable **Retry the entire operation if it fails this many times** in the sync wizard's Step 2 (set to 3 or 5 retries). Rclone's retry logic attempts to resume multipart uploads where they left off for S3-compatible providers, minimizing wasted transfer time. For providers that don't support resumable uploads (like basic WebDAV), retries restart the file but the overall job continues without re-transferring already-completed files.
 
 Reduce concurrent transfers for large-file jobs. Setting **Number of file transfers** to 2–4 reduces peak bandwidth demand and connection slot contention, which is the underlying cause of many timeout errors on congested networks.
 

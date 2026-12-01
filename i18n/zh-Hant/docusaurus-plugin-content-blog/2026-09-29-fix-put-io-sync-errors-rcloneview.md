@@ -55,7 +55,7 @@ Put.io 透過瀏覽器式 OAuth 連線。如果作業一開始就因驗證或權
 
 ## 調整作業設定
 
-遠端服務上的傳輸失敗,往往是自己造成的。在同步精靈的 Advanced Settings 中,降低 **Number of file transfers** 與 **Number of equality checkers**;對於速度較慢的後端,建議將 checkers 維持在 4 以下。將 **Retry entire sync if fails** 保持預設值 3,短暫的中斷即可自行復原。如果問題出在超大檔案,可使用最大檔案大小篩選器,先處理較小的檔案,再另外處理其餘檔案。
+遠端服務上的傳輸失敗,往往是自己造成的。在同步精靈的 Advanced Settings 中,降低 **Number of file transfers** 與 **Number of equality checkers**;對於速度較慢的後端,建議將 checkers 維持在 4 以下。將 **Retry the entire operation if it fails this many times** 保持預設值 3,短暫的中斷即可自行復原。如果問題出在超大檔案,可使用最大檔案大小篩選器,先處理較小的檔案,再另外處理其餘檔案。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="調整設定後執行 Put.io 同步作業" class="img-large img-center" />
 

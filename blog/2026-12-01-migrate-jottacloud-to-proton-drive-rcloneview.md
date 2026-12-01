@@ -56,7 +56,7 @@ Before running for real, use **Dry Run**. It lists the files that would be copie
 
 ## Tune and Run the Transfer
 
-In Step 2 (Advanced Settings), consider lowering the number of file transfers and equality checkers if you see errors or slowdowns; RcloneView suggests 4 or fewer equality checkers for slow backends. Leave **Retry entire sync if fails** at its default of 3 so a temporary error does not end the job. Step 3 lets you skip clutter such as `.tmp` files or limit files by size.
+In Step 2 (Advanced Settings), consider lowering the number of file transfers and equality checkers if you see errors or slowdowns; RcloneView suggests 4 or fewer equality checkers for slow backends. Leave **Retry the entire operation if it fails this many times** at its default of 3 so a temporary error does not end the job. Step 3 lets you skip clutter such as `.tmp` files or limit files by size.
 
 Run the job and watch progress in the **Transferring** tab. Large libraries are easier to manage when split into several jobs — one per top-level folder — so each finishes and can be checked on its own.
 

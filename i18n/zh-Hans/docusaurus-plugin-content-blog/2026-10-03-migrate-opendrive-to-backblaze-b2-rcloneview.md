@@ -55,7 +55,7 @@ import RvCta from '@site/src/components/RvCta';
 
 创建一个作业，以 OpenDrive 为源，以你的 B2 存储桶为目标。对于迁移，Copy 作业更为稳妥，因为它不会改动源；Sync 作业可能会删除目标上的文件以与源保持一致。请先运行 Dry Run，查看将要复制的文件列表。
 
-在第 2 步中，将 "Retry entire sync if fails" 保持默认值 3；如果源端限流，可以考虑降低并发传输数。然后运行作业，并在 Transferring 选项卡中查看进度、速度和文件数量。
+在第 2 步中，将 "Retry the entire operation if it fails this many times" 保持默认值 3；如果源端限流，可以考虑降低并发传输数。然后运行作业，并在 Transferring 选项卡中查看进度、速度和文件数量。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="在 RcloneView 中运行 OpenDrive 到 B2 的作业" class="img-large img-center" />
 

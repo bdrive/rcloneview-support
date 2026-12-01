@@ -56,7 +56,7 @@ Home 탭에서 **Sync**를 클릭합니다. Step 1에서 Jottacloud 폴더를 �
 
 ## 조정 후 전송 실행하기
 
-Step 2(Advanced Settings)에서 오류나 속도 저하가 보이면 파일 전송 수와 equality checker 수를 낮추는 것을 고려하세요. RcloneView는 느린 백엔드에 대해 equality checker를 4개 이하로 권장합니다. **Retry entire sync if fails**는 기본값 3으로 두어 일시적인 오류로 작업이 끝나지 않도록 하세요. Step 3에서는 `.tmp` 파일 같은 불필요한 항목을 건너뛰거나 크기로 파일을 제한할 수 있습니다.
+Step 2(Advanced Settings)에서 오류나 속도 저하가 보이면 파일 전송 수와 equality checker 수를 낮추는 것을 고려하세요. RcloneView는 느린 백엔드에 대해 equality checker를 4개 이하로 권장합니다. **Retry the entire operation if it fails this many times**는 기본값 3으로 두어 일시적인 오류로 작업이 끝나지 않도록 하세요. Step 3에서는 `.tmp` 파일 같은 불필요한 항목을 건너뛰거나 크기로 파일을 제한할 수 있습니다.
 
 작업을 실행하고 **Transferring** 탭에서 진행 상황을 확인합니다. 큰 라이브러리는 최상위 폴더마다 하나씩 여러 작업으로 나누면 각 작업이 끝나는 대로 개별적으로 확인할 수 있어 관리하기 쉽습니다.
 

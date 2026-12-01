@@ -62,7 +62,7 @@ Amazon S3、Wasabi 或 Cloudflare R2 等 S3 兼容对象存储通常可以毫无
 
 ## 用 Dry Run 和 Job History 衡量变化
 
-一次只更改一个设置。先运行 Dry Run 确认任务范围，然后执行同步并打开 Job History，它会记录每次运行的 Time Spent、Status 和文件数。比较同一任务在不同 checker 值下的两次运行，就能看出更改是否有帮助。如果重试设置（**Retry entire sync if fails**，默认 3）不断被触发，这也说明后端需要更少的并行请求。
+一次只更改一个设置。先运行 Dry Run 确认任务范围，然后执行同步并打开 Job History，它会记录每次运行的 Time Spent、Status 和文件数。比较同一任务在不同 checker 值下的两次运行，就能看出更改是否有帮助。如果重试设置（**Retry the entire operation if it fails this many times**，默认 3）不断被触发，这也说明后端需要更少的并行请求。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Comparing sync run durations in RcloneView Job History after changing the checker count" class="img-large img-center" />
 

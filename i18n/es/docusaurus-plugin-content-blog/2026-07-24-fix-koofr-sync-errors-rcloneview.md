@@ -53,7 +53,7 @@ Un trabajo que copia algunos archivos y luego se detiene, o que muestra el estad
 
 **Cómo solucionarlo:**
 
-Abre Job History y filtra por "Errored" para ver exactamente qué ejecución falló y cuándo. Aumenta el contador de "Retry entire sync if fails" en el paso 2 del asistente del trabajo — el valor predeterminado de 3 gestiona automáticamente la mayoría de los fallos de red transitorios. Si el mismo archivo sigue fallando, usa una regla de filtro personalizada en el paso 3 para excluirlo temporalmente y confirma que el resto de la sincronización se completa correctamente.
+Abre Job History y filtra por "Errored" para ver exactamente qué ejecución falló y cuándo. Aumenta el contador de "Retry the entire operation if it fails this many times" en el paso 2 del asistente del trabajo — el valor predeterminado de 3 gestiona automáticamente la mayoría de los fallos de red transitorios. Si el mismo archivo sigue fallando, usa una regla de filtro personalizada en el paso 3 para excluirlo temporalmente y confirma que el resto de la sincronización se completa correctamente.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Adjusting retry and advanced sync settings in RcloneView" class="img-large img-center" />
 

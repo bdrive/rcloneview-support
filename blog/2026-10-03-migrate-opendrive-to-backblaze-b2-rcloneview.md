@@ -55,7 +55,7 @@ If some file types should stay behind, Step 3 of the sync wizard lets you set ma
 
 Create a job with OpenDrive as the source and your B2 bucket as the destination. For a migration, a Copy job is the safer choice because it leaves the source untouched; a Sync job can delete files on the destination to match the source. Run a Dry Run first to see the list of files that would be copied.
 
-In Step 2, keep "Retry entire sync if fails" at its default of 3 and consider lowering concurrent transfers if the source throttles. Then run the job and watch progress, speed, and file counts in the Transferring tab.
+In Step 2, keep "Retry the entire operation if it fails this many times" at its default of 3 and consider lowering concurrent transfers if the source throttles. Then run the job and watch progress, speed, and file counts in the Transferring tab.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Running the OpenDrive to B2 job in RcloneView" class="img-large img-center" />
 

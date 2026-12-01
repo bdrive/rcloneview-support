@@ -60,10 +60,10 @@ Jika Unmount gagal karena masih ada file yang terbuka, tutup aplikasi yang menah
 Dialog edit adalah saat yang tepat untuk meninjau opsi yang paling sering menyebabkan keluhan mount:
 
 - **Cache mode** — off, minimal, writes (default), atau full. Aplikasi yang memerlukan akses acak ke file besar sering bekerja lebih baik dengan full.
-- **Cache max size** — default -1 (tanpa batas). Tetapkan batas jika cache memenuhi disk lokal Anda.
-- **Dir cache time** — mengatur berapa lama daftar folder dianggap valid; turunkan jika file cloud baru muncul terlambat.
+- **Maximum cache size** — default -1 (tanpa batas). Tetapkan batas jika cache memenuhi disk lokal Anda.
+- **Folder listing cache time** — mengatur berapa lama daftar folder dianggap valid; turunkan jika file cloud baru muncul terlambat.
 - **Read only** — berguna untuk drive arsip yang tidak boleh diubah.
-- **Target / Mount to local path** — huruf drive di Windows, atau path kustom di macOS dan Linux.
+- **Mount location** — huruf drive di Windows, atau path kustom di macOS dan Linux.
 - **Auto mount** — memasang ulang drive saat startup (lisensi PLUS).
 
 <img src="/support/images/en/blog/new-remote.png" alt="Reviewing remote and mount configuration in RcloneView" class="img-large img-center" />

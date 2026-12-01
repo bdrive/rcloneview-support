@@ -47,7 +47,7 @@ Anda juga dapat menguji dari tab Terminal bawaan dengan `rclone about "mymega:"`
 
 ## Turunkan Konkurensi pada Job
 
-Beban paralel yang tinggi sering menjadi tersangka ketika sebuah backend mulai error. Edit job dan buka Langkah 2, Advanced Settings. Turunkan **Number of file transfers** dan atur **Number of equality checkers** menjadi 4 atau kurang untuk backend yang lambat. Biarkan **Retry entire sync if fails** pada nilai default 3 agar kegagalan sementara mendapat kesempatan lagi.
+Beban paralel yang tinggi sering menjadi tersangka ketika sebuah backend mulai error. Edit job dan buka Langkah 2, Advanced Settings. Turunkan **Number of file transfers** dan atur **Number of equality checkers** menjadi 4 atau kurang untuk backend yang lambat. Biarkan **Retry the entire operation if it fails this many times** pada nilai default 3 agar kegagalan sementara mendapat kesempatan lagi.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Mengedit pengaturan lanjutan job di RcloneView" class="img-large img-center" />
 

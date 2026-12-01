@@ -53,7 +53,7 @@ A job that copies some files and then stops, or shows an "Errored" status in Job
 
 **How to fix it:**
 
-Open Job History and filter by "Errored" to see exactly which run failed and when. Increase the "Retry entire sync if fails" count in Step 2 of the job wizard — the default of 3 handles most transient network blips automatically. If the same file keeps failing, use a custom filter rule in Step 3 to exclude it temporarily and confirm the rest of the sync completes cleanly.
+Open Job History and filter by "Errored" to see exactly which run failed and when. Increase the "Retry the entire operation if it fails this many times" count in Step 2 of the job wizard — the default of 3 handles most transient network blips automatically. If the same file keeps failing, use a custom filter rule in Step 3 to exclude it temporarily and confirm the rest of the sync completes cleanly.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Adjusting retry and advanced sync settings in RcloneView" class="img-large img-center" />
 

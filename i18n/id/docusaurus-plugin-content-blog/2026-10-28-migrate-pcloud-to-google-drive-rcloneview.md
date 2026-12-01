@@ -50,7 +50,7 @@ Untuk sedikit folder, seret dari panel pCloud ke panel Google Drive. Menyeret an
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Transfer cloud-ke-cloud dari pCloud ke Google Drive di RcloneView" class="img-large img-center" />
 
-Di Advanced Settings, Number of file transfers yang moderat adalah titik awal yang masuk akal; Google Drive menerapkan batas API, sehingga konkurensi yang sangat tinggi dapat memicu percobaan ulang. Biarkan "Retry entire sync if fails" pada nilai default 3 agar gangguan jaringan singkat tidak menghentikan job.
+Di Advanced Settings, Number of file transfers yang moderat adalah titik awal yang masuk akal; Google Drive menerapkan batas API, sehingga konkurensi yang sangat tinggi dapat memicu percobaan ulang. Biarkan "Retry the entire operation if it fails this many times" pada nilai default 3 agar gangguan jaringan singkat tidak menghentikan job.
 
 ## Dry Run, Filter, dan Pemantauan
 

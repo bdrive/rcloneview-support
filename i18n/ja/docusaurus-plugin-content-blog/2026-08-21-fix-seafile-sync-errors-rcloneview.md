@@ -44,7 +44,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## セルフホスト環境での接続タイムアウト
 
-リバースプロキシの背後にある、または回線が遅いセルフホスト Seafile サーバーでは、特に小さいファイルが大量にある場合、同期の途中でタイムアウトすることがあります。Sync ジョブの Advanced Settings で、ファイル転送数と等価性チェッカー数を減らしてください — 仕様では、遅いバックエンドに対して等価性チェッカーを4以下にすることを推奨しています — これによりサーバーへの同時負荷を減らせます。Retry entire sync if fails をデフォルトの3より大きくすることも、ジョブが完全に失敗する代わりに一時的なネットワーク切断から自動的に回復するのに役立ちます。
+リバースプロキシの背後にある、または回線が遅いセルフホスト Seafile サーバーでは、特に小さいファイルが大量にある場合、同期の途中でタイムアウトすることがあります。Sync ジョブの Advanced Settings で、ファイル転送数と等価性チェッカー数を減らしてください — 仕様では、遅いバックエンドに対して等価性チェッカーを4以下にすることを推奨しています — これによりサーバーへの同時負荷を減らせます。Retry the entire operation if it fails this many times をデフォルトの3より大きくすることも、ジョブが完全に失敗する代わりに一時的なネットワーク切断から自動的に回復するのに役立ちます。
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Adjusting sync settings to fix Seafile connection timeouts" class="img-large img-center" />
 

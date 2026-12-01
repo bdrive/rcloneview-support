@@ -46,7 +46,7 @@ RcloneView monte ET synchronise plus de 90 fournisseurs depuis une seule fenêtr
 
 ## Redémarrer le processus intégré
 
-Rendez-vous dans l'onglet Settings > Embedded Rclone et utilisez la commande de redémarrage qui s'y trouve — cela relance le binaire embarqué sans que vous ayez besoin de quitter puis rouvrir RcloneView. Toute tâche en cours de transfert au moment du plantage apparaîtra comme Errored dans Job History au lieu de Completed ; vérifiez donc ensuite et relancez tout ce qui n'a pas abouti. Le paramètre Retry entire sync if fails de RcloneView (situé dans l'étape Advanced Settings de chaque tâche) aide à absorber automatiquement ce type d'interruption lors des exécutions futures.
+Rendez-vous dans l'onglet Settings > Embedded Rclone et utilisez la commande de redémarrage qui s'y trouve — cela relance le binaire embarqué sans que vous ayez besoin de quitter puis rouvrir RcloneView. Toute tâche en cours de transfert au moment du plantage apparaîtra comme Errored dans Job History au lieu de Completed ; vérifiez donc ensuite et relancez tout ce qui n'a pas abouti. Le paramètre Retry the entire operation if it fails this many times de RcloneView (situé dans l'étape Advanced Settings de chaque tâche) aide à absorber automatiquement ce type d'interruption lors des exécutions futures.
 
 Si les redémarrages continuent d'échouer, vérifiez le chemin du binaire rclone sous Settings > Embedded Rclone > Local Rclone location. Un chemin pointant vers un binaire déplacé, supprimé ou mis en quarantaine par un antivirus empêchera le processus de démarrer même après un clic sur redémarrer.
 

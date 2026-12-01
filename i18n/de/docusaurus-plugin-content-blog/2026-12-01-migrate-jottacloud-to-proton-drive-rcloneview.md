@@ -56,7 +56,7 @@ Verwenden Sie vor dem echten Lauf **Dry Run**. Es listet die Dateien auf, die ko
 
 ## Übertragung anpassen und ausführen
 
-Erwägen Sie in Step 2 (Advanced Settings), die Anzahl der Dateiübertragungen und der Equality Checker zu verringern, wenn Fehler oder Verlangsamungen auftreten; RcloneView empfiehlt für langsame Backends 4 oder weniger Equality Checker. Lassen Sie **Retry entire sync if fails** auf dem Standardwert 3, damit ein vorübergehender Fehler den Job nicht beendet. In Step 3 können Sie Ballast wie `.tmp`-Dateien überspringen oder Dateien nach Größe begrenzen.
+Erwägen Sie in Step 2 (Advanced Settings), die Anzahl der Dateiübertragungen und der Equality Checker zu verringern, wenn Fehler oder Verlangsamungen auftreten; RcloneView empfiehlt für langsame Backends 4 oder weniger Equality Checker. Lassen Sie **Retry the entire operation if it fails this many times** auf dem Standardwert 3, damit ein vorübergehender Fehler den Job nicht beendet. In Step 3 können Sie Ballast wie `.tmp`-Dateien überspringen oder Dateien nach Größe begrenzen.
 
 Führen Sie den Job aus und verfolgen Sie den Fortschritt im Tab **Transferring**. Große Bibliotheken lassen sich leichter verwalten, wenn sie auf mehrere Jobs aufgeteilt werden — einen pro Ordner der obersten Ebene —, sodass jeder für sich abgeschlossen und geprüft werden kann.
 

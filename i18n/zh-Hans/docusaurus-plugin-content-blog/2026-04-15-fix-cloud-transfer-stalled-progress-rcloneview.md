@@ -60,7 +60,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 预防未来的停滞
 
-将任务设置中的重试次数（Step 2: Advanced Settings > **Retry entire sync if fails**）设为 3 或更高 —— 这可确保临时性的网络问题触发自动重试，而不是立即导致任务失败。对于经由不稳定或速度较慢的连接（VPN、移动热点）进行的传输，减少 **Number of file transfers**（并发传输数）可以降低链路上的争用。
+将任务设置中的重试次数（Step 2: Advanced Settings > **Retry the entire operation if it fails this many times**）设为 3 或更高 —— 这可确保临时性的网络问题触发自动重试，而不是立即导致任务失败。对于经由不稳定或速度较慢的连接（VPN、移动热点）进行的传输，减少 **Number of file transfers**（并发传输数）可以降低链路上的争用。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Job history showing recovered transfers after stall resolution in RcloneView" class="img-large img-center" />
 

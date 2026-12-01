@@ -53,7 +53,7 @@ Jottacloud 是一家挪威云存储服务商,具有强大的隐私保护能力,R
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Using Folder Compare to verify Jottacloud files after a sync error in RcloneView" class="img-large img-center" />
 
-重试设置在这里同样重要:将"整个同步失败时重试"(Retry entire sync if fails)保持默认值 3,可以让 Jottacloud 偶发的连接问题有机会自动恢复,而无需手动介入。
+重试设置在这里同样重要:将"整个同步失败时重试"(Retry the entire operation if it fails this many times)保持默认值 3,可以让 Jottacloud 偶发的连接问题有机会自动恢复,而无需手动介入。
 
 ## 快速上手
 

@@ -51,7 +51,7 @@ Sebelum memindahkan apa pun, klik kanan folder tingkat atas pCloud Anda dan guna
 
 Untuk sejumlah kecil folder, seret dari panel pCloud ke panel Koofr. Menyeret antar-remote yang berbeda melakukan **Copy**, sehingga file asli di pCloud tetap utuh.
 
-Untuk migrasi penuh, buat job sebagai gantinya. Klik **Sync** di tab Home, pilih folder pCloud sebagai sumber dan folder Koofr sebagai tujuan, lalu beri job nama seperti `pcloud-to-koofr`. Di Advanced Settings, aktifkan **checksum** jika Anda ingin file dibandingkan berdasarkan hash dan ukuran, dan biarkan **Retry entire sync if fails** pada nilai default 3 agar koneksi yang terputus tidak menghentikan proses.
+Untuk migrasi penuh, buat job sebagai gantinya. Klik **Sync** di tab Home, pilih folder pCloud sebagai sumber dan folder Koofr sebagai tujuan, lalu beri job nama seperti `pcloud-to-koofr`. Di Advanced Settings, aktifkan **checksum** jika Anda ingin file dibandingkan berdasarkan hash dan ukuran, dan biarkan **Retry the entire operation if it fails this many times** pada nilai default 3 agar koneksi yang terputus tidak menghentikan proses.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Transfer antar-cloud dari pCloud ke Koofr di RcloneView" class="img-large img-center" />
 

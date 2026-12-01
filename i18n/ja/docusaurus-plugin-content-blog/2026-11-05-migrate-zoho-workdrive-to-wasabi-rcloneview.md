@@ -53,7 +53,7 @@ Remote タブを開き、New Remote を選択します。Zoho WorkDriveはセッ
 
 ## 転送を実行して監視する
 
-ジョブを開始し、Transferring タブで進行状況を確認します。進捗、速度、ファイル数が表示されます。ステップ2では、大規模なアーカイブ向けにファイル転送数を増やせます。Zoho側の応答が遅い場合は、equality checker の数は控えめにしておきましょう。「Retry entire sync if fails」の既定値は3で、一時的なネットワークエラーに対応します。
+ジョブを開始し、Transferring タブで進行状況を確認します。進捗、速度、ファイル数が表示されます。ステップ2では、大規模なアーカイブ向けにファイル転送数を増やせます。Zoho側の応答が遅い場合は、equality checker の数は控えめにしておきましょう。「Retry the entire operation if it fails this many times」の既定値は3で、一時的なネットワークエラーに対応します。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Zoho WorkDriveからWasabiへの転送を監視" class="img-large img-center" />
 

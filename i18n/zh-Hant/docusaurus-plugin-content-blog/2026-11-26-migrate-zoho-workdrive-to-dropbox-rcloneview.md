@@ -54,7 +54,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 調整傳輸並監控進度
 
-Dropbox 會實施 API 速率限制，因此適中的並行檔案傳輸數比設定得很高更可靠。將 **Retry entire sync if fails** 保留為預設值 3，讓暫時性錯誤能自行恢復。如果工作區中有大型影片或設計檔案，多執行緒傳輸設定（預設 4）有助於處理單一大型檔案。
+Dropbox 會實施 API 速率限制，因此適中的並行檔案傳輸數比設定得很高更可靠。將 **Retry the entire operation if it fails this many times** 保留為預設值 3，讓暫時性錯誤能自行恢復。如果工作區中有大型影片或設計檔案，多執行緒傳輸設定（預設 4）有助於處理單一大型檔案。
 
 工作執行期間，**Transferring** 分頁會顯示進度、速度與檔案數量。完成後，**Job History** 會記錄狀態、總大小與檔案數 — 當主管要求提供遷移完成的證明時非常實用。
 

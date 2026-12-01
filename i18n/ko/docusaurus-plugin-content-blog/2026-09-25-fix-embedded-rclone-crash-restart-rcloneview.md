@@ -46,7 +46,7 @@ RcloneView는 하나의 창에서 Windows, macOS, Linux 전반에 걸쳐 90개 �
 
 ## 임베디드 프로세스 재시작하기
 
-Settings 탭 > Embedded Rclone으로 이동하여 재시작 컨트롤을 사용하세요 — RcloneView 자체를 종료하고 다시 열 필요 없이 번들된 바이너리를 다시 실행합니다. 충돌이 발생했을 때 전송 중이던 작업은 Job History에서 Completed가 아닌 Errored로 표시되므로, 이후 확인하여 완료되지 않은 작업을 다시 실행하세요. RcloneView의 Retry entire sync if fails 설정(각 작업의 Advanced Settings 단계에 있음)은 이런 종류의 중단을 이후 실행에서 자동으로 흡수하는 데 도움이 됩니다.
+Settings 탭 > Embedded Rclone으로 이동하여 재시작 컨트롤을 사용하세요 — RcloneView 자체를 종료하고 다시 열 필요 없이 번들된 바이너리를 다시 실행합니다. 충돌이 발생했을 때 전송 중이던 작업은 Job History에서 Completed가 아닌 Errored로 표시되므로, 이후 확인하여 완료되지 않은 작업을 다시 실행하세요. RcloneView의 Retry the entire operation if it fails this many times 설정(각 작업의 Advanced Settings 단계에 있음)은 이런 종류의 중단을 이후 실행에서 자동으로 흡수하는 데 도움이 됩니다.
 
 재시작이 계속 실패하면 Settings > Embedded Rclone > Local Rclone location에서 rclone 바이너리 경로를 확인하세요. 이동되었거나, 삭제되었거나, 백신 프로그램에 의해 격리된 바이너리를 가리키는 경로는 재시작 버튼을 클릭해도 프로세스가 실행되지 않게 만듭니다.
 

@@ -54,7 +54,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 运行作业并观察进度
 
-启动作业,并在 Transferring 标签页中跟踪进度、速度和文件数量。对于大型资料库,请在第 2 步中保持适中的传输数量,并将"Retry entire sync if fails"保持为 3,这样短暂的网络中断就不会使运行终止。
+启动作业,并在 Transferring 标签页中跟踪进度、速度和文件数量。对于大型资料库,请在第 2 步中保持适中的传输数量,并将"Retry the entire operation if it fails this many times"保持为 3,这样短暂的网络中断就不会使运行终止。
 
 如果打算分阶段迁移,可使用过滤步骤按文件夹、文件时间或 Image、Document 等预定义类型进行限制。
 

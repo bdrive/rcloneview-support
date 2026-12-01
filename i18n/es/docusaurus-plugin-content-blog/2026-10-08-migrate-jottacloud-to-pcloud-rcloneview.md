@@ -54,7 +54,7 @@ Para una migración completa, crea el trabajo en el asistente de cuatro pasos, e
 
 ## Ejecuta el trabajo y sigue el progreso
 
-Inicia el trabajo y síguelo en la pestaña Transferring, que muestra el progreso, la velocidad y el número de archivos. Para una biblioteca grande, mantén las transferencias moderadas en el paso 2 y deja "Retry entire sync if fails" en 3 para que breves interrupciones de red no pongan fin a la ejecución.
+Inicia el trabajo y síguelo en la pestaña Transferring, que muestra el progreso, la velocidad y el número de archivos. Para una biblioteca grande, mantén las transferencias moderadas en el paso 2 y deja "Retry the entire operation if it fails this many times" en 3 para que breves interrupciones de red no pongan fin a la ejecución.
 
 Si planeas migrar por fases, usa el paso de filtrado para limitar por carpeta, antigüedad de archivo o tipos predefinidos como Image o Document.
 

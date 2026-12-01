@@ -54,7 +54,7 @@ For jobs triggered by the scheduler, stagger them across the day. Instead of run
 
 Backblaze B2 caps reset daily at midnight Pacific Time. If a job fails due to a cap exceeded error, RcloneView's sync is idempotent — when you run the same job again after the reset, it will resume from where it left off, skipping files already transferred. The Folder Compare feature lets you verify which files completed before the failure by comparing source against destination.
 
-To be safe, enable **Retry entire sync if fails** in Step 2 of the job wizard (set to 3 retries), and ensure the retry interval is long enough for the cap to reset. Check the Job History tab regularly to catch failures early and review the cap status before scheduling new transfers.
+To be safe, enable **Retry the entire operation if it fails this many times** in Step 2 of the job wizard (set to 3 retries), and ensure the retry interval is long enough for the cap to reset. Check the Job History tab regularly to catch failures early and review the cap status before scheduling new transfers.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Reviewing Backblaze B2 job failure history in RcloneView" class="img-large img-center" />
 

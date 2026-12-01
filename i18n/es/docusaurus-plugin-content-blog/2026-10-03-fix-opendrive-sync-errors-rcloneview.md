@@ -54,7 +54,7 @@ Para ver el mensaje exacto de cada archivo, ve a Settings > Embedded Rclone, act
 
 ## Reducir la carga en transferencias interrumpidas
 
-Las subidas que fallan de forma intermitente suelen mejorar cuando se mueven menos archivos a la vez. En el paso 2 del asistente de sincronización, reduce el número de transferencias de archivos y de equality checkers (la recomendación para backends lentos es 4 o menos). Mantén "Retry entire sync if fails" en 3 para que los fallos transitorios se reintenten automáticamente.
+Las subidas que fallan de forma intermitente suelen mejorar cuando se mueven menos archivos a la vez. En el paso 2 del asistente de sincronización, reduce el número de transferencias de archivos y de equality checkers (la recomendación para backends lentos es 4 o menos). Mantén "Retry the entire operation if it fails this many times" en 3 para que los fallos transitorios se reintenten automáticamente.
 
 Usa un Dry Run antes de volver a ejecutar para confirmar que la lista de archivos que se copiarán o eliminarán es la que esperas.
 

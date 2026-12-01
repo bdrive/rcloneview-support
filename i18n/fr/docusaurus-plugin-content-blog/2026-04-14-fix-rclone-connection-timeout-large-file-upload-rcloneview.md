@@ -59,7 +59,7 @@ Pour Google Drive, utilisez `--drive-chunk-size 128M` au lieu de l'indicateur S3
 
 ## Activer les nouvelles tentatives et la reprise de transfert
 
-Activez **Retry entire sync if fails** à l'étape 2 de l'assistant de synchronisation (réglez sur 3 ou 5 tentatives). La logique de nouvelle tentative de rclone essaie de reprendre les téléversements multipart là où ils se sont arrêtés pour les fournisseurs compatibles S3, minimisant le temps de transfert perdu. Pour les fournisseurs qui ne prennent pas en charge les téléversements reprenables (comme le WebDAV de base), les nouvelles tentatives redémarrent le fichier, mais la tâche globale se poursuit sans retransférer les fichiers déjà terminés.
+Activez **Retry the entire operation if it fails this many times** à l'étape 2 de l'assistant de synchronisation (réglez sur 3 ou 5 tentatives). La logique de nouvelle tentative de rclone essaie de reprendre les téléversements multipart là où ils se sont arrêtés pour les fournisseurs compatibles S3, minimisant le temps de transfert perdu. Pour les fournisseurs qui ne prennent pas en charge les téléversements reprenables (comme le WebDAV de base), les nouvelles tentatives redémarrent le fichier, mais la tâche globale se poursuit sans retransférer les fichiers déjà terminés.
 
 Réduisez les transferts simultanés pour les tâches de fichiers volumineux. Régler **Number of file transfers** sur 2 à 4 réduit la demande de bande passante maximale et la contention des emplacements de connexion, qui est la cause sous-jacente de nombreuses erreurs de délai d'attente sur les réseaux congestionnés.
 

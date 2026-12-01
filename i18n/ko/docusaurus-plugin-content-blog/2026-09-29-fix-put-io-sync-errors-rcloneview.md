@@ -55,7 +55,7 @@ Put.io는 브라우저 기반 OAuth로 연결됩니다. 작업이 인증 또는 
 
 ## 작업 설정 조정
 
-원격 서비스의 전송 실패는 스스로 만든 경우가 많습니다. 동기화 마법사의 Advanced Settings에서 **Number of file transfers**와 **Number of equality checkers**를 낮추세요. 느린 백엔드에서는 checkers를 4 이하로 유지하도록 안내하고 있습니다. **Retry entire sync if fails**는 기본값인 3으로 두면 짧은 중단은 스스로 복구됩니다. 아주 큰 파일이 문제라면 최대 파일 크기 필터를 사용해 작은 파일을 먼저 처리하고 나머지는 별도로 처리하세요.
+원격 서비스의 전송 실패는 스스로 만든 경우가 많습니다. 동기화 마법사의 Advanced Settings에서 **Number of file transfers**와 **Number of equality checkers**를 낮추세요. 느린 백엔드에서는 checkers를 4 이하로 유지하도록 안내하고 있습니다. **Retry the entire operation if it fails this many times**는 기본값인 3으로 두면 짧은 중단은 스스로 복구됩니다. 아주 큰 파일이 문제라면 최대 파일 크기 필터를 사용해 작은 파일을 먼저 처리하고 나머지는 별도로 처리하세요.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="설정을 조정한 뒤 Put.io 동기화 작업 실행" class="img-large img-center" />
 

@@ -58,7 +58,7 @@ Alternatively, check the **Log tab** at the bottom of the RcloneView interface f
 
 Once you know the error type, open the affected job in **Job Manager** and click **Edit**. In Step 2 (Advanced Settings), reduce the **Number of file transfers** to lower the concurrent request count — starting with 2 or 3 is a safe baseline for Box. Also reduce **Number of equality checkers** to 4 or fewer, as Box can struggle with high parallelism on the metadata side too.
 
-Increase the **Retry entire sync if fails** count from the default of 3 to 5 or higher for flaky network conditions. RcloneView's retry logic skips already-transferred files on subsequent passes, so retrying doesn't duplicate work — it picks up exactly where the previous attempt left off. Enable **checksum** verification if data integrity is critical, though this increases request volume, so combine it with lower concurrency settings.
+Increase the **Retry the entire operation if it fails this many times** count from the default of 3 to 5 or higher for flaky network conditions. RcloneView's retry logic skips already-transferred files on subsequent passes, so retrying doesn't duplicate work — it picks up exactly where the previous attempt left off. Enable **checksum** verification if data integrity is critical, though this increases request volume, so combine it with lower concurrency settings.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Configuring advanced transfer settings for Box in RcloneView" class="img-large img-center" />
 

@@ -53,7 +53,7 @@ Für die genaue Meldung pro Datei gehen Sie zu Settings > Embedded Rclone, aktiv
 
 ## Last reduzieren und den erneuten Lauf in der Vorschau prüfen
 
-Sporadische Fehler lassen oft mit weniger gleichzeitigen Übertragungen nach. Verringern Sie in Schritt 2 des Sync-Assistenten die Anzahl der Dateiübertragungen und setzen Sie die Equality Checkers auf 4 oder weniger. Belassen Sie „Retry entire sync if fails“ auf 3, damit vorübergehende Fehler wiederholt werden.
+Sporadische Fehler lassen oft mit weniger gleichzeitigen Übertragungen nach. Verringern Sie in Schritt 2 des Sync-Assistenten die Anzahl der Dateiübertragungen und setzen Sie die Equality Checkers auf 4 oder weniger. Belassen Sie „Retry the entire operation if it fails this many times“ auf 3, damit vorübergehende Fehler wiederholt werden.
 
 Nutzen Sie vor dem erneuten Lauf Dry Run, um zu sehen, welche Dateien kopiert oder gelöscht würden, damit der erneute Versuch keine Überraschungen birgt.
 

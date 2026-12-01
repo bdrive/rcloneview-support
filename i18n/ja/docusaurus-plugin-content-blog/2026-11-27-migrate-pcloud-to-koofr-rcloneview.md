@@ -51,7 +51,7 @@ import RvCta from '@site/src/components/RvCta';
 
 少数のフォルダーなら、pCloud パネルから Koofr パネルへドラッグします。異なるリモート間のドラッグは **Copy** になるため、pCloud の元のファイルはそのまま残ります。
 
-完全な移行には、代わりにジョブを作成します。Home タブで **Sync** をクリックし、pCloud のフォルダーを転送元、Koofr のフォルダーを転送先に選び、`pcloud-to-koofr` のようなジョブ名を付けます。Advanced Settings では、ハッシュとサイズでファイルを比較したい場合は **checksum** を有効にし、接続が切れても実行が止まらないよう **Retry entire sync if fails** はデフォルトの 3 のままにしておきます。
+完全な移行には、代わりにジョブを作成します。Home タブで **Sync** をクリックし、pCloud のフォルダーを転送元、Koofr のフォルダーを転送先に選び、`pcloud-to-koofr` のようなジョブ名を付けます。Advanced Settings では、ハッシュとサイズでファイルを比較したい場合は **checksum** を有効にし、接続が切れても実行が止まらないよう **Retry the entire operation if it fails this many times** はデフォルトの 3 のままにしておきます。
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="RcloneView で pCloud から Koofr へのクラウド間転送" class="img-large img-center" />
 

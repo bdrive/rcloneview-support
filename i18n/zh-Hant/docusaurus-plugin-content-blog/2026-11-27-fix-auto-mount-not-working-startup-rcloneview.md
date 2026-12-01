@@ -53,7 +53,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 解決特定平台的阻礙
 
-**Windows:** 如果掛載使用固定的磁碟機代號,而 USB 隨身碟或網路共用先佔用了該代號,掛載將無法連接。將 **Target** 設為 Auto,或選擇一個未被使用的代號。
+**Windows:** 如果掛載使用固定的磁碟機代號,而 USB 隨身碟或網路共用先佔用了該代號,掛載將無法連接。將 **Mount location** 設為 Auto,或選擇一個未被使用的代號。
 
 **Linux:** 掛載需要 FUSE(建議使用 fuse3)。掛載預設使用 nfsmount,應用程式需要 GTK+3 以及正在執行的 X11 或 Wayland 桌面工作階段。RcloneView 是 GUI 應用程式,無法以無頭 systemd 服務的方式啟動掛載。
 

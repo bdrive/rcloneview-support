@@ -53,7 +53,7 @@ Pour obtenir le message exact par fichier, allez dans Settings > Embedded Rclone
 
 ## Réduire la charge et prévisualiser la nouvelle exécution
 
-Les échecs intermittents s'atténuent souvent avec moins de transferts simultanés. À l'étape 2 de l'assistant de synchronisation, diminuez le nombre de transferts de fichiers et réglez les equality checkers sur 4 ou moins. Conservez « Retry entire sync if fails » à 3 afin que les erreurs transitoires soient retentées.
+Les échecs intermittents s'atténuent souvent avec moins de transferts simultanés. À l'étape 2 de l'assistant de synchronisation, diminuez le nombre de transferts de fichiers et réglez les equality checkers sur 4 ou moins. Conservez « Retry the entire operation if it fails this many times » à 3 afin que les erreurs transitoires soient retentées.
 
 Avant de relancer, utilisez Dry Run pour voir quels fichiers seraient copiés ou supprimés, afin que la nouvelle tentative ne réserve aucune surprise.
 

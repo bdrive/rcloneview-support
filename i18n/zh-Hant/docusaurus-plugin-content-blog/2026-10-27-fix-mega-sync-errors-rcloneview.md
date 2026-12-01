@@ -47,7 +47,7 @@ Mega 使用電子郵件與密碼連線。如果工作在第一步突然失敗，
 
 ## 降低工作的並行數
 
-當後端開始出錯時，過高的並行負載是常見的懷疑對象。編輯工作並開啟第 2 步 Advanced Settings。降低 **Number of file transfers**，若後端較慢，請將 **Number of equality checkers** 設為 4 或更低。將 **Retry entire sync if fails** 維持預設值 3，讓暫時性的失敗有再次嘗試的機會。
+當後端開始出錯時，過高的並行負載是常見的懷疑對象。編輯工作並開啟第 2 步 Advanced Settings。降低 **Number of file transfers**，若後端較慢，請將 **Number of equality checkers** 設為 4 或更低。將 **Retry the entire operation if it fails this many times** 維持預設值 3，讓暫時性的失敗有再次嘗試的機會。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="在 RcloneView 中編輯工作的進階設定" class="img-large img-center" />
 

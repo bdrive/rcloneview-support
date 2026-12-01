@@ -55,7 +55,7 @@ Remote 탭을 열고 New Remote를 선택합니다. OpenDrive를 하나의 리�
 
 OpenDrive를 소스로, B2 버킷을 대상으로 하는 작업을 만드세요. 마이그레이션에는 소스를 그대로 두는 Copy 작업이 더 안전합니다. Sync 작업은 소스와 일치시키기 위해 대상의 파일을 삭제할 수 있습니다. 먼저 Dry Run을 실행해 복사될 파일 목록을 확인하세요.
 
-2단계에서 "Retry entire sync if fails"는 기본값인 3으로 유지하고, 소스에서 요청 제한이 걸리면 동시 전송 수를 낮추는 것을 고려하세요. 그런 다음 작업을 실행하고 Transferring 탭에서 진행률, 속도, 파일 수를 확인합니다.
+2단계에서 "Retry the entire operation if it fails this many times"는 기본값인 3으로 유지하고, 소스에서 요청 제한이 걸리면 동시 전송 수를 낮추는 것을 고려하세요. 그런 다음 작업을 실행하고 Transferring 탭에서 진행률, 속도, 파일 수를 확인합니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="RcloneView에서 OpenDrive에서 B2로의 작업 실행" class="img-large img-center" />
 

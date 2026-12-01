@@ -56,7 +56,7 @@ If you need to run B2 transfers alongside other operations without saturating yo
 
 ## Resolving Large File and Permission Errors
 
-Backblaze B2 splits files larger than 5 MB into parts using multipart upload. If a multipart upload is interrupted mid-transfer — due to a network drop or app restart — incomplete parts can remain in B2, blocking re-uploads from completing cleanly. RcloneView's built-in retry mechanism (configurable in Step 2 under "Retry entire sync if fails") handles most transient failures automatically. For persistent failures on large files, running a fresh sync job clears stalled multipart state and restarts cleanly.
+Backblaze B2 splits files larger than 5 MB into parts using multipart upload. If a multipart upload is interrupted mid-transfer — due to a network drop or app restart — incomplete parts can remain in B2, blocking re-uploads from completing cleanly. RcloneView's built-in retry mechanism (configurable in Step 2 under "Retry the entire operation if it fails this many times") handles most transient failures automatically. For persistent failures on large files, running a fresh sync job clears stalled multipart state and restarts cleanly.
 
 Permission errors manifest as "Access Denied" messages in RcloneView's log view. Beyond bucket scope issues, these occur when your B2 Application Key lacks write access to the target bucket. In the Backblaze console, confirm the key has both Read and Write permissions on the destination. After updating key permissions in B2, simply edit the remote in RcloneView to re-enter credentials — the updated permissions take effect immediately without recreating the remote.
 

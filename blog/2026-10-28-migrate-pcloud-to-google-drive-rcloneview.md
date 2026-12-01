@@ -50,7 +50,7 @@ For a small set of folders, drag them from the pCloud panel to the Google Drive 
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Cloud-to-cloud transfer from pCloud to Google Drive in RcloneView" class="img-large img-center" />
 
-In Advanced Settings, a moderate Number of file transfers is a sensible starting point; Google Drive applies API limits, so very high concurrency can trigger retries. Leave "Retry entire sync if fails" at its default of 3 so brief network drops don't end the job.
+In Advanced Settings, a moderate Number of file transfers is a sensible starting point; Google Drive applies API limits, so very high concurrency can trigger retries. Leave "Retry the entire operation if it fails this many times" at its default of 3 so brief network drops don't end the job.
 
 ## Dry Run, Filters, and Monitoring
 

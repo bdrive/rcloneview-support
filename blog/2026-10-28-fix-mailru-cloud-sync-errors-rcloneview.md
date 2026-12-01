@@ -44,7 +44,7 @@ If a job that worked last week now fails immediately, the stored credentials are
 
 ## Timeouts and Stalled Transfers
 
-Slow or interrupted transfers usually mean too much concurrency for the connection. In the job's Advanced Settings, lower Number of file transfers and set Number of equality checkers to 4 or less, as slower backends handle fewer parallel checks better. Raise "Retry entire sync if fails" above its default of 3 for long jobs so transient network drops recover automatically. Watch the Transferring tab to confirm speed stabilizes.
+Slow or interrupted transfers usually mean too much concurrency for the connection. In the job's Advanced Settings, lower Number of file transfers and set Number of equality checkers to 4 or less, as slower backends handle fewer parallel checks better. Raise "Retry the entire operation if it fails this many times" above its default of 3 for long jobs so transient network drops recover automatically. Watch the Transferring tab to confirm speed stabilizes.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitoring a Mail.ru Cloud transfer in the Transferring tab" class="img-large img-center" />
 

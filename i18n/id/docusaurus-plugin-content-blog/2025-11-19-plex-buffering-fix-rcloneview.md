@@ -36,11 +36,11 @@ Buffering Plex memiliki banyak penyebab—disk yang lambat, VFS cache yang kuran
 
 | Gejala | Kemungkinan penyebab | Yang harus diperiksa di RcloneView |
 | --- | --- | --- |
-| Buffering setelah 30–60 detik | Cache tidak menampung seluruh file atau cache berada di disk yang lambat | Detail mount → Cache Mode (**Full**) dan **Cache max size** yang cukup besar di SSD |
-| Buffering saat melompati bab | Data cache kedaluwarsa terlalu cepat | Advanced mount options → perpanjang jendela **Cache max age** dan **Dir cache time** (5–15 menit) |
+| Buffering setelah 30–60 detik | Cache tidak menampung seluruh file atau cache berada di disk yang lambat | Detail mount → Cache Mode (**Full**) dan **Maximum cache size** yang cukup besar di SSD |
+| Buffering saat melompati bab | Data cache kedaluwarsa terlalu cepat | Advanced mount options → perpanjang jendela **Cache retention time** dan **Folder listing cache time** (5–15 menit) |
 | Streaming lancar secara lokal tetapi macet dari jarak jauh | Bottleneck jaringan/ISP | Pastikan mount berada di penyimpanan cepat; periksa LAN/ISP. Gunakan Mount Manager untuk memastikan mount tetap terpasang. |
-| SD berjalan lancar tetapi 4K gagal | Ukuran cache terlalu kecil untuk file besar atau path mount berubah | Advanced options → Naikkan **Cache max size** dan pertahankan **Target** tetap atau **Mount to local path** untuk Plex |
-| Pemindaian pustaka membuat Plex freeze | Pengambilan direktori berulang | Advanced options → **Dir cache time** (misalnya, 5–15 menit); jadwalkan pemindaian di luar jam sibuk |
+| SD berjalan lancar tetapi 4K gagal | Ukuran cache terlalu kecil untuk file besar atau path mount berubah | Advanced options → Naikkan **Maximum cache size** dan pertahankan **Mount location** tetap untuk Plex |
+| Pemindaian pustaka membuat Plex freeze | Pengambilan direktori berulang | Advanced options → **Folder listing cache time** (misalnya, 5–15 menit); jadwalkan pemindaian di luar jam sibuk |
 
 Jika mount adalah bottleneck-nya, solusinya ada di RcloneView.
 
@@ -51,9 +51,9 @@ Jika mount adalah bottleneck-nya, solusinya ada di RcloneView.
 1. Tambahkan remote cloud Anda (Google Drive, Dropbox, Wasabi, S3, dll.) di **Explorer → + New Remote**. Butuh penyegaran? Lihat [/support/howto/remote-storage-connection-settings/add-oath-online-login](/howto/remote-storage-connection-settings/add-oath-online-login).
 2. Buka **Mount Manager → Add Mount**.
 3. Pilih folder remote yang menyimpan media (`gdrive-media:Movies`) dan atur path mount yang terlihat oleh Plex (drive letter di Windows atau `/Volumes/CloudMovies` di macOS/Linux).
-4. Biarkan **Target** pada `Auto` kecuali Plex membutuhkan drive letter tetap. Untuk menguncinya, pilih sebuah letter (Windows) atau aktifkan **Mount to local path** dan arahkan ke folder permanen (Linux/macOS).
+4. Biarkan **Mount location** pada `Auto` kecuali Plex membutuhkan drive letter tetap. Untuk menguncinya, pilih sebuah letter (Windows) atau tentukan path folder permanen (Linux/macOS).
 5. Di **Advanced**, biarkan **Mount type** pada `cmount` untuk Windows; gunakan `nfsmount` hanya jika Anda sudah mengandalkan NFS di Linux/macOS. Centang **Network drive** di Windows agar layanan Plex dapat melihat mount tersebut. Gunakan **Allow other** di Linux saat Plex berjalan sebagai user lain. Biarkan **Read only** nonaktif jika Anda menambahkan file atau subtitle melalui mount.
-6. Pada **Cache mode**, pilih **Full** (terbaik untuk Plex). Atur **Cache max size**, **Cache max age**, dan **Dir cache time** pada dialog yang sama agar media besar tetap ter-cache.
+6. Pada **Cache mode**, pilih **Full** (terbaik untuk Plex). Atur **Maximum cache size**, **Cache retention time**, dan **Folder listing cache time** pada dialog yang sama agar media besar tetap ter-cache.
 7. Aktifkan **Auto start on launch** agar mount kembali aktif saat server reboot.
 
   <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="mount from remote explorer" class="img-large img-center" />
@@ -67,33 +67,32 @@ Nama-nama field ini sesuai dengan dialog Mount di RcloneView. Nilai default meng
 | --- | --- | --- |
 | Volume name | Label yang ditampilkan oleh OS/file manager. | Opsional; gunakan nama yang jelas seperti `Plex Cloud`. |
 | Mount type | Engine backend (`cmount` default di Windows, `nfsmount` umumnya di Linux/macOS). | Tetap gunakan `cmount` kecuali Anda sudah menggunakan NFS; mengubahnya jarang memperbaiki buffering. |
-| Target | Drive letter atau target mount yang ditetapkan otomatis. | `Auto` sudah cukup; pilih letter/path tetap jika Plex berjalan sebagai service. |
-| Mount to local path | Lokasi mount kustom. | Gunakan saat Plex mengharapkan path Unix yang stabil (misalnya, `/mnt/plex-media`). |
+| Mount location | Drive letter atau target mount yang ditetapkan otomatis. | `Auto` sudah cukup; pilih letter/path tetap jika Plex berjalan sebagai service. |
 | Network drive | Menandai mount sebagai network drive di Windows. | Aktifkan agar akun layanan Plex dapat melihat mount. |
 | Read only | Memblokir penulisan ke remote. | Biarkan nonaktif agar unduhan subtitle atau perubahan metadata diizinkan; aktifkan hanya untuk mount khusus pemutaran. |
 | Allow other | Mengizinkan user OS lain mengakses mount (Linux). | Aktifkan jika Plex berjalan di bawah user yang berbeda dari login Anda. |
 | Cache mode | Perilaku VFS cache: `off`, `minimal`, `writes`, `full` (default `writes`). | Gunakan **Full** untuk Plex agar seluruh file tetap ter-cache dan mempercepat seeking. |
-| Cache max size | Ukuran maksimum VFS cache (byte). `-1` = tanpa batas. | Tetapkan ukuran eksplisit (misalnya, `75000000000` untuk ~75 GB) untuk menjaga ruang SSD. |
-| Cache max age | Berapa lama data cache tetap valid (nanodetik). | 3600000000000 = 1 jam, 21600000000000 = 6 jam. Mulai dengan 6–12 jam agar file 4K tetap hangat. |
-| Dir cache time | Berapa lama daftar direktori tetap ter-cache (nanodetik). | 300000000000 = 5 menit, 900000000000 = 15 menit. Sesuaikan dengan frekuensi pemindaian Anda (biasanya 5–15 menit). |
+| Maximum cache size | Ukuran maksimum VFS cache dalam format ukuran rclone (mis. `75G`). Biarkan kosong untuk nilai default rclone (tanpa batas). | Tetapkan ukuran eksplisit (misalnya, `75G` untuk ~75 GB) untuk menjaga ruang SSD. |
+| Cache retention time | Berapa lama data cache tetap valid (format durasi rclone, mis. `6h`). | `1h` = 1 jam, `6h` = 6 jam. Mulai dengan 6–12 jam agar file 4K tetap hangat. |
+| Folder listing cache time | Berapa lama daftar direktori tetap ter-cache (format durasi rclone, mis. `6h`). | `5m` = 5 menit, `15m` = 15 menit. Sesuaikan dengan frekuensi pemindaian Anda (biasanya 5–15 menit). |
 
 ## Langkah 2 — Sesuaikan ukuran dan kesegaran VFS cache untuk Plex
 
-RcloneView menyediakan pengaturan cache yang secara langsung memengaruhi pemutaran Plex. Masukkan nilai waktu dalam **nanodetik**.
+RcloneView menyediakan pengaturan cache yang secara langsung memengaruhi pemutaran Plex. Masukkan nilai dalam format durasi dan ukuran rclone (misalnya `6h`, `15m`, `100G`).
 
 - **Cache mode**: Gunakan **Full** untuk Plex agar seluruh file tetap berada di cache demi seeking yang lancar. Jika Anda juga menulis subtitle/metadata melalui mount, Full tetap berfungsi; biarkan **Read only** tidak dicentang agar penulisan diizinkan.
-- **Cache max size**: Sediakan cukup ruang SSD untuk stream bersamaan (misalnya, ~75–100 GB per pengguna 4K aktif). Contoh: `107374182400` ≈ 100 GB.
-- **Cache max age**: Jaga agar media yang ter-cache tetap hangat selama beberapa jam sehingga kembali ke sebuah episode tidak perlu mengambil ulang data. Contoh: `21600000000000` = 6 jam; `43200000000000` = 12 jam.
-- **Dir cache time**: Kurangi perubahan direktori yang berulang saat Plex melakukan pemindaian. Contoh: `300000000000` = 5 menit; `900000000000` = 15 menit. Segarkan secara manual setelah menambahkan konten.
-- RcloneView tidak menampilkan `VFS read ahead`, `buffer-size`, atau `--tpslimit`; fokuslah pada field cache di atas untuk manfaat terbesar bagi Plex.
+- **Maximum cache size**: Sediakan cukup ruang SSD untuk stream bersamaan (misalnya, ~75–100 GB per pengguna 4K aktif). Contoh: `100G` ≈ 100 GB.
+- **Cache retention time**: Jaga agar media yang ter-cache tetap hangat selama beberapa jam sehingga kembali ke sebuah episode tidak perlu mengambil ulang data. Contoh: `6h` = 6 jam; `12h` = 12 jam.
+- **Folder listing cache time**: Kurangi perubahan direktori yang berulang saat Plex melakukan pemindaian. Contoh: `5m` = 5 menit; `15m` = 15 menit. Segarkan secara manual setelah menambahkan konten.
+- Sejak versi 1.7, dialog mount menampilkan setiap opsi VFS rclone sebagai field (termasuk `--vfs-read-ahead`); mulailah dari field cache di atas untuk manfaat terbesar bagi Plex.
 
 ## Langkah 3 — Sesuaikan throughput RcloneView dengan kebutuhan Plex
 
-- Pertahankan **Target atau Mount to local path** tetap agar pustaka Plex tidak pernah kehilangan path mount-nya setelah reboot.
+- Pertahankan **Mount location** tetap agar pustaka Plex tidak pernah kehilangan path mount-nya setelah reboot.
 - Gunakan **Auto start on launch** agar mount kembali aktif sebelum layanan Plex dimulai.
 - Di Windows, aktifkan **Network drive**; di Linux, aktifkan **Allow other** agar akun layanan Plex dapat melihat mount.
 - Pantau status **Mount Manager**. Jika sebuah mount berubah menjadi Unmounted, mount ulang dari sana atau dari menu system tray alih-alih membangun ulang pustaka.
-- Untuk pengaturan multi-pustaka, buat mount terpisah (misalnya, Movies vs. Shows) dan atur **Cache max size** per mount agar satu pustaka tidak menggusur cache pustaka lainnya.
+- Untuk pengaturan multi-pustaka, buat mount terpisah (misalnya, Movies vs. Shows) dan atur **Maximum cache size** per mount agar satu pustaka tidak menggusur cache pustaka lainnya.
 
 ## Langkah 4 — Perkuat pengaturan jaringan + OS
 
@@ -107,19 +106,19 @@ RcloneView menyediakan pengaturan cache yang secara langsung memengaruhi pemutar
 
 | Masalah | Solusi |
 | --- | --- |
-| Buffering setelah periode idle | Naikkan **Cache max age** (misalnya, 6–12 jam) dan biarkan **Cache mode** pada Full agar bagian yang ter-cache tetap hangat |
-| Buffering saat beberapa pengguna streaming | Naikkan **Cache max size** agar cukup untuk file 4K yang berjalan bersamaan dan pastikan SSD memiliki ruang kosong |
-| Drive ter-unmount di malam hari | Aktifkan **Auto start on launch** dan gunakan **Target** tetap atau **Mount to local path** |
+| Buffering setelah periode idle | Naikkan **Cache retention time** (misalnya, 6–12 jam) dan biarkan **Cache mode** pada Full agar bagian yang ter-cache tetap hangat |
+| Buffering saat beberapa pengguna streaming | Naikkan **Maximum cache size** agar cukup untuk file 4K yang berjalan bersamaan dan pastikan SSD memiliki ruang kosong |
+| Drive ter-unmount di malam hari | Aktifkan **Auto start on launch** dan gunakan **Mount location** tetap |
 | Plex tidak dapat melihat mount | Di Windows, periksa **Network drive** dan jalankan Plex dengan kredensial yang sama; di Linux, aktifkan **Allow other** |
-| Pemindaian pustaka lambat | Naikkan **Dir cache time** menjadi 5–15 menit; segarkan cache setelah menambahkan konten baru |
+| Pemindaian pustaka lambat | Naikkan **Folder listing cache time** menjadi 5–15 menit; segarkan cache setelah menambahkan konten baru |
 
 ## Solusi buffering di dunia nyata
 
 1. **Kolektor 4K HDR**  
    - Cache Mode: Full  
-   - Cache max size: 120 GB (SSD/NVMe)  
-   - Cache max age: 12 jam (`43200000000000` ns)  
-   - Dir cache time: 15 menit (`900000000000` ns)  
+   - Maximum cache size: 120 GB (SSD/NVMe)  
+   - Cache retention time: 12 jam (`12h`)  
+   - Folder listing cache time: 15 menit (`15m`)  
    Hasil: Lompatan bab instan, buffer &lt;1 detik untuk remux Dolby Vision.
 
 2. **Server keluarga dengan campuran 1080p/4K**  

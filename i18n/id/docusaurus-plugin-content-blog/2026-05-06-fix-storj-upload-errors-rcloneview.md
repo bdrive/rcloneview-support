@@ -62,7 +62,7 @@ Jika Anda menggunakan endpoint yang kompatibel dengan S3, pastikan Access Key ID
 
 Jaringan terdesentralisasi Storj berarti storage node individual dapat menjadi tidak tersedia untuk sementara. Rclone menangani hal ini dengan baik melalui percobaan ulang upload ke node alternatif, tetapi jika terlalu banyak node yang tidak tersedia secara bersamaan di suatu wilayah, upload dapat gagal berulang kali.
 
-Di pengaturan lanjutan job sinkronisasi RcloneView, tingkatkan jumlah **Retry entire sync if fails** dari default 3 menjadi 5 atau lebih tinggi. Ini memberikan lebih banyak waktu bagi jaringan Storj untuk mengarahkan lalu lintas melewati node yang tidak tersedia. Selain itu, kurangi jumlah transfer bersamaan menjadi 4 — konkurensi yang lebih rendah mengurangi beban API simultan pada jaringan Storj dan dapat meningkatkan tingkat keberhasilan selama periode kepadatan jaringan yang tinggi.
+Di pengaturan lanjutan job sinkronisasi RcloneView, tingkatkan jumlah **Retry the entire operation if it fails this many times** dari default 3 menjadi 5 atau lebih tinggi. Ini memberikan lebih banyak waktu bagi jaringan Storj untuk mengarahkan lalu lintas melewati node yang tidak tersedia. Selain itu, kurangi jumlah transfer bersamaan menjadi 4 — konkurensi yang lebih rendah mengurangi beban API simultan pada jaringan Storj dan dapat meningkatkan tingkat keberhasilan selama periode kepadatan jaringan yang tinggi.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Configuring retry settings for Storj uploads in RcloneView" class="img-large img-center" />
 

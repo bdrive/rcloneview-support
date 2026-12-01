@@ -53,7 +53,7 @@ Job History를 열어 각 실행의 상태(Completed, Errored, Canceled), 소요
 
 ## 전송 및 재시도 조정
 
-대규모 실행 중 오류는 동시 처리가 지나치게 많아서 발생하는 경우가 많습니다. 작업의 Advanced Settings에서 파일 전송 수와 equality checker 수를 낮추세요(느린 백엔드에는 checker 4개 이하를 권장합니다). 일시적인 네트워크 끊김이 스스로 복구되도록 "Retry entire sync if fails"는 기본값인 3으로 유지하세요. 밤새 수천 장의 RAW 파일을 동기화하는 사진가라면, 오류가 나타날 때 동시 처리 수를 낮추는 것이 합리적인 첫 조정입니다.
+대규모 실행 중 오류는 동시 처리가 지나치게 많아서 발생하는 경우가 많습니다. 작업의 Advanced Settings에서 파일 전송 수와 equality checker 수를 낮추세요(느린 백엔드에는 checker 4개 이하를 권장합니다). 일시적인 네트워크 끊김이 스스로 복구되도록 "Retry the entire operation if it fails this many times"는 기본값인 3으로 유지하세요. 밤새 수천 장의 RAW 파일을 동기화하는 사진가라면, 오류가 나타날 때 동시 처리 수를 낮추는 것이 합리적인 첫 조정입니다.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="RcloneView의 Transferring 탭에서 전송 상태를 실시간으로 모니터링" class="img-large img-center" />
 

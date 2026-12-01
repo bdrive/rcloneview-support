@@ -55,7 +55,7 @@ Antes de ejecutar nada, use Dry Run. Muestra los archivos que se copiarían y el
 
 ## Ejecute la transferencia y siga el progreso
 
-Inicie el trabajo y sígalo en la pestaña Transferring: el progreso, la velocidad y el número de archivos se muestran en directo. Para una biblioteca grande, aumente el número de transferencias de archivos en el paso 2, pero mantenga moderado el número de equality checkers si alguno de los backends responde con lentitud. "Retry entire sync if fails" tiene un valor predeterminado de 3, lo que ayuda con los errores de red transitorios.
+Inicie el trabajo y sígalo en la pestaña Transferring: el progreso, la velocidad y el número de archivos se muestran en directo. Para una biblioteca grande, aumente el número de transferencias de archivos en el paso 2, pero mantenga moderado el número de equality checkers si alguno de los backends responde con lentitud. "Retry the entire operation if it fails this many times" tiene un valor predeterminado de 3, lo que ayuda con los errores de red transitorios.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Supervisión de una transferencia de Box a Koofr en la pestaña Transferring" class="img-large img-center" />
 

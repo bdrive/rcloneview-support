@@ -46,7 +46,7 @@ RcloneView 可以在一个窗口中跨 Windows、macOS 和 Linux 挂载并同步
 
 ## 重启内置进程
 
-前往 Settings 标签页 > Embedded Rclone，使用其中的重启控件 —— 这会重新启动内置的二进制文件，而无需退出并重新打开 RcloneView 本身。崩溃发生时正在传输中的任务，会在 Job History 中显示为 Errored 而不是 Completed，因此之后请检查并重新运行任何未完成的任务；RcloneView 的 Retry entire sync if fails 设置（位于每个作业的 Advanced Settings 步骤中）有助于在以后的运行中自动吸收此类中断。
+前往 Settings 标签页 > Embedded Rclone，使用其中的重启控件 —— 这会重新启动内置的二进制文件，而无需退出并重新打开 RcloneView 本身。崩溃发生时正在传输中的任务，会在 Job History 中显示为 Errored 而不是 Completed，因此之后请检查并重新运行任何未完成的任务；RcloneView 的 Retry the entire operation if it fails this many times 设置（位于每个作业的 Advanced Settings 步骤中）有助于在以后的运行中自动吸收此类中断。
 
 如果重启持续失败，请检查 Settings > Embedded Rclone > Local Rclone location 下的 rclone 二进制文件路径。指向已移动、已删除或被杀毒软件隔离的二进制文件的路径，即使点击重启按钮，也会阻止进程启动。
 

@@ -53,7 +53,7 @@ Sync errors aren't always loud failures — sometimes a job completes but leaves
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Using Folder Compare to verify Jottacloud files after a sync error in RcloneView" class="img-large img-center" />
 
-Retry settings also matter here: leaving "Retry entire sync if fails" at its default of 3 gives transient Jottacloud connection blips a chance to resolve automatically before you need to intervene manually.
+Retry settings also matter here: leaving "Retry the entire operation if it fails this many times" at its default of 3 gives transient Jottacloud connection blips a chance to resolve automatically before you need to intervene manually.
 
 ## Getting Started
 

@@ -54,7 +54,7 @@ Für eine vollständige Migration erstellen Sie den Job im vierstufigen Assisten
 
 ## Job ausführen und Fortschritt beobachten
 
-Starten Sie den Job und verfolgen Sie ihn im Tab Transferring, der Fortschritt, Geschwindigkeit und Dateianzahl anzeigt. Halten Sie bei einer großen Bibliothek die Übertragungen in Schritt 2 moderat und lassen Sie „Retry entire sync if fails“ auf 3, damit kurze Netzwerkunterbrechungen den Lauf nicht beenden.
+Starten Sie den Job und verfolgen Sie ihn im Tab Transferring, der Fortschritt, Geschwindigkeit und Dateianzahl anzeigt. Halten Sie bei einer großen Bibliothek die Übertragungen in Schritt 2 moderat und lassen Sie „Retry the entire operation if it fails this many times“ auf 3, damit kurze Netzwerkunterbrechungen den Lauf nicht beenden.
 
 Wenn Sie schrittweise migrieren möchten, begrenzen Sie im Filterschritt nach Ordner, Dateialter oder vordefinierten Typen wie Image oder Document.
 

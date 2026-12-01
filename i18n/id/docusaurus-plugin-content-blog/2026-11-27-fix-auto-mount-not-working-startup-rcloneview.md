@@ -53,7 +53,7 @@ Periksa juga **Quit on close**. Jika aktif, menutup jendela akan keluar dari apl
 
 ## Atasi Hambatan Khusus Platform
 
-**Windows:** Jika mount menggunakan huruf drive tetap yang sudah lebih dulu dipakai oleh USB flash drive atau network share, mount tidak dapat terpasang. Atur **Target** ke Auto, atau pilih huruf yang tidak dipakai oleh apa pun.
+**Windows:** Jika mount menggunakan huruf drive tetap yang sudah lebih dulu dipakai oleh USB flash drive atau network share, mount tidak dapat terpasang. Atur **Mount location** ke Auto, atau pilih huruf yang tidak dipakai oleh apa pun.
 
 **Linux:** Mount memerlukan FUSE (fuse3 direkomendasikan). Mount menggunakan nfsmount secara default, dan aplikasi memerlukan GTK+3 serta sesi desktop X11 atau Wayland yang sedang berjalan. RcloneView adalah aplikasi GUI dan tidak dapat menjalankan mount sebagai layanan systemd headless.
 

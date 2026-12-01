@@ -53,7 +53,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 解决特定平台的阻碍
 
-**Windows:** 如果挂载使用固定驱动器号,而 U 盘或网络共享先占用了该驱动器号,挂载将无法连接。将 **Target** 设为 Auto,或选择一个未被占用的驱动器号。
+**Windows:** 如果挂载使用固定驱动器号,而 U 盘或网络共享先占用了该驱动器号,挂载将无法连接。将 **Mount location** 设为 Auto,或选择一个未被占用的驱动器号。
 
 **Linux:** 挂载需要 FUSE(推荐 fuse3)。挂载默认使用 nfsmount,应用需要 GTK+3 以及正在运行的 X11 或 Wayland 桌面会话。RcloneView 是 GUI 应用程序,无法以无头 systemd 服务的方式启动挂载。
 

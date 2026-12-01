@@ -53,7 +53,7 @@ Job Historyを開いて、各実行のステータス（Completed、Errored、Ca
 
 ## 転送と再試行を調整する
 
-大規模な実行中のエラーは、同時実行数が多すぎることが原因であることが少なくありません。ジョブのAdvanced Settingsで、ファイル転送数とequality checkerの数を下げてください（低速なバックエンドではcheckerを4以下にすることが推奨されます）。一時的なネットワーク切断から自動的に回復できるよう、「Retry entire sync if fails」は既定値の3のままにしておきます。夜間に数千枚のRAWファイルを同期する写真家の場合、エラーが出たら同時実行数を下げるのが最初の調整として妥当です。
+大規模な実行中のエラーは、同時実行数が多すぎることが原因であることが少なくありません。ジョブのAdvanced Settingsで、ファイル転送数とequality checkerの数を下げてください（低速なバックエンドではcheckerを4以下にすることが推奨されます）。一時的なネットワーク切断から自動的に回復できるよう、「Retry the entire operation if it fails this many times」は既定値の3のままにしておきます。夜間に数千枚のRAWファイルを同期する写真家の場合、エラーが出たら同時実行数を下げるのが最初の調整として妥当です。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="RcloneViewのTransferringタブで転送状況をライブで監視" class="img-large img-center" />
 

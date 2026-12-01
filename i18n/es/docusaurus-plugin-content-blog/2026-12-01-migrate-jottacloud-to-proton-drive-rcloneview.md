@@ -56,7 +56,7 @@ Antes de ejecutarlo de verdad, usa **Dry Run**. Muestra los archivos que se copi
 
 ## Ajusta y ejecuta la transferencia
 
-En Step 2 (Advanced Settings), considera reducir el número de transferencias de archivos y de equality checkers si ves errores o ralentizaciones; RcloneView sugiere 4 o menos equality checkers para backends lentos. Deja **Retry entire sync if fails** en su valor predeterminado de 3 para que un error temporal no termine el trabajo. Step 3 te permite omitir archivos innecesarios como los `.tmp` o limitar archivos por tamaño.
+En Step 2 (Advanced Settings), considera reducir el número de transferencias de archivos y de equality checkers si ves errores o ralentizaciones; RcloneView sugiere 4 o menos equality checkers para backends lentos. Deja **Retry the entire operation if it fails this many times** en su valor predeterminado de 3 para que un error temporal no termine el trabajo. Step 3 te permite omitir archivos innecesarios como los `.tmp` o limitar archivos por tamaño.
 
 Ejecuta el trabajo y sigue el progreso en la pestaña **Transferring**. Las bibliotecas grandes son más fáciles de gestionar si se dividen en varios trabajos, uno por carpeta de nivel superior, para que cada uno termine y pueda comprobarse por separado.
 

@@ -50,7 +50,7 @@ Bei wenigen Ordnern ziehen Sie diese vom pCloud-Panel in das Google-Drive-Panel.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Cloud-zu-Cloud-Übertragung von pCloud zu Google Drive in RcloneView" class="img-large img-center" />
 
-In den Advanced Settings ist eine moderate Number of file transfers ein sinnvoller Ausgangspunkt; Google Drive wendet API-Limits an, sodass sehr hohe Parallelität Wiederholungen auslösen kann. Belassen Sie "Retry entire sync if fails" beim Standardwert 3, damit kurze Netzwerkunterbrechungen den Job nicht beenden.
+In den Advanced Settings ist eine moderate Number of file transfers ein sinnvoller Ausgangspunkt; Google Drive wendet API-Limits an, sodass sehr hohe Parallelität Wiederholungen auslösen kann. Belassen Sie "Retry the entire operation if it fails this many times" beim Standardwert 3, damit kurze Netzwerkunterbrechungen den Job nicht beenden.
 
 ## Dry Run, Filter und Überwachung
 

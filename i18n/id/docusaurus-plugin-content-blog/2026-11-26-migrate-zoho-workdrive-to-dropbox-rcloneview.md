@@ -54,7 +54,7 @@ Untuk migrasi penuh, buka **Job Manager** dan tambahkan job baru. Atur Zoho Work
 
 ## Sesuaikan Transfer dan Pantau Progres
 
-Dropbox menerapkan batas laju API, sehingga jumlah transfer file bersamaan yang moderat lebih andal daripada pengaturan yang tinggi. Biarkan **Retry entire sync if fails** pada nilai bawaan 3 agar kesalahan sementara pulih dengan sendirinya. Jika workspace berisi file video atau desain berukuran besar, pengaturan transfer multi-thread (bawaan 4) membantu untuk file besar individual.
+Dropbox menerapkan batas laju API, sehingga jumlah transfer file bersamaan yang moderat lebih andal daripada pengaturan yang tinggi. Biarkan **Retry the entire operation if it fails this many times** pada nilai bawaan 3 agar kesalahan sementara pulih dengan sendirinya. Jika workspace berisi file video atau desain berukuran besar, pengaturan transfer multi-thread (bawaan 4) membantu untuk file besar individual.
 
 Saat job berjalan, tab **Transferring** menampilkan progres, kecepatan, dan jumlah file. Setelah selesai, **Job History** mencatat status, ukuran total, dan jumlah file — bukti yang berguna jika manajer meminta konfirmasi bahwa migrasi telah selesai.
 

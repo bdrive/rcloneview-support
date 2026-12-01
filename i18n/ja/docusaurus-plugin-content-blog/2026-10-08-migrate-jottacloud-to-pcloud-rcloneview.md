@@ -54,7 +54,7 @@ Remote > New Remote を開いて Jottacloud を追加し、続けて pCloud を�
 
 ## ジョブを実行して進捗を確認する
 
-ジョブを開始したら、Transferring タブで進捗、速度、ファイル数を確認します。大きなライブラリでは、ステップ 2 で転送数を控えめにし、短いネットワーク中断で実行が終わらないよう「Retry entire sync if fails」を 3 のままにします。
+ジョブを開始したら、Transferring タブで進捗、速度、ファイル数を確認します。大きなライブラリでは、ステップ 2 で転送数を控えめにし、短いネットワーク中断で実行が終わらないよう「Retry the entire operation if it fails this many times」を 3 のままにします。
 
 段階的に移行する場合は、フィルタリングのステップで、フォルダ、ファイルの経過期間、または Image や Document などの定義済みタイプで対象を絞り込みます。
 

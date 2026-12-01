@@ -55,7 +55,7 @@ Put.io 通过基于浏览器的 OAuth 连接。如果作业一开始就因认证
 
 ## 调整作业设置
 
-远程服务上的传输失败,往往是自己造成的。在同步向导的 Advanced Settings 中,降低 **Number of file transfers** 和 **Number of equality checkers**;对于速度较慢的后端,建议将 checkers 保持在 4 或以下。将 **Retry entire sync if fails** 保持默认值 3,短暂的中断即可自行恢复。如果问题出在超大文件上,可使用最大文件大小过滤器,先处理较小的文件,再单独处理其余文件。
+远程服务上的传输失败,往往是自己造成的。在同步向导的 Advanced Settings 中,降低 **Number of file transfers** 和 **Number of equality checkers**;对于速度较慢的后端,建议将 checkers 保持在 4 或以下。将 **Retry the entire operation if it fails this many times** 保持默认值 3,短暂的中断即可自行恢复。如果问题出在超大文件上,可使用最大文件大小过滤器,先处理较小的文件,再单独处理其余文件。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="调整设置后运行 Put.io 同步作业" class="img-large img-center" />
 

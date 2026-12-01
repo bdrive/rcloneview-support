@@ -56,7 +56,7 @@ Backblaze B2 會對 API 呼叫套用速率限制，當同時執行過多並行�
 
 ## 解決大型檔案與權限錯誤
 
-Backblaze B2 會將大於 5 MB 的檔案透過分段上傳（multipart upload）拆成多個部分。若分段上傳在傳輸過程中因網路中斷或應用程式重新啟動而被打斷，未完成的分段可能會殘留在 B2 中，導致重新上傳無法順利完成。RcloneView 內建的重試機制（可在 Step 2 的「Retry entire sync if fails」中設定）能自動處理大多數暫時性失敗。若大型檔案持續出現失敗，重新執行一次同步工作可清除卡住的分段狀態並重新開始。
+Backblaze B2 會將大於 5 MB 的檔案透過分段上傳（multipart upload）拆成多個部分。若分段上傳在傳輸過程中因網路中斷或應用程式重新啟動而被打斷，未完成的分段可能會殘留在 B2 中，導致重新上傳無法順利完成。RcloneView 內建的重試機制（可在 Step 2 的「Retry the entire operation if it fails this many times」中設定）能自動處理大多數暫時性失敗。若大型檔案持續出現失敗，重新執行一次同步工作可清除卡住的分段狀態並重新開始。
 
 權限錯誤會在 RcloneView 的日誌檢視中顯示為「Access Denied」訊息。除了儲存桶範圍問題外，當你的 B2 Application Key 對目標儲存桶缺乏寫入權限時，也會出現此錯誤。請在 Backblaze 主控台中確認該金鑰對目標儲存桶同時擁有讀取與寫入權限。在 B2 更新金鑰權限後，只需在 RcloneView 中編輯遠端並重新輸入憑證，更新後的權限即會立即生效，無需重新建立遠端。
 

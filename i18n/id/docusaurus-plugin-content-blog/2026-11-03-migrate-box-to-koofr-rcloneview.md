@@ -55,7 +55,7 @@ Sebelum menjalankan apa pun, gunakan Dry Run. Fitur ini mencantumkan file yang a
 
 ## Jalankan Transfer dan Pantau Progresnya
 
-Mulai job dan ikuti di tab Transferring: progres, kecepatan, dan jumlah file ditampilkan secara langsung. Untuk pustaka yang besar, tingkatkan jumlah transfer file di Langkah 2, tetapi jaga jumlah equality checker tetap moderat jika salah satu backend merespons lambat. "Retry entire sync if fails" bawaannya adalah 3, yang membantu mengatasi error jaringan sementara.
+Mulai job dan ikuti di tab Transferring: progres, kecepatan, dan jumlah file ditampilkan secara langsung. Untuk pustaka yang besar, tingkatkan jumlah transfer file di Langkah 2, tetapi jaga jumlah equality checker tetap moderat jika salah satu backend merespons lambat. "Retry the entire operation if it fails this many times" bawaannya adalah 3, yang membantu mengatasi error jaringan sementara.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Memantau transfer Box ke Koofr di tab Transferring" class="img-large img-center" />
 

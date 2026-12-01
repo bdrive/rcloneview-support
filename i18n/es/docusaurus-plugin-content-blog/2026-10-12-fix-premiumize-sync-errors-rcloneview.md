@@ -53,7 +53,7 @@ Para ver el mensaje exacto de cada archivo, ve a Settings > Embedded Rclone, act
 
 ## Reduce la carga y previsualiza la nueva ejecución
 
-Los fallos intermitentes suelen aliviarse con menos transferencias simultáneas. En el paso 2 del asistente de sincronización, reduce el número de transferencias de archivos y establece los equality checkers en 4 o menos. Mantén "Retry entire sync if fails" en 3 para que se reintenten los errores transitorios.
+Los fallos intermitentes suelen aliviarse con menos transferencias simultáneas. En el paso 2 del asistente de sincronización, reduce el número de transferencias de archivos y establece los equality checkers en 4 o menos. Mantén "Retry the entire operation if it fails this many times" en 3 para que se reintenten los errores transitorios.
 
 Antes de volver a ejecutar, usa Dry Run para ver qué archivos se copiarían o eliminarían, de modo que el reintento no tenga sorpresas.
 

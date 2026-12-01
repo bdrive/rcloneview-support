@@ -53,7 +53,7 @@ premiumize.me 透過瀏覽器中的 OAuth 連線。若作業在數秒內失敗�
 
 ## 降低負載並預覽重新執行
 
-間歇性失敗通常會因同時傳輸數減少而緩解。在同步精靈的步驟 2 中，降低檔案傳輸數，並將 equality checkers 設為 4 或更低。將 "Retry entire sync if fails" 維持為 3，以便重試暫時性錯誤。
+間歇性失敗通常會因同時傳輸數減少而緩解。在同步精靈的步驟 2 中，降低檔案傳輸數，並將 equality checkers 設為 4 或更低。將 "Retry the entire operation if it fails this many times" 維持為 3，以便重試暫時性錯誤。
 
 重新執行前，使用 Dry Run 查看哪些檔案將被複製或刪除，讓重試不會出現意外。
 

@@ -39,7 +39,7 @@ Sebuah kantor yang menjalankan mapped drive dari Synology NAS, klien VPN, dan du
 
 ## Memahami Cara RcloneView Menetapkan Huruf Drive
 
-Setiap mount di RcloneView memiliki pengaturan **Target** yang bisa berupa Auto atau huruf drive yang dipilih secara manual, dikonfigurasi saat Anda membuat atau mengedit mount. Mode Auto membiarkan Windows memilih huruf berikutnya yang tersedia, yang praktis sampai aplikasi lain — klien NAS, VPN, atau USB drive — mengklaim huruf yang sama terlebih dahulu pada boot berikutnya. Berbeda dengan tool mount-only lainnya, RcloneView juga melakukan sinkronisasi dan membandingkan folder pada lisensi FREE yang sama, sehingga memperbaiki mount tidak akan menghilangkan akses Anda ke fitur lain saat Anda menyelesaikannya.
+Setiap mount di RcloneView memiliki pengaturan **Mount location** yang bisa berupa Auto atau huruf drive yang dipilih secara manual, dikonfigurasi saat Anda membuat atau mengedit mount. Mode Auto membiarkan Windows memilih huruf berikutnya yang tersedia, yang praktis sampai aplikasi lain — klien NAS, VPN, atau USB drive — mengklaim huruf yang sama terlebih dahulu pada boot berikutnya. Berbeda dengan tool mount-only lainnya, RcloneView juga melakukan sinkronisasi dan membandingkan folder pada lisensi FREE yang sama, sehingga memperbaiki mount tidak akan menghilangkan akses Anda ke fitur lain saat Anda menyelesaikannya.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Mounting a cloud remote from the RcloneView Explorer panel toolbar" class="img-large img-center" />
 

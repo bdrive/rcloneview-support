@@ -54,7 +54,7 @@ To see the exact message per file, go to Settings > Embedded Rclone, enable rclo
 
 ## Reduce Load on Interrupted Transfers
 
-Uploads that fail intermittently often improve when fewer files move at once. In Step 2 of the sync wizard, lower the number of file transfers and the equality checkers (the guidance for slow backends is 4 or less). Keep "Retry entire sync if fails" at 3 so transient failures are retried automatically.
+Uploads that fail intermittently often improve when fewer files move at once. In Step 2 of the sync wizard, lower the number of file transfers and the equality checkers (the guidance for slow backends is 4 or less). Keep "Retry the entire operation if it fails this many times" at 3 so transient failures are retried automatically.
 
 Use a Dry Run before the rerun to confirm the list of files to be copied or deleted is what you expect.
 

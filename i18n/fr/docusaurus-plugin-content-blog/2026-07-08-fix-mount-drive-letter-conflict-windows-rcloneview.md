@@ -39,7 +39,7 @@ Un bureau exécutant des lecteurs mappés depuis un NAS Synology, un client VPN 
 
 ## Comprendre comment RcloneView attribue les lettres de lecteur
 
-Chaque montage dans RcloneView possède un paramètre **Target** qui est soit Auto, soit une lettre de lecteur choisie manuellement, configurée lors de la création ou de la modification du montage. Le mode Auto laisse Windows choisir la prochaine lettre disponible, ce qui est pratique jusqu'à ce qu'une autre application — un client NAS, un VPN ou une clé USB — s'approprie cette même lettre en premier lors d'un démarrage ultérieur. Contrairement aux outils de montage uniquement, RcloneView synchronise et compare également des dossiers avec la même licence GRATUITE, donc corriger le montage ne vous coûte l'accès à aucune autre fonctionnalité pendant que vous réglez le problème.
+Chaque montage dans RcloneView possède un paramètre **Mount location** qui est soit Auto, soit une lettre de lecteur choisie manuellement, configurée lors de la création ou de la modification du montage. Le mode Auto laisse Windows choisir la prochaine lettre disponible, ce qui est pratique jusqu'à ce qu'une autre application — un client NAS, un VPN ou une clé USB — s'approprie cette même lettre en premier lors d'un démarrage ultérieur. Contrairement aux outils de montage uniquement, RcloneView synchronise et compare également des dossiers avec la même licence GRATUITE, donc corriger le montage ne vous coûte l'accès à aucune autre fonctionnalité pendant que vous réglez le problème.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="Mounting a cloud remote from the RcloneView Explorer panel toolbar" class="img-large img-center" />
 

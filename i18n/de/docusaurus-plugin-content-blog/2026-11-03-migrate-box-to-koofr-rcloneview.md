@@ -55,7 +55,7 @@ Verwenden Sie vor jeder Ausführung einen Dry Run. Er listet die Dateien auf, di
 
 ## Die Übertragung ausführen und den Fortschritt beobachten
 
-Starten Sie den Job und verfolgen Sie ihn im Tab Transferring: Fortschritt, Geschwindigkeit und Dateianzahl werden live angezeigt. Erhöhen Sie bei einer großen Bibliothek in Schritt 2 die Anzahl der Dateiübertragungen, halten Sie die Equality Checkers aber moderat, wenn eines der Backends langsam antwortet. "Retry entire sync if fails" steht standardmäßig auf 3, was bei vorübergehenden Netzwerkfehlern hilft.
+Starten Sie den Job und verfolgen Sie ihn im Tab Transferring: Fortschritt, Geschwindigkeit und Dateianzahl werden live angezeigt. Erhöhen Sie bei einer großen Bibliothek in Schritt 2 die Anzahl der Dateiübertragungen, halten Sie die Equality Checkers aber moderat, wenn eines der Backends langsam antwortet. "Retry the entire operation if it fails this many times" steht standardmäßig auf 3, was bei vorübergehenden Netzwerkfehlern hilft.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Überwachung einer Übertragung von Box zu Koofr im Tab Transferring" class="img-large img-center" />
 

@@ -53,7 +53,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 运行传输并监控
 
-启动任务，并在 Transferring 选项卡中跟踪进度，其中显示进度、速度和文件数量。在第 2 步中，对于大型归档，你可以提高文件传输数量；如果 Zoho 一侧响应较慢，请让 equality checkers 保持适中。"Retry entire sync if fails" 默认值为 3，可应对暂时性的网络错误。
+启动任务，并在 Transferring 选项卡中跟踪进度，其中显示进度、速度和文件数量。在第 2 步中，对于大型归档，你可以提高文件传输数量；如果 Zoho 一侧响应较慢，请让 equality checkers 保持适中。"Retry the entire operation if it fails this many times" 默认值为 3，可应对暂时性的网络错误。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="监控从 Zoho WorkDrive 到 Wasabi 的传输" class="img-large img-center" />
 

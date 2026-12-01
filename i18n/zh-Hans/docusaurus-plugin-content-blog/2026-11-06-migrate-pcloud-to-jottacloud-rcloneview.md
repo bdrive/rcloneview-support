@@ -54,7 +54,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 运行传输并查看进度
 
-启动任务，并在 Transferring 选项卡中跟踪进度、速度和文件数量。对于大型库，可以在第 2 步中提高文件传输数量，但如果任一后端响应较慢，请将等值检查器的数量保持在较低水平。"Retry entire sync if fails" 默认值为 3，可以应对暂时性的网络错误。
+启动任务，并在 Transferring 选项卡中跟踪进度、速度和文件数量。对于大型库，可以在第 2 步中提高文件传输数量，但如果任一后端响应较慢，请将等值检查器的数量保持在较低水平。"Retry the entire operation if it fails this many times" 默认值为 3，可以应对暂时性的网络错误。
 
 如果一次会话不够用，请将任务保存在 Job Manager 中，稍后再运行。Copy 任务只传输缺失或不同的文件，因此重复运行会从上次停止的地方继续。
 

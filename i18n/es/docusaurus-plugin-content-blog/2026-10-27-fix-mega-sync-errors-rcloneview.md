@@ -47,7 +47,7 @@ También puedes probar desde la pestaña Terminal integrada con `rclone about "m
 
 ## Reduce la concurrencia del trabajo
 
-La carga paralela elevada es un sospechoso habitual cuando un backend empieza a dar errores. Edita el trabajo y abre el paso 2, Advanced Settings. Reduce **Number of file transfers** y establece **Number of equality checkers** en 4 o menos para un backend lento. Mantén **Retry entire sync if fails** en su valor predeterminado de 3 para que los fallos transitorios tengan otra oportunidad.
+La carga paralela elevada es un sospechoso habitual cuando un backend empieza a dar errores. Edita el trabajo y abre el paso 2, Advanced Settings. Reduce **Number of file transfers** y establece **Number of equality checkers** en 4 o menos para un backend lento. Mantén **Retry the entire operation if it fails this many times** en su valor predeterminado de 3 para que los fallos transitorios tengan otra oportunidad.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Edición de la configuración avanzada de un trabajo en RcloneView" class="img-large img-center" />
 

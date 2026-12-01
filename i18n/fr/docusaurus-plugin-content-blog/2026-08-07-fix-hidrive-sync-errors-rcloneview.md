@@ -47,7 +47,7 @@ Si l'erreur apparaît dès le début d'une tâche, il s'agit généralement d'un
 
 ## Ré-authentification et ajustement du comportement de nouvelle tentative
 
-Lorsqu'une session HiDrive expire, ajouter à nouveau le distant (remote) via Remote Manager et effectuer à nouveau la connexion dans le navigateur restaure la connexion sans supprimer les configurations de tâches existantes. Une fois reconnecté, retournez à l'**étape 2 : Advanced Settings** de l'assistant de synchronisation et vérifiez que **Retry entire sync if fails** est réglé au-dessus de 1 — la valeur par défaut de 3 relance automatiquement une tâche échouée au lieu de la laisser bloquée en état d'erreur.
+Lorsqu'une session HiDrive expire, ajouter à nouveau le distant (remote) via Remote Manager et effectuer à nouveau la connexion dans le navigateur restaure la connexion sans supprimer les configurations de tâches existantes. Une fois reconnecté, retournez à l'**étape 2 : Advanced Settings** de l'assistant de synchronisation et vérifiez que **Retry the entire operation if it fails this many times** est réglé au-dessus de 1 — la valeur par défaut de 3 relance automatiquement une tâche échouée au lieu de la laisser bloquée en état d'erreur.
 
 Pour les dossiers contenant de nombreux petits fichiers, abaissez également le **Number of equality checkers** à 4 ou moins, car des backends plus lents comme HiDrive peuvent expirer lorsque RcloneView vérifie trop de fichiers simultanément. Activer la comparaison par **checksum** plutôt que de se fier uniquement à la date de modification permet aussi d'éviter les faux positifs de « fichier modifié » qui déclenchent des retéléversements inutiles.
 

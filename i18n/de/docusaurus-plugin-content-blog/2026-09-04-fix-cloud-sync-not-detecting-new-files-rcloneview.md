@@ -54,7 +54,7 @@ RcloneView bindet über 90 Anbieter ein UND synchronisiert sie aus einem einzige
 
 ## Cache-Verzögerungen im Mount-Verzeichnis ausschließen
 
-Wenn sich die "fehlenden" Dateien hinter einem eingebundenen Laufwerk statt bei direktem Remote-Zugriff befinden, ist die Einstellung Dir Cache Time in Ihrer Mount-Konfiguration meist der Übeltäter. Eine lange Verzeichnis-Cache-Zeit beschleunigt das Durchsuchen, bedeutet aber auch, dass die eingebundene Ansicht anderswo hinzugefügte Dateien erst nach Ablauf dieses Caches widerspiegelt. Senken Sie die Dir Cache Time im Mount Manager für Remotes, bei denen Aktualität wichtiger ist als reine Browsing-Geschwindigkeit, oder trennen und binden Sie manuell erneut ein, um eine sofortige Aktualisierung zu erzwingen.
+Wenn sich die "fehlenden" Dateien hinter einem eingebundenen Laufwerk statt bei direktem Remote-Zugriff befinden, ist die Einstellung Folder listing cache time in Ihrer Mount-Konfiguration meist der Übeltäter. Eine lange Verzeichnis-Cache-Zeit beschleunigt das Durchsuchen, bedeutet aber auch, dass die eingebundene Ansicht anderswo hinzugefügte Dateien erst nach Ablauf dieses Caches widerspiegelt. Senken Sie die Folder listing cache time im Mount Manager für Remotes, bei denen Aktualität wichtiger ist als reine Browsing-Geschwindigkeit, oder trennen und binden Sie manuell erneut ein, um eine sofortige Aktualisierung zu erzwingen.
 
 Führen Sie anschließend einen Dry Run des Synchronisationsauftrags aus — er listet genau auf, welche Dateien jetzt als neu erkannt werden, sodass Sie die Korrektur bestätigen können, bevor Sie eine tatsächliche Übertragung vornehmen.
 
@@ -65,7 +65,7 @@ Führen Sie anschließend einen Dry Run des Synchronisationsauftrags aus — er 
 1. **RcloneView herunterladen** von [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Erzwingen Sie ein Reload (F5) am Quell-Remote, um eine veraltete Explorer-Ansicht auszuschließen.
 3. Öffnen Sie Edit Job und prüfen Sie Filtering Settings auf ein Max File Age oder eine benutzerdefinierte Regel, die die neuen Dateien ausschließt.
-4. Senken Sie bei eingebundenen Remotes die Dir Cache Time im Mount Manager, binden Sie dann erneut ein und führen Sie den Auftrag zur Bestätigung mit Dry Run erneut aus.
+4. Senken Sie bei eingebundenen Remotes die Folder listing cache time im Mount Manager, binden Sie dann erneut ein und führen Sie den Auftrag zur Bestätigung mit Dry Run erneut aus.
 
 Die meisten "fehlende Datei"-Synchronisationsprobleme lassen sich auf eine zwischengespeicherte Liste oder eine übersehene Filterregel zurückführen und nicht auf einen echten Übertragungsfehler. Dry Run und Job History von RcloneView geben Ihnen eine schnelle Möglichkeit, zu bestätigen, dass die Korrektur funktioniert hat.
 

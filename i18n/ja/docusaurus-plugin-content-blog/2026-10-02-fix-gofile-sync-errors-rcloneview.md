@@ -55,7 +55,7 @@ Remote タブから Remote Manager を開き、Gofile リモートを編集し�
 
 ## Dry Run でアップロード失敗を切り分ける
 
-一部のファイルだけが失敗する場合は、まず Dry Run を実行します。何も変更せずにコピーまたは削除される内容を一覧表示するので、ソースと宛先が想定どおりか確認できます。そのうえで、同期ウィザードのステップ 2 でファイル転送数を減らし、「Retry entire sync if fails」は既定値の 3 のままにします。並列転送を減らすと、断続的なアップロードエラーが解消することがよくあります。
+一部のファイルだけが失敗する場合は、まず Dry Run を実行します。何も変更せずにコピーまたは削除される内容を一覧表示するので、ソースと宛先が想定どおりか確認できます。そのうえで、同期ウィザードのステップ 2 でファイル転送数を減らし、「Retry the entire operation if it fails this many times」は既定値の 3 のままにします。並列転送を減らすと、断続的なアップロードエラーが解消することがよくあります。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="RcloneView で転送設定を調整したあとに Gofile 同期ジョブを実行する様子" class="img-large img-center" />
 

@@ -44,7 +44,7 @@ L'échec le plus courant est un travail de synchronisation qui échoue sur des d
 
 ## Délais de connexion dépassés sur les instances auto-hébergées
 
-Les serveurs Seafile auto-hébergés derrière un reverse proxy, ou avec une connexion plus lente, peuvent dépasser le délai d'attente en cours de synchronisation, surtout avec un grand nombre de petits fichiers. Dans les Advanced Settings du travail de synchronisation, réduisez le nombre de transferts de fichiers et le nombre de vérificateurs d'égalité — la spécification recommande 4 vérificateurs d'égalité ou moins pour les backends plus lents — afin de réduire la charge simultanée sur le serveur. Augmenter Retry entire sync if fails au-delà de la valeur par défaut de 3 aide également les travaux à se rétablir automatiquement après des coupures réseau passagères plutôt que d'échouer complètement.
+Les serveurs Seafile auto-hébergés derrière un reverse proxy, ou avec une connexion plus lente, peuvent dépasser le délai d'attente en cours de synchronisation, surtout avec un grand nombre de petits fichiers. Dans les Advanced Settings du travail de synchronisation, réduisez le nombre de transferts de fichiers et le nombre de vérificateurs d'égalité — la spécification recommande 4 vérificateurs d'égalité ou moins pour les backends plus lents — afin de réduire la charge simultanée sur le serveur. Augmenter Retry the entire operation if it fails this many times au-delà de la valeur par défaut de 3 aide également les travaux à se rétablir automatiquement après des coupures réseau passagères plutôt que d'échouer complètement.
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Adjusting sync settings to fix Seafile connection timeouts" class="img-large img-center" />
 

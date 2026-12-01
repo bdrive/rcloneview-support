@@ -62,7 +62,7 @@ S3互換エンドポイントを使用している場合は、Access Key IDとSe
 
 Storjの分散型ネットワークでは、個々のストレージノードが一時的に利用できなくなることがあります。rcloneはアップロードを別のノードに再試行することでこれを適切に処理しますが、あるリージョンで同時に多数のノードが利用できなくなると、アップロードが繰り返し失敗することがあります。
 
-RcloneViewの同期ジョブの詳細設定で、**Retry entire sync if fails**のカウントをデフォルトの3から5以上に増やしてください。これにより、Storjのネットワークが利用不可なノードを迂回する時間的余裕が増えます。また、同時転送数を4に減らしてください。同時実行数を下げることで、Storjネットワークへの同時APIリクエスト負荷が軽減され、ネットワーク混雑が激しい時期の成功率が向上する場合があります。
+RcloneViewの同期ジョブの詳細設定で、**Retry the entire operation if it fails this many times**のカウントをデフォルトの3から5以上に増やしてください。これにより、Storjのネットワークが利用不可なノードを迂回する時間的余裕が増えます。また、同時転送数を4に減らしてください。同時実行数を下げることで、Storjネットワークへの同時APIリクエスト負荷が軽減され、ネットワーク混雑が激しい時期の成功率が向上する場合があります。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Configuring retry settings for Storj uploads in RcloneView" class="img-large img-center" />
 

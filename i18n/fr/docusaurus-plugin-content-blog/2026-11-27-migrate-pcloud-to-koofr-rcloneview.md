@@ -51,7 +51,7 @@ Avant de déplacer quoi que ce soit, faites un clic droit sur vos dossiers pClou
 
 Pour quelques dossiers, faites-les glisser du panneau pCloud vers le panneau Koofr. Un glisser entre deux distants différents effectue une **Copy**, vos originaux pCloud restent donc intacts.
 
-Pour une migration complète, créez plutôt une tâche. Cliquez sur **Sync** dans l'onglet Home, choisissez le dossier pCloud comme source et un dossier Koofr comme destination, puis donnez à la tâche un nom tel que `pcloud-to-koofr`. Dans Advanced Settings, activez **checksum** si vous voulez comparer les fichiers par hachage et taille, et laissez **Retry entire sync if fails** à sa valeur par défaut de 3 pour qu'une connexion interrompue n'arrête pas l'exécution.
+Pour une migration complète, créez plutôt une tâche. Cliquez sur **Sync** dans l'onglet Home, choisissez le dossier pCloud comme source et un dossier Koofr comme destination, puis donnez à la tâche un nom tel que `pcloud-to-koofr`. Dans Advanced Settings, activez **checksum** si vous voulez comparer les fichiers par hachage et taille, et laissez **Retry the entire operation if it fails this many times** à sa valeur par défaut de 3 pour qu'une connexion interrompue n'arrête pas l'exécution.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Transfert de cloud à cloud de pCloud vers Koofr dans RcloneView" class="img-large img-center" />
 

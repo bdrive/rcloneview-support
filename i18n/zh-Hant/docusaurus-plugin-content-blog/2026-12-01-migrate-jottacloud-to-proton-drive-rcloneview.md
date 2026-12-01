@@ -56,7 +56,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 調整並執行傳輸
 
-在 Step 2(Advanced Settings)中,如果遇到錯誤或速度變慢,可考慮降低檔案傳輸數與 equality checker 數;RcloneView 建議對較慢的後端使用 4 個或更少的 equality checker。將 **Retry entire sync if fails** 保留為預設值 3,這樣暫時性的錯誤不會使工作結束。Step 3 可讓你略過 `.tmp` 檔等雜項,或依大小限制檔案。
+在 Step 2(Advanced Settings)中,如果遇到錯誤或速度變慢,可考慮降低檔案傳輸數與 equality checker 數;RcloneView 建議對較慢的後端使用 4 個或更少的 equality checker。將 **Retry the entire operation if it fails this many times** 保留為預設值 3,這樣暫時性的錯誤不會使工作結束。Step 3 可讓你略過 `.tmp` 檔等雜項,或依大小限制檔案。
 
 執行工作並在 **Transferring** 分頁中查看進度。大型資料庫拆分為多個工作(每個最上層資料夾一個)會更容易管理,這樣每個工作完成後都能單獨檢查。
 

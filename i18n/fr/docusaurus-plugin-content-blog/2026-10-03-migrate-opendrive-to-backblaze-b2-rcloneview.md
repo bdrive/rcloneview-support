@@ -55,7 +55,7 @@ Si certains types de fichiers doivent rester sur place, l'étape 3 de l'assistan
 
 Créez une tâche avec OpenDrive comme source et votre bucket B2 comme destination. Pour une migration, une tâche Copy est le choix le plus sûr, car elle laisse la source intacte ; une tâche Sync peut supprimer des fichiers sur la destination pour les aligner sur la source. Lancez d'abord un Dry Run pour voir la liste des fichiers qui seraient copiés.
 
-À l'étape 2, conservez « Retry entire sync if fails » à sa valeur par défaut de 3 et envisagez de réduire les transferts simultanés si la source limite le débit. Lancez ensuite la tâche et suivez la progression, la vitesse et le nombre de fichiers dans l'onglet Transferring.
+À l'étape 2, conservez « Retry the entire operation if it fails this many times » à sa valeur par défaut de 3 et envisagez de réduire les transferts simultanés si la source limite le débit. Lancez ensuite la tâche et suivez la progression, la vitesse et le nombre de fichiers dans l'onglet Transferring.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Exécution de la tâche OpenDrive vers B2 dans RcloneView" class="img-large img-center" />
 

@@ -44,7 +44,7 @@ Jika job yang minggu lalu masih berjalan kini langsung gagal, kredensial yang te
 
 ## Timeout dan Transfer yang Macet
 
-Transfer yang lambat atau terputus biasanya berarti konkurensi terlalu tinggi untuk koneksi. Di Advanced Settings job, turunkan Number of file transfers dan atur Number of equality checkers menjadi 4 atau kurang, karena backend yang lebih lambat menangani lebih sedikit pemeriksaan paralel dengan lebih baik. Naikkan "Retry entire sync if fails" di atas nilai default 3 untuk job yang panjang agar gangguan jaringan sesaat pulih secara otomatis. Pantau tab Transferring untuk memastikan kecepatan menjadi stabil.
+Transfer yang lambat atau terputus biasanya berarti konkurensi terlalu tinggi untuk koneksi. Di Advanced Settings job, turunkan Number of file transfers dan atur Number of equality checkers menjadi 4 atau kurang, karena backend yang lebih lambat menangani lebih sedikit pemeriksaan paralel dengan lebih baik. Naikkan "Retry the entire operation if it fails this many times" di atas nilai default 3 untuk job yang panjang agar gangguan jaringan sesaat pulih secara otomatis. Pantau tab Transferring untuk memastikan kecepatan menjadi stabil.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Memantau transfer Mail.ru Cloud di tab Transferring" class="img-large img-center" />
 

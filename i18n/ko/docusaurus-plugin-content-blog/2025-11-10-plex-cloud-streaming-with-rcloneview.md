@@ -79,7 +79,7 @@ Plex는 로컬 경로(예: Windows의 `X:\Movies`, macOS의 `/Volumes/Cloud/Movi
 4. Plex용 캐시 설정하기
 
 - Mount 대화 상자의 고급 옵션에서 **Cache mode**를 `full`로 설정하면 Plex와의 호환성이 가장 좋습니다.
-- 필요하다면 **Cache max size**(예: 10~50GB)와 **Dir cache time**을 설정합니다.
+- 필요하다면 **Maximum cache size**(예: 10~50GB)와 **Folder listing cache time**을 설정합니다.
 - Embedded Rclone → **Global Rclone Flags**에서 `--vfs-read-ahead` 같은 전역 플래그도 조정할 수 있습니다. 참고: /support/howto/rcloneview-basic/general-settings
 
 5. 마운트하고 확인하기

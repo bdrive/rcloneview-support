@@ -60,10 +60,10 @@ Mount Manager는 각 마운트의 상태에 따라 다른 작업을 보여 줍�
 편집 대화 상자는 마운트 관련 불만의 대부분을 일으키는 옵션을 점검하기 좋은 때입니다.
 
 - **Cache mode** — off, minimal, writes(기본값), full. 큰 파일에 임의 접근이 필요한 앱은 full에서 더 잘 동작하는 경우가 많습니다.
-- **Cache max size** — 기본값은 -1(무제한). 캐시가 로컬 디스크를 채우고 있다면 한도를 설정하세요.
-- **Dir cache time** — 폴더 목록을 얼마나 오래 신뢰할지 정합니다. 새 클라우드 파일이 늦게 나타나면 값을 낮추세요.
+- **Maximum cache size** — 기본값은 -1(무제한). 캐시가 로컬 디스크를 채우고 있다면 한도를 설정하세요.
+- **Folder listing cache time** — 폴더 목록을 얼마나 오래 신뢰할지 정합니다. 새 클라우드 파일이 늦게 나타나면 값을 낮추세요.
 - **Read only** — 절대 수정되면 안 되는 아카이브 드라이브에 유용합니다.
-- **Target / Mount to local path** — Windows에서는 드라이브 문자, macOS와 Linux에서는 사용자 지정 경로입니다.
+- **Mount location** — Windows에서는 드라이브 문자, macOS와 Linux에서는 사용자 지정 경로입니다.
 - **Auto mount** — 시작 시 드라이브를 다시 마운트합니다(PLUS 라이선스).
 
 <img src="/support/images/en/blog/new-remote.png" alt="Reviewing remote and mount configuration in RcloneView" class="img-large img-center" />

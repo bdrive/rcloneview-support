@@ -53,7 +53,7 @@ Revisa también **Quit on close**. Si está activado, cerrar la ventana sale de 
 
 ## Corrige los bloqueos específicos de cada plataforma
 
-**Windows:** Si el montaje usa una letra de unidad fija que una memoria USB o un recurso compartido de red ocupó primero, el montaje no puede conectarse. Configura **Target** en Auto o elige una letra que nada más utilice.
+**Windows:** Si el montaje usa una letra de unidad fija que una memoria USB o un recurso compartido de red ocupó primero, el montaje no puede conectarse. Configura **Mount location** en Auto o elige una letra que nada más utilice.
 
 **Linux:** Montar requiere FUSE (se recomienda fuse3). Los montajes usan nfsmount de forma predeterminada, y la aplicación necesita GTK+3 y una sesión de escritorio X11 o Wayland en ejecución. RcloneView es una aplicación con interfaz gráfica y no puede iniciar montajes como un servicio systemd sin interfaz (headless).
 

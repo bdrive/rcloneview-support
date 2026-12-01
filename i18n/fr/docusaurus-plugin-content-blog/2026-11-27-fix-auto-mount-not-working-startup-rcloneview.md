@@ -53,7 +53,7 @@ Vérifiez aussi **Quit on close**. S'il est activé, fermer la fenêtre quitte l
 
 ## Résoudre les blocages propres à chaque plateforme
 
-**Windows :** si le montage utilise une lettre de lecteur fixe déjà prise par une clé USB ou un partage réseau, le montage ne peut pas s'attacher. Réglez **Target** sur Auto ou choisissez une lettre que rien d'autre n'utilise.
+**Windows :** si le montage utilise une lettre de lecteur fixe déjà prise par une clé USB ou un partage réseau, le montage ne peut pas s'attacher. Réglez **Mount location** sur Auto ou choisissez une lettre que rien d'autre n'utilise.
 
 **Linux :** le montage nécessite FUSE (fuse3 recommandé). Les montages utilisent nfsmount par défaut, et l'application a besoin de GTK+3 et d'une session de bureau X11 ou Wayland en cours d'exécution. RcloneView est une application graphique et ne peut pas lancer de montages en tant que service systemd sans interface (headless).
 

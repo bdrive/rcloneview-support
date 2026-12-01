@@ -46,11 +46,11 @@ L'essentiel est de comprendre que les tâches de synchronisation RcloneView sont
 
 Dans RcloneView, ouvrez votre tâche de synchronisation et accédez à l'étape 2 (options de transfert). Repérez les paramètres de nouvelle tentative :
 
-- **Retry entire sync if fails** : activez cette option pour relancer automatiquement la synchronisation complète si des transferts échouent. La valeur par défaut est de 3 tentatives.
+- **Retry the entire operation if it fails this many times** : activez cette option pour relancer automatiquement la synchronisation complète si des transferts échouent. La valeur par défaut est de 3 tentatives.
 - **Low level retries** : contrôle le nombre de fois qu'un transfert de fichier individuel est retenté avant d'être marqué comme échoué (par défaut : 10)
 - **Retry on failure** : garantit que les erreurs transitoires (y compris les délais d'attente réseau) déclenchent des nouvelles tentatives automatiques avec un backoff
 
-Pour les tâches de synchronisation sur des connexions instables, définir **Retry entire sync** sur 5 tout en gardant **Low level retries** à 10 offre une résilience substantielle.
+Pour les tâches de synchronisation sur des connexions instables, définir **Retry the entire operation if it fails this many times** sur 5 tout en gardant **Low level retries** à 10 offre une résilience substantielle.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Configuring retry settings in RcloneView job options" class="img-large img-center" />
 
@@ -73,7 +73,7 @@ Pour les transferts de fichiers individuels très volumineux (plusieurs Go), une
 ## Pour commencer
 
 1. **Téléchargez RcloneView** depuis [rcloneview.com](https://rcloneview.com/src/download.html).
-2. Ouvrez les paramètres de votre tâche de synchronisation et activez **Retry entire sync if fails** avec 3 à 5 tentatives.
+2. Ouvrez les paramètres de votre tâche de synchronisation et activez **Retry the entire operation if it fails this many times** avec 3 à 5 tentatives.
 3. Après une tâche interrompue par le réseau, allez dans **Job History** et utilisez **Re-run** pour reprendre.
 4. Utilisez **Dry Run** pour vérifier l'étendue du transfert restant avant la relance finale.
 

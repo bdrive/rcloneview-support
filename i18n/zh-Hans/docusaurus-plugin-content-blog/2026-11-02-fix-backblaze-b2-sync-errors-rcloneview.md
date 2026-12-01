@@ -53,7 +53,7 @@ B2 远程使用 Application Key ID 和 Application Key 进行身份验证。如�
 
 ## 调整传输与重试
 
-大型任务中的错误往往源于并发过高。在作业的 Advanced Settings 中，降低文件传输数和 equality checker 数量（对于较慢的后端，建议 checker 不超过 4 个）。将 "Retry entire sync if fails" 保持为默认值 3，使短暂的网络中断能够自行恢复。例如摄影师需要连夜同步数千个 RAW 文件时，出现错误后先降低并发是合理的第一步调整。
+大型任务中的错误往往源于并发过高。在作业的 Advanced Settings 中，降低文件传输数和 equality checker 数量（对于较慢的后端，建议 checker 不超过 4 个）。将 "Retry the entire operation if it fails this many times" 保持为默认值 3，使短暂的网络中断能够自行恢复。例如摄影师需要连夜同步数千个 RAW 文件时，出现错误后先降低并发是合理的第一步调整。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="在 RcloneView 的 Transferring 标签页中实时监控传输" class="img-large img-center" />
 

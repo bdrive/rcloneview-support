@@ -60,10 +60,10 @@ If Unmount fails because a file is still open, close the application holding it 
 The edit dialog is a good moment to review the options that cause most mount complaints:
 
 - **Cache mode** — off, minimal, writes (default), or full. Apps that need random access to large files often behave better with full.
-- **Cache max size** — defaults to -1 (unlimited). Set a limit if the cache is filling your local disk.
-- **Dir cache time** — controls how long folder listings are trusted; lower it if new cloud files appear late.
+- **Maximum cache size** — defaults to -1 (unlimited). Set a limit if the cache is filling your local disk.
+- **Folder listing cache time** — controls how long folder listings are trusted; lower it if new cloud files appear late.
 - **Read only** — useful for archive drives that should never be modified.
-- **Target / Mount to local path** — a drive letter on Windows, or a custom path on macOS and Linux.
+- **Mount location** — a drive letter on Windows, or a custom path on macOS and Linux.
 - **Auto mount** — remounts the drive at startup (PLUS license).
 
 <img src="/support/images/en/blog/new-remote.png" alt="Reviewing remote and mount configuration in RcloneView" class="img-large img-center" />

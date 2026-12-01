@@ -46,7 +46,7 @@ RcloneViewはWindows、macOS、Linuxにまたがる90以上のプロバイダー
 
 ## 組み込みプロセスを再起動する
 
-Settingsタブ > Embedded Rcloneに移動し、そこにある再起動コントロールを使用してください — RcloneView自体を終了して再度開くことなく、バンドルされたバイナリを再起動します。クラッシュ発生時に転送中だったジョブはJob HistoryでCompletedではなくErroredと表示されるため、その後確認して未完了のものを再実行してください。RcloneViewのRetry entire sync if fails設定(各ジョブのAdvanced Settingsステップにあります)は、今後の実行でこの種の中断を自動的に吸収するのに役立ちます。
+Settingsタブ > Embedded Rcloneに移動し、そこにある再起動コントロールを使用してください — RcloneView自体を終了して再度開くことなく、バンドルされたバイナリを再起動します。クラッシュ発生時に転送中だったジョブはJob HistoryでCompletedではなくErroredと表示されるため、その後確認して未完了のものを再実行してください。RcloneViewのRetry the entire operation if it fails this many times設定(各ジョブのAdvanced Settingsステップにあります)は、今後の実行でこの種の中断を自動的に吸収するのに役立ちます。
 
 再起動が失敗し続ける場合は、Settings > Embedded Rclone > Local Rclone locationでrcloneバイナリのパスを確認してください。移動、削除、またはウイルス対策ソフトによって隔離されたバイナリを指すパスは、再起動ボタンをクリックしてもプロセスの起動を妨げます。
 

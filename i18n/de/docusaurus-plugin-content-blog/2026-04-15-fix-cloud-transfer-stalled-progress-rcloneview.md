@@ -60,7 +60,7 @@ Bei anhaltenden Stillständen bei bestimmten großen Dateien zu S3-kompatiblen B
 
 ## Zukünftige Stillstände vermeiden
 
-Setzen Sie die Wiederholungsanzahl in den Job-Einstellungen (Schritt 2: Advanced Settings > **Retry entire sync if fails**) auf 3 oder höher — so lösen vorübergehende Netzwerkprobleme automatische Wiederholungsversuche aus, anstatt zu einem sofortigen Job-Fehler zu führen. Bei Übertragungen über langsame oder instabile Verbindungen (VPN, mobiler Hotspot) reduziert das Verringern der **Number of file transfers** (gleichzeitige Übertragungen) die Auslastung der Verbindung.
+Setzen Sie die Wiederholungsanzahl in den Job-Einstellungen (Schritt 2: Advanced Settings > **Retry the entire operation if it fails this many times**) auf 3 oder höher — so lösen vorübergehende Netzwerkprobleme automatische Wiederholungsversuche aus, anstatt zu einem sofortigen Job-Fehler zu führen. Bei Übertragungen über langsame oder instabile Verbindungen (VPN, mobiler Hotspot) reduziert das Verringern der **Number of file transfers** (gleichzeitige Übertragungen) die Auslastung der Verbindung.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Job history showing recovered transfers after stall resolution in RcloneView" class="img-large img-center" />
 

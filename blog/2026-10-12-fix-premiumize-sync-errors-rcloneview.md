@@ -53,7 +53,7 @@ For the exact per-file message, go to Settings > Embedded Rclone, enable rclone 
 
 ## Reduce Load and Preview the Rerun
 
-Intermittent failures often ease with fewer simultaneous transfers. In Step 2 of the sync wizard, lower the number of file transfers and set equality checkers to 4 or less. Keep "Retry entire sync if fails" at 3 so transient errors are retried.
+Intermittent failures often ease with fewer simultaneous transfers. In Step 2 of the sync wizard, lower the number of file transfers and set equality checkers to 4 or less. Keep "Retry the entire operation if it fails this many times" at 3 so transient errors are retried.
 
 Before the rerun, use Dry Run to see which files would be copied or deleted, so the retry holds no surprises.
 

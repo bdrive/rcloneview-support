@@ -54,7 +54,7 @@ RcloneView可在Windows、macOS和Linux上透過一個視窗掛載並同步90多
 
 ## 排除掛載目錄快取延遲
 
-如果「遺失」的檔案位於掛載磁碟機之後，而不是直接瀏覽遠端，那麼掛載設定中的Dir Cache Time設定通常是罪魁禍首。較長的目錄快取時間可以加快瀏覽速度，但也意味著在該快取過期之前，掛載檢視不會反映其他地方新增的檔案。對於新鮮度比原始瀏覽速度更重要的遠端，請在Mount Manager中降低Dir Cache Time，或手動卸載並重新掛載以強制立即重新整理。
+如果「遺失」的檔案位於掛載磁碟機之後，而不是直接瀏覽遠端，那麼掛載設定中的Folder listing cache time設定通常是罪魁禍首。較長的目錄快取時間可以加快瀏覽速度，但也意味著在該快取過期之前，掛載檢視不會反映其他地方新增的檔案。對於新鮮度比原始瀏覽速度更重要的遠端，請在Mount Manager中降低Folder listing cache time，或手動卸載並重新掛載以強制立即重新整理。
 
 之後在同步工作上執行Dry Run——它會準確列出現在被視為新檔案的檔案，以便你在進行實際傳輸之前確認修復效果。
 
@@ -65,7 +65,7 @@ RcloneView可在Windows、macOS和Linux上透過一個視窗掛載並同步90多
 1. 從[rcloneview.com](https://rcloneview.com/src/download.html)**下載RcloneView**。
 2. 在來源遠端上強制Reload（F5），以排除Explorer檢視過期的可能性。
 3. 開啟Edit Job，在Filtering Settings中檢查是否有排除新檔案的Max File Age或自訂規則。
-4. 對於已掛載的遠端，在Mount Manager中降低Dir Cache Time，然後重新掛載並使用Dry Run重新執行工作以確認。
+4. 對於已掛載的遠端，在Mount Manager中降低Folder listing cache time，然後重新掛載並使用Dry Run重新執行工作以確認。
 
 大多數「檔案遺失」同步問題都可以追溯到快取清單或被忽略的篩選器，而不是真正的傳輸失敗，RcloneView的Dry Run和Job History能讓你快速確認修復是否生效。
 

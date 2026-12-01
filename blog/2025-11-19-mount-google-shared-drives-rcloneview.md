@@ -85,23 +85,23 @@ These steps mirror what admins already do in the CLI but in a friendly wizard so
 1. Go to **Mount Manager** (or click the mount icon inside Remote Explorer).
 2. Select the Shared Drive remote and pick the folder you want to mount (root or subfolder).
 3. Set mount targets and options:
-   - **Target**: keep `Auto` or assign a fixed drive letter/mount path with **Mount to local path**.
+   - **Mount location**: keep `Auto` or assign a fixed drive letter/mount path.
    - **Auto mount**: enable so RcloneView remounts on launch (pair with Launch at login in Settings).
    - **Advanced options**: set **Volume name** (optional label), **Mount type** (`cmount` default), **Network drive** (Windows), **Allow other** (Linux), and **Read only** if you want to block writes.
-   - **Cache options**: choose **Cache mode** (`full` for best compatibility), set **Cache max size**, **Cache max age**, and **Dir cache time** using the nanosecond values shown in the dialog.
+   - **Cache options**: choose **Cache mode** (`full` for best compatibility), set **Maximum cache size**, **Cache retention time**, and **Folder listing cache time** using rclone duration and size values (for example `1h`, `10G`).
 
 ### Step 4 -- Launch and verify
 
 1. Click **Save & Mount**. The status chip turns green once the mount is active.
-2. In File Explorer or Finder, open the new drive. You should see the Shared Drive folders; large directories may take a moment while the directory cache fills based on your **Dir cache time** setting.
+2. In File Explorer or Finder, open the new drive. You should see the Shared Drive folders; large directories may take a moment while the directory cache fills based on your **Folder listing cache time** setting.
 3. Use Mount Manager to unmount, open the mounted folder, or edit settings.
 
 ## Performance & Access Tips
 
-- Set **Cache mode** to **Full** and size **Cache max size** generously for the smoothest editing experience.
+- Set **Cache mode** to **Full** and size **Maximum cache size** generously for the smoothest editing experience.
 - Use **Read only** for finance/legal drives to prevent accidental deletes; create a separate writable mount when needed.
-- Tune **Dir cache time** based on change frequency (shorter for active drives, longer for archives).
-- Reuse a fixed **Target** or **Mount to local path** so scripts and applications always find the same mount.
+- Tune **Folder listing cache time** based on change frequency (shorter for active drives, longer for archives).
+- Reuse a fixed **Mount location** so scripts and applications always find the same mount.
 
 ## Automate, Share, and Secure Access
 
@@ -116,7 +116,7 @@ RcloneView lets you keep Shared Drive mounts consistent across machines:
 | Symptom | Likely cause | Fix |
 | --- | --- | --- |
 | Drive disappears after sleep | OS unmounted WinFsp/macFUSE | Enable **Auto mount** and **Launch at login** so RcloneView remounts on startup. |
-| Slow file open | Cache too small or on slow disk | Increase **Cache max size** and keep **Cache mode** on Full. |
+| Slow file open | Cache too small or on slow disk | Increase **Maximum cache size** and keep **Cache mode** on Full. |
 | Permissions error on macOS | FUSE lacks Full Disk Access | Grant RcloneView and macFUSE Full Disk Access, then restart the mount (Apple menu -> System Settings -> Privacy & Security). |
 | `too many open files` | macOS ulimit default 256 | Apply the plist tuning in [/support/howto/FAQ/increase-file-handle-limit-on-macos](/howto/FAQ/increase-file-handle-limit-on-macos). |
 | Shared Drive list empty | Workspace admin disabled Drive API | Re-enable Drive API in Google Admin or ask for delegated access to the Shared Drive. |

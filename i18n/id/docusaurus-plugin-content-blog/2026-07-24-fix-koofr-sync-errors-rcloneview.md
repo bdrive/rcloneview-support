@@ -53,7 +53,7 @@ Job yang menyalin sebagian file lalu berhenti, atau menunjukkan status "Errored"
 
 **Cara memperbaikinya:**
 
-Buka Job History dan filter berdasarkan "Errored" untuk melihat persis proses mana yang gagal dan kapan. Tingkatkan jumlah "Retry entire sync if fails" di Langkah 2 wizard job — nilai default 3 menangani sebagian besar gangguan jaringan sementara secara otomatis. Jika file yang sama terus gagal, gunakan aturan filter khusus di Langkah 3 untuk mengecualikannya sementara dan pastikan sisa sinkronisasi selesai dengan bersih.
+Buka Job History dan filter berdasarkan "Errored" untuk melihat persis proses mana yang gagal dan kapan. Tingkatkan jumlah "Retry the entire operation if it fails this many times" di Langkah 2 wizard job — nilai default 3 menangani sebagian besar gangguan jaringan sementara secara otomatis. Jika file yang sama terus gagal, gunakan aturan filter khusus di Langkah 3 untuk mengecualikannya sementara dan pastikan sisa sinkronisasi selesai dengan bersih.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Adjusting retry and advanced sync settings in RcloneView" class="img-large img-center" />
 

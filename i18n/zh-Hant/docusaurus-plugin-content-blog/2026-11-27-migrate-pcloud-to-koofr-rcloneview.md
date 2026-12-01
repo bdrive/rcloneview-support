@@ -51,7 +51,7 @@ import RvCta from '@site/src/components/RvCta';
 
 如果只有少量資料夾,可直接從 pCloud 面板拖曳到 Koofr 面板。在不同遠端之間拖曳會執行 **Copy**,因此 pCloud 上的原始檔案保持不變。
 
-如果是完整遷移,請改為建立工作。在 Home 分頁中點選 **Sync**,選擇 pCloud 資料夾作為來源、Koofr 資料夾作為目的地,並為工作命名,例如 `pcloud-to-koofr`。在 Advanced Settings 中,如果想依雜湊值與大小比較檔案,請啟用 **checksum**;並將 **Retry entire sync if fails** 保持預設值 3,這樣連線中斷時執行也不會停止。
+如果是完整遷移,請改為建立工作。在 Home 分頁中點選 **Sync**,選擇 pCloud 資料夾作為來源、Koofr 資料夾作為目的地,並為工作命名,例如 `pcloud-to-koofr`。在 Advanced Settings 中,如果想依雜湊值與大小比較檔案,請啟用 **checksum**;並將 **Retry the entire operation if it fails this many times** 保持預設值 3,這樣連線中斷時執行也不會停止。
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="在 RcloneView 中從 pCloud 到 Koofr 的雲端到雲端傳輸" class="img-large img-center" />
 

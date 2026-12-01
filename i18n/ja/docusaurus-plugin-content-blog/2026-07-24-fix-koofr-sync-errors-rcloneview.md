@@ -53,7 +53,7 @@ Remote Manager を開き、Koofr リモートを選択して資格情報を再�
 
 **修正方法:**
 
-Job History を開き、「Errored」でフィルターして、どの実行がいつ失敗したかを正確に確認してください。ジョブウィザードのステップ2にある「Retry entire sync if fails」の回数を増やしてください — デフォルトの3回で、ほとんどの一時的なネットワークの不具合を自動的に処理できます。同じファイルが繰り返し失敗する場合は、ステップ3でカスタムフィルタールールを使って一時的に除外し、残りの同期が問題なく完了することを確認してください。
+Job History を開き、「Errored」でフィルターして、どの実行がいつ失敗したかを正確に確認してください。ジョブウィザードのステップ2にある「Retry the entire operation if it fails this many times」の回数を増やしてください — デフォルトの3回で、ほとんどの一時的なネットワークの不具合を自動的に処理できます。同じファイルが繰り返し失敗する場合は、ステップ3でカスタムフィルタールールを使って一時的に除外し、残りの同期が問題なく完了することを確認してください。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Adjusting retry and advanced sync settings in RcloneView" class="img-large img-center" />
 

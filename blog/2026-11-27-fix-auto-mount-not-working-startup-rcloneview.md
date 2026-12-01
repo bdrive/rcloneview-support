@@ -53,7 +53,7 @@ Also check **Quit on close**. If it is on, closing the window exits the app and 
 
 ## Fix Platform-Specific Blockers
 
-**Windows:** If the mount uses a fixed drive letter that a USB stick or network share claimed first, the mount cannot attach. Set **Target** to Auto, or pick a letter nothing else uses.
+**Windows:** If the mount uses a fixed drive letter that a USB stick or network share claimed first, the mount cannot attach. Set **Mount location** to Auto, or pick a letter nothing else uses.
 
 **Linux:** Mounting requires FUSE (fuse3 recommended). Mounts use nfsmount by default, and the app needs GTK+3 and a running X11 or Wayland desktop session. RcloneView is a GUI application and cannot start mounts as a headless systemd service.
 

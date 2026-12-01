@@ -56,7 +56,7 @@ Homeタブで**Sync**をクリックします。Step 1でJottacloudのフォル�
 
 ## 調整して転送を実行する
 
-Step 2(Advanced Settings)では、エラーや速度低下が見られる場合、ファイル転送数とequality checker数を下げることを検討してください。RcloneViewは低速なバックエンドに対してequality checkerを4以下にすることを推奨しています。一時的なエラーでジョブが終了しないよう、**Retry entire sync if fails**はデフォルトの3のままにしておきます。Step 3では`.tmp`ファイルのような不要なファイルを除外したり、サイズでファイルを制限したりできます。
+Step 2(Advanced Settings)では、エラーや速度低下が見られる場合、ファイル転送数とequality checker数を下げることを検討してください。RcloneViewは低速なバックエンドに対してequality checkerを4以下にすることを推奨しています。一時的なエラーでジョブが終了しないよう、**Retry the entire operation if it fails this many times**はデフォルトの3のままにしておきます。Step 3では`.tmp`ファイルのような不要なファイルを除外したり、サイズでファイルを制限したりできます。
 
 ジョブを実行し、**Transferring**タブで進行状況を確認します。大きなライブラリは、最上位フォルダごとに1つずつ複数のジョブに分けると、それぞれが完了した時点で個別に確認できるため管理しやすくなります。
 

@@ -60,10 +60,10 @@ Wenn Unmount fehlschlägt, weil noch eine Datei geöffnet ist, schließen Sie di
 Der Bearbeitungsdialog ist ein guter Moment, um die Optionen zu überprüfen, die die meisten Mount-Probleme verursachen:
 
 - **Cache mode** — off, minimal, writes (Standard) oder full. Anwendungen, die wahlfreien Zugriff auf große Dateien benötigen, funktionieren mit full oft besser.
-- **Cache max size** — Standard ist -1 (unbegrenzt). Legen Sie ein Limit fest, wenn der Cache Ihre lokale Festplatte füllt.
-- **Dir cache time** — steuert, wie lange Ordnerlisten als gültig gelten; verringern Sie den Wert, wenn neue Cloud-Dateien verspätet erscheinen.
+- **Maximum cache size** — Standard ist -1 (unbegrenzt). Legen Sie ein Limit fest, wenn der Cache Ihre lokale Festplatte füllt.
+- **Folder listing cache time** — steuert, wie lange Ordnerlisten als gültig gelten; verringern Sie den Wert, wenn neue Cloud-Dateien verspätet erscheinen.
 - **Read only** — nützlich für Archivlaufwerke, die niemals verändert werden sollen.
-- **Target / Mount to local path** — ein Laufwerksbuchstabe unter Windows oder ein benutzerdefinierter Pfad unter macOS und Linux.
+- **Mount location** — ein Laufwerksbuchstabe unter Windows oder ein benutzerdefinierter Pfad unter macOS und Linux.
 - **Auto mount** — bindet das Laufwerk beim Start erneut ein (PLUS-Lizenz).
 
 <img src="/support/images/en/blog/new-remote.png" alt="Reviewing remote and mount configuration in RcloneView" class="img-large img-center" />

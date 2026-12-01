@@ -53,7 +53,7 @@ premiumize.me 通过浏览器中的 OAuth 连接。如果作业在几秒内失�
 
 ## 降低负载并预览重新运行
 
-间歇性故障通常会因同时传输数减少而缓解。在同步向导的第 2 步中，降低文件传输数，并将 equality checkers 设置为 4 或更低。将 "Retry entire sync if fails" 保持为 3，以便重试临时性错误。
+间歇性故障通常会因同时传输数减少而缓解。在同步向导的第 2 步中，降低文件传输数，并将 equality checkers 设置为 4 或更低。将 "Retry the entire operation if it fails this many times" 保持为 3，以便重试临时性错误。
 
 重新运行之前，使用 Dry Run 查看哪些文件将被复制或删除，这样重试时不会出现意外。
 

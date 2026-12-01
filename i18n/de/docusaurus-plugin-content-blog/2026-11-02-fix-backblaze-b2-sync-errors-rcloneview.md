@@ -53,7 +53,7 @@ Für Details aktivieren Sie das rclone-Logging unter Settings > Embedded Rclone,
 
 ## Übertragungen und Wiederholungen anpassen
 
-Fehler bei großen Läufen entstehen oft durch zu hohe Parallelität. Verringern Sie in den Advanced Settings des Jobs die Anzahl der Dateiübertragungen und der Equality Checker (für langsame Backends werden höchstens 4 Checker empfohlen). Belassen Sie „Retry entire sync if fails“ bei seinem Standardwert 3, damit sich vorübergehende Netzwerkabbrüche von selbst erholen. Wenn ein Fotograf über Nacht Tausende RAW-Dateien synchronisiert, ist eine geringere Parallelität bei auftretenden Fehlern eine sinnvolle erste Anpassung.
+Fehler bei großen Läufen entstehen oft durch zu hohe Parallelität. Verringern Sie in den Advanced Settings des Jobs die Anzahl der Dateiübertragungen und der Equality Checker (für langsame Backends werden höchstens 4 Checker empfohlen). Belassen Sie „Retry the entire operation if it fails this many times“ bei seinem Standardwert 3, damit sich vorübergehende Netzwerkabbrüche von selbst erholen. Wenn ein Fotograf über Nacht Tausende RAW-Dateien synchronisiert, ist eine geringere Parallelität bei auftretenden Fehlern eine sinnvolle erste Anpassung.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Live-Überwachung der Übertragungen im Transferring-Tab von RcloneView" class="img-large img-center" />
 

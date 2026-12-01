@@ -53,7 +53,7 @@ Then run Dry Run. It lists every file that would be copied or deleted without ch
 
 ## Run the Transfer and Monitor It
 
-Start the job and follow it in the Transferring tab, which shows progress, speed, and file counts. In Step 2 you can raise the number of file transfers for a large archive; keep the equality checkers modest if the Zoho side responds slowly. "Retry entire sync if fails" defaults to 3, which covers transient network errors.
+Start the job and follow it in the Transferring tab, which shows progress, speed, and file counts. In Step 2 you can raise the number of file transfers for a large archive; keep the equality checkers modest if the Zoho side responds slowly. "Retry the entire operation if it fails this many times" defaults to 3, which covers transient network errors.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitoring a Zoho WorkDrive to Wasabi transfer" class="img-large img-center" />
 

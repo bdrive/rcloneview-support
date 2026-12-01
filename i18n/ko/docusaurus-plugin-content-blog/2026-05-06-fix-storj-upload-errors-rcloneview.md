@@ -62,7 +62,7 @@ S3 호환 엔드포인트를 사용 중이라면 Access Key ID와 Secret Access 
 
 Storj의 탈중앙화 네트워크 특성상 개별 스토리지 노드가 일시적으로 사용 불가능해질 수 있습니다. rclone은 업로드를 다른 노드로 재시도하여 이를 원만하게 처리하지만, 특정 지역에서 너무 많은 노드가 동시에 사용 불가능한 경우 업로드가 반복적으로 실패할 수 있습니다.
 
-RcloneView의 동기화 작업 고급 설정에서 **Retry entire sync if fails**(전체 동기화 재시도 횟수)를 기본값 3에서 5 이상으로 늘리세요. 이렇게 하면 Storj 네트워크가 사용 불가능한 노드를 우회할 시간을 더 확보할 수 있습니다. 또한 동시 전송 수를 4로 줄이세요 — 동시성을 낮추면 Storj 네트워크에 대한 동시 API 부하가 줄어들어 네트워크 혼잡이 심한 시간대에 성공률을 높일 수 있습니다.
+RcloneView의 동기화 작업 고급 설정에서 **Retry the entire operation if it fails this many times**(전체 동기화 재시도 횟수)를 기본값 3에서 5 이상으로 늘리세요. 이렇게 하면 Storj 네트워크가 사용 불가능한 노드를 우회할 시간을 더 확보할 수 있습니다. 또한 동시 전송 수를 4로 줄이세요 — 동시성을 낮추면 Storj 네트워크에 대한 동시 API 부하가 줄어들어 네트워크 혼잡이 심한 시간대에 성공률을 높일 수 있습니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Configuring retry settings for Storj uploads in RcloneView" class="img-large img-center" />
 

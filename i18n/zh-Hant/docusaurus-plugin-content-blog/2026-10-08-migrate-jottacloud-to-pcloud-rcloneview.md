@@ -54,7 +54,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 執行作業並觀察進度
 
-啟動作業,並在 Transferring 分頁中追蹤進度、速度與檔案數量。對於大型資料庫,請在第 2 步中維持適中的傳輸數量,並將「Retry entire sync if fails」維持為 3,這樣短暫的網路中斷就不會使執行終止。
+啟動作業,並在 Transferring 分頁中追蹤進度、速度與檔案數量。對於大型資料庫,請在第 2 步中維持適中的傳輸數量,並將「Retry the entire operation if it fails this many times」維持為 3,這樣短暫的網路中斷就不會使執行終止。
 
 如果打算分階段遷移,可使用篩選步驟依資料夾、檔案時間或 Image、Document 等預先定義的類型加以限制。
 

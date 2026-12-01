@@ -54,7 +54,7 @@ Untuk job yang dipicu oleh scheduler, sebar jadwalnya sepanjang hari. Alih-alih 
 
 Batas Backblaze B2 direset setiap hari pada tengah malam waktu Pasifik. Jika sebuah job gagal karena error cap exceeded, sinkronisasi RcloneView bersifat idempoten — ketika Anda menjalankan job yang sama lagi setelah reset, job tersebut akan melanjutkan dari titik terakhir, melewati file yang sudah ditransfer. Fitur Folder Compare memungkinkan Anda memverifikasi file mana yang sudah selesai sebelum kegagalan dengan membandingkan sumber dengan tujuan.
 
-Untuk lebih amannya, aktifkan **Retry entire sync if fails** pada Langkah 2 dari wizard job (atur ke 3 kali percobaan ulang), dan pastikan interval percobaan ulang cukup panjang agar batas dapat direset. Periksa tab Job History secara berkala untuk menangkap kegagalan lebih awal dan tinjau status cap sebelum menjadwalkan transfer baru.
+Untuk lebih amannya, aktifkan **Retry the entire operation if it fails this many times** pada Langkah 2 dari wizard job (atur ke 3 kali percobaan ulang), dan pastikan interval percobaan ulang cukup panjang agar batas dapat direset. Periksa tab Job History secara berkala untuk menangkap kegagalan lebih awal dan tinjau status cap sebelum menjadwalkan transfer baru.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Reviewing Backblaze B2 job failure history in RcloneView" class="img-large img-center" />
 

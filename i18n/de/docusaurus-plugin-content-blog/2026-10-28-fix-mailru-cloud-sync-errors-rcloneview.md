@@ -44,7 +44,7 @@ Wenn ein Job, der letzte Woche noch funktionierte, jetzt sofort fehlschlägt, si
 
 ## Timeouts und hängende Übertragungen
 
-Langsame oder unterbrochene Übertragungen bedeuten meist zu viel Parallelität für die Verbindung. Verringern Sie in den Advanced Settings des Jobs Number of file transfers und setzen Sie Number of equality checkers auf 4 oder weniger, da langsamere Backends mit weniger parallelen Prüfungen besser zurechtkommen. Erhöhen Sie bei langen Jobs "Retry entire sync if fails" über den Standardwert 3, damit sich kurze Netzwerkunterbrechungen automatisch erholen. Beobachten Sie den Transferring-Tab, um zu bestätigen, dass sich die Geschwindigkeit stabilisiert.
+Langsame oder unterbrochene Übertragungen bedeuten meist zu viel Parallelität für die Verbindung. Verringern Sie in den Advanced Settings des Jobs Number of file transfers und setzen Sie Number of equality checkers auf 4 oder weniger, da langsamere Backends mit weniger parallelen Prüfungen besser zurechtkommen. Erhöhen Sie bei langen Jobs "Retry the entire operation if it fails this many times" über den Standardwert 3, damit sich kurze Netzwerkunterbrechungen automatisch erholen. Beobachten Sie den Transferring-Tab, um zu bestätigen, dass sich die Geschwindigkeit stabilisiert.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Eine Mail.ru-Cloud-Übertragung im Transferring-Tab überwachen" class="img-large img-center" />
 

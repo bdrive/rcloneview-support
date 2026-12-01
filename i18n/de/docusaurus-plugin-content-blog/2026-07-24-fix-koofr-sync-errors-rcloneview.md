@@ -53,7 +53,7 @@ Ein Job, der einige Dateien kopiert und dann stoppt, oder in der Job History den
 
 **So beheben Sie es:**
 
-Öffnen Sie die Job History und filtern Sie nach "Errored", um genau zu sehen, welcher Lauf wann fehlgeschlagen ist. Erhöhen Sie in Schritt 2 des Job-Assistenten die Anzahl bei "Retry entire sync if fails" — der Standardwert 3 behebt die meisten vorübergehenden Netzwerkstörungen automatisch. Wenn dieselbe Datei weiterhin fehlschlägt, verwenden Sie in Schritt 3 eine benutzerdefinierte Filterregel, um sie vorübergehend auszuschließen, und bestätigen Sie, dass der Rest der Synchronisation sauber abgeschlossen wird.
+Öffnen Sie die Job History und filtern Sie nach "Errored", um genau zu sehen, welcher Lauf wann fehlgeschlagen ist. Erhöhen Sie in Schritt 2 des Job-Assistenten die Anzahl bei "Retry the entire operation if it fails this many times" — der Standardwert 3 behebt die meisten vorübergehenden Netzwerkstörungen automatisch. Wenn dieselbe Datei weiterhin fehlschlägt, verwenden Sie in Schritt 3 eine benutzerdefinierte Filterregel, um sie vorübergehend auszuschließen, und bestätigen Sie, dass der Rest der Synchronisation sauber abgeschlossen wird.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Adjusting retry and advanced sync settings in RcloneView" class="img-large img-center" />
 

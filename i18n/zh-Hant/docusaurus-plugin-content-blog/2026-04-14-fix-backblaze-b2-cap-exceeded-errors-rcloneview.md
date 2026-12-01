@@ -54,7 +54,7 @@ Backblaze B2 對於與 Cloudflare 對等連線的網路提供大量免費出口�
 
 Backblaze B2 的上限每天於太平洋時間午夜重設。若作業因超出上限錯誤而失敗，RcloneView 的同步具有冪等性 — 當您在重設後再次執行相同作業時，它會從先前中斷的地方繼續，並跳過已傳輸的檔案。Folder Compare 功能可讓您透過比對來源與目的地，確認失敗前已完成的檔案。
 
-為求保險，請在作業精靈第 2 步驟中啟用**「Retry entire sync if fails」**（設定為 3 次重試），並確保重試間隔足夠長，讓上限有時間重設。請定期檢查 Job History 分頁，及早發現失敗情況，並在排程新的傳輸前先檢視上限狀態。
+為求保險，請在作業精靈第 2 步驟中啟用**「Retry the entire operation if it fails this many times」**（設定為 3 次重試），並確保重試間隔足夠長，讓上限有時間重設。請定期檢查 Job History 分頁，及早發現失敗情況，並在排程新的傳輸前先檢視上限狀態。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Reviewing Backblaze B2 job failure history in RcloneView" class="img-large img-center" />
 

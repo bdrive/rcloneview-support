@@ -47,7 +47,7 @@ You can also test from the built-in Terminal tab with `rclone about "mymega:"`, 
 
 ## Reduce Concurrency in the Job
 
-Heavy parallel load is a common suspect when a backend starts erroring. Edit the job and open Step 2, Advanced Settings. Lower **Number of file transfers** and set **Number of equality checkers** to 4 or less for a slow backend. Keep **Retry entire sync if fails** at its default of 3 so transient failures get another chance.
+Heavy parallel load is a common suspect when a backend starts erroring. Edit the job and open Step 2, Advanced Settings. Lower **Number of file transfers** and set **Number of equality checkers** to 4 or less for a slow backend. Keep **Retry the entire operation if it fails this many times** at its default of 3 so transient failures get another chance.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Editing job advanced settings in RcloneView" class="img-large img-center" />
 

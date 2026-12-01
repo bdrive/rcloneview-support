@@ -62,7 +62,7 @@ Penyimpanan objek yang kompatibel dengan S3 seperti Amazon S3, Wasabi, atau Clou
 
 ## Ukur Perubahan dengan Dry Run dan Job History
 
-Ubah satu pengaturan setiap kali. Jalankan Dry Run untuk memastikan cakupan job, lalu jalankan sinkronisasi dan buka Job History, yang mencatat Time Spent, Status, dan jumlah file untuk setiap eksekusi. Membandingkan dua eksekusi dari job yang sama dengan nilai checker berbeda menunjukkan apakah perubahan itu membantu. Jika pengaturan percobaan ulang (**Retry entire sync if fails**, default 3) terus aktif, itu juga tanda bahwa backend menginginkan lebih sedikit permintaan paralel.
+Ubah satu pengaturan setiap kali. Jalankan Dry Run untuk memastikan cakupan job, lalu jalankan sinkronisasi dan buka Job History, yang mencatat Time Spent, Status, dan jumlah file untuk setiap eksekusi. Membandingkan dua eksekusi dari job yang sama dengan nilai checker berbeda menunjukkan apakah perubahan itu membantu. Jika pengaturan percobaan ulang (**Retry the entire operation if it fails this many times**, default 3) terus aktif, itu juga tanda bahwa backend menginginkan lebih sedikit permintaan paralel.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Comparing sync run durations in RcloneView Job History after changing the checker count" class="img-large img-center" />
 

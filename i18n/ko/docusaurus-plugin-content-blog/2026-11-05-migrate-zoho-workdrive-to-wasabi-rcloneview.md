@@ -53,7 +53,7 @@ Remote 탭을 열고 New Remote를 선택합니다. Zoho WorkDrive는 설정 중
 
 ## 전송 실행과 모니터링
 
-작업을 시작하고 Transferring 탭에서 진행 상황을 따라가세요. 진행률, 속도, 파일 수가 표시됩니다. 2단계에서 대용량 보관을 위해 파일 전송 수를 늘릴 수 있습니다. Zoho 쪽 응답이 느리다면 equality checker는 적당한 수준으로 유지하세요. "Retry entire sync if fails"의 기본값은 3이며 일시적인 네트워크 오류에 대응합니다.
+작업을 시작하고 Transferring 탭에서 진행 상황을 따라가세요. 진행률, 속도, 파일 수가 표시됩니다. 2단계에서 대용량 보관을 위해 파일 전송 수를 늘릴 수 있습니다. Zoho 쪽 응답이 느리다면 equality checker는 적당한 수준으로 유지하세요. "Retry the entire operation if it fails this many times"의 기본값은 3이며 일시적인 네트워크 오류에 대응합니다.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Zoho WorkDrive에서 Wasabi로의 전송 모니터링" class="img-large img-center" />
 

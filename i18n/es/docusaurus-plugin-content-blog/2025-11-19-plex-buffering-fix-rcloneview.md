@@ -36,11 +36,11 @@ El buffering de Plex tiene múltiples culpables: discos lentos, caché VFS insuf
 
 | Síntoma | Causa probable | Qué revisar en RcloneView |
 | --- | --- | --- |
-| Buffering después de 30–60 segundos | La caché no retiene el archivo completo o está en un disco lento | Detalles del montaje → Cache Mode (**Full**) y **Cache max size** suficientemente grande en SSD |
-| Buffering al saltar capítulos | Los datos en caché expiran demasiado rápido | Opciones avanzadas de montaje → **Cache max age** con una ventana más larga y **Dir cache time** (5–15 minutos) |
+| Buffering después de 30–60 segundos | La caché no retiene el archivo completo o está en un disco lento | Detalles del montaje → Cache Mode (**Full**) y **Maximum cache size** suficientemente grande en SSD |
+| Buffering al saltar capítulos | Los datos en caché expiran demasiado rápido | Opciones avanzadas de montaje → **Cache retention time** con una ventana más larga y **Folder listing cache time** (5–15 minutos) |
 | Reproduce bien en local pero falla remotamente | Cuello de botella de red/ISP | Confirma que el montaje esté en almacenamiento rápido; revisa la LAN/ISP. Usa el Mount Manager para verificar que permanece montado. |
-| Reproduce SD pero falla en 4K | Caché demasiado pequeña para archivos grandes o cambio en la ruta de montaje | Opciones avanzadas → Aumenta **Cache max size** y mantén un **Target** fijo o **Mount to local path** para Plex |
-| Los escaneos de biblioteca congelan Plex | Solicitudes repetidas de directorios | Opciones avanzadas → **Dir cache time** (p. ej., 5–15 minutos); programa los escaneos fuera de horario pico |
+| Reproduce SD pero falla en 4K | Caché demasiado pequeña para archivos grandes o cambio en la ruta de montaje | Opciones avanzadas → Aumenta **Maximum cache size** y mantén un **Mount location** fijo para Plex |
+| Los escaneos de biblioteca congelan Plex | Solicitudes repetidas de directorios | Opciones avanzadas → **Folder listing cache time** (p. ej., 5–15 minutos); programa los escaneos fuera de horario pico |
 
 Si el montaje es el cuello de botella, la solución está en RcloneView.
 
@@ -51,9 +51,9 @@ Si el montaje es el cuello de botella, la solución está en RcloneView.
 1. Agrega tu remoto en la nube (Google Drive, Dropbox, Wasabi, S3, etc.) en **Explorer → + New Remote**. ¿Necesitas un repaso? Consulta [/support/howto/remote-storage-connection-settings/add-oath-online-login](/howto/remote-storage-connection-settings/add-oath-online-login).
 2. Abre **Mount Manager → Add Mount**.
 3. Elige la carpeta remota que contiene los medios (`gdrive-media:Movies`) y define una ruta de montaje visible para Plex (letra de unidad en Windows o `/Volumes/CloudMovies` en macOS/Linux).
-4. Mantén **Target** en `Auto` a menos que Plex necesite una letra de unidad fija. Para fijarla, elige una letra (Windows) o habilita **Mount to local path** y apunta a una carpeta persistente (Linux/macOS).
+4. Mantén **Mount location** en `Auto` a menos que Plex necesite una letra de unidad fija. Para fijarla, elige una letra (Windows) o indica la ruta de una carpeta persistente (Linux/macOS).
 5. En **Advanced**, mantén **Mount type** en `cmount` para Windows; usa `nfsmount` solo si ya dependes de NFS en Linux/macOS. Marca **Network drive** en Windows para que el servicio de Plex vea el montaje. Usa **Allow other** en Linux cuando Plex se ejecute como otro usuario. Deja **Read only** desactivado si agregas archivos o subtítulos a través del montaje.
-6. En **Cache mode**, elige **Full** (lo mejor para Plex). Configura **Cache max size**, **Cache max age** y **Dir cache time** en el mismo diálogo para mantener en caché los medios grandes.
+6. En **Cache mode**, elige **Full** (lo mejor para Plex). Configura **Maximum cache size**, **Cache retention time** y **Folder listing cache time** en el mismo diálogo para mantener en caché los medios grandes.
 7. Habilita **Auto start on launch** para que los montajes vuelvan al reiniciar el servidor.
 
   <img src="/support/images/en/howto/rcloneview-basic/mount-from-remote-explorer.png" alt="mount from remote explorer" class="img-large img-center" />
@@ -67,33 +67,32 @@ Estos nombres de campo coinciden con el diálogo de Mount de RcloneView. Los val
 | --- | --- | --- |
 | Volume name | Etiqueta mostrada por el SO/administrador de archivos. | Opcional; usa un nombre claro como `Plex Cloud`. |
 | Mount type | Motor backend (`cmount` predeterminado en Windows, `nfsmount` mayormente en Linux/macOS). | Mantén `cmount` a menos que ya uses NFS; cambiarlo rara vez mejora el buffering. |
-| Target | Letra de unidad o destino de montaje asignado automáticamente. | `Auto` está bien; elige una letra/ruta fija si Plex se ejecuta como servicio. |
-| Mount to local path | Ubicación de montaje personalizada. | Úsala cuando Plex espera una ruta Unix estable (p. ej., `/mnt/plex-media`). |
+| Mount location | Letra de unidad o destino de montaje asignado automáticamente. | `Auto` está bien; elige una letra/ruta fija si Plex se ejecuta como servicio. |
 | Network drive | Marca el montaje como unidad de red en Windows. | Habilítala para que las cuentas de servicio de Plex puedan ver el montaje. |
 | Read only | Bloquea escrituras en el remoto. | Déjala desactivada para permitir descargas de subtítulos o cambios de metadatos; actívala solo para montajes de solo reproducción. |
 | Allow other | Permite que otros usuarios del SO accedan al montaje (Linux). | Actívala si Plex se ejecuta bajo un usuario distinto al tuyo. |
 | Cache mode | Comportamiento de la caché VFS: `off`, `minimal`, `writes`, `full` (predeterminado `writes`). | Usa **Full** para Plex y así mantener los archivos completos en caché y acelerar la búsqueda. |
-| Cache max size | Tamaño máximo de la caché VFS (bytes). `-1` = sin límite. | Establece un tamaño explícito (p. ej., `75000000000` para ~75 GB) para proteger el espacio del SSD. |
-| Cache max age | Cuánto tiempo permanecen válidos los datos en caché (nanosegundos). | 3600000000000 = 1h, 21600000000000 = 6h. Comienza con 6–12h para que los archivos 4K se mantengan disponibles. |
-| Dir cache time | Cuánto tiempo se mantienen en caché los listados de directorios (nanosegundos). | 300000000000 = 5m, 900000000000 = 15m. Ajusta según la frecuencia de tus escaneos (típicamente 5–15m). |
+| Maximum cache size | Tamaño máximo de la caché VFS en formato de tamaño de rclone (p. ej. `75G`). Déjalo vacío para usar el valor predeterminado de rclone (sin límite). | Establece un tamaño explícito (p. ej., `75G` para ~75 GB) para proteger el espacio del SSD. |
+| Cache retention time | Cuánto tiempo permanecen válidos los datos en caché (formato de duración de rclone, p. ej. `6h`). | `1h` = 1h, `6h` = 6h. Comienza con 6–12h para que los archivos 4K se mantengan disponibles. |
+| Folder listing cache time | Cuánto tiempo se mantienen en caché los listados de directorios (formato de duración de rclone, p. ej. `6h`). | `5m` = 5m, `15m` = 15m. Ajusta según la frecuencia de tus escaneos (típicamente 5–15m). |
 
 ## Paso 2 — Ajusta el tamaño y la vigencia de la caché VFS para Plex
 
-RcloneView expone parámetros de caché que afectan directamente la reproducción de Plex. Ingresa los valores de tiempo en **nanosegundos**.
+RcloneView expone parámetros de caché que afectan directamente la reproducción de Plex. Ingresa los valores en el formato de duración y tamaño de rclone (por ejemplo, `6h`, `15m`, `100G`).
 
 - **Cache mode**: Usa **Full** para Plex para que el archivo completo permanezca en caché y la búsqueda sea fluida. Si también escribes subtítulos/metadatos a través del montaje, Full sigue funcionando; deja **Read only** sin marcar para permitir escrituras.
-- **Cache max size**: Reserva suficiente SSD para transmisiones concurrentes (p. ej., ~75–100 GB por usuario activo en 4K). Ejemplo: `107374182400` ≈ 100 GB.
-- **Cache max age**: Mantén los medios en caché disponibles durante horas para que volver a un episodio no requiera volver a descargarlo. Ejemplo: `21600000000000` = 6 horas; `43200000000000` = 12 horas.
-- **Dir cache time**: Reduce la rotación de directorios durante los escaneos de Plex. Ejemplo: `300000000000` = 5 minutos; `900000000000` = 15 minutos. Actualiza manualmente después de agregar contenido.
-- RcloneView no expone `VFS read ahead`, `buffer-size` ni `--tpslimit`; enfócate en los campos de caché anteriores para obtener las mayores ganancias en Plex.
+- **Maximum cache size**: Reserva suficiente SSD para transmisiones concurrentes (p. ej., ~75–100 GB por usuario activo en 4K). Ejemplo: `100G` ≈ 100 GB.
+- **Cache retention time**: Mantén los medios en caché disponibles durante horas para que volver a un episodio no requiera volver a descargarlo. Ejemplo: `6h` = 6 horas; `12h` = 12 horas.
+- **Folder listing cache time**: Reduce la rotación de directorios durante los escaneos de Plex. Ejemplo: `5m` = 5 minutos; `15m` = 15 minutos. Actualiza manualmente después de agregar contenido.
+- Desde la versión 1.7, el diálogo de montaje muestra cada opción VFS de rclone como un campo (incluido `--vfs-read-ahead`); empieza por los campos de caché anteriores para obtener las mayores ganancias en Plex.
 
 ## Paso 3 — Ajusta el rendimiento de RcloneView a la demanda de Plex
 
-- Mantén un **Target fijo o Mount to local path** para que las bibliotecas de Plex nunca pierdan su ruta de montaje después de un reinicio.
+- Mantén un **Mount location fijo** para que las bibliotecas de Plex nunca pierdan su ruta de montaje después de un reinicio.
 - Usa **Auto start on launch** para que los montajes vuelvan antes de que se inicien los servicios de Plex.
 - En Windows, habilita **Network drive**; en Linux, habilita **Allow other** para que la cuenta de servicio de Plex pueda ver el montaje.
 - Vigila el estado del **Mount Manager**. Si un montaje pasa a Unmounted, vuelve a montarlo desde ahí o desde el menú de la bandeja del sistema en lugar de reconstruir las bibliotecas.
-- Para configuraciones con múltiples bibliotecas, crea montajes separados (p. ej., Movies vs. Shows) y establece **Cache max size** por montaje para evitar que una biblioteca desaloje la caché de otra.
+- Para configuraciones con múltiples bibliotecas, crea montajes separados (p. ej., Movies vs. Shows) y establece **Maximum cache size** por montaje para evitar que una biblioteca desaloje la caché de otra.
 
 ## Paso 4 — Refuerza la configuración de red y del sistema operativo
 
@@ -107,19 +106,19 @@ RcloneView expone parámetros de caché que afectan directamente la reproducció
 
 | Problema | Solución |
 | --- | --- |
-| Buffering después de un período de inactividad | Aumenta **Cache max age** (p. ej., 6–12 horas) y mantén **Cache mode** en Full para que los fragmentos en caché sigan disponibles |
-| Buffering cuando varios usuarios transmiten a la vez | Aumenta **Cache max size** para dar cabida a archivos 4K simultáneos y asegúrate de que el SSD tenga espacio libre |
-| La unidad se desmonta durante la noche | Habilita **Auto start on launch** y usa un **Target** fijo o **Mount to local path** |
+| Buffering después de un período de inactividad | Aumenta **Cache retention time** (p. ej., 6–12 horas) y mantén **Cache mode** en Full para que los fragmentos en caché sigan disponibles |
+| Buffering cuando varios usuarios transmiten a la vez | Aumenta **Maximum cache size** para dar cabida a archivos 4K simultáneos y asegúrate de que el SSD tenga espacio libre |
+| La unidad se desmonta durante la noche | Habilita **Auto start on launch** y usa un **Mount location** fijo |
 | Plex no puede ver el montaje | En Windows, revisa **Network drive** y ejecuta Plex con las mismas credenciales; en Linux, habilita **Allow other** |
-| Los escaneos de biblioteca son lentos | Aumenta **Dir cache time** a 5–15 minutos; actualiza la caché después de agregar contenido nuevo |
+| Los escaneos de biblioteca son lentos | Aumenta **Folder listing cache time** a 5–15 minutos; actualiza la caché después de agregar contenido nuevo |
 
 ## Soluciones reales de buffering
 
 1. **Coleccionistas de 4K HDR**  
    - Cache Mode: Full  
-   - Cache max size: 120 GB (SSD/NVMe)  
-   - Cache max age: 12 horas (`43200000000000` ns)  
-   - Dir cache time: 15 minutos (`900000000000` ns)  
+   - Maximum cache size: 120 GB (SSD/NVMe)  
+   - Cache retention time: 12 horas (`12h`)  
+   - Folder listing cache time: 15 minutos (`15m`)  
    Resultado: Saltos de capítulo instantáneos, buffer &lt;1s para remuxes de Dolby Vision.
 
 2. **Servidor familiar con contenido mixto 1080p/4K**  

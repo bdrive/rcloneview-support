@@ -54,7 +54,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 调整传输并监控进度
 
-Dropbox 会实施 API 速率限制，因此适中的并发文件传输数比设置得很高更可靠。将 **Retry entire sync if fails** 保持为默认值 3，使临时错误能够自行恢复。如果工作区中有大型视频或设计文件，多线程传输设置（默认 4）有助于处理单个大文件。
+Dropbox 会实施 API 速率限制，因此适中的并发文件传输数比设置得很高更可靠。将 **Retry the entire operation if it fails this many times** 保持为默认值 3，使临时错误能够自行恢复。如果工作区中有大型视频或设计文件，多线程传输设置（默认 4）有助于处理单个大文件。
 
 作业运行期间，**Transferring** 标签会显示进度、速度和文件数量。完成后，**Job History** 会记录状态、总大小和文件数 — 当经理要求提供迁移完成的证明时非常有用。
 

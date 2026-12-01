@@ -54,7 +54,7 @@ RcloneView me-mount DAN mensinkronkan 90+ penyedia dari satu jendela, di Windows
 
 ## Menyingkirkan Penundaan Cache Direktori Mount
 
-Jika file yang "hilang" berada di balik drive yang di-mount alih-alih penelusuran remote langsung, pengaturan Dir Cache Time dalam konfigurasi mount Anda biasanya menjadi penyebabnya. Waktu cache direktori yang lama mempercepat penelusuran tetapi juga berarti tampilan yang di-mount tidak akan mencerminkan file yang ditambahkan di tempat lain hingga cache tersebut kedaluwarsa. Turunkan Dir Cache Time di Mount Manager untuk remote di mana kesegaran lebih penting daripada kecepatan penelusuran mentah, atau lepas mount dan mount ulang secara manual untuk memaksa penyegaran segera.
+Jika file yang "hilang" berada di balik drive yang di-mount alih-alih penelusuran remote langsung, pengaturan Folder listing cache time dalam konfigurasi mount Anda biasanya menjadi penyebabnya. Waktu cache direktori yang lama mempercepat penelusuran tetapi juga berarti tampilan yang di-mount tidak akan mencerminkan file yang ditambahkan di tempat lain hingga cache tersebut kedaluwarsa. Turunkan Folder listing cache time di Mount Manager untuk remote di mana kesegaran lebih penting daripada kecepatan penelusuran mentah, atau lepas mount dan mount ulang secara manual untuk memaksa penyegaran segera.
 
 Jalankan Dry Run pada tugas sinkronisasi setelahnya — ini mencantumkan dengan tepat file mana yang sekarang dilihat sebagai baru, sehingga Anda dapat mengonfirmasi perbaikan sebelum melakukan transfer sebenarnya.
 
@@ -65,7 +65,7 @@ Jalankan Dry Run pada tugas sinkronisasi setelahnya — ini mencantumkan dengan 
 1. **Unduh RcloneView** dari [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Paksa Reload (F5) pada remote sumber untuk menyingkirkan kemungkinan tampilan Explorer yang usang.
 3. Buka Edit Job dan periksa Filtering Settings untuk Max File Age atau aturan kustom yang mengecualikan file baru.
-4. Untuk remote yang di-mount, turunkan Dir Cache Time di Mount Manager, lalu mount ulang dan jalankan kembali tugas dengan Dry Run untuk mengonfirmasi.
+4. Untuk remote yang di-mount, turunkan Folder listing cache time di Mount Manager, lalu mount ulang dan jalankan kembali tugas dengan Dry Run untuk mengonfirmasi.
 
 Sebagian besar masalah sinkronisasi "file hilang" berasal dari daftar yang di-cache atau filter yang terlewat, bukan kegagalan transfer yang sebenarnya, dan Dry Run serta Job History RcloneView memberi Anda cara cepat untuk mengonfirmasi bahwa perbaikan berhasil.
 

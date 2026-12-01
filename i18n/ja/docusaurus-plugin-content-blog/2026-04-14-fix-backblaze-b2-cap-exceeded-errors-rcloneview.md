@@ -54,7 +54,7 @@ Rcloneターミナル（Terminalタブ）を開き、`rclone about b2-remote:`�
 
 Backblaze B2のキャップは太平洋時間の深夜0時に毎日リセットされます。キャップ超過エラーによりジョブが失敗した場合でも、RcloneViewの同期は冪等（idempotent）です。リセット後に同じジョブを再実行すると、すでに転送済みのファイルをスキップし、中断した箇所から再開します。Folder Compare機能を使えば、送信元と送信先を比較することで、失敗前にどのファイルが完了していたかを確認できます。
 
-念のため、ジョブウィザードのStep 2で**Retry entire sync if fails**を有効にし（3回のリトライに設定）、キャップがリセットされるのに十分な間隔をリトライ間隔に設定してください。Job Historyタブを定期的に確認して失敗を早期に検知し、新しい転送をスケジュールする前にキャップの状況を確認しましょう。
+念のため、ジョブウィザードのStep 2で**Retry the entire operation if it fails this many times**を有効にし（3回のリトライに設定）、キャップがリセットされるのに十分な間隔をリトライ間隔に設定してください。Job Historyタブを定期的に確認して失敗を早期に検知し、新しい転送をスケジュールする前にキャップの状況を確認しましょう。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Reviewing Backblaze B2 job failure history in RcloneView" class="img-large img-center" />
 

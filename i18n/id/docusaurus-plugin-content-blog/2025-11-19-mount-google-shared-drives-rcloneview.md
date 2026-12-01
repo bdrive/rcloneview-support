@@ -85,23 +85,23 @@ Langkah-langkah ini mencerminkan apa yang biasa dilakukan admin di CLI, tetapi d
 1. Buka **Mount Manager** (atau klik ikon mount di dalam Remote Explorer).
 2. Pilih remote Shared Drive dan tentukan folder yang ingin di-mount (root atau subfolder).
 3. Atur target mount dan opsi:
-   - **Target**: biarkan `Auto` atau tetapkan drive letter/mount path tetap dengan **Mount to local path**.
+   - **Mount location**: biarkan `Auto` atau tetapkan drive letter/mount path tetap.
    - **Auto mount**: aktifkan agar RcloneView melakukan remount saat aplikasi dijalankan (padukan dengan Launch at login di Settings).
    - **Advanced options**: atur **Volume name** (label opsional), **Mount type** (`cmount` sebagai default), **Network drive** (Windows), **Allow other** (Linux), dan **Read only** jika ingin memblokir penulisan.
-   - **Cache options**: pilih **Cache mode** (`full` untuk kompatibilitas terbaik), atur **Cache max size**, **Cache max age**, dan **Dir cache time** menggunakan nilai nanosecond yang ditampilkan di dialog.
+   - **Cache options**: pilih **Cache mode** (`full` untuk kompatibilitas terbaik), atur **Maximum cache size**, **Cache retention time**, dan **Folder listing cache time** menggunakan format durasi dan ukuran rclone (misalnya `1h`, `10G`).
 
 ### Langkah 4 -- Jalankan dan verifikasi
 
 1. Klik **Save & Mount**. Chip status akan berubah hijau setelah mount aktif.
-2. Di File Explorer atau Finder, buka drive baru tersebut. Anda akan melihat folder-folder Shared Drive; direktori besar mungkin membutuhkan waktu sesaat saat cache direktori terisi berdasarkan pengaturan **Dir cache time** Anda.
+2. Di File Explorer atau Finder, buka drive baru tersebut. Anda akan melihat folder-folder Shared Drive; direktori besar mungkin membutuhkan waktu sesaat saat cache direktori terisi berdasarkan pengaturan **Folder listing cache time** Anda.
 3. Gunakan Mount Manager untuk unmount, membuka folder yang di-mount, atau mengedit pengaturan.
 
 ## Tips Performa & Akses
 
-- Atur **Cache mode** ke **Full** dan tentukan **Cache max size** secara longgar untuk pengalaman mengedit yang paling lancar.
+- Atur **Cache mode** ke **Full** dan tentukan **Maximum cache size** secara longgar untuk pengalaman mengedit yang paling lancar.
 - Gunakan **Read only** untuk drive finance/legal guna mencegah penghapusan tidak sengaja; buat mount terpisah yang writable jika diperlukan.
-- Sesuaikan **Dir cache time** berdasarkan frekuensi perubahan (lebih singkat untuk drive aktif, lebih lama untuk arsip).
-- Gunakan kembali **Target** atau **Mount to local path** yang tetap agar skrip dan aplikasi selalu menemukan mount yang sama.
+- Sesuaikan **Folder listing cache time** berdasarkan frekuensi perubahan (lebih singkat untuk drive aktif, lebih lama untuk arsip).
+- Gunakan kembali **Mount location** yang tetap agar skrip dan aplikasi selalu menemukan mount yang sama.
 
 ## Otomatisasi, Berbagi, dan Amankan Akses
 
@@ -116,7 +116,7 @@ RcloneView memungkinkan Anda menjaga konsistensi mount Shared Drive di berbagai 
 | Gejala | Kemungkinan penyebab | Solusi |
 | --- | --- | --- |
 | Drive menghilang setelah sleep | OS meng-unmount WinFsp/macFUSE | Aktifkan **Auto mount** dan **Launch at login** agar RcloneView melakukan remount saat startup. |
-| Membuka file lambat | Cache terlalu kecil atau berada di disk lambat | Tingkatkan **Cache max size** dan pertahankan **Cache mode** pada Full. |
+| Membuka file lambat | Cache terlalu kecil atau berada di disk lambat | Tingkatkan **Maximum cache size** dan pertahankan **Cache mode** pada Full. |
 | Error izin di macOS | FUSE tidak memiliki Full Disk Access | Berikan Full Disk Access ke RcloneView dan macFUSE, lalu restart mount (Apple menu -> System Settings -> Privacy & Security). |
 | `too many open files` | Default ulimit macOS 256 | Terapkan penyesuaian plist di [/support/howto/FAQ/increase-file-handle-limit-on-macos](/howto/FAQ/increase-file-handle-limit-on-macos). |
 | Daftar Shared Drive kosong | Admin Workspace menonaktifkan Drive API | Aktifkan kembali Drive API di Google Admin atau minta akses delegasi ke Shared Drive. |

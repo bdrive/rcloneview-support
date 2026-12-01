@@ -55,7 +55,7 @@ Für mehr Details aktivieren Sie die rclone-Protokollierung unter Settings > Emb
 
 ## Upload-Fehler mit einem Dry Run eingrenzen
 
-Wenn nur einige Dateien fehlschlagen, führen Sie zuerst einen Dry Run aus. Er listet auf, was kopiert oder gelöscht würde, ohne etwas zu ändern, sodass Sie prüfen können, ob Quelle und Ziel Ihren Erwartungen entsprechen. Verringern Sie dann in Schritt 2 des Synchronisationsassistenten die Anzahl der Dateiübertragungen und belassen Sie „Retry entire sync if fails“ beim Standardwert 3. Weniger parallele Übertragungen beheben sporadische Upload-Fehler häufig.
+Wenn nur einige Dateien fehlschlagen, führen Sie zuerst einen Dry Run aus. Er listet auf, was kopiert oder gelöscht würde, ohne etwas zu ändern, sodass Sie prüfen können, ob Quelle und Ziel Ihren Erwartungen entsprechen. Verringern Sie dann in Schritt 2 des Synchronisationsassistenten die Anzahl der Dateiübertragungen und belassen Sie „Retry the entire operation if it fails this many times“ beim Standardwert 3. Weniger parallele Übertragungen beheben sporadische Upload-Fehler häufig.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Ausführen eines Gofile-Synchronisationsjobs nach dem Anpassen der Übertragungseinstellungen in RcloneView" class="img-large img-center" />
 

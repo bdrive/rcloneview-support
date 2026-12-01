@@ -47,7 +47,7 @@ If the error appears at the very start of a job, it's typically an authorization
 
 ## Re-Authenticating and Adjusting Retry Behavior
 
-When a HiDrive session expires, re-adding the remote through Remote Manager and completing the browser login again restores the connection without deleting existing job configurations. Once reconnected, revisit **Step 2: Advanced Settings** in the sync wizard and confirm **Retry entire sync if fails** is set above 1 — the default of 3 automatically re-attempts a failed job instead of leaving it stuck in an errored state.
+When a HiDrive session expires, re-adding the remote through Remote Manager and completing the browser login again restores the connection without deleting existing job configurations. Once reconnected, revisit **Step 2: Advanced Settings** in the sync wizard and confirm **Retry the entire operation if it fails this many times** is set above 1 — the default of 3 automatically re-attempts a failed job instead of leaving it stuck in an errored state.
 
 For folders with many small files, also lower the **Number of equality checkers** to 4 or fewer, since slower backends like HiDrive can time out when RcloneView checks too many files concurrently. Enabling **checksum** comparison instead of relying on modification time alone also prevents false-positive "changed file" errors that trigger unnecessary re-uploads.
 

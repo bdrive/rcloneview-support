@@ -56,7 +56,7 @@ Sebelum menjalankan secara nyata, gunakan **Dry Run**. Fitur ini menampilkan daf
 
 ## Sesuaikan dan Jalankan Transfer
 
-Pada Step 2 (Advanced Settings), pertimbangkan untuk menurunkan jumlah transfer file dan equality checker jika Anda melihat error atau perlambatan; RcloneView menyarankan 4 equality checker atau kurang untuk backend yang lambat. Biarkan **Retry entire sync if fails** pada nilai default 3 agar error sementara tidak menghentikan job. Step 3 memungkinkan Anda melewati file yang tidak perlu seperti file `.tmp` atau membatasi file berdasarkan ukuran.
+Pada Step 2 (Advanced Settings), pertimbangkan untuk menurunkan jumlah transfer file dan equality checker jika Anda melihat error atau perlambatan; RcloneView menyarankan 4 equality checker atau kurang untuk backend yang lambat. Biarkan **Retry the entire operation if it fails this many times** pada nilai default 3 agar error sementara tidak menghentikan job. Step 3 memungkinkan Anda melewati file yang tidak perlu seperti file `.tmp` atau membatasi file berdasarkan ukuran.
 
 Jalankan job dan pantau kemajuannya di tab **Transferring**. Pustaka besar lebih mudah dikelola jika dibagi menjadi beberapa job — satu per folder tingkat atas — sehingga masing-masing selesai dan dapat diperiksa secara terpisah.
 

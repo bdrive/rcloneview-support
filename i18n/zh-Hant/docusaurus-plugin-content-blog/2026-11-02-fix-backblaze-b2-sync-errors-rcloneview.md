@@ -53,7 +53,7 @@ B2 遠端使用 Application Key ID 和 Application Key 進行驗證。如果作�
 
 ## 調整傳輸與重試
 
-大型任務中的錯誤往往源於並行過高。在作業的 Advanced Settings 中，降低檔案傳輸數和 equality checker 數量（對於較慢的後端，建議 checker 不超過 4 個）。將 "Retry entire sync if fails" 維持預設值 3，讓短暫的網路中斷能自行恢復。例如攝影師需要連夜同步數千個 RAW 檔案時，出現錯誤後先降低並行數是合理的第一步調整。
+大型任務中的錯誤往往源於並行過高。在作業的 Advanced Settings 中，降低檔案傳輸數和 equality checker 數量（對於較慢的後端，建議 checker 不超過 4 個）。將 "Retry the entire operation if it fails this many times" 維持預設值 3，讓短暫的網路中斷能自行恢復。例如攝影師需要連夜同步數千個 RAW 檔案時，出現錯誤後先降低並行數是合理的第一步調整。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="在 RcloneView 的 Transferring 分頁中即時監控傳輸" class="img-large img-center" />
 

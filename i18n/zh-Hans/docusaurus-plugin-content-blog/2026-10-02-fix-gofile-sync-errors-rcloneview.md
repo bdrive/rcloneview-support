@@ -55,7 +55,7 @@ Gofile 使用账户 API 令牌而不是浏览器登录进行身份验证,因此�
 
 ## 通过 Dry Run 定位上传失败
 
-如果只有部分文件失败,请先运行 Dry Run。它会列出将被复制或删除的内容而不做任何更改,因此您可以确认源和目标是否符合预期。然后在同步向导的第 2 步中降低文件传输数量,并将 "Retry entire sync if fails" 保持为默认值 3。减少并行传输通常能消除间歇性的上传错误。
+如果只有部分文件失败,请先运行 Dry Run。它会列出将被复制或删除的内容而不做任何更改,因此您可以确认源和目标是否符合预期。然后在同步向导的第 2 步中降低文件传输数量,并将 "Retry the entire operation if it fails this many times" 保持为默认值 3。减少并行传输通常能消除间歇性的上传错误。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="在 RcloneView 中调整传输设置后运行 Gofile 同步任务" class="img-large img-center" />
 

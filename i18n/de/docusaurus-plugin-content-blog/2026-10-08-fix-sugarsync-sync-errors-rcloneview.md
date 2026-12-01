@@ -54,7 +54,7 @@ Für die genaue Meldung pro Datei gehen Sie zu Settings > Embedded Rclone, aktiv
 
 ## Parallelität senken und den erneuten Lauf in der Vorschau prüfen
 
-Sporadische Upload-Fehler lassen oft nach, wenn weniger Dateien gleichzeitig übertragen werden. Verringern Sie in Schritt 2 des Sync-Assistenten die Anzahl der Dateiübertragungen und setzen Sie die Equality Checkers auf 4 oder weniger – das ist die Empfehlung für langsame Backends. Lassen Sie „Retry entire sync if fails“ auf 3, damit vorübergehende Fehler bis zu dreimal wiederholt werden.
+Sporadische Upload-Fehler lassen oft nach, wenn weniger Dateien gleichzeitig übertragen werden. Verringern Sie in Schritt 2 des Sync-Assistenten die Anzahl der Dateiübertragungen und setzen Sie die Equality Checkers auf 4 oder weniger – das ist die Empfehlung für langsame Backends. Lassen Sie „Retry the entire operation if it fails this many times“ auf 3, damit vorübergehende Fehler bis zu dreimal wiederholt werden.
 
 Prüfen Sie vor dem erneuten Lauf mit Dry Run, welche Dateien kopiert oder gelöscht werden, damit die Wiederholung keine Überraschungen bringt.
 

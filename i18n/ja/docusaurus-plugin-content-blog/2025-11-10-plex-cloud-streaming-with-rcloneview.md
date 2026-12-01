@@ -79,7 +79,7 @@ Text diagram
 4. Plex用にキャッシュを設定する
 
 - マウントダイアログの詳細オプションで、Plexとの互換性を最大化するために**Cache mode**を`full`に設定します。
-- 必要に応じて**Cache max size**（例：10〜50GB）と**Dir cache time**を設定します。
+- 必要に応じて**Maximum cache size**（例：10〜50GB）と**Folder listing cache time**を設定します。
 - Embedded Rclone → **Global Rclone Flags**で`--vfs-read-ahead`などのグローバルフラグも調整できます。参照: /support/howto/rcloneview-basic/general-settings
 
 5. マウントして確認する

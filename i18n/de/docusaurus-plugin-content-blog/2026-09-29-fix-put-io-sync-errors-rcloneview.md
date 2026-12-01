@@ -55,7 +55,7 @@ Für Details aktivieren Sie unter **Settings > Embedded Rclone** die Dateiprotok
 
 ## Job-Einstellungen anpassen
 
-Fehlgeschlagene Übertragungen zu entfernten Diensten sind oft hausgemacht. Verringern Sie in den Advanced Settings des Sync-Assistenten **Number of file transfers** und **Number of equality checkers**; für langsame Backends wird empfohlen, die Checkers bei 4 oder weniger zu halten. Belassen Sie **Retry entire sync if fails** beim Standardwert 3, damit sich kurze Unterbrechungen von selbst beheben. Liegt das Problem bei sehr großen Dateien, nutzen Sie den Filter für die maximale Dateigröße, um die Arbeit in einen ersten Durchgang mit kleineren Dateien und einen separaten Durchgang für den Rest aufzuteilen.
+Fehlgeschlagene Übertragungen zu entfernten Diensten sind oft hausgemacht. Verringern Sie in den Advanced Settings des Sync-Assistenten **Number of file transfers** und **Number of equality checkers**; für langsame Backends wird empfohlen, die Checkers bei 4 oder weniger zu halten. Belassen Sie **Retry the entire operation if it fails this many times** beim Standardwert 3, damit sich kurze Unterbrechungen von selbst beheben. Liegt das Problem bei sehr großen Dateien, nutzen Sie den Filter für die maximale Dateigröße, um die Arbeit in einen ersten Durchgang mit kleineren Dateien und einen separaten Durchgang für den Rest aufzuteilen.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Ausführung eines Put.io-Sync-Jobs nach angepassten Einstellungen" class="img-large img-center" />
 

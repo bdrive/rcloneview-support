@@ -55,7 +55,7 @@ Avant de lancer quoi que ce soit, utilisez Dry Run. Il liste les fichiers qui se
 
 ## Lancer le transfert et suivre la progression
 
-Démarrez la tâche et suivez-la dans l'onglet Transferring : la progression, la vitesse et le nombre de fichiers s'affichent en direct. Pour une grande bibliothèque, augmentez le nombre de transferts de fichiers à l'étape 2, mais gardez un nombre modéré d'equality checkers si l'un des backends répond lentement. "Retry entire sync if fails" vaut 3 par défaut, ce qui aide face aux erreurs réseau transitoires.
+Démarrez la tâche et suivez-la dans l'onglet Transferring : la progression, la vitesse et le nombre de fichiers s'affichent en direct. Pour une grande bibliothèque, augmentez le nombre de transferts de fichiers à l'étape 2, mais gardez un nombre modéré d'equality checkers si l'un des backends répond lentement. "Retry the entire operation if it fails this many times" vaut 3 par défaut, ce qui aide face aux erreurs réseau transitoires.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Suivi d'un transfert de Box vers Koofr dans l'onglet Transferring" class="img-large img-center" />
 

@@ -51,7 +51,7 @@ import RvCta from '@site/src/components/RvCta';
 
 폴더가 몇 개뿐이라면 pCloud 패널에서 Koofr 패널로 드래그하세요. 서로 다른 리모트 간에 드래그하면 **Copy**가 수행되므로 pCloud 원본은 그대로 유지됩니다.
 
-전체 마이그레이션에는 작업을 만드는 것이 좋습니다. Home 탭에서 **Sync**를 클릭하고, pCloud 폴더를 소스로, Koofr 폴더를 대상으로 선택한 뒤 `pcloud-to-koofr`처럼 작업 이름을 지정하세요. Advanced Settings에서 해시와 크기로 파일을 비교하려면 **checksum**을 켜고, 연결이 끊겨도 실행이 멈추지 않도록 **Retry entire sync if fails**는 기본값 3으로 두세요.
+전체 마이그레이션에는 작업을 만드는 것이 좋습니다. Home 탭에서 **Sync**를 클릭하고, pCloud 폴더를 소스로, Koofr 폴더를 대상으로 선택한 뒤 `pcloud-to-koofr`처럼 작업 이름을 지정하세요. Advanced Settings에서 해시와 크기로 파일을 비교하려면 **checksum**을 켜고, 연결이 끊겨도 실행이 멈추지 않도록 **Retry the entire operation if it fails this many times**는 기본값 3으로 두세요.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="RcloneView에서 pCloud에서 Koofr로 클라우드 간 전송" class="img-large img-center" />
 

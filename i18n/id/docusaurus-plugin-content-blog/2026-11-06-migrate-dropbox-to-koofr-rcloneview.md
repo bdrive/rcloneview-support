@@ -55,7 +55,7 @@ Jalankan Dry Run sebelum job yang sebenarnya. Dry Run menampilkan daftar file ya
 
 ## Jalankan Transfer dan Pantau Progres
 
-Mulai job dan ikuti di tab Transferring, yang menampilkan progres, kecepatan, dan jumlah file. Untuk pustaka yang besar, naikkan jumlah transfer file pada Langkah 2, tetapi pertahankan jumlah equality checker tetap sedang jika salah satu layanan merespons lambat. "Retry entire sync if fails" bernilai default 3, yang meredam error jaringan sementara.
+Mulai job dan ikuti di tab Transferring, yang menampilkan progres, kecepatan, dan jumlah file. Untuk pustaka yang besar, naikkan jumlah transfer file pada Langkah 2, tetapi pertahankan jumlah equality checker tetap sedang jika salah satu layanan merespons lambat. "Retry the entire operation if it fails this many times" bernilai default 3, yang meredam error jaringan sementara.
 
 Jika pustaka terlalu besar untuk satu sesi, simpan job di Job Manager dan jalankan lagi nanti. Job Copy hanya mentransfer file yang hilang atau berbeda, sehingga proses kedua melanjutkan dari tempat proses pertama berhenti.
 

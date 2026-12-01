@@ -79,7 +79,7 @@ Plex 扫描一个本地路径（例如 Windows 上的 `X:\Movies` 或 macOS 上�
 4. 为 Plex 配置缓存
 
 - 在挂载对话框的高级选项中，将 **Cache mode** 设置为 `full`，以获得最佳的 Plex 兼容性。
-- 可以选择设置 **Cache max size**（例如 10–50 GB）和 **Dir cache time**。
+- 可以选择设置 **Maximum cache size**（例如 10–50 GB）和 **Folder listing cache time**。
 - 您还可以在内嵌 Rclone → **Global Rclone Flags** 中调整全局参数，例如 `--vfs-read-ahead`。参见：/support/howto/rcloneview-basic/general-settings
 
 5. 挂载并验证

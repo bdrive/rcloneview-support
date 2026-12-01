@@ -54,7 +54,7 @@ Para los trabajos activados por el programador, escalónalos a lo largo del día
 
 Los límites de Backblaze B2 se reinician diariamente a medianoche, hora del Pacífico. Si un trabajo falla debido a un error de límite excedido, la sincronización de RcloneView es idempotente: cuando vuelves a ejecutar el mismo trabajo después del reinicio, se reanudará desde donde se quedó, omitiendo los archivos ya transferidos. La función Folder Compare te permite verificar qué archivos se completaron antes del fallo comparando el origen con el destino.
 
-Para mayor seguridad, activa **Retry entire sync if fails** en el paso 2 del asistente de trabajos (configúralo con 3 reintentos) y asegúrate de que el intervalo de reintento sea lo suficientemente largo como para que el límite se reinicie. Revisa la pestaña Job History regularmente para detectar fallos a tiempo y comprobar el estado del límite antes de programar nuevas transferencias.
+Para mayor seguridad, activa **Retry the entire operation if it fails this many times** en el paso 2 del asistente de trabajos (configúralo con 3 reintentos) y asegúrate de que el intervalo de reintento sea lo suficientemente largo como para que el límite se reinicie. Revisa la pestaña Job History regularmente para detectar fallos a tiempo y comprobar el estado del límite antes de programar nuevas transferencias.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Reviewing Backblaze B2 job failure history in RcloneView" class="img-large img-center" />
 
