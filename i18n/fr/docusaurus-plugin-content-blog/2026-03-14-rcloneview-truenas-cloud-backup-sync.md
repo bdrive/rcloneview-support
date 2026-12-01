@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > TrueNAS offre un stockage local ultra-fiable grâce à ZFS. Mais le stockage local seul ne constitue pas une stratégie de sauvegarde. Ajoutez RcloneView pour synchroniser les datasets de votre NAS vers le cloud avec un gestionnaire de fichiers visuel.
 
-TrueNAS (anciennement FreeNAS) est l'un des systèmes d'exploitation NAS les plus populaires, reconnu pour l'intégrité des données offerte par ZFS. Mais ZFS protège contre les pannes de disque, pas contre les incendies, les vols, les ransomwares ou les sinistres touchant l'ensemble du site. Pour une véritable protection des données, il faut des sauvegardes hors site. RcloneView ajoute une gestion cloud visuelle à votre installation TrueNAS, facilitant la synchronisation des datasets vers plus de 70 fournisseurs cloud.
+TrueNAS (anciennement FreeNAS) est l'un des systèmes d'exploitation NAS les plus populaires, reconnu pour l'intégrité des données offerte par ZFS. Mais ZFS protège contre les pannes de disque, pas contre les incendies, les vols, les ransomwares ou les sinistres touchant l'ensemble du site. Pour une véritable protection des données, il faut des sauvegardes hors site. RcloneView ajoute une gestion cloud visuelle à votre installation TrueNAS, facilitant la synchronisation des datasets vers plus de 90 fournisseurs cloud.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -42,7 +42,7 @@ TrueNAS (anciennement FreeNAS) est l'un des systèmes d'exploitation NAS les plu
 TrueNAS inclut une fonctionnalité basique de Cloud Sync Tasks, mais sa portée est limitée et son dépannage difficile. RcloneView offre :
 
 - **Navigation visuelle des fichiers** — visualisez vos fichiers TrueNAS à côté de votre stockage cloud
-- **Plus de 70 fournisseurs cloud** — bien plus que ce que TrueNAS Cloud Sync prend en charge nativement
+- **Plus de 90 fournisseurs cloud** — bien plus que ce que TrueNAS Cloud Sync prend en charge nativement
 - **Comparaison de dossiers** — vérifiez que vos sauvegardes sont complètes et exactes
 - **Planification de tâches** — planification flexible avec supervision
 - **Sauvegardes chiffrées** — remotes crypt pour un chiffrement à connaissance nulle

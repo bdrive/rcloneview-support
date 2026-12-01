@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > OpenMediaVault(OMV)는 저렴한 하드웨어에서도 강력한 NAS를 구축할 수 있게 해줍니다. 하지만 로컬 스토리지만으로는 안전하지 않습니다. RcloneView를 추가해 NAS 데이터를 클라우드로 전송하고 재해 복구에 대비하세요.
 
-OpenMediaVault는 DIY 빌더들이 즐겨 찾는 NAS OS입니다 — 오래된 PC, 라즈베리 파이, 또는 전용 하드웨어에서 실행할 수 있습니다. RAID, SMB/NFS 공유, 웹 인터페이스를 제공하지만, 클라우드 백업 기능은 없습니다. RcloneView가 데스크톱에서 이 공백을 메워줍니다. OMV 공유 폴더에 연결해 70개 이상의 클라우드 제공업체와 동기화합니다.
+OpenMediaVault는 DIY 빌더들이 즐겨 찾는 NAS OS입니다 — 오래된 PC, 라즈베리 파이, 또는 전용 하드웨어에서 실행할 수 있습니다. RAID, SMB/NFS 공유, 웹 인터페이스를 제공하지만, 클라우드 백업 기능은 없습니다. RcloneView가 데스크톱에서 이 공백을 메워줍니다. OMV 공유 폴더에 연결해 90개 이상의 클라우드 제공업체와 동기화합니다.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -41,7 +41,7 @@ OpenMediaVault는 DIY 빌더들이 즐겨 찾는 NAS OS입니다 — 오래된 P
 
 OMV의 내장 기능은 로컬 스토리지를 잘 처리하지만, 클라우드 통합은 제한적입니다. RcloneView는 다음을 추가합니다.
 
-- **70개 이상의 클라우드 제공업체** — Google Drive, S3, B2, Wasabi 등
+- **90개 이상의 클라우드 제공업체** — Google Drive, S3, B2, Wasabi 등
 - **시각적 파일 관리** — NAS와 클라우드 스토리지를 나란히 탐색
 - **예약 백업** — 자동화된 오프사이트 보호
 - **검증** — Folder Comparison으로 백업 무결성 확인

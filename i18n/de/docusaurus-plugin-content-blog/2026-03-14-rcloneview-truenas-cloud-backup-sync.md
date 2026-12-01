@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > TrueNAS bietet mit ZFS absolut zuverlässigen lokalen Speicher. Aber lokaler Speicher allein ist keine Backup-Strategie. Mit RcloneView synchronisieren Sie Ihre NAS-Datasets über einen visuellen Dateimanager in die Cloud.
 
-TrueNAS (früher FreeNAS) ist eines der beliebtesten NAS-Betriebssysteme und wird wegen seiner durch ZFS gewährleisteten Datenintegrität geschätzt. Doch ZFS schützt vor Laufwerksausfällen, nicht vor Bränden, Diebstahl, Ransomware oder Katastrophen, die den gesamten Standort betreffen. Für echten Datenschutz benötigen Sie Offsite-Backups. RcloneView ergänzt Ihr TrueNAS-Setup um eine visuelle Cloud-Verwaltung und macht es einfach, Datasets mit über 70 Cloud-Anbietern zu synchronisieren.
+TrueNAS (früher FreeNAS) ist eines der beliebtesten NAS-Betriebssysteme und wird wegen seiner durch ZFS gewährleisteten Datenintegrität geschätzt. Doch ZFS schützt vor Laufwerksausfällen, nicht vor Bränden, Diebstahl, Ransomware oder Katastrophen, die den gesamten Standort betreffen. Für echten Datenschutz benötigen Sie Offsite-Backups. RcloneView ergänzt Ihr TrueNAS-Setup um eine visuelle Cloud-Verwaltung und macht es einfach, Datasets mit über 90 Cloud-Anbietern zu synchronisieren.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -42,7 +42,7 @@ TrueNAS (früher FreeNAS) ist eines der beliebtesten NAS-Betriebssysteme und wir
 TrueNAS enthält eine grundlegende Cloud-Sync-Task-Funktion, die jedoch im Umfang begrenzt und schwer zu debuggen ist. RcloneView bietet:
 
 - **Visuelles Datei-Browsing** — sehen Sie Ihre TrueNAS-Dateien neben Ihrem Cloud-Speicher
-- **70+ Cloud-Anbieter** — weit mehr, als TrueNAS Cloud Sync nativ unterstützt
+- **90+ Cloud-Anbieter** — weit mehr, als TrueNAS Cloud Sync nativ unterstützt
 - **Ordnervergleich** — überprüfen Sie, ob Backups vollständig und korrekt sind
 - **Job-Planung** — flexible Zeitplanung mit Überwachung
 - **Verschlüsselte Backups** — Crypt-Remotes für Zero-Knowledge-Verschlüsselung

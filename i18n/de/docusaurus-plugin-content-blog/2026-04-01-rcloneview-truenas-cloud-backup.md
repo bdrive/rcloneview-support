@@ -114,7 +114,7 @@ Nutze RcloneView, um dasselbe TrueNAS-Dataset gleichzeitig auf zwei Cloud-Anbiet
 
 | Funktion | TrueNAS Cloud Sync | RcloneView |
 |---------|-------------------|-----------|
-| Anbieterunterstützung | ~20 Anbieter | 70+ Anbieter |
+| Anbieterunterstützung | ~20 Anbieter | 90+ Anbieter |
 | Crypt-/Verschlüsselungsebene | ✗ | ✓ |
 | Bisync (bidirektional) | ✗ | ✓ |
 | Filterregeln | Eingeschränkt | Vollständige rclone-Filterunterstützung |

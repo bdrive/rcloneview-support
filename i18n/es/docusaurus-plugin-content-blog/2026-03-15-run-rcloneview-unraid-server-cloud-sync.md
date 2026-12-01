@@ -42,7 +42,7 @@ Unraid es una de las plataformas de servidor doméstico y de pequeña empresa m�
 Las Community Apps de Unraid incluyen complementos básicos de rclone, pero a menudo son solo de línea de comandos o de alcance limitado. RcloneView proporciona:
 
 - **Explorador de archivos visual** — ve tus recursos compartidos de Unraid junto al almacenamiento en la nube
-- **Más de 70 proveedores de nube** — conéctate a cualquier nube desde tu servidor Unraid
+- **Más de 90 proveedores de nube** — conéctate a cualquier nube desde tu servidor Unraid
 - **Copias de seguridad programadas** — automatiza la protección externa
 - **Comparación de carpetas** — verifica la integridad de las copias de seguridad
 - **Copias de seguridad cifradas** — los remotos crypt mantienen los datos privados
@@ -78,7 +78,7 @@ La paridad protege los datos locales. Usa la Comparación de carpetas para verif
 
 ### Cifrar datos sensibles
 
-Usa remotos crypt para cifrar las copias de seguridad antes de que salgan de tu servidor. Tu proveedor de nube nunca ve datos sin cifrar.
+Usa remotos crypt para cifrar las copias de seguridad antes de subirlas a la nube. Tu proveedor de nube nunca ve datos sin cifrar.
 
 ### Estrategia de copia de seguridad multi-nube
 

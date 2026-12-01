@@ -42,7 +42,7 @@ Unraid ist eine der beliebtesten Serverplattformen für Zuhause und kleine Unter
 Die Community Apps von Unraid enthalten grundlegende rclone-Plugins, die jedoch oft nur über die Kommandozeile bedienbar oder in ihrem Funktionsumfang eingeschränkt sind. RcloneView bietet:
 
 - **Visueller Dateibrowser** — sehen Sie Ihre Unraid-Freigaben neben dem Cloud-Speicher
-- **70+ Cloud-Anbieter** — verbinden Sie sich von Ihrem Unraid-Server aus mit jeder Cloud
+- **90+ Cloud-Anbieter** — verbinden Sie sich von Ihrem Unraid-Server aus mit jeder Cloud
 - **Geplante Backups** — automatisieren Sie den Offsite-Schutz
 - **Ordnervergleich** — überprüfen Sie die Integrität Ihrer Backups
 - **Verschlüsselte Backups** — Crypt-Remotes halten Ihre Daten privat
@@ -78,7 +78,7 @@ Parity schützt lokale Daten. Verwenden Sie den Ordnervergleich, um Cloud-Backup
 
 ### Sensible Daten verschlüsseln
 
-Verwenden Sie Crypt-Remotes, um Backups zu verschlüsseln, bevor sie Ihren Server verlassen. Ihr Cloud-Anbieter sieht niemals unverschlüsselte Daten.
+Verwenden Sie Crypt-Remotes, um Backups zu verschlüsseln, bevor sie in die Cloud hochgeladen werden. Ihr Cloud-Anbieter sieht niemals unverschlüsselte Daten.
 
 ### Multi-Cloud-Backup-Strategie
 

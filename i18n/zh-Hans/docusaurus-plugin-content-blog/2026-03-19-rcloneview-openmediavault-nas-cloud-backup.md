@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > OpenMediaVault (OMV) 让你能用预算有限的硬件搭建出强大的 NAS。但仅靠本地存储并不安全。添加 RcloneView，将你的 NAS 数据推送到云端，实现灾难恢复。
 
-OpenMediaVault 是 DIY 用户首选的 NAS 操作系统——可以运行在旧 PC、树莓派或专用硬件上。它提供 RAID、SMB/NFS 共享和网页界面。但它没有提供云备份功能。RcloneView 从你的桌面电脑填补了这一空白：它连接到你的 OMV 共享文件夹，并将其同步到 70 多个云服务提供商。
+OpenMediaVault 是 DIY 用户首选的 NAS 操作系统——可以运行在旧 PC、树莓派或专用硬件上。它提供 RAID、SMB/NFS 共享和网页界面。但它没有提供云备份功能。RcloneView 从你的桌面电脑填补了这一空白：它连接到你的 OMV 共享文件夹，并将其同步到 90 多个云服务提供商。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -41,7 +41,7 @@ OpenMediaVault 是 DIY 用户首选的 NAS 操作系统——可以运行在旧 
 
 OMV 内置的功能能很好地处理本地存储，但云端集成有限。RcloneView 增加了以下功能：
 
-- **70 多个云服务提供商** — Google Drive、S3、B2、Wasabi 等
+- **90 多个云服务提供商** — Google Drive、S3、B2、Wasabi 等
 - **可视化文件管理** — 同时浏览 NAS 和云存储
 - **计划备份** — 自动化异地保护
 - **验证** — 文件夹比较可确认备份完整性

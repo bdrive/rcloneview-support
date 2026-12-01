@@ -42,7 +42,7 @@ Unraid adalah salah satu platform server rumah dan bisnis kecil yang paling popu
 Community Apps Unraid mencakup plugin rclone dasar, tetapi seringkali hanya berbasis CLI atau terbatas cakupannya. RcloneView menyediakan:
 
 - **File browser visual** — lihat share Unraid Anda berdampingan dengan penyimpanan cloud
-- **70+ penyedia cloud** — hubungkan ke cloud apa pun dari server Unraid Anda
+- **90+ penyedia cloud** — hubungkan ke cloud apa pun dari server Unraid Anda
 - **Pencadangan terjadwal** — otomatiskan perlindungan offsite
 - **Perbandingan Folder** — verifikasi integritas pencadangan
 - **Pencadangan terenkripsi** — remote crypt menjaga privasi data
@@ -78,7 +78,7 @@ Parity melindungi data lokal. Gunakan Perbandingan Folder untuk memverifikasi pe
 
 ### Enkripsi data sensitif
 
-Gunakan remote crypt untuk mengenkripsi pencadangan sebelum meninggalkan server Anda. Penyedia cloud Anda tidak akan pernah melihat data yang tidak terenkripsi.
+Gunakan remote crypt untuk mengenkripsi pencadangan sebelum diunggah ke cloud. Penyedia cloud Anda tidak akan pernah melihat data yang tidak terenkripsi.
 
 ### Strategi pencadangan multi-cloud
 

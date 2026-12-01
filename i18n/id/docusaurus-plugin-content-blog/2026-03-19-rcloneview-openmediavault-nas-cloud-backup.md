@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > OpenMediaVault (OMV) memberi Anda NAS yang tangguh dengan perangkat keras hemat biaya. Namun penyimpanan lokal saja tidak cukup aman. Tambahkan RcloneView untuk mendorong data NAS Anda ke cloud demi pemulihan bencana.
 
-OpenMediaVault adalah OS NAS pilihan utama bagi para pembangun DIY — jalankan di PC lama, Raspberry Pi, atau perangkat keras khusus. OMV menyediakan RAID, berbagi SMB/NFS, dan antarmuka web. Yang tidak disediakannya adalah pencadangan cloud. RcloneView mengisi kekosongan itu dari desktop Anda, terhubung ke share OMV dan menyinkronkannya ke lebih dari 70 penyedia cloud.
+OpenMediaVault adalah OS NAS pilihan utama bagi para pembangun DIY — jalankan di PC lama, Raspberry Pi, atau perangkat keras khusus. OMV menyediakan RAID, berbagi SMB/NFS, dan antarmuka web. Yang tidak disediakannya adalah pencadangan cloud. RcloneView mengisi kekosongan itu dari desktop Anda, terhubung ke share OMV dan menyinkronkannya ke lebih dari 90 penyedia cloud.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -41,7 +41,7 @@ OpenMediaVault adalah OS NAS pilihan utama bagi para pembangun DIY — jalankan 
 
 Fitur bawaan OMV menangani penyimpanan lokal dengan baik, tetapi integrasi cloud-nya terbatas. RcloneView menambahkan:
 
-- **70+ penyedia cloud** — Google Drive, S3, B2, Wasabi, dan lainnya
+- **90+ penyedia cloud** — Google Drive, S3, B2, Wasabi, dan lainnya
 - **Manajemen file visual** — jelajahi NAS berdampingan dengan penyimpanan cloud
 - **Pencadangan terjadwal** — perlindungan offsite otomatis
 - **Verifikasi** — Folder Comparison memastikan integritas pencadangan

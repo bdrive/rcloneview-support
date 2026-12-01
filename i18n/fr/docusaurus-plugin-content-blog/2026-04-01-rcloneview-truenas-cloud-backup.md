@@ -114,7 +114,7 @@ Utilisez RcloneView pour sauvegarder le même dataset TrueNAS vers deux fourniss
 
 | Fonctionnalité | TrueNAS Cloud Sync | RcloneView |
 |---------|-------------------|-----------|
-| Support des fournisseurs | ~20 fournisseurs | 70+ fournisseurs |
+| Support des fournisseurs | ~20 fournisseurs | 90+ fournisseurs |
 | Couche Crypt/chiffrement | ✗ | ✓ |
 | Bisync (bidirectionnel) | ✗ | ✓ |
 | Règles de filtrage | Limitées | Support complet des filtres rclone |

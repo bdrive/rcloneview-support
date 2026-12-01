@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > TrueNAS 借助 ZFS 提供坚如磐石的本地存储。但仅有本地存储并不能构成完整的备份策略。搭配 RcloneView，即可通过可视化文件管理器将您的 NAS 数据集同步到云端。
 
-TrueNAS(原 FreeNAS)是最受欢迎的 NAS 操作系统之一，凭借 ZFS 驱动的数据完整性广受信赖。但 ZFS 只能防范硬盘故障，无法应对火灾、盗窃、勒索软件或整站级灾难。要实现真正的数据保护，您需要异地备份。RcloneView 为您的 TrueNAS 环境增加了可视化云管理能力，让数据集轻松同步到 70 多个云存储提供商。
+TrueNAS(原 FreeNAS)是最受欢迎的 NAS 操作系统之一，凭借 ZFS 驱动的数据完整性广受信赖。但 ZFS 只能防范硬盘故障，无法应对火灾、盗窃、勒索软件或整站级灾难。要实现真正的数据保护，您需要异地备份。RcloneView 为您的 TrueNAS 环境增加了可视化云管理能力，让数据集轻松同步到 90 多个云存储提供商。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -42,7 +42,7 @@ TrueNAS(原 FreeNAS)是最受欢迎的 NAS 操作系统之一，凭借 ZFS 驱�
 TrueNAS 内置了基础的 Cloud Sync Tasks 功能，但其覆盖范围有限且难以排查问题。RcloneView 则提供：
 
 - **可视化文件浏览** —— 在同一界面并排查看 TrueNAS 文件与云存储文件
-- **70+ 云存储提供商** —— 远超 TrueNAS Cloud Sync 原生支持的范围
+- **90+ 云存储提供商** —— 远超 TrueNAS Cloud Sync 原生支持的范围
 - **文件夹对比** —— 验证备份是否完整、准确
 - **任务调度** —— 灵活的调度与监控功能
 - **加密备份** —— 使用 crypt 远程实现零知识加密

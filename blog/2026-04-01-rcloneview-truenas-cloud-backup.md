@@ -114,7 +114,7 @@ Use RcloneView to back up the same TrueNAS dataset to two cloud providers simult
 
 | Feature | TrueNAS Cloud Sync | RcloneView |
 |---------|-------------------|-----------|
-| Provider support | ~20 providers | 70+ providers |
+| Provider support | ~20 providers | 90+ providers |
 | Crypt/encryption layer | ✗ | ✓ |
 | Bisync (two-way) | ✗ | ✓ |
 | Filter rules | Limited | Full rclone filter support |

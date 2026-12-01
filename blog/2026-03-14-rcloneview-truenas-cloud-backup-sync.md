@@ -31,7 +31,7 @@ import RvCta from '../src/components/RvCta';
 
 > TrueNAS gives you rock-solid local storage with ZFS. But local storage alone isn't a backup strategy. Add RcloneView to sync your NAS datasets to the cloud with a visual file manager.
 
-TrueNAS (formerly FreeNAS) is one of the most popular NAS operating systems, trusted for its ZFS-powered data integrity. But ZFS protects against drive failures, not against fires, theft, ransomware, or site-wide disasters. For true data protection, you need offsite backups. RcloneView adds visual cloud management to your TrueNAS setup, making it easy to sync datasets to any of 70+ cloud providers.
+TrueNAS (formerly FreeNAS) is one of the most popular NAS operating systems, trusted for its ZFS-powered data integrity. But ZFS protects against drive failures, not against fires, theft, ransomware, or site-wide disasters. For true data protection, you need offsite backups. RcloneView adds visual cloud management to your TrueNAS setup, making it easy to sync datasets to any of 90+ cloud providers.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -42,7 +42,7 @@ TrueNAS (formerly FreeNAS) is one of the most popular NAS operating systems, tru
 TrueNAS includes a basic Cloud Sync Tasks feature, but it's limited in scope and difficult to troubleshoot. RcloneView provides:
 
 - **Visual file browsing** — see your TrueNAS files next to your cloud storage
-- **70+ cloud providers** — far more than TrueNAS Cloud Sync supports natively
+- **90+ cloud providers** — far more than TrueNAS Cloud Sync supports natively
 - **Folder comparison** — verify backups are complete and accurate
 - **Job scheduling** — flexible scheduling with monitoring
 - **Encrypted backups** — crypt remotes for zero-knowledge encryption

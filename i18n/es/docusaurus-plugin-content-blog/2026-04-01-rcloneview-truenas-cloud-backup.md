@@ -114,7 +114,7 @@ Usa RcloneView para hacer copia de seguridad del mismo dataset de TrueNAS en dos
 
 | Función | TrueNAS Cloud Sync | RcloneView |
 |---------|-------------------|-----------|
-| Soporte de proveedores | ~20 proveedores | Más de 70 proveedores |
+| Soporte de proveedores | ~20 proveedores | Más de 90 proveedores |
 | Capa Crypt/cifrado | ✗ | ✓ |
 | Bisync (bidireccional) | ✗ | ✓ |
 | Reglas de filtro | Limitadas | Soporte completo de filtros de rclone |

@@ -114,7 +114,7 @@ Gunakan RcloneView untuk mencadangkan dataset TrueNAS yang sama ke dua provider 
 
 | Fitur | TrueNAS Cloud Sync | RcloneView |
 |---------|-------------------|-----------|
-| Dukungan provider | ~20 provider | 70+ provider |
+| Dukungan provider | ~20 provider | 90+ provider |
 | Lapisan Crypt/enkripsi | ✗ | ✓ |
 | Bisync (dua arah) | ✗ | ✓ |
 | Aturan filter | Terbatas | Dukungan filter rclone penuh |

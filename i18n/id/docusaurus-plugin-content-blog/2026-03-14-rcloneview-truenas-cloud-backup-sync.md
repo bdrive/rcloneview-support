@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > TrueNAS memberikan penyimpanan lokal yang sangat andal dengan ZFS. Namun penyimpanan lokal saja bukanlah strategi pencadangan. Tambahkan RcloneView untuk menyinkronkan dataset NAS Anda ke cloud dengan pengelola file visual.
 
-TrueNAS (sebelumnya FreeNAS) adalah salah satu sistem operasi NAS paling populer, dipercaya karena integritas datanya yang didukung ZFS. Namun ZFS hanya melindungi dari kegagalan drive, bukan dari kebakaran, pencurian, ransomware, atau bencana yang melanda seluruh lokasi. Untuk perlindungan data yang sesungguhnya, Anda memerlukan pencadangan offsite. RcloneView menambahkan pengelolaan cloud visual ke setup TrueNAS Anda, membuatnya mudah untuk menyinkronkan dataset ke lebih dari 70 penyedia cloud.
+TrueNAS (sebelumnya FreeNAS) adalah salah satu sistem operasi NAS paling populer, dipercaya karena integritas datanya yang didukung ZFS. Namun ZFS hanya melindungi dari kegagalan drive, bukan dari kebakaran, pencurian, ransomware, atau bencana yang melanda seluruh lokasi. Untuk perlindungan data yang sesungguhnya, Anda memerlukan pencadangan offsite. RcloneView menambahkan pengelolaan cloud visual ke setup TrueNAS Anda, membuatnya mudah untuk menyinkronkan dataset ke lebih dari 90 penyedia cloud.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -42,7 +42,7 @@ TrueNAS (sebelumnya FreeNAS) adalah salah satu sistem operasi NAS paling populer
 TrueNAS menyertakan fitur Cloud Sync Tasks dasar, tetapi cakupannya terbatas dan sulit untuk di-troubleshoot. RcloneView menyediakan:
 
 - **Penjelajahan file visual** — lihat file TrueNAS Anda berdampingan dengan penyimpanan cloud
-- **70+ penyedia cloud** — jauh lebih banyak daripada yang didukung TrueNAS Cloud Sync secara native
+- **90+ penyedia cloud** — jauh lebih banyak daripada yang didukung TrueNAS Cloud Sync secara native
 - **Perbandingan folder** — verifikasi bahwa pencadangan lengkap dan akurat
 - **Penjadwalan tugas** — penjadwalan fleksibel dengan pemantauan
 - **Pencadangan terenkripsi** — remote crypt untuk enkripsi zero-knowledge

@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-alpine-linux-cloud-sync
-title: "Installer et exécuter RcloneView sur Alpine Linux pour une synchronisation cloud légère"
+title: "Utiliser RcloneView avec Alpine Linux pour une synchronisation cloud légère"
 authors:
   - tayson
-description: "Alpine Linux est la distribution de référence pour les conteneurs minimalistes et les serveurs légers. Découvrez comment installer RcloneView sur Alpine pour une synchronisation et une sauvegarde efficaces de vos fichiers cloud."
+description: "Alpine Linux est la distribution de référence pour les conteneurs minimalistes et les serveurs légers. Découvrez comment exécuter rclone sur Alpine et le piloter depuis RcloneView, et ce qu'il faut savoir avant d'essayer l'application de bureau sur Alpine."
 keywords:
   - rcloneview alpine linux
   - alpine linux cloud sync
@@ -29,11 +29,11 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# Installer et exécuter RcloneView sur Alpine Linux pour une synchronisation cloud légère
+# Utiliser RcloneView avec Alpine Linux pour une synchronisation cloud légère
 
-> Alpine Linux est conçu pour la sécurité et la simplicité — une installation de base de moins de 10 Mo. Exécuter RcloneView sur Alpine vous offre un puissant gestionnaire de fichiers multi-cloud sur la fondation la plus légère possible.
+> Alpine Linux est conçu pour la sécurité et la simplicité — une installation de base de moins de 10 Mo. La façon la plus fiable de l'associer à RcloneView est d'exécuter rclone sur Alpine et de le piloter depuis l'application de bureau RcloneView.
 
-Alpine Linux est devenu l'image de base par défaut pour les conteneurs Docker et un choix populaire pour les serveurs légers, les appareils en périphérie de réseau et les systèmes embarqués. Sa libc musl et son environnement utilisateur BusyBox maintiennent une empreinte minuscule, tandis que sa conception axée sur la sécurité (héritage PaX, grsecurity) séduit les équipes d'infrastructure. Que vous exécutiez Alpine comme image de base pour un conteneur, une VM ou sur du matériel physique, RcloneView vous offre un gestionnaire de fichiers multi-cloud graphique sans alourdir votre système. Ce guide couvre l'installation native sur un Alpine avec bureau, l'exécution de rclone dans Docker sur un hôte Alpine headless auquel RcloneView se connecte, et des astuces pour exécuter RcloneView efficacement sur du matériel minimal.
+Alpine Linux est devenu l'image de base par défaut pour les conteneurs Docker et un choix populaire pour les serveurs légers, les appareils en périphérie de réseau et les systèmes embarqués. Sa libc musl et son environnement utilisateur BusyBox maintiennent une empreinte minuscule, tandis que sa conception axée sur la sécurité (héritage PaX, grsecurity) séduit les équipes d'infrastructure. Que vous exécutiez Alpine comme image de base pour un conteneur, une VM ou sur du matériel physique, vous pouvez gérer son stockage cloud depuis le gestionnaire de fichiers graphique de RcloneView sans ajouter d'interface graphique à l'hôte Alpine. Ce guide couvre l'installation native sur un Alpine avec bureau, l'exécution de rclone dans Docker sur un hôte Alpine headless auquel RcloneView se connecte, et des astuces pour exécuter RcloneView efficacement sur du matériel minimal.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -45,53 +45,44 @@ Les avantages d'Alpine pour les charges de travail de gestion de fichiers cloud 
 
 - **Surface d'attaque minimale** — moins de paquets signifie moins de vulnérabilités, un point important lors de la gestion d'identifiants cloud.
 - **Démarrage et déploiement rapides** — lancez un worker de synchronisation en quelques secondes, que ce soit sous forme de conteneur ou de VM.
-- **Faible consommation de ressources** — idéal pour les tâches de sauvegarde permanentes sur de petites instances VPS ou du matériel de type Raspberry Pi.
+- **Faible consommation de ressources** — une bonne base pour exécuter rclone headless (`rclone rcd`) sur de petites instances VPS ou du matériel de type Raspberry Pi, piloté depuis RcloneView sur un autre ordinateur.
 - **Versions à publication continue (rolling releases)** — restez à jour avec les correctifs de sécurité sans montées de version majeures.
 
 Pour les équipes utilisant déjà Alpine dans leur infrastructure de conteneurs, exécuter rclone sur la même base et le piloter depuis RcloneView permet de garder une chaîne d'outils cohérente.
 
 ## Prérequis
 
-Avant d'installer RcloneView sur Alpine, assurez-vous d'avoir :
+> **Alpine n'est pas une plateforme testée pour l'application de bureau RcloneView.** Les builds Linux (.AppImage, .deb et .rpm pour x86_64 et ARM64) ciblent les distributions basées sur glibc, et la base testée est Ubuntu 22.04 LTS. Alpine utilise musl libc : l'application de bureau n'y est donc pas testée, peut nécessiter la couche de compatibilité `gcompat` et ne doit pas être considérée comme fonctionnelle d'emblée. Pour l'application de bureau, utilisez une distribution testée. Sur un serveur Alpine headless, exécutez rclone seul (`rclone rcd`) et connectez RcloneView depuis un poste via **Settings > Rclone Connections** — voir la section headless plus bas.
 
-- Alpine Linux 3.18 ou version ultérieure (3.20+ recommandé)
-- Au moins 512 Mo de RAM (1 Go recommandé pour les transferts volumineux)
+Si vous souhaitez tout de même essayer l'application de bureau sur Alpine, il vous faut :
+
+- Alpine Linux 3.18 ou ultérieur (3.20+ recommandé)
+- Au moins 512 Mo de RAM (1 Go recommandé pour les gros transferts)
 - Un accès réseau à vos fournisseurs de stockage cloud
-- Un environnement de bureau (X11 ou Wayland) avec GTK+ 3, ou le transfert X11 — RcloneView est une application graphique et ne peut pas s'exécuter sans interface (pour les hôtes headless, voir plus bas la configuration rclone dans Docker)
+- Un environnement de bureau (X11 ou Wayland) avec GTK+ 3, ou le transfert X11 — RcloneView est une application graphique et ne peut pas s'exécuter sans interface
 
-## Installation : native sur Alpine
+## Installation : native sur Alpine (non testée)
 
 ### Étape 1 — Installer les dépendances
 
-RcloneView nécessite rclone et quelques bibliothèques standard. Installez-les via apk :
+RcloneView embarque son propre rclone intégré : vous n'avez donc pas à installer rclone pour l'application de bureau. Ce dont elle a besoin côté système, c'est de GTK+ 3, d'une bibliothèque AppIndicator pour la zone de notification et de FUSE pour les montages. Sur Alpine, ajoutez aussi la couche de compatibilité glibc. Les noms de paquets peuvent varier selon les versions d'Alpine :
 
 ```bash
 apk update
-apk add rclone fuse3 ca-certificates wget
-```
-
-Pour les composants graphiques, vous pourriez également avoir besoin de :
-
-```bash
-apk add libx11 libxcomposite libxdamage libxrandr libxfixes \
-    mesa-gl gtk+3.0 nss alsa-lib
+apk add gtk+3.0 libayatana-appindicator fuse3 gcompat
 ```
 
 ### Étape 2 — Télécharger RcloneView
 
-Téléchargez la version Linux depuis le site web de RcloneView :
+Ouvrez la [page de téléchargement de RcloneView](https://rcloneview.com/src/download.html) dans un navigateur et téléchargez l'**.AppImage** Linux correspondant à votre architecture (x86_64 ou aarch64). Rendez-le ensuite exécutable :
 
 ```bash
-wget https://rcloneview.com/src/download.html -O /tmp/rcloneview-setup
+chmod +x RcloneView-*.AppImage
 ```
 
-Suivez les instructions de l'installateur, ou extrayez l'AppImage/l'archive vers le répertoire de votre choix.
+### Étape 3 — Lancer RcloneView
 
-### Étape 3 — Vérifier l'installation
-
-```bash
-rcloneview --version
-```
+Lancez l'AppImage depuis votre session de bureau (double-cliquez dessus ou exécutez `./RcloneView-*.AppImage` dans un terminal). RcloneView est une application graphique sans mode ligne de commande : la vérification consiste simplement à constater que la fenêtre principale s'ouvre. S'il échoue avec des erreurs de bibliothèques partagées, consultez les notes de dépannage ci-dessous — sur Alpine, c'est un risque connu.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Create a new cloud remote on Alpine Linux with RcloneView" class="img-large img-center" />
 
@@ -138,17 +129,9 @@ Dans RcloneView sur votre poste, ouvrez **Settings > Rclone Connections > New Co
 
 Le montage de volume `./rclone-config:/config/rclone` garantit que les distants créés via ce rclone survivent aux redémarrages du conteneur. Sauvegardez ce répertoire — il contient vos identifiants cloud. Ne rendez le port 5572 accessible que depuis votre réseau local.
 
-## Performances sur matériel minimal
+## Performances sur du matériel minimal
 
-La faible surcharge d'Alpine signifie que davantage de ressources système sont disponibles pour les transferts de fichiers réels. Les benchmarks sur un VPS à 1 cœur et 1 Go de RAM montrent :
-
-| Métrique | Alpine + RcloneView | Ubuntu + RcloneView |
-|--------|-------------------|-------------------|
-| Utilisation mémoire du système de base | ~40 Mo | ~180 Mo |
-| RAM disponible pour les transferts | ~940 Mo | ~800 Mo |
-| Démarrage jusqu'à disponibilité | ~3 secondes | ~12 secondes |
-
-Pour les transferts cloud limités par la bande passante, les économies de CPU et de mémoire affectent rarement directement le débit — mais sur du matériel contraint comme un VPS de 512 Mo ou un Raspberry Pi, la différence entre 40 Mo et 180 Mo de surcharge du système de base est significative.
+La base réduite d'Alpine laisse davantage de mémoire et de CPU aux transferts, ce qui compte surtout sur des machines contraintes comme un petit VPS ou une carte de type Raspberry Pi exécutant rclone headless. Pour les transferts cloud limités par la bande passante, le goulot d'étranglement est généralement le réseau plutôt que la surcharge du système d'exploitation.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitor cloud transfers on Alpine Linux" class="img-large img-center" />
 
@@ -160,13 +143,13 @@ Pour les transferts cloud limités par la bande passante, les économies de CPU 
 
 ## Dépannage des problèmes courants sous Alpine
 
-- **Compatibilité musl et glibc** — Alpine utilise la libc musl au lieu de glibc. Si vous rencontrez des erreurs de bibliothèque partagée, installez le paquet gcompat : `apk add gcompat`.
+- **Compatibilité musl vs glibc** — Alpine utilise musl libc, alors que les builds Linux de RcloneView ciblent glibc. En cas d'erreurs de bibliothèques partagées, le paquet gcompat (`apk add gcompat`) peut aider, mais cette configuration reste non testée. Une distribution testée pour l'application de bureau, ou la configuration rclone dans Docker décrite plus haut, est la voie fiable.
 - **Montages FUSE** — pour monter le stockage cloud comme système de fichiers local avec RcloneView, installez FUSE (`apk add fuse3 && modprobe fuse`).
 
 ## Pour commencer
 
 1. **Choisissez votre approche** — installation native sur un Alpine avec bureau, ou rclone dans Docker sur un hôte Alpine headless auquel RcloneView se connecte depuis votre poste.
-2. **Installez les dépendances** et téléchargez RcloneView.
+2. **Installez les dépendances et l'AppImage** sur un Alpine avec bureau (non testé), ou **démarrez `rclone rcd`** sur un hôte Alpine headless.
 3. **Connectez vos distants cloud** et commencez à transférer des fichiers.
 4. **Planifiez des tâches automatisées de synchronisation et de sauvegarde** pour une gestion cloud sans intervention.
 

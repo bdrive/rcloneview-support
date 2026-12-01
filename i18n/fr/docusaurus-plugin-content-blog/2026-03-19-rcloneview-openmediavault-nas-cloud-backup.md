@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > OpenMediaVault (OMV) vous offre un NAS puissant sur du matériel économique. Mais le stockage local seul n'est pas sûr. Ajoutez RcloneView pour envoyer les données de votre NAS vers le cloud en cas de sinistre.
 
-OpenMediaVault est le système NAS de référence pour les bricoleurs — exécutez-le sur un vieux PC, un Raspberry Pi, ou du matériel dédié. Il fournit du RAID, du partage SMB/NFS, et une interface web. Ce qu'il ne fournit pas, c'est la sauvegarde cloud. RcloneView comble ce manque depuis votre poste, en se connectant à vos partages OMV et en les synchronisant vers plus de 70 fournisseurs cloud.
+OpenMediaVault est le système NAS de référence pour les bricoleurs — exécutez-le sur un vieux PC, un Raspberry Pi, ou du matériel dédié. Il fournit du RAID, du partage SMB/NFS, et une interface web. Ce qu'il ne fournit pas, c'est la sauvegarde cloud. RcloneView comble ce manque depuis votre poste, en se connectant à vos partages OMV et en les synchronisant vers plus de 90 fournisseurs cloud.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -41,7 +41,7 @@ OpenMediaVault est le système NAS de référence pour les bricoleurs — exécu
 
 Les fonctionnalités intégrées d'OMV gèrent bien le stockage local, mais l'intégration cloud est limitée. RcloneView ajoute :
 
-- **Plus de 70 fournisseurs cloud** — Google Drive, S3, B2, Wasabi, et plus
+- **Plus de 90 fournisseurs cloud** — Google Drive, S3, B2, Wasabi, et plus
 - **Gestion visuelle des fichiers** — parcourez le NAS aux côtés du stockage cloud
 - **Sauvegardes planifiées** — protection hors site automatisée
 - **Vérification** — la comparaison de dossiers confirme l'intégrité de la sauvegarde

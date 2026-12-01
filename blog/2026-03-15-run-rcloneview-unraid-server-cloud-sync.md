@@ -42,7 +42,7 @@ Unraid is one of the most popular home and small business server platforms. Its 
 Unraid's Community Apps include basic rclone plugins, but they're often CLI-only or limited in scope. RcloneView provides:
 
 - **Visual file browser** — see your Unraid shares alongside cloud storage
-- **70+ cloud providers** — connect to any cloud from your Unraid server
+- **90+ cloud providers** — connect to any cloud from your Unraid server
 - **Scheduled backups** — automate offsite protection
 - **Folder Comparison** — verify backup integrity
 - **Encrypted backups** — crypt remotes keep data private
@@ -78,7 +78,7 @@ Parity protects local data. Use Folder Comparison to verify cloud backups:
 
 ### Encrypt sensitive data
 
-Use crypt remotes to encrypt backups before they leave your server. Your cloud provider never sees unencrypted data.
+Use crypt remotes to encrypt backups before they are uploaded to the cloud. Your cloud provider never sees unencrypted data.
 
 ### Multi-cloud backup strategy
 

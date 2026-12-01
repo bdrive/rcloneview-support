@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > TrueNAS te ofrece un almacenamiento local sólido como una roca gracias a ZFS. Pero el almacenamiento local por sí solo no es una estrategia de copia de seguridad. Añade RcloneView para sincronizar los datasets de tu NAS con la nube usando un administrador de archivos visual.
 
-TrueNAS (anteriormente FreeNAS) es uno de los sistemas operativos NAS más populares, reconocido por la integridad de datos que ofrece gracias a ZFS. Pero ZFS protege contra fallos de disco, no contra incendios, robos, ransomware o desastres que afecten a todo el sitio. Para una verdadera protección de datos, necesitas copias de seguridad externas (offsite). RcloneView añade gestión visual de la nube a tu configuración de TrueNAS, facilitando la sincronización de datasets con cualquiera de más de 70 proveedores de nube.
+TrueNAS (anteriormente FreeNAS) es uno de los sistemas operativos NAS más populares, reconocido por la integridad de datos que ofrece gracias a ZFS. Pero ZFS protege contra fallos de disco, no contra incendios, robos, ransomware o desastres que afecten a todo el sitio. Para una verdadera protección de datos, necesitas copias de seguridad externas (offsite). RcloneView añade gestión visual de la nube a tu configuración de TrueNAS, facilitando la sincronización de datasets con cualquiera de más de 90 proveedores de nube.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -42,7 +42,7 @@ TrueNAS (anteriormente FreeNAS) es uno de los sistemas operativos NAS más popul
 TrueNAS incluye una función básica de Cloud Sync Tasks, pero es limitada en alcance y difícil de depurar. RcloneView ofrece:
 
 - **Navegación visual de archivos** — visualiza tus archivos de TrueNAS junto a tu almacenamiento en la nube
-- **Más de 70 proveedores de nube** — muchos más de los que TrueNAS Cloud Sync admite de forma nativa
+- **Más de 90 proveedores de nube** — muchos más de los que TrueNAS Cloud Sync admite de forma nativa
 - **Comparación de carpetas** — verifica que las copias de seguridad estén completas y sean precisas
 - **Programación de tareas** — programación flexible con monitorización
 - **Copias de seguridad cifradas** — remotos crypt para cifrado de conocimiento cero

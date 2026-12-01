@@ -42,7 +42,7 @@ Unraid est l'une des plateformes serveur les plus populaires pour un usage domes
 Les Community Apps d'Unraid incluent des plugins rclone basiques, mais ils sont souvent limités à la ligne de commande ou à une portée restreinte. RcloneView offre :
 
 - **Navigateur de fichiers visuel** — visualisez vos partages Unraid aux côtés du stockage cloud
-- **Plus de 70 fournisseurs cloud** — connectez-vous à n'importe quel cloud depuis votre serveur Unraid
+- **Plus de 90 fournisseurs cloud** — connectez-vous à n'importe quel cloud depuis votre serveur Unraid
 - **Sauvegardes planifiées** — automatisez la protection hors site
 - **Comparaison de dossiers** — vérifiez l'intégrité des sauvegardes
 - **Sauvegardes chiffrées** — les distants crypt gardent vos données privées
@@ -78,7 +78,7 @@ La parité protège les données locales. Utilisez la Comparaison de dossiers po
 
 ### Chiffrer les données sensibles
 
-Utilisez des distants crypt pour chiffrer les sauvegardes avant qu'elles ne quittent votre serveur. Votre fournisseur cloud ne voit jamais les données non chiffrées.
+Utilisez des distants crypt pour chiffrer les sauvegardes avant qu'elles ne soient envoyées vers le cloud. Votre fournisseur cloud ne voit jamais les données non chiffrées.
 
 ### Stratégie de sauvegarde multi-cloud
 

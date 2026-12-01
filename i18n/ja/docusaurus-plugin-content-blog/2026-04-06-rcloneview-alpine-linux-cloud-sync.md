@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-alpine-linux-cloud-sync
-title: "軽量なクラウド同期のために Alpine Linux に RcloneView をインストールして実行する"
+title: "軽量なクラウド同期のために Alpine Linux で RcloneView を活用する"
 authors:
   - tayson
-description: "Alpine Linux は、最小構成のコンテナや軽量サーバーの定番ディストリビューションです。効率的なクラウドファイルの同期とバックアップのために、Alpine に RcloneView をインストールする方法を学びましょう。"
+description: "Alpine Linux は、最小構成のコンテナや軽量サーバーの定番ディストリビューションです。Alpine 上で rclone を動かして RcloneView から管理する方法と、Alpine でデスクトップアプリを試す前に知っておくべきことを学びましょう。"
 keywords:
   - rcloneview alpine linux
   - alpine linux cloud sync
@@ -29,11 +29,11 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# 軽量なクラウド同期のために Alpine Linux に RcloneView をインストールして実行する
+# 軽量なクラウド同期のために Alpine Linux で RcloneView を活用する
 
-> Alpine Linux はセキュリティとシンプルさのために作られており、ベースインストールは 10 MB 未満です。Alpine 上で RcloneView を実行すれば、最も軽量な基盤の上で強力なマルチクラウドファイルマネージャーを利用できます。
+> Alpine Linux はセキュリティとシンプルさのために作られており、ベースインストールは 10 MB 未満です。RcloneView と組み合わせる最も確実な方法は、Alpine 上で rclone を動かし、RcloneView デスクトップアプリから管理することです。
 
-Alpine Linux は Docker コンテナのデフォルトベースイメージとして定着し、軽量サーバー、エッジデバイス、組み込みシステムでも人気の選択肢となっています。musl libc と BusyBox のユーザーランドによってフットプリントは非常に小さく保たれ、セキュリティ重視の設計（PaX、grsecurity の流れをくむ）はインフラチームにとって魅力的です。コンテナのベース、VM、ベアメタルのいずれとして Alpine を実行している場合でも、RcloneView を使えばシステムを肥大化させることなくグラフィカルなマルチクラウドファイルマネージャーを利用できます。このガイドでは、デスクトップの Alpine へのネイティブインストール、RcloneView から接続するためにヘッドレスの Alpine ホストの Docker で rclone を動かす方法、そして最小限のハードウェアで RcloneView を効率的に実行するためのヒントを紹介します。
+Alpine Linux は Docker コンテナのデフォルトベースイメージとして定着し、軽量サーバー、エッジデバイス、組み込みシステムでも人気の選択肢となっています。musl libc と BusyBox のユーザーランドによってフットプリントは非常に小さく保たれ、セキュリティ重視の設計（PaX、grsecurity の流れをくむ）はインフラチームにとって魅力的です。コンテナのベース、VM、ベアメタルのいずれとして Alpine を実行している場合でも、Alpine ホストに GUI を追加することなく、RcloneView のグラフィカルなファイルマネージャーからクラウドストレージを管理できます。このガイドでは、デスクトップの Alpine へのネイティブインストール、RcloneView から接続するためにヘッドレスの Alpine ホストの Docker で rclone を動かす方法、そして最小限のハードウェアで RcloneView を効率的に実行するためのヒントを紹介します。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -45,53 +45,44 @@ Alpine Linux は Docker コンテナのデフォルトベースイメージと�
 
 - **攻撃対象領域が最小限** — パッケージ数が少ないほど脆弱性も少なくなり、クラウドの認証情報を扱う際に重要です。
 - **高速な起動とデプロイ** — コンテナでも VM でも、数秒で同期ワーカーを立ち上げられます。
-- **低いリソース使用量** — 小規模な VPS インスタンスや Raspberry Pi クラスのハードウェアでの常時稼働バックアップジョブに最適です。
+- **低いリソース使用量** — 小規模な VPS インスタンスや Raspberry Pi クラスのハードウェアでヘッドレスの rclone（`rclone rcd`）を動かし、別のコンピューターの RcloneView から管理するのに適した基盤です。
 - **ローリングリリース** — メジャーバージョンアップグレードなしで、セキュリティパッチを常に最新に保てます。
 
 すでにコンテナインフラで Alpine を使用しているチームにとって、同じベース上で rclone を実行し RcloneView から管理することでツールチェーンの一貫性を保てます。
 
 ## 前提条件
 
-Alpine に RcloneView をインストールする前に、以下を確認してください。
+> **Alpine は RcloneView デスクトップアプリのテスト済みプラットフォームではありません。** Linux ビルド（x86_64 と ARM64 向けの .AppImage、.deb、.rpm）は glibc ベースのディストリビューションを対象としており、テスト済みのベースは Ubuntu 22.04 LTS です。Alpine は musl libc を使うため、デスクトップアプリは未テストで、`gcompat` 互換レイヤーが必要になる場合があり、そのまま動作すると期待すべきではありません。デスクトップアプリにはテスト済みのディストリビューションを使ってください。ヘッドレスの Alpine サーバーでは素の rclone（`rclone rcd`）を動かし、デスクトップの RcloneView から **Settings > Rclone Connections** で接続します — 後述のヘッドレスのセクションを参照してください。
+
+それでも Alpine でデスクトップアプリを試す場合は、次のものが必要です。
 
 - Alpine Linux 3.18 以降（3.20 以降を推奨）
-- 最低 512 MB の RAM（大容量の転送を行う場合は 1 GB 推奨）
+- 最低 512 MB の RAM（大容量の転送には 1 GB を推奨）
 - クラウドストレージプロバイダーへのネットワークアクセス
-- GTK+ 3 を備えたデスクトップ環境（X11 または Wayland）、または X11 フォワーディング — RcloneView は GUI アプリのためヘッドレスでは実行できません（ヘッドレスのホストについては、後述の Docker で rclone を動かす構成を参照）
+- GTK+ 3 を備えたデスクトップ環境（X11 または Wayland）、または X11 フォワーディング — RcloneView は GUI アプリのためヘッドレスでは実行できません
 
-## インストール: Alpine 上でのネイティブインストール
+## インストール: Alpine 上でのネイティブインストール（未テスト）
 
-### ステップ 1 — 依存関係のインストール
+### ステップ 1 — 依存関係をインストールする
 
-RcloneView には rclone といくつかの標準ライブラリが必要です。apk 経由でインストールします。
+RcloneView には内蔵の rclone が同梱されているため、デスクトップアプリのために rclone をインストールする必要はありません。システム側で必要なのは GTK+ 3、システムトレイ用の AppIndicator ライブラリ、マウント用の FUSE です。Alpine では glibc 互換レイヤーも追加します。パッケージ名は Alpine のリリースによって異なる場合があります。
 
 ```bash
 apk update
-apk add rclone fuse3 ca-certificates wget
+apk add gtk+3.0 libayatana-appindicator fuse3 gcompat
 ```
 
-GUI コンポーネントには、以下も必要になる場合があります。
+### ステップ 2 — RcloneView をダウンロードする
+
+ブラウザーで [RcloneView のダウンロードページ](https://rcloneview.com/src/download.html) を開き、アーキテクチャ（x86_64 または aarch64）に合った Linux 用 **.AppImage** をダウンロードして、実行権限を付与します。
 
 ```bash
-apk add libx11 libxcomposite libxdamage libxrandr libxfixes \
-    mesa-gl gtk+3.0 nss alsa-lib
+chmod +x RcloneView-*.AppImage
 ```
 
-### ステップ 2 — RcloneView のダウンロード
+### ステップ 3 — RcloneView を起動する
 
-RcloneView の Web サイトから Linux 版ビルドをダウンロードします。
-
-```bash
-wget https://rcloneview.com/src/download.html -O /tmp/rcloneview-setup
-```
-
-インストーラーのプロンプトに従うか、AppImage またはアーカイブを任意のディレクトリに展開してください。
-
-### ステップ 3 — インストールの確認
-
-```bash
-rcloneview --version
-```
+デスクトップセッションから AppImage を起動します（ダブルクリックするか、ターミナルで `./RcloneView-*.AppImage` を実行）。RcloneView はコマンドラインモードのない GUI アプリなので、メインウィンドウが開けば確認は完了です。共有ライブラリのエラーで起動しない場合は、後述のトラブルシューティングを参照してください — Alpine では既知のリスクです。
 
 <img src="/support/images/en/blog/new-remote.png" alt="Create a new cloud remote on Alpine Linux with RcloneView" class="img-large img-center" />
 
@@ -140,15 +131,7 @@ docker-compose up -d
 
 ## 最小限のハードウェアでのパフォーマンス
 
-Alpine のオーバーヘッドの低さにより、実際のファイル転送により多くのシステムリソースを利用できます。1 コア、1 GB RAM の VPS でのベンチマークは次のとおりです。
-
-| メトリック | Alpine + RcloneView | Ubuntu + RcloneView |
-|--------|-------------------|-------------------|
-| ベース OS のメモリ使用量 | 約 40 MB | 約 180 MB |
-| 転送に利用可能な RAM | 約 940 MB | 約 800 MB |
-| 起動から準備完了まで | 約 3 秒 | 約 12 秒 |
-
-帯域幅が制限されるクラウド転送では、CPU とメモリの節約がスループットに直接影響することはほとんどありません — ただし、512 MB の VPS や Raspberry Pi のような制約のあるハードウェアでは、40 MB と 180 MB というベース OS のオーバーヘッドの差は無視できません。
+Alpine の小さなベースにより、転送により多くのメモリと CPU を回せます。これはヘッドレスの rclone を動かす小規模な VPS や Raspberry Pi クラスのボードのような制約のあるマシンで最も効いてきます。帯域幅が限られたクラウド転送では、通常は OS のオーバーヘッドよりもネットワークがボトルネックになります。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitor cloud transfers on Alpine Linux" class="img-large img-center" />
 
@@ -160,13 +143,13 @@ Alpine のオーバーヘッドの低さにより、実際のファイル転送�
 
 ## Alpine でよくある問題のトラブルシューティング
 
-- **musl と glibc の互換性** — Alpine は glibc の代わりに musl libc を使用します。共有ライブラリのエラーが発生した場合は、gcompat パッケージをインストールしてください: `apk add gcompat`。
+- **musl と glibc の互換性** — Alpine は musl libc を使いますが、RcloneView の Linux ビルドは glibc を対象としています。共有ライブラリのエラーが出る場合は gcompat パッケージ（`apk add gcompat`）が役立つことがありますが、この構成は未テストのままです。デスクトップアプリはテスト済みのディストリビューションで使うか、前述の Docker で rclone を動かす構成を使うのが確実です。
 - **FUSE マウント** — RcloneView でクラウドストレージをローカルファイルシステムとしてマウントするには、FUSE をインストールします（`apk add fuse3 && modprobe fuse`）。
 
 ## はじめに
 
 1. **アプローチを選択する** — デスクトップの Alpine にはネイティブインストール、ヘッドレスの Alpine ホストには Docker で rclone を動かし、デスクトップの RcloneView から接続。
-2. **依存関係をインストール** して RcloneView をダウンロードします。
+2. Alpine のデスクトップに**依存関係と AppImage をインストール**する（未テスト）か、ヘッドレスの Alpine ホストで **`rclone rcd` を起動**します。
 3. **クラウドリモートを接続** してファイルの転送を開始します。
 4. 手間のかからないクラウド管理のために、**自動同期とバックアップジョブをスケジュール** します。
 
