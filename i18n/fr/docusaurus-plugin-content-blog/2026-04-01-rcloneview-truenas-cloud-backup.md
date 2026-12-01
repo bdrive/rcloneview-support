@@ -33,7 +33,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > TrueNAS dispose de tâches Cloud Sync intégrées basées sur rclone — mais l'interface intégrée est limitée. Exécuter RcloneView aux côtés de TrueNAS débloque toutes les fonctionnalités de rclone : gestion multi-cloud, remotes Crypt, Bisync, règles de filtrage, comparaison de dossiers, et plus encore.
 
-TrueNAS CORE et SCALE intègrent tous deux rclone en coulisses pour leur fonctionnalité de tâche Cloud Sync. Mais l'interface web n'expose qu'une fraction des capacités de rclone — options de fournisseurs limitées, aucune couche de chiffrement, pas de bisync, et aucune tâche inter-cloud. En exécutant RcloneView sur TrueNAS (via Docker, une VM ou un poste de travail distant), vous accédez à l'ensemble complet des fonctionnalités de rclone tout en continuant à utiliser TrueNAS comme plateforme de stockage principale.
+TrueNAS CORE et SCALE intègrent tous deux rclone en coulisses pour leur fonctionnalité de tâche Cloud Sync. Mais l'interface web n'expose qu'une fraction des capacités de rclone — options de fournisseurs limitées, aucune couche de chiffrement, pas de bisync, et aucune tâche inter-cloud. En associant RcloneView à TrueNAS (depuis un poste de travail, ou connecté à un rclone exécuté sur le NAS), vous accédez à l'ensemble complet des fonctionnalités de rclone tout en continuant à utiliser TrueNAS comme plateforme de stockage principale.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -41,15 +41,15 @@ TrueNAS CORE et SCALE intègrent tous deux rclone en coulisses pour leur fonctio
 
 ## TrueNAS + RcloneView : deux approches d'intégration
 
-### Approche 1 — RcloneView dans un conteneur TrueNAS SCALE (Docker)
+### Approche 1 — rclone sur TrueNAS SCALE, RcloneView comme panneau de contrôle
 
-TrueNAS SCALE prend en charge nativement les conteneurs Docker via son interface Apps. Vous pouvez exécuter RcloneView comme conteneur persistant :
+RcloneView est une application de bureau et non une image Docker : elle ne s'exécute donc pas dans TrueNAS. Ce qui peut tourner sur le NAS, c'est rclone seul en mode contrôle à distance :
 
-1. Dans TrueNAS SCALE, accédez à **Apps → Available Applications** ou utilisez l'option **Custom App**.
-2. Déployez l'image Docker de RcloneView avec un montage de volume pointant vers les chemins de vos datasets TrueNAS.
-3. Accédez à l'interface web de RcloneView depuis votre navigateur.
+1. Sur TrueNAS SCALE, exécutez rclone — par exemple l'image Docker officielle `rclone/rclone` avec les chemins de vos datasets montés en volumes — et démarrez-le avec `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572`.
+2. Dans RcloneView sur votre poste, ouvrez **Settings > Rclone Connections > New Connection**, saisissez `http://<truenas-ip>:5572` avec les mêmes nom d'utilisateur et mot de passe, cliquez sur **Test Connection** et enregistrez.
+3. Connectez-vous. RcloneView passe désormais par le rclone de votre NAS : les transferts s'exécutent sur TrueNAS au lieu de transiter par votre poste.
 
-Cela conserve RcloneView sur le NAS lui-même, de sorte que les tâches de sauvegarde s'exécutent sans nécessiter de machine séparée.
+Ne rendez le port 5572 accessible que depuis votre réseau local. RcloneView lance lui-même les tâches planifiées : si vous comptez sur les planifications, laissez l'application de bureau ouverte (elle peut rester dans la zone de notification).
 
 ### Approche 2 — RcloneView sur un poste de travail, le NAS comme remote
 
@@ -101,7 +101,7 @@ Pour les datasets sensibles, ajoutez une couche remote Crypt :
 
 1. Créez un remote Crypt qui encapsule votre remote S3.
 2. Définissez le remote Crypt comme destination au lieu du remote S3 brut.
-3. Les fichiers sont chiffrés côté client avant de quitter votre TrueNAS.
+3. Les fichiers sont chiffrés côté client avant d'être envoyés vers le cloud.
 
 ### Sauvegarde multi-cloud
 
@@ -145,7 +145,7 @@ TrueNAS est un excellent logiciel NAS. Associez-le à RcloneView et vous obtenez
 **Guides connexes :**
 
 - [Exécuter RcloneView sur Synology NAS](https://rcloneview.com/support/blog/rcloneview-synology-rclone-gui)
-- [Exécuter RcloneView dans Docker](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Exécuter Rclone dans Docker, configuré avec RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [Sauvegarder un NAS vers plusieurs clouds](https://rcloneview.com/support/blog/backup-nas-to-multiple-clouds-rcloneview)
 
 <CloudSupportGrid />

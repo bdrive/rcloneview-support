@@ -48,13 +48,21 @@ Die lokalen Backups von Proxmox schützen vor VM-Beschädigung und versehentlich
 
 ## Bereitstellungsoptionen
 
-### Docker-Container auf Proxmox
+RcloneView ist eine Desktop-GUI-App für Windows, macOS und Linux. Sie benötigt einen grafischen Desktop und läuft daher nicht als headless Docker- oder LXC-Container auf dem Proxmox-Host. Stattdessen funktionieren diese Varianten:
 
-Führen Sie RcloneView als Docker-Container innerhalb eines schlanken LXC-Containers auf Ihrem Proxmox-Host aus.
+### rclone in einem LXC-Container, RcloneView auf dem Desktop
 
-### Dedizierter LXC-Container
+Erstellen Sie einen kleinen LXC-Container mit Zugriff auf Ihren Backup-Speicher, installieren Sie darin rclone und starten Sie den Remote-Control-Daemon mit `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572`. Öffnen Sie in RcloneView auf Ihrem Computer **Settings > Rclone Connections > New Connection**, geben Sie `http://<container-ip>:5572` mit demselben Benutzernamen und Passwort ein, klicken Sie auf **Test Connection** und speichern Sie. Die Übertragungen laufen dann im Container, direkt neben Ihren Backups. Machen Sie Port 5572 nur aus Ihrem lokalen Netzwerk erreichbar.
 
-Erstellen Sie einen minimalen LXC-Container speziell für RcloneView mit Zugriff auf Ihren Backup-Speicher.
+### Eine Linux-Desktop-VM
+
+Die Linux-Builds von RcloneView (x86_64 und ARM64) laufen in einer VM mit Desktop-Umgebung. Erstellen Sie eine Linux-Desktop-VM, geben Sie ihr Zugriff auf Ihren Backup-Speicher und bedienen Sie RcloneView über die Proxmox-Konsole oder eine Remote-Desktop-Sitzung.
+
+### RcloneView auf Ihrer Workstation
+
+Sie können RcloneView auch auf Ihrem eigenen Computer ausführen und den Proxmox-Backup-Speicher als SFTP-Remote erreichen.
+
+RcloneView startet geplante Jobs selbst. Lassen Sie die App daher bei jeder Variante für Ihre nächtlichen Zeitpläne laufen.
 
 ## Wichtige Workflows
 
@@ -93,7 +101,7 @@ VM-Backups können sensible Daten enthalten. Verwenden Sie Crypt-Remotes, um sie
 
 ## Erste Schritte
 
-1. **RcloneView bereitstellen** als Container auf Proxmox.
+1. **RcloneView einrichten** — `rclone rcd` in einem LXC-Container mit RcloneView vom Desktop verbunden, eine Linux-Desktop-VM oder SFTP von Ihrer Workstation.
 2. **Cloud-Konten hinzufügen** für die Backup-Ziele.
 3. **Synchronisationsjobs erstellen**, die auf Ihren Backup-Speicher zeigen.
 4. **Nach den lokalen Backups planen**, sodass sie danach abgeschlossen sind.
@@ -105,7 +113,7 @@ Lokale Backups bewahren Sie vor Fehlern. Cloud-Backups bewahren Sie vor Katastro
 
 **Verwandte Anleitungen:**
 
-- [RcloneView in Docker ausführen](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Rclone in Docker ausführen, mit RcloneView konfiguriert](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [Schutz vor Ransomware](https://rcloneview.com/support/blog/protect-cloud-storage-ransomware-backup-rcloneview)
 - [Cloud-Backups verschlüsseln](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 

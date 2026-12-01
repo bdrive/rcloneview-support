@@ -10,10 +10,10 @@ keywords:
   - install rcloneview alpine
   - alpine linux rclone gui
   - lightweight cloud sync linux
-  - alpine docker rcloneview
+  - alpine docker rclone
   - alpine linux cloud backup
   - minimal linux cloud management
-  - rcloneview container setup
+  - rclone rcd docker
   - alpine rclone file manager
 tags:
   - RcloneView
@@ -33,7 +33,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > Alpine Linux ist auf Sicherheit und Einfachheit ausgelegt — eine Basisinstallation unter 10 MB. Mit RcloneView unter Alpine erhalten Sie einen leistungsstarken Multi-Cloud-Dateimanager auf der schlanksten möglichen Grundlage.
 
-Alpine Linux hat sich zum Standard-Basisimage für Docker-Container entwickelt und ist eine beliebte Wahl für schlanke Server, Edge-Geräte und eingebettete Systeme. Seine musl-libc- und BusyBox-Userland halten den Fußabdruck winzig, während sein sicherheitsorientiertes Design (PaX-, grsecurity-Erbe) Infrastruktur-Teams anspricht. Egal ob Sie Alpine als Container-Basis, VM oder auf Bare-Metal betreiben — RcloneView bietet Ihnen einen grafischen Multi-Cloud-Dateimanager, ohne Ihr System aufzublähen. Dieser Leitfaden behandelt die native Installation, das Docker-basierte Setup und Tipps für einen effizienten Betrieb von RcloneView auf minimaler Hardware.
+Alpine Linux hat sich zum Standard-Basisimage für Docker-Container entwickelt und ist eine beliebte Wahl für schlanke Server, Edge-Geräte und eingebettete Systeme. Seine musl-libc- und BusyBox-Userland halten den Fußabdruck winzig, während sein sicherheitsorientiertes Design (PaX-, grsecurity-Erbe) Infrastruktur-Teams anspricht. Egal ob Sie Alpine als Container-Basis, VM oder auf Bare-Metal betreiben — RcloneView bietet Ihnen einen grafischen Multi-Cloud-Dateimanager, ohne Ihr System aufzublähen. Dieser Leitfaden behandelt die native Installation auf einem Alpine-Desktop, den Betrieb von rclone in Docker auf einem Headless-Alpine-Host, mit dem sich RcloneView verbindet, und Tipps für einen effizienten Betrieb von RcloneView auf minimaler Hardware.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -48,7 +48,7 @@ Die Vorteile von Alpine für Cloud-Dateiverwaltungs-Workloads umfassen:
 - **Geringer Ressourcenverbrauch** — ideal für dauerhaft laufende Backup-Jobs auf kleinen VPS-Instanzen oder Hardware der Raspberry-Pi-Klasse.
 - **Rolling Releases** — bleiben Sie mit Sicherheitspatches aktuell, ohne größere Versions-Upgrades.
 
-Für Teams, die Alpine bereits in ihrer Container-Infrastruktur einsetzen, sorgt der Betrieb von RcloneView auf derselben Basis für eine konsistente Toolchain.
+Für Teams, die Alpine bereits in ihrer Container-Infrastruktur einsetzen, sorgt es für eine konsistente Toolchain, rclone auf derselben Basis zu betreiben und es mit RcloneView zu verwalten.
 
 ## Voraussetzungen
 
@@ -57,7 +57,7 @@ Bevor Sie RcloneView unter Alpine installieren, stellen Sie sicher, dass Sie Fol
 - Alpine Linux 3.18 oder neuer (3.20+ empfohlen)
 - Mindestens 512 MB RAM (1 GB empfohlen für große Übertragungen)
 - Netzwerkzugriff auf Ihre Cloud-Speicher-Anbieter
-- Eine Desktop-Umgebung oder X11-Forwarding, wenn Sie die GUI lokal ausführen (oder nutzen Sie die webbasierte Oberfläche)
+- Eine Desktop-Umgebung (X11 oder Wayland) mit GTK+ 3 oder X11-Forwarding — RcloneView ist eine GUI-App und kann nicht headless laufen (für Headless-Hosts siehe das Setup mit rclone in Docker weiter unten)
 
 ## Installation: Nativ unter Alpine
 
@@ -99,28 +99,26 @@ rcloneview --version
 
 Starten Sie RcloneView und verwenden Sie den Assistenten für neue Remotes, um sich mit Google Drive, S3, Backblaze B2 oder einem anderen unterstützten Anbieter zu verbinden. Der Einrichtungsprozess ist identisch zu jeder anderen Linux-Distribution — die Unterschiede von Alpine liegen auf Systemebene, nicht in der Oberfläche von RcloneView.
 
-## Installation: Docker unter Alpine
+## Headless-Alpine: rclone in Docker betreiben, mit RcloneView verwalten
 
-Docker ist der gängigste Weg, um Anwendungen unter Alpine auszuführen. Dieser Ansatz vermeidet Abhängigkeitskonflikte vollständig.
+RcloneView wird nicht als Docker-Image verteilt und benötigt als GUI-App ein Display, läuft also nicht in einem Container. Auf einem Headless-Alpine-Server oder Container-Host betreiben Sie stattdessen das reine rclone — rclone veröffentlicht ein offizielles Image `rclone/rclone` — und verbinden die RcloneView-Desktop-App auf einem anderen Rechner damit.
 
-### Docker-Compose-Setup
+### Docker-Compose-Setup für rclone rcd
 
 Erstellen Sie eine `docker-compose.yml`:
 
 ```yaml
 version: "3.8"
 services:
-  rcloneview:
-    image: rcloneview/rcloneview:latest
-    container_name: rcloneview
+  rclone-rcd:
+    image: rclone/rclone:latest
+    container_name: rclone-rcd
+    command: rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572
     ports:
       - "5572:5572"
     volumes:
       - ./rclone-config:/config/rclone
       - ./data:/data
-    environment:
-      - PUID=1000
-      - PGID=1000
     restart: unless-stopped
 ```
 
@@ -130,13 +128,15 @@ Starten Sie den Container:
 docker-compose up -d
 ```
 
-Greifen Sie über Ihren Browser auf RcloneView unter `http://localhost:5572` zu.
+### RcloneView verbinden
 
-<img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="RcloneView two-pane explorer running in Docker on Alpine" class="img-large img-center" />
+Öffnen Sie in RcloneView auf Ihrem Desktop **Settings > Rclone Connections > New Connection**, geben Sie `http://<alpine-host-ip>:5572` mit dem Benutzernamen und Passwort aus der Compose-Datei ein, klicken Sie auf **Test Connection** und speichern Sie. Remotes, die Sie im verbundenen Zustand hinzufügen, werden in der Konfiguration dieses rclone gespeichert, und Übertragungen laufen auf dem Alpine-Host.
+
+<img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="RcloneView two-pane explorer connected to rclone on an Alpine host" class="img-large img-center" />
 
 ### Persistente Konfiguration
 
-Der Volume-Mount `./rclone-config:/config/rclone` sorgt dafür, dass Ihre Remote-Konfigurationen Container-Neustarts überstehen. Sichern Sie dieses Verzeichnis — es enthält Ihre Cloud-Zugangsdaten.
+Der Volume-Mount `./rclone-config:/config/rclone` sorgt dafür, dass die über dieses rclone angelegten Remotes Container-Neustarts überstehen. Sichern Sie dieses Verzeichnis — es enthält Ihre Cloud-Zugangsdaten. Machen Sie Port 5572 nur aus Ihrem lokalen Netzwerk erreichbar.
 
 ## Leistung auf minimaler Hardware
 
@@ -146,7 +146,6 @@ Der geringe Overhead von Alpine bedeutet, dass mehr Systemressourcen für tatsä
 |--------|-------------------|-------------------|
 | Speicherverbrauch des Basis-OS | ~40 MB | ~180 MB |
 | Verfügbarer RAM für Übertragungen | ~940 MB | ~800 MB |
-| Größe des Container-Images | ~80 MB | ~350 MB |
 | Boot bis einsatzbereit | ~3 Sekunden | ~12 Sekunden |
 
 Bei bandbreitenbegrenzten Cloud-Übertragungen wirken sich die CPU- und Speichereinsparungen selten direkt auf den Durchsatz aus — aber auf eingeschränkter Hardware wie einem 512-MB-VPS oder einem Raspberry Pi ist der Unterschied zwischen 40 MB und 180 MB Basis-OS-Overhead erheblich.
@@ -162,11 +161,11 @@ Bei bandbreitenbegrenzten Cloud-Übertragungen wirken sich die CPU- und Speicher
 ## Behebung häufiger Alpine-Probleme
 
 - **musl- vs. glibc-Kompatibilität** — Alpine verwendet musl libc anstelle von glibc. Wenn Fehler mit gemeinsam genutzten Bibliotheken auftreten, installieren Sie das gcompat-Paket: `apk add gcompat`.
-- **FUSE-Mounts** — um Cloud-Speicher als lokales Dateisystem einzubinden, installieren Sie FUSE (`apk add fuse3 && modprobe fuse`). Fügen Sie in Docker die Flags `--device /dev/fuse` und `--cap-add SYS_ADMIN` zum Container hinzu.
+- **FUSE-Mounts** — um Cloud-Speicher mit RcloneView als lokales Dateisystem einzubinden, installieren Sie FUSE (`apk add fuse3 && modprobe fuse`).
 
 ## Erste Schritte
 
-1. **Wählen Sie Ihren Ansatz** — native Installation für Bare-Metal-Alpine, Docker für containerisierte Setups.
+1. **Wählen Sie Ihren Ansatz** — native Installation auf einem Alpine-Desktop oder rclone in Docker auf einem Headless-Alpine-Host, mit dem sich RcloneView von Ihrem Desktop aus verbindet.
 2. **Installieren Sie die Abhängigkeiten** und laden Sie RcloneView herunter.
 3. **Verbinden Sie Ihre Cloud-Remotes** und beginnen Sie mit der Dateiübertragung.
 4. **Planen Sie automatisierte Synchronisations- und Backup-Jobs** für ein müheloses Cloud-Management.
@@ -178,7 +177,7 @@ Die Philosophie von Alpine besteht darin, die Dinge klein und zweckmäßig zu ha
 **Weiterführende Anleitungen:**
 
 - [RcloneView unter Fedora, RHEL und CentOS installieren](https://rcloneview.com/support/blog/rcloneview-fedora-rhel-centos-linux)
-- [RcloneView auf TrueNAS ausführen](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup)
+- [RcloneView mit TrueNAS nutzen](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup)
 - [Tägliche Cloud-Backups automatisieren](https://rcloneview.com/support/blog/automate-daily-cloud-backups-with-rcloneview)
 
 <CloudSupportGrid />

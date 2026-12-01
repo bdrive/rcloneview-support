@@ -10,10 +10,10 @@ keywords:
   - install rcloneview alpine
   - alpine linux rclone gui
   - lightweight cloud sync linux
-  - alpine docker rcloneview
+  - alpine docker rclone
   - alpine linux cloud backup
   - minimal linux cloud management
-  - rcloneview container setup
+  - rclone rcd docker
   - alpine rclone file manager
 tags:
   - RcloneView
@@ -33,7 +33,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > Alpine Linux はセキュリティとシンプルさのために作られており、ベースインストールは 10 MB 未満です。Alpine 上で RcloneView を実行すれば、最も軽量な基盤の上で強力なマルチクラウドファイルマネージャーを利用できます。
 
-Alpine Linux は Docker コンテナのデフォルトベースイメージとして定着し、軽量サーバー、エッジデバイス、組み込みシステムでも人気の選択肢となっています。musl libc と BusyBox のユーザーランドによってフットプリントは非常に小さく保たれ、セキュリティ重視の設計（PaX、grsecurity の流れをくむ）はインフラチームにとって魅力的です。コンテナのベース、VM、ベアメタルのいずれとして Alpine を実行している場合でも、RcloneView を使えばシステムを肥大化させることなくグラフィカルなマルチクラウドファイルマネージャーを利用できます。このガイドでは、ネイティブインストール、Docker ベースのセットアップ、そして最小限のハードウェアで RcloneView を効率的に実行するためのヒントを紹介します。
+Alpine Linux は Docker コンテナのデフォルトベースイメージとして定着し、軽量サーバー、エッジデバイス、組み込みシステムでも人気の選択肢となっています。musl libc と BusyBox のユーザーランドによってフットプリントは非常に小さく保たれ、セキュリティ重視の設計（PaX、grsecurity の流れをくむ）はインフラチームにとって魅力的です。コンテナのベース、VM、ベアメタルのいずれとして Alpine を実行している場合でも、RcloneView を使えばシステムを肥大化させることなくグラフィカルなマルチクラウドファイルマネージャーを利用できます。このガイドでは、デスクトップの Alpine へのネイティブインストール、RcloneView から接続するためにヘッドレスの Alpine ホストの Docker で rclone を動かす方法、そして最小限のハードウェアで RcloneView を効率的に実行するためのヒントを紹介します。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -48,7 +48,7 @@ Alpine Linux は Docker コンテナのデフォルトベースイメージと�
 - **低いリソース使用量** — 小規模な VPS インスタンスや Raspberry Pi クラスのハードウェアでの常時稼働バックアップジョブに最適です。
 - **ローリングリリース** — メジャーバージョンアップグレードなしで、セキュリティパッチを常に最新に保てます。
 
-すでにコンテナインフラで Alpine を使用しているチームにとって、同じベース上で RcloneView を実行することでツールチェーンの一貫性を保てます。
+すでにコンテナインフラで Alpine を使用しているチームにとって、同じベース上で rclone を実行し RcloneView から管理することでツールチェーンの一貫性を保てます。
 
 ## 前提条件
 
@@ -57,7 +57,7 @@ Alpine に RcloneView をインストールする前に、以下を確認して�
 - Alpine Linux 3.18 以降（3.20 以降を推奨）
 - 最低 512 MB の RAM（大容量の転送を行う場合は 1 GB 推奨）
 - クラウドストレージプロバイダーへのネットワークアクセス
-- GUI をローカルで実行する場合はデスクトップ環境または X11 フォワーディング（または Web ベースのインターフェースを利用）
+- GTK+ 3 を備えたデスクトップ環境（X11 または Wayland）、または X11 フォワーディング — RcloneView は GUI アプリのためヘッドレスでは実行できません（ヘッドレスのホストについては、後述の Docker で rclone を動かす構成を参照）
 
 ## インストール: Alpine 上でのネイティブインストール
 
@@ -99,28 +99,26 @@ rcloneview --version
 
 RcloneView を起動し、新規リモートウィザードを使って Google Drive、S3、Backblaze B2、またはその他のサポート対象プロバイダーに接続します。セットアップのプロセスは他の Linux ディストリビューションと同一です — Alpine の違いはシステムレベルにあり、RcloneView のインターフェースにはありません。
 
-## インストール: Alpine 上での Docker
+## ヘッドレスの Alpine: Docker で rclone を実行し、RcloneView から管理する
 
-Docker は Alpine 上でアプリケーションを実行する最も一般的な方法です。このアプローチにより、依存関係の競合を完全に回避できます。
+RcloneView は Docker イメージとして配布されておらず、GUI アプリのためディスプレイが必要なので、コンテナ内では動作しません。ヘッドレスの Alpine サーバーやコンテナホストでは、代わりに素の rclone を実行し（rclone は公式イメージ `rclone/rclone` を公開しています）、別のコンピューターの RcloneView デスクトップアプリから接続します。
 
-### Docker Compose のセットアップ
+### rclone rcd 用の Docker Compose のセットアップ
 
 `docker-compose.yml` を作成します。
 
 ```yaml
 version: "3.8"
 services:
-  rcloneview:
-    image: rcloneview/rcloneview:latest
-    container_name: rcloneview
+  rclone-rcd:
+    image: rclone/rclone:latest
+    container_name: rclone-rcd
+    command: rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572
     ports:
       - "5572:5572"
     volumes:
       - ./rclone-config:/config/rclone
       - ./data:/data
-    environment:
-      - PUID=1000
-      - PGID=1000
     restart: unless-stopped
 ```
 
@@ -130,13 +128,15 @@ services:
 docker-compose up -d
 ```
 
-ブラウザから `http://localhost:5572` にアクセスして RcloneView を利用します。
+### RcloneView から接続する
 
-<img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="RcloneView two-pane explorer running in Docker on Alpine" class="img-large img-center" />
+デスクトップの RcloneView で **Settings > Rclone Connections > New Connection** を開き、`http://<alpine-host-ip>:5572` と compose ファイルのユーザー名・パスワードを入力し、**Test Connection** を押して保存します。接続中に追加したリモートはその rclone の設定に保存され、転送は Alpine ホスト上で実行されます。
+
+<img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="RcloneView two-pane explorer connected to rclone on an Alpine host" class="img-large img-center" />
 
 ### 設定の永続化
 
-ボリュームマウント `./rclone-config:/config/rclone` により、コンテナを再起動してもリモート設定が保持されます。このディレクトリにはクラウドの認証情報が含まれているため、必ずバックアップしてください。
+ボリュームマウント `./rclone-config:/config/rclone` により、この rclone で作成したリモートはコンテナを再起動しても保持されます。このディレクトリにはクラウドの認証情報が含まれているため、必ずバックアップしてください。ポート5572はローカルネットワークからのみ到達できるようにしてください。
 
 ## 最小限のハードウェアでのパフォーマンス
 
@@ -146,7 +146,6 @@ Alpine のオーバーヘッドの低さにより、実際のファイル転送�
 |--------|-------------------|-------------------|
 | ベース OS のメモリ使用量 | 約 40 MB | 約 180 MB |
 | 転送に利用可能な RAM | 約 940 MB | 約 800 MB |
-| コンテナイメージサイズ | 約 80 MB | 約 350 MB |
 | 起動から準備完了まで | 約 3 秒 | 約 12 秒 |
 
 帯域幅が制限されるクラウド転送では、CPU とメモリの節約がスループットに直接影響することはほとんどありません — ただし、512 MB の VPS や Raspberry Pi のような制約のあるハードウェアでは、40 MB と 180 MB というベース OS のオーバーヘッドの差は無視できません。
@@ -162,11 +161,11 @@ Alpine のオーバーヘッドの低さにより、実際のファイル転送�
 ## Alpine でよくある問題のトラブルシューティング
 
 - **musl と glibc の互換性** — Alpine は glibc の代わりに musl libc を使用します。共有ライブラリのエラーが発生した場合は、gcompat パッケージをインストールしてください: `apk add gcompat`。
-- **FUSE マウント** — クラウドストレージをローカルファイルシステムとしてマウントするには、FUSE をインストールします（`apk add fuse3 && modprobe fuse`）。Docker では、コンテナに `--device /dev/fuse` と `--cap-add SYS_ADMIN` フラグを追加してください。
+- **FUSE マウント** — RcloneView でクラウドストレージをローカルファイルシステムとしてマウントするには、FUSE をインストールします（`apk add fuse3 && modprobe fuse`）。
 
 ## はじめに
 
-1. **アプローチを選択する** — ベアメタルの Alpine にはネイティブインストール、コンテナ化されたセットアップには Docker。
+1. **アプローチを選択する** — デスクトップの Alpine にはネイティブインストール、ヘッドレスの Alpine ホストには Docker で rclone を動かし、デスクトップの RcloneView から接続。
 2. **依存関係をインストール** して RcloneView をダウンロードします。
 3. **クラウドリモートを接続** してファイルの転送を開始します。
 4. 手間のかからないクラウド管理のために、**自動同期とバックアップジョブをスケジュール** します。
@@ -178,7 +177,7 @@ Alpine の哲学は、物事を小さく、目的にかなったものに保つ�
 **関連ガイド:**
 
 - [Fedora、RHEL、CentOS に RcloneView をインストールする](https://rcloneview.com/support/blog/rcloneview-fedora-rhel-centos-linux)
-- [TrueNAS で RcloneView を実行する](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup)
+- [RcloneView を TrueNAS で使う](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup)
 - [毎日のクラウドバックアップを自動化する](https://rcloneview.com/support/blog/automate-daily-cloud-backups-with-rcloneview)
 
 <CloudSupportGrid />

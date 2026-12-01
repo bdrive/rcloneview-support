@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-openmediavault-nas-cloud-backup
-title: "OpenMediaVault에서 RcloneView 실행하기 — DIY NAS를 위한 클라우드 백업"
+title: "OpenMediaVault와 RcloneView 함께 사용하기 — DIY NAS를 위한 클라우드 백업"
 authors:
   - tayson
-description: "OpenMediaVault는 어떤 PC든 NAS로 바꿔줍니다. Docker로 RcloneView를 추가해 OMV 공유 폴더를 클라우드 스토리지와 동기화하고, 오프사이트 백업과 멀티 클라우드 관리를 실현하세요."
+description: "OpenMediaVault는 어떤 PC든 NAS로 바꿔줍니다. RcloneView를 OMV 공유 폴더에 연결해 클라우드 스토리지와 동기화하고, 오프사이트 백업과 멀티 클라우드 관리를 구현하세요."
 keywords:
   - openmediavault cloud backup
   - openmediavault rclone
@@ -27,11 +27,11 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# OpenMediaVault에서 RcloneView 실행하기 — DIY NAS를 위한 클라우드 백업
+# OpenMediaVault와 RcloneView 함께 사용하기 — DIY NAS를 위한 클라우드 백업
 
 > OpenMediaVault(OMV)는 저렴한 하드웨어에서도 강력한 NAS를 구축할 수 있게 해줍니다. 하지만 로컬 스토리지만으로는 안전하지 않습니다. RcloneView를 추가해 NAS 데이터를 클라우드로 전송하고 재해 복구에 대비하세요.
 
-OpenMediaVault는 DIY 빌더들이 즐겨 찾는 NAS OS입니다 — 오래된 PC, 라즈베리 파이, 또는 전용 하드웨어에서 실행할 수 있습니다. RAID, SMB/NFS 공유, 웹 인터페이스를 제공하지만, 클라우드 백업 기능은 없습니다. RcloneView가 이 공백을 메워줍니다. OMV에서 Docker 컨테이너로 실행되며, 70개 이상의 클라우드 제공업체와 공유 폴더를 동기화합니다.
+OpenMediaVault는 DIY 빌더들이 즐겨 찾는 NAS OS입니다 — 오래된 PC, 라즈베리 파이, 또는 전용 하드웨어에서 실행할 수 있습니다. RAID, SMB/NFS 공유, 웹 인터페이스를 제공하지만, 클라우드 백업 기능은 없습니다. RcloneView가 데스크톱에서 이 공백을 메워줍니다. OMV 공유 폴더에 연결해 70개 이상의 클라우드 제공업체와 동기화합니다.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -47,9 +47,14 @@ OMV의 내장 기능은 로컬 스토리지를 잘 처리하지만, 클라우드
 - **검증** — Folder Comparison으로 백업 무결성 확인
 - **암호화** — crypt 리모트로 비공개 백업
 
-## Docker로 설치하기
+## RcloneView를 OMV에 연결하는 방법
 
-OMV는 omv-extras 플러그인을 통해 Docker를 지원합니다. 공유 폴더를 볼륨으로 마운트한 컨테이너로 RcloneView를 실행하세요.
+RcloneView는 Windows, macOS, Linux용 데스크톱 앱이며 Docker 이미지가 아니므로 OMV 내부에서는 실행되지 않습니다. 다음 두 가지 구성 중 하나를 선택하세요:
+
+- **공유 폴더를 리모트로 연결(가장 간단)** — 컴퓨터에서 RcloneView를 실행하고 OMV 공유 폴더를 SMB 또는 SFTP 리모트로 추가합니다.
+- **OMV에서 rclone 실행** — OMV는 omv-extras 플러그인을 통해 Docker를 지원합니다. 공유 폴더를 볼륨으로 마운트한 rclone 공식 이미지 `rclone/rclone`을 실행하고 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572`로 시작합니다. 그런 다음 RcloneView의 **Settings > Rclone Connections > New Connection**에서 `http://<omv-ip>:5572`와 같은 사용자 이름·비밀번호로 추가하고 **Test Connection**을 누른 뒤 저장하세요. 이후 전송은 NAS에서 실행됩니다. 5572 포트는 로컬 네트워크에서만 접근할 수 있도록 하세요.
+
+예약 작업은 RcloneView가 직접 시작하므로, 항상 켜져 있는 컴퓨터에서 앱을 실행 상태로 두세요.
 
 ## 주요 워크플로우
 
@@ -80,11 +85,10 @@ crypt 리모트를 사용해 백업 데이터가 네트워크를 벗어나기 �
 
 ## 시작하기
 
-1. omv-extras를 통해 OMV에 **Docker 설치**.
-2. **RcloneView를 컨테이너로 배포**.
-3. 공유 폴더를 컨테이너 볼륨으로 **마운트**.
-4. **클라우드 계정을 추가**하고 백업 작업 생성.
-5. **예약 및 검증**.
+1. Windows, macOS 또는 Linux 컴퓨터에 **RcloneView 설치**.
+2. OMV 공유 폴더를 SMB 또는 SFTP 리모트로 **연결** — 또는 OMV에서 rclone Docker 이미지로 `rclone rcd`를 실행(omv-extras로 Docker 설치)하고 Rclone Connections에 추가.
+3. **클라우드 계정을 추가**하고 백업 작업 생성.
+4. **예약 및 검증**.
 
 DIY NAS, 프로급 클라우드 백업.
 
@@ -92,8 +96,8 @@ DIY NAS, 프로급 클라우드 백업.
 
 **관련 가이드:**
 
-- [Docker에서 RcloneView 실행하기](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
-- [TrueNAS에서 RcloneView 실행하기](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup-sync)
-- [Unraid에서 RcloneView 실행하기](https://rcloneview.com/support/blog/run-rcloneview-unraid-server-cloud-sync)
+- [RcloneView로 설정하고 Docker에서 Rclone 실행하기](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [TrueNAS와 RcloneView 함께 사용하기](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup-sync)
+- [Unraid와 RcloneView 함께 사용하기](https://rcloneview.com/support/blog/run-rcloneview-unraid-server-cloud-sync)
 
 <CloudSupportGrid />

@@ -1,9 +1,9 @@
 ---
 slug: run-rcloneview-unraid-server-cloud-sync
-title: "UnraidでRcloneViewを実行 — サーバーのためのクラウドバックアップとマルチクラウド同期"
+title: "UnraidでRcloneViewを活用 — サーバーのためのクラウドバックアップとマルチクラウド同期"
 authors:
   - tayson
-description: "Unraidはホームおよび小規模ビジネス向けサーバーを簡単にします。DockerでRcloneViewを追加し、Unraidの共有をクラウドストレージに同期してオフサイトバックアップとマルチクラウド管理を実現しましょう。"
+description: "Unraidは家庭や小規模ビジネスのサーバー運用を簡単にします。RcloneViewをUnraidの共有に接続してクラウドストレージと同期し、オフサイトバックアップとマルチクラウド管理を実現しましょう。"
 keywords:
   - unraid cloud backup
   - unraid rclone
@@ -27,11 +27,11 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# UnraidでRcloneViewを実行 — サーバーのためのクラウドバックアップとマルチクラウド同期
+# UnraidでRcloneViewを活用 — サーバーのためのクラウドバックアップとマルチクラウド同期
 
 > Unraidはローカルストレージにおいて優れた選択肢です。しかし、パリティドライブは火災や盗難、ランサムウェアからは保護してくれません。RcloneViewを追加して、ビジュアルファイルマネージャーで共有をクラウドにバックアップしましょう。
 
-Unraidは、家庭や小規模ビジネス向けサーバープラットフォームとして最も人気のあるものの一つです。パリティベースのストレージはドライブ障害から保護しますが、ローカルでの保護だけでは十分ではありません。真のデータ安全性のためには、オフサイトバックアップが必要です。RcloneViewはUnraid上でDockerコンテナとして動作し、サーバーにビジュアルなクラウド管理と自動バックアップ機能を追加します。
+Unraidは、家庭や小規模ビジネス向けサーバープラットフォームとして最も人気のあるものの一つです。パリティベースのストレージはドライブ障害から保護しますが、ローカルでの保護だけでは十分ではありません。真のデータ安全性のためには、オフサイトバックアップが必要です。Unraidサーバーに接続するデスクトップアプリのRcloneViewは、サーバーにビジュアルなクラウド管理とスケジュールバックアップ機能を追加します。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -47,11 +47,14 @@ UnraidのCommunity Appsには基本的なrcloneプラグインが含まれてい
 - **フォルダ比較** — バックアップの整合性を検証
 - **暗号化バックアップ** — cryptリモートでデータのプライバシーを保護
 
-## Docker経由でインストール
+## RcloneViewをUnraidに接続する方法
 
-RcloneViewはUnraid上でDockerコンテナとして動作します。Community Apps経由でインストールするか、コンテナを手動で設定してください。
+RcloneViewはWindows、macOS、Linux向けのデスクトップアプリです。DockerイメージやUnraidアプリとしては配布されておらず、サーバー上でヘッドレス実行もできないため、次のいずれかの方法でUnraidに接続します。
 
-RcloneViewがデータにアクセスできるよう、Unraidの共有をボリュームとしてマッピングします。
+- **共有をリモートとして追加（最も簡単）** — お使いのコンピューターでRcloneViewを実行し、Unraidの共有をSMBまたはSFTPリモートとして追加します。サーバーには何もインストールしません。
+- **Unraid上でrcloneを実行** — UnraidのDockerコンテナで素のrcloneを動かし（たとえばrclone公式イメージ `rclone/rclone`）、共有をボリュームとしてマッピングして、`rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572` で起動します。RcloneViewで **Settings > Rclone Connections > New Connection** を開き、`http://<unraid-ip>:5572` と同じユーザー名・パスワードを入力し、**Test Connection** を押して保存します。以後、転送はサーバー上で実行されます。ポート5572はローカルネットワークからのみ到達できるようにしてください。
+
+スケジュールされたジョブはRcloneView自身が開始するため、常時稼働しているコンピューターでアプリを起動したままにしておきます（システムトレイに常駐させられます）。
 
 ## 主なワークフロー
 
@@ -96,8 +99,8 @@ cryptリモートを使用して、データがサーバーを離れる前にバ
 
 ## 始め方
 
-1. **RcloneViewをインストール** — Unraid上でDockerコンテナとして。
-2. **共有をマッピング** — コンテナのボリュームとして。
+1. **RcloneViewをインストール** — Windows、macOS、またはLinuxのコンピューターに。
+2. **共有を接続** — SMBまたはSFTPリモートとして、またはRclone ConnectionsでUnraid上の `rclone rcd` に接続。
 3. **クラウドアカウントを追加** — リモートマネージャーで。
 4. **バックアップジョブを作成** — 重要な共有のために。
 5. **スケジュールと検証** — フォルダ比較で。
@@ -108,8 +111,8 @@ cryptリモートを使用して、データがサーバーを離れる前にバ
 
 **関連ガイド:**
 
-- [DockerでRcloneViewを実行](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
-- [TrueNASでRcloneViewを実行](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup-sync)
+- [RcloneViewで設定してDockerでrcloneを実行](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [TrueNASとRcloneViewを組み合わせる](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup-sync)
 - [NASを複数のクラウドにバックアップ](https://rcloneview.com/support/blog/backup-nas-to-multiple-clouds-rcloneview)
 
 <CloudSupportGrid />

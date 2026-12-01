@@ -1,9 +1,9 @@
 ---
 slug: run-rcloneview-unraid-server-cloud-sync
-title: "Ejecuta RcloneView en Unraid — Copia de seguridad en la nube y sincronización multi-nube para tu servidor"
+title: "Usa RcloneView con Unraid — Copia de seguridad en la nube y sincronización multi-nube para tu servidor"
 authors:
   - tayson
-description: "Unraid facilita los servidores domésticos y de pequeñas empresas. Añade RcloneView vía Docker para sincronizar tus recursos compartidos de Unraid con almacenamiento en la nube para copias de seguridad externas y gestión multi-nube."
+description: "Unraid simplifica los servidores domésticos y de pequeñas empresas. Conecta RcloneView a tus recursos compartidos de Unraid para sincronizarlos con el almacenamiento en la nube, con copias de seguridad externas y gestión multi-nube."
 keywords:
   - unraid cloud backup
   - unraid rclone
@@ -27,11 +27,11 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# Ejecuta RcloneView en Unraid — Copia de seguridad en la nube y sincronización multi-nube para tu servidor
+# Usa RcloneView con Unraid — Copia de seguridad en la nube y sincronización multi-nube para tu servidor
 
 > Unraid es excelente para almacenamiento local. Pero los discos de paridad no protegen contra incendios, robos o ransomware. Añade RcloneView para hacer copias de seguridad de tus recursos compartidos en la nube con un gestor de archivos visual.
 
-Unraid es una de las plataformas de servidor doméstico y de pequeña empresa más populares. Su almacenamiento basado en paridad protege contra fallos de disco, pero la protección local no es suficiente. Para una verdadera seguridad de los datos, necesitas copias de seguridad externas. RcloneView se ejecuta como un contenedor Docker en Unraid, añadiendo gestión visual en la nube y capacidades de copia de seguridad automatizada a tu servidor.
+Unraid es una de las plataformas de servidor doméstico y de pequeña empresa más populares. Su almacenamiento basado en paridad protege contra fallos de disco, pero la protección local no es suficiente. Para una verdadera seguridad de los datos, necesitas copias de seguridad externas. RcloneView, una aplicación de escritorio que se conecta a tu servidor Unraid, le añade gestión visual en la nube y copias de seguridad programadas.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -47,11 +47,14 @@ Las Community Apps de Unraid incluyen complementos básicos de rclone, pero a me
 - **Comparación de carpetas** — verifica la integridad de las copias de seguridad
 - **Copias de seguridad cifradas** — los remotos crypt mantienen los datos privados
 
-## Instalación vía Docker
+## Cómo se conecta RcloneView a Unraid
 
-RcloneView se ejecuta como un contenedor Docker en Unraid. Instálalo a través de Community Apps o configura el contenedor manualmente.
+RcloneView es una aplicación de escritorio para Windows, macOS y Linux. No se distribuye como imagen de Docker ni como app de Unraid y no puede ejecutarse sin interfaz (headless) en el servidor, así que conéctala a Unraid de una de estas dos formas:
 
-Mapea tus recursos compartidos de Unraid como volúmenes para que RcloneView pueda acceder a tus datos.
+- **Recursos compartidos como remotos (lo más sencillo)** — ejecuta RcloneView en tu equipo y añade tus recursos compartidos de Unraid como remoto SMB o SFTP. No se instala nada en el servidor.
+- **rclone en Unraid** — ejecuta rclone a secas en un contenedor Docker en Unraid (por ejemplo, con la imagen oficial `rclone/rclone`), mapea tus recursos compartidos como volúmenes e inícialo con `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572`. En RcloneView, abre **Settings > Rclone Connections > New Connection**, introduce `http://<unraid-ip>:5572` con el mismo usuario y contraseña, pulsa **Test Connection** y guarda. Así las transferencias se ejecutan en el servidor. Mantén el puerto 5572 accesible solo desde tu red local.
+
+RcloneView inicia por sí mismo los trabajos programados, así que mantenlo abierto en un equipo que permanezca encendido (puede quedarse en la bandeja del sistema).
 
 ## Flujos de trabajo clave
 
@@ -96,8 +99,8 @@ Revisa el historial de trabajos para asegurarte de que las copias de seguridad s
 
 ## Primeros pasos
 
-1. **Instala RcloneView** como un contenedor Docker en Unraid.
-2. **Mapea tus recursos compartidos** como volúmenes del contenedor.
+1. **Instala RcloneView** en tu equipo con Windows, macOS o Linux.
+2. **Conecta tus recursos compartidos** como remotos SMB o SFTP, o conéctate a `rclone rcd` en Unraid mediante Rclone Connections.
 3. **Añade cuentas en la nube** en el gestor de remotos.
 4. **Crea trabajos de copia de seguridad** para los recursos compartidos críticos.
 5. **Programa y verifica** con la Comparación de carpetas.
@@ -108,8 +111,8 @@ La paridad protege contra fallos de disco. Las copias de seguridad en la nube pr
 
 **Guías relacionadas:**
 
-- [Ejecuta RcloneView en Docker](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
-- [Ejecuta RcloneView en TrueNAS](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup-sync)
+- [Ejecuta Rclone en Docker con la configuración de RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Combina RcloneView con TrueNAS](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup-sync)
 - [Haz copias de seguridad de tu NAS en múltiples nubes](https://rcloneview.com/support/blog/backup-nas-to-multiple-clouds-rcloneview)
 
 <CloudSupportGrid />

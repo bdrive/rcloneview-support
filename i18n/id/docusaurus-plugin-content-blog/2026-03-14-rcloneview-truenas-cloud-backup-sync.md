@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-truenas-cloud-backup-sync
-title: "Jalankan RcloneView di TrueNAS untuk Pencadangan Cloud dan Sinkronisasi Multi-Cloud"
+title: "Padukan RcloneView dengan TrueNAS untuk Pencadangan Cloud dan Sinkronisasi Multi-Cloud"
 authors:
   - tayson
-description: "TrueNAS dibuat untuk penyimpanan lokal. Tambahkan RcloneView untuk memperluasnya ke cloud — cadangkan dataset ke S3, sinkronkan pool dengan Google Drive, dan kelola penyimpanan multi-cloud dari NAS Anda."
+description: "TrueNAS dirancang untuk penyimpanan lokal. Padukan dengan RcloneView untuk memperluasnya ke cloud — cadangkan dataset ke S3, sinkronkan pool dengan Google Drive, dan kelola penyimpanan multi-cloud dari satu aplikasi desktop."
 keywords:
   - truenas cloud backup
   - truenas rclone
@@ -27,7 +27,7 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# Jalankan RcloneView di TrueNAS untuk Pencadangan Cloud dan Sinkronisasi Multi-Cloud
+# Padukan RcloneView dengan TrueNAS untuk Pencadangan Cloud dan Sinkronisasi Multi-Cloud
 
 > TrueNAS memberikan penyimpanan lokal yang sangat andal dengan ZFS. Namun penyimpanan lokal saja bukanlah strategi pencadangan. Tambahkan RcloneView untuk menyinkronkan dataset NAS Anda ke cloud dengan pengelola file visual.
 
@@ -47,15 +47,19 @@ TrueNAS menyertakan fitur Cloud Sync Tasks dasar, tetapi cakupannya terbatas dan
 - **Penjadwalan tugas** — penjadwalan fleksibel dengan pemantauan
 - **Pencadangan terenkripsi** — remote crypt untuk enkripsi zero-knowledge
 
-## Opsi Deployment
+## Opsi Penerapan
 
-### Kontainer Docker (direkomendasikan)
+RcloneView adalah aplikasi GUI desktop untuk Windows, macOS, dan Linux. Aplikasi ini tidak didistribusikan sebagai image Docker atau aplikasi TrueNAS dan tidak dapat berjalan headless di NAS, jadi Anda memadukannya dengan TrueNAS melalui salah satu dari dua cara berikut.
 
-Jalankan RcloneView sebagai kontainer Docker di TrueNAS SCALE. Ini adalah pendekatan paling bersih — terisolasi dari sistem host dengan pembaruan yang mudah.
+### RcloneView di desktop, TrueNAS sebagai remote (paling sederhana)
 
-### Instalasi langsung
+Instal RcloneView di komputer Windows, macOS, atau Linux, lalu tambahkan dataset TrueNAS Anda sebagai remote SFTP atau SMB. Tidak ada yang diinstal di NAS, dan Anda menjelajahi dataset-nya berdampingan dengan penyimpanan cloud.
 
-Di TrueNAS SCALE (berbasis Linux), Anda dapat menginstal RcloneView secara langsung. TrueNAS CORE (berbasis FreeBSD) sebaiknya menggunakan pendekatan Docker melalui VM atau jail.
+### rclone di TrueNAS, RcloneView sebagai panel kontrol
+
+Agar transfer berjalan di NAS itu sendiri, jalankan rclone biasa di sana — misalnya dengan image Docker resmi rclone `rclone/rclone` di TrueNAS SCALE — dan mulai daemon remote control-nya dengan `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572`. Kemudian di RcloneView buka **Settings > Rclone Connections > New Connection**, masukkan `http://<truenas-ip>:5572` dengan nama pengguna dan kata sandi yang sama, tekan **Test Connection**, lalu simpan. Data kemudian mengalir dari TrueNAS ke cloud tanpa melewati desktop Anda. Pastikan port 5572 hanya dapat dijangkau dari jaringan lokal Anda.
+
+Dengan cara mana pun, RcloneView memulai job terjadwal sendiri, jadi biarkan aplikasi tetap berjalan di komputer yang selalu menyala (aplikasi bisa berada di system tray).
 
 ## Alur Kerja Utama
 
@@ -95,7 +99,7 @@ Cadangkan ke dua atau lebih penyedia secara bersamaan. Jika satu penyedia mengal
 
 ## Memulai
 
-1. **Instal RcloneView** melalui Docker di TrueNAS SCALE.
+1. **Instal RcloneView** di desktop Anda, lalu tambahkan TrueNAS sebagai remote SFTP atau SMB — atau hubungkan ke `rclone rcd` di NAS melalui Rclone Connections.
 2. **Tambahkan akun cloud Anda** di pengelola remote.
 3. **Buat job pencadangan** untuk dataset penting.
 4. **Jadwalkan dan verifikasi** dengan Folder Comparison.
@@ -106,7 +110,7 @@ ZFS melindungi data Anda secara lokal. RcloneView melindunginya di mana pun lain
 
 **Panduan Terkait:**
 
-- [Jalankan RcloneView di Docker](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Menjalankan Rclone di Docker, Dikonfigurasi dengan RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [Cadangkan NAS ke Beberapa Cloud](https://rcloneview.com/support/blog/backup-nas-to-multiple-clouds-rcloneview)
 - [Enkripsi Pencadangan Cloud](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 

@@ -33,7 +33,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > TrueNASにはrcloneを利用した組み込みのCloud Syncタスクがありますが、この組み込みインターフェースには制限があります。TrueNASと並行してRcloneViewを実行することで、マルチクラウド管理、Cryptリモート、Bisync、フィルタルール、フォルダ比較など、rcloneのフル機能を活用できます。
 
-TrueNAS COREとSCALEはどちらも、Cloud Syncタスク機能の内部でrcloneを使用しています。しかし、WebのGUIが公開しているのはrcloneの機能のごく一部にすぎません — プロバイダの選択肢は限られ、暗号化レイヤーもBisyncもクロスクラウドジョブもありません。RcloneViewをTrueNAS上で(Docker、VM、またはリモートワークステーション経由で)実行することで、TrueNASをメインのストレージプラットフォームとして使い続けながら、rcloneの完全な機能セットにアクセスできるようになります。
+TrueNAS COREとSCALEはどちらも、Cloud Syncタスク機能の内部でrcloneを使用しています。しかし、WebのGUIが公開しているのはrcloneの機能のごく一部にすぎません — プロバイダの選択肢は限られ、暗号化レイヤーもBisyncもクロスクラウドジョブもありません。RcloneViewをTrueNASと組み合わせる(ワークステーションからNASにアクセスする、またはNAS上で動くrcloneに接続する)ことで、TrueNASをメインのストレージプラットフォームとして使い続けながら、rcloneの完全な機能セットにアクセスできるようになります。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -41,15 +41,15 @@ TrueNAS COREとSCALEはどちらも、Cloud Syncタスク機能の内部でrclon
 
 ## TrueNAS + RcloneView:2つの統合アプローチ
 
-### アプローチ1 — TrueNAS SCALEコンテナ内でRcloneViewを動かす(Docker)
+### アプローチ1 — TrueNAS SCALE上のrclone + コントロールパネルとしてのRcloneView
 
-TrueNAS SCALEは、Appsインターフェースを通じてDockerコンテナをネイティブにサポートしています。RcloneViewを常駐コンテナとして実行できます。
+RcloneView自体はDockerイメージではなくデスクトップアプリなので、TrueNAS内部では動作しません。NAS上で動かせるのは、リモートコントロールモードの素のrcloneです。
 
-1. TrueNAS SCALEで、**Apps → Available Applications**に移動するか、**Custom App**オプションを使用します。
-2. TrueNASのデータセットパスを指すボリュームマウントを使って、RcloneViewのDockerイメージをデプロイします。
-3. ブラウザからRcloneViewのWebインターフェースにアクセスします。
+1. TrueNAS SCALEでrcloneを実行します — たとえばデータセットのパスをボリュームとしてマウントしたrclone公式Dockerイメージ `rclone/rclone` を使い、`rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572` で起動します。
+2. デスクトップのRcloneViewで **Settings > Rclone Connections > New Connection** を開き、`http://<truenas-ip>:5572` と同じユーザー名・パスワードを入力し、**Test Connection** を押して保存します。
+3. その接続に接続します。これでRcloneViewはNAS上のrcloneを通じて動作し、転送はデスクトップを経由せずTrueNAS上で実行されます。
 
-これによりRcloneViewはNAS自体にとどまるため、別のマシンを用意しなくてもバックアップジョブを実行できます。
+ポート5572はローカルネットワークからのみ到達できるようにしてください。スケジュールされたジョブはRcloneView自身が開始するため、スケジュールに頼る場合はデスクトップアプリを起動したままにしておきます(システムトレイに常駐させられます)。
 
 ### アプローチ2 — ワークステーションでRcloneViewを動かし、NASをリモートとして扱う
 
@@ -101,7 +101,7 @@ TrueNASにSFTPリモートとしてアクセスできるようになったら、
 
 1. S3リモートをラップするCryptリモートを作成します。
 2. 生のS3リモートの代わりに、Cryptリモートを宛先として設定します。
-3. ファイルはTrueNASを離れる前にクライアント側で暗号化されます。
+3. ファイルはクラウドにアップロードされる前にクライアント側で暗号化されます。
 
 ### マルチクラウドバックアップ
 
@@ -145,7 +145,7 @@ TrueNASは優れたNASソフトウェアです。RcloneViewと組み合わせれ
 **関連ガイド:**
 
 - [Synology NASでRcloneViewを実行する](https://rcloneview.com/support/blog/rcloneview-synology-rclone-gui)
-- [DockerでRcloneViewを実行する](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [RcloneViewで設定してDockerでrcloneを実行](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [NASを複数のクラウドにバックアップする](https://rcloneview.com/support/blog/backup-nas-to-multiple-clouds-rcloneview)
 
 <CloudSupportGrid />

@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-truenas-cloud-backup-sync
-title: "在 TrueNAS 上运行 RcloneView 实现云备份与多云同步"
+title: "将 RcloneView 与 TrueNAS 搭配使用，实现云备份和多云同步"
 authors:
   - tayson
-description: "TrueNAS 专为本地存储而设计。搭配 RcloneView 可将其扩展至云端——将数据集备份到 S3、将存储池与 Google Drive 同步，并从您的 NAS 管理多云存储。"
+description: "TrueNAS 专为本地存储而设计。将它与 RcloneView 搭配使用即可扩展到云端 — 将数据集备份到 S3、将存储池与 Google Drive 同步，并在一个桌面应用中管理多云存储。"
 keywords:
   - truenas cloud backup
   - truenas rclone
@@ -27,7 +27,7 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# 在 TrueNAS 上运行 RcloneView 实现云备份与多云同步
+# 将 RcloneView 与 TrueNAS 搭配使用，实现云备份和多云同步
 
 > TrueNAS 借助 ZFS 提供坚如磐石的本地存储。但仅有本地存储并不能构成完整的备份策略。搭配 RcloneView，即可通过可视化文件管理器将您的 NAS 数据集同步到云端。
 
@@ -49,13 +49,17 @@ TrueNAS 内置了基础的 Cloud Sync Tasks 功能，但其覆盖范围有限且
 
 ## 部署方式
 
-### Docker 容器（推荐）
+RcloneView 是一款适用于 Windows、macOS 和 Linux 的桌面 GUI 应用。它不以 Docker 镜像或 TrueNAS 应用的形式分发，也无法在 NAS 上无头运行，因此可以通过以下两种方式之一与 TrueNAS 搭配使用。
 
-在 TrueNAS SCALE 上以 Docker 容器方式运行 RcloneView。这是最简洁的方式——与宿主系统隔离，且便于更新。
+### 桌面上的 RcloneView + 作为远程的 TrueNAS（最简单）
 
-### 直接安装
+在 Windows、macOS 或 Linux 电脑上安装 RcloneView，并将 TrueNAS 数据集添加为 SFTP 或 SMB 远程。NAS 上无需安装任何东西，即可在云存储旁边浏览其数据集。
 
-在 TrueNAS SCALE（基于 Linux）上，您可以直接安装 RcloneView。TrueNAS CORE（基于 FreeBSD）则应通过虚拟机或 jail 采用 Docker 方式部署。
+### TrueNAS 上的 rclone + 作为控制面板的 RcloneView
+
+如果希望传输在 NAS 本身上运行，请在 NAS 上运行普通的 rclone — 例如在 TrueNAS SCALE 上使用 rclone 官方 Docker 镜像 `rclone/rclone` — 并通过 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572` 启动其远程控制守护进程。然后在 RcloneView 中打开 **Settings > Rclone Connections > New Connection**，输入 `http://<truenas-ip>:5572` 以及相同的用户名和密码，点击 **Test Connection** 并保存。这样数据会从 TrueNAS 直接流向云端，而不经过您的桌面电脑。请确保 5572 端口只能从本地网络访问。
+
+无论采用哪种方式，计划任务都由 RcloneView 应用自身启动，因此请让应用在一台保持开机的电脑上运行（可以驻留在系统托盘中）。
 
 ## 关键工作流程
 
@@ -95,7 +99,7 @@ ZFS 校验和能保护本地数据。使用文件夹对比功能，验证云端�
 
 ## 快速上手
 
-1. **安装 RcloneView**：在 TrueNAS SCALE 上通过 Docker 安装。
+1. 在桌面电脑上**安装 RcloneView**，然后将 TrueNAS 添加为 SFTP 或 SMB 远程，或通过 Rclone Connections 连接到 NAS 上的 `rclone rcd`。
 2. **添加云账户**：在远程管理器中添加。
 3. **创建备份任务**：针对关键数据集创建任务。
 4. **调度并验证**：使用文件夹对比进行验证。
@@ -106,7 +110,7 @@ ZFS 在本地保护您的数据，RcloneView 则在其他所有地方保护它�
 
 **相关指南：**
 
-- [在 Docker 中运行 RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [用 RcloneView 配置，在 Docker 中运行 Rclone](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [将 NAS 备份到多个云存储](https://rcloneview.com/support/blog/backup-nas-to-multiple-clouds-rcloneview)
 - [加密云备份](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 
