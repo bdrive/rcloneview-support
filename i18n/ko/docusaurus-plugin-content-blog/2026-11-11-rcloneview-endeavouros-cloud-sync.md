@@ -49,7 +49,7 @@ RcloneView는 Qt 앱이 아니라 Flutter 데스크톱 앱입니다. GTK+3, 실�
 
 <img src="/support/images/en/blog/new-remote.png" alt="EndeavourOS의 RcloneView에서 새 클라우드 리모트 추가하기" class="img-large img-center" />
 
-AppImage는 자체 포함형이므로 롤링 `pacman -Syu`가 이를 교체하지 않습니다. 자동 업데이트는 macOS 전용이므로, Linux에서 업데이트하려면 같은 페이지에서 새 AppImage를 다운로드하면 됩니다.
+AppImage는 자체 포함형이므로 롤링 `pacman -Syu`가 이를 교체하지 않습니다. 인앱 자동 업데이트는 Windows와 macOS에만 있고 Linux에는 없으므로, Linux에서 업데이트하려면 같은 페이지에서 새 AppImage를 다운로드하면 됩니다.
 
 ## 리모트 연결과 드라이브 마운트
 
@@ -65,7 +65,7 @@ Dolphin이나 Thunar에서 클라우드 파일을 다루려면 리모트를 마�
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Linux 백업 작업 중 RcloneView의 라이브 전송 모니터링" class="img-large img-center" />
 
-PLUS 라이선스에서는 Step 4에 crontab 방식의 예약 기능이 추가되어, RcloneView가 트레이에 있는 동안 작업이 매일 밤 실행됩니다. RcloneView는 데스크톱 세션이 있어야 실행되며 systemd 서비스로 실행할 수 없습니다. 헤드리스 Arch 서버에서는 서버에서 `rclone rcd`를 실행하고, 데스크톱의 Connect Manager를 통해 연결하세요.
+PLUS 라이선스에서는 Step 4에 crontab 방식의 예약 기능이 추가되어, RcloneView가 트레이에 있는 동안 작업이 매일 밤 실행됩니다. RcloneView는 데스크톱 세션이 있어야 실행되며 systemd 서비스로 실행할 수 없습니다. 헤드리스 Arch 서버에서는 서버에서 `rclone rcd`를 실행하고, 데스크톱의 Settings > Rclone Connections를 통해 연결하세요.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="RcloneView에서 예약 동기화 작업 만들기" class="img-large img-center" />
 

@@ -60,7 +60,7 @@ RemoteタブからMount Managerを開き、新しいマウントを作成する�
 
 ## 使い始める
 
-1. [rcloneview.com](https://rcloneview.com/src/download.html)から**RcloneViewをダウンロード**し、Help > Activate LicenseでPLUSライセンスが有効になっていることを確認します。
+1. [rcloneview.com](https://rcloneview.com/src/download.html)から**RcloneViewをダウンロード**し、Help > Register License KeyでPLUSライセンスが有効になっていることを確認します。
 2. Mount Managerを開き、自動で再接続したいマウントを選択します。
 3. そのマウントの設定でAuto mountトグルを有効にして保存します。
 4. 一般設定で「ログイン時に起動」をオンにし、着席する前にRcloneViewと自動マウントされたドライブが準備できているようにします。

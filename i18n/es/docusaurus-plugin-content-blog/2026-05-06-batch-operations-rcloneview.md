@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > La función de Operaciones por Lotes de RcloneView te permite encadenar tareas en la nube — crear carpetas, copiar archivos, sincronizar, verificar, mover y limpiar — en un único flujo de trabajo automatizado que se ejecuta de principio a fin.
 
-La mayoría de las tareas de gestión en la nube no son operaciones de un solo paso. Un flujo de trabajo típico de procesamiento de archivos puede implicar crear una carpeta de preparación, copiar los archivos de origen en ella, ejecutar una sincronización hacia un bucket de producción, verificar la transferencia y luego eliminar el contenido de preparación. Realizar cada paso manualmente en secuencia es tedioso y propenso a errores. La función de Operaciones por Lotes de RcloneView (Beta) automatiza exactamente este tipo de flujo de trabajo de varios pasos encadenando operaciones en una secuencia definida, con paso de variables entre los pasos.
+La mayoría de las tareas de gestión en la nube no son operaciones de un solo paso. Un flujo de trabajo típico de procesamiento de archivos puede implicar crear una carpeta de preparación, copiar los archivos de origen en ella, ejecutar una sincronización hacia un bucket de producción, verificar la transferencia y luego eliminar el contenido de preparación. Realizar cada paso manualmente en secuencia es tedioso y propenso a errores. La función de Operaciones por Lotes de RcloneView (PLUS) automatiza exactamente este tipo de flujo de trabajo de varios pasos encadenando operaciones en una secuencia definida, con paso de variables entre los pasos.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -79,9 +79,9 @@ El seguimiento del progreso paso a paso muestra qué paso se está ejecutando ac
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Monitoring batch operation step-by-step progress in RcloneView" class="img-large img-center" />
 
-## Nota Importante: Estado Beta
+## Nota Importante: Función PLUS
 
-Operaciones por Lotes es una función Beta en RcloneView. Aunque la funcionalidad principal está confirmada y disponible en la aplicación, la estabilidad puede variar para flujos de trabajo complejos de varios pasos. Prueba a fondo los flujos de trabajo por lotes en entornos que no sean de producción antes de implementarlos para canalizaciones de datos críticas.
+Operaciones por Lotes (Batch Jobs en la aplicación) salió de Beta en RcloneView 1.7 y ahora es una función PLUS; con la licencia FREE puedes probarla con una prueba de 7 días. Como con cualquier automatización, prueba a fondo los flujos de trabajo por lotes en entornos que no sean de producción antes de implementarlos en canalizaciones de datos críticas.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Reviewing batch operation execution status in RcloneView" class="img-large img-center" />
 

@@ -60,7 +60,7 @@ Auto Mount on Startup works best alongside "Start minimized" and System Tray, si
 
 ## Getting Started
 
-1. **Download RcloneView** from [rcloneview.com](https://rcloneview.com/src/download.html) and confirm your PLUS license is active under Help > Activate License.
+1. **Download RcloneView** from [rcloneview.com](https://rcloneview.com/src/download.html) and confirm your PLUS license is active under Help > Register License Key.
 2. Open Mount Manager and select the mount you want reconnected automatically.
 3. Enable the Auto mount toggle in that mount's settings and save.
 4. Turn on "Launch at login" in General settings so RcloneView — and its auto-mounted drives — are ready before you sit down.

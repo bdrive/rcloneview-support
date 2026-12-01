@@ -29,7 +29,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > 当 RcloneView 无法连接到外部 rclone 服务器时，原因几乎总是以下五种之一，几分钟内即可排查。
 
-RcloneView 自带内置 rclone，但许多用户会通过连接管理器（Connect Manager）连接到运行在 NAS、VPS 或 AWS EC2 实例上的外部 rclone。当连接因“connection refused”、超时或认证错误而失败时，一份简短的检查清单就能找到原因。
+RcloneView 自带内置 rclone，但许多用户会通过 Settings > Rclone Connections 连接到运行在 NAS、VPS 或 AWS EC2 实例上的外部 rclone。当连接因“connection refused”、超时或认证错误而失败时，一份简短的检查清单就能找到原因。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -53,7 +53,7 @@ RcloneView 通过以 `rclone rcd` 启动的远程控制（Remote Control）API �
 
 ## 在连接管理器中验证设置
 
-打开 Settings > Connect Manager > New Connection，填写显示名称、`http://<host>:5572` 形式的地址以及凭据。如果服务器使用自签名证书，可通过禁用 SSL 证书验证的选项继续连接。保存前请点击 Test Connection，立即查看结果。
+打开 Settings > Rclone Connections > New Connection，填写显示名称、`http://<host>:5572` 形式的地址以及凭据。如果服务器使用自签名证书，可通过禁用 SSL 证书验证的选项继续连接。保存前请点击 Test Connection，立即查看结果。
 
 如果仍然失败，请在 Settings > Embedded Rclone 中启用 rclone 日志，将级别设置为 DEBUG，重启后重现问题以获取日志。
 

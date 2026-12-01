@@ -97,7 +97,7 @@ RcloneView bietet eine Echtzeit-Übertragungsüberwachung mit detaillierten Stat
 
 MEGA bietet 20 GB kostenlosen Speicher, was zu den großzügigsten verfügbaren kostenlosen Stufen zählt. Kostenpflichtige Pläne beginnen bei etwa 5,50 $/Monat für 400 GB. MEGAsync selbst ist mit jedem MEGA-Konto kostenlos nutzbar.
 
-RcloneView ist völlig kostenlos, unabhängig davon, welche Anbieter Sie verbinden. Da es sich um ein Verwaltungstool und nicht um einen Speicheranbieter handelt, hängen Ihre Speicherkosten von den gewählten Anbietern ab. Sie könnten MEGAs kostenlose 20 GB neben Backblaze B2s günstigem Speicher und Google Drives kostenloser 15-GB-Stufe verbinden und so effektiv mehrere kostenlose Stufen in einer Oberfläche kombinieren.
+Die FREE-Lizenz von RcloneView funktioniert unabhängig davon, welche Anbieter Sie verbinden. Da es sich um ein Verwaltungstool und nicht um einen Speicheranbieter handelt, hängen Ihre Speicherkosten von den gewählten Anbietern ab. Sie könnten MEGAs kostenlose 20 GB neben Backblaze B2s günstigem Speicher und Google Drives kostenloser 15-GB-Stufe verbinden und so effektiv mehrere kostenlose Stufen in einer Oberfläche kombinieren.
 
 ## Zusammenfassung des Funktionsvergleichs
 

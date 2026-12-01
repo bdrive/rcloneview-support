@@ -49,7 +49,7 @@ RaiDriveは一つのことを非常にうまくこなします。Windows上で�
 
 ## RcloneView — すべてのOSで無料のマウントと同期
 
-RcloneViewは、rcloneをベースに構築されたGUIで、Windows、macOS、Linuxで動作します。クラウドストレージをローカルまたは仮想ドライブとしてマウントし、*さらに*一方向の同期とフォルダ比較機能をFREEライセンスで提供します。90以上のプロバイダーに接続でき、Amazon S3、Azure、Backblaze B2への読み書きアクセスも無料で、広告もありません。マルチパネル型のエクスプローラーでは、同じプロバイダーの複数アカウントを並べて開くことができます。スケジュール同期、マルチウィンドウ、バッチ操作（ベータ）といった高度な追加機能はPLUSライセンス限定ですが、それ以外の機能はすべて無料で利用できます。
+RcloneViewは、rcloneをベースに構築されたGUIで、Windows、macOS、Linuxで動作します。クラウドストレージをローカルまたは仮想ドライブとしてマウントし、*さらに*一方向の同期とフォルダ比較機能をFREEライセンスで提供します。90以上のプロバイダーに接続でき、Amazon S3、Azure、Backblaze B2への読み書きアクセスも無料で、広告もありません。マルチパネル型のエクスプローラーでは、同じプロバイダーの複数アカウントを並べて開くことができます。スケジュール同期、マルチウィンドウ、バッチ操作といった高度な追加機能はPLUSライセンス限定ですが、それ以外の機能はすべて無料で利用できます。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Mounting cloud storage as a local drive in RcloneView" class="img-large img-center" />
 

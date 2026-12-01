@@ -60,7 +60,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## 快速上手
 
-1. 從 [rcloneview.com](https://rcloneview.com/src/download.html) **下載 RcloneView**，並在 Help > Activate License 中確認您的 PLUS 授權已啟用。
+1. 從 [rcloneview.com](https://rcloneview.com/src/download.html) **下載 RcloneView**，並在 Help > Register License Key 中確認您的 PLUS 授權已啟用。
 2. 開啟 Mount Manager 並選擇您希望自動重新連接的掛載。
 3. 在該掛載的設定中啟用 Auto mount 切換並儲存。
 4. 在一般設定中開啟「登入時啟動」，讓 RcloneView 及其自動掛載的磁碟機在您坐下之前就已就緒。

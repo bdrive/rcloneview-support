@@ -39,7 +39,7 @@ import RvCta from '@site/src/components/RvCta';
 
 スケジュールベースの同期は、PLUSまたはLifetimeライセンス限定の機能です。FREEライセンスではcrontabスケジューリングは有効にならず、FREEライセンス下で保存されたジョブは、そのスケジュールが静かに無効化されます。RcloneViewウィンドウ下部のフッターバーを確認してください — ここにはrcloneのバージョンや接続情報とともに「FREE License」または「PLUS License」が表示されます。
 
-ライセンスがFREEまたは期限切れと表示されている場合は、**Help → Activate License** に移動し、メールアドレスとライセンスキーを再入力してください。割引クーポンはメールアドレスごとに1回限り使用可能なため、同じクーポンで重複してアクティベーションを試みてもサブスクリプションは延長されません — 更新直後にキーが無効と表示される場合はサポートにお問い合わせください。
+ライセンスがFREEまたは期限切れと表示されている場合は、**Help → Register License Key** に移動し、メールアドレスとライセンスキーを再入力してください。割引クーポンはメールアドレスごとに1回限り使用可能なため、同じクーポンで重複してアクティベーションを試みてもサブスクリプションは延長されません — 更新直後にキーが無効と表示される場合はサポートにお問い合わせください。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Verifying a sync job is configured and ready to run in RcloneView" class="img-large img-center" />
 

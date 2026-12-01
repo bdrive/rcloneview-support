@@ -62,7 +62,7 @@ Settings 탭 > Embedded Rclone으로 이동하여 재시작 컨트롤을 사용�
 
 ## 외부 Rclone 인스턴스로 대체하기
 
-특정 머신에서 임베디드 엔진이 계속 충돌한다면 — 흔히 리소스가 제한된 하드웨어에서 발생합니다 — 대신 RcloneView를 외부 rclone 인스턴스에 연결할 수 있습니다. 터미널에서 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572`를 실행한 다음, 해당 주소와 자격 증명을 사용하여 Settings 탭 > Connect Manager > New Connection에 추가하세요. 이렇게 하면 rclone 프로세스의 수명 주기가 RcloneView 앱과 분리되어, GUI 문제가 전송 엔진을 중단시킬 수 없고 그 반대도 마찬가지입니다.
+특정 머신에서 임베디드 엔진이 계속 충돌한다면 — 흔히 리소스가 제한된 하드웨어에서 발생합니다 — 대신 RcloneView를 외부 rclone 인스턴스에 연결할 수 있습니다. 터미널에서 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572`를 실행한 다음, 해당 주소와 자격 증명을 사용하여 Settings 탭 > Rclone Connections > New Connection에 추가하세요. 이렇게 하면 rclone 프로세스의 수명 주기가 RcloneView 앱과 분리되어, GUI 문제가 전송 엔진을 중단시킬 수 없고 그 반대도 마찬가지입니다.
 
 ## 시작하기
 

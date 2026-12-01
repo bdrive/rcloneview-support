@@ -49,7 +49,7 @@ Pengganti yang baik harus mencakup platform yang Anda gunakan, melakukan lebih d
 
 ## RcloneView — Mount dan Sinkronisasi, Gratis, di Setiap OS
 
-RcloneView adalah GUI yang dibangun di atas rclone dan berjalan di Windows, macOS, dan Linux. Aplikasi ini melakukan mount penyimpanan cloud sebagai drive lokal atau virtual *dan* menambahkan sinkronisasi satu arah serta perbandingan folder—pada lisensi FREE. Aplikasi ini terhubung ke 90+ penyedia, dan akses baca/tulis ke Amazon S3, Azure, dan Backblaze B2 tersedia secara gratis, tanpa iklan. Explorer multi-panelnya dapat membuka beberapa akun dari penyedia yang sama secara berdampingan. Fitur tambahan lanjutan—sinkronisasi terjadwal, multi-window, dan operasi batch (Beta)—disediakan untuk lisensi PLUS, sementara semua yang disebutkan di atas gratis.
+RcloneView adalah GUI yang dibangun di atas rclone dan berjalan di Windows, macOS, dan Linux. Aplikasi ini melakukan mount penyimpanan cloud sebagai drive lokal atau virtual *dan* menambahkan sinkronisasi satu arah serta perbandingan folder—pada lisensi FREE. Aplikasi ini terhubung ke 90+ penyedia, dan akses baca/tulis ke Amazon S3, Azure, dan Backblaze B2 tersedia secara gratis, tanpa iklan. Explorer multi-panelnya dapat membuka beberapa akun dari penyedia yang sama secara berdampingan. Fitur tambahan lanjutan—sinkronisasi terjadwal, multi-window, dan operasi batch—disediakan untuk lisensi PLUS, sementara semua yang disebutkan di atas gratis.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Mounting cloud storage as a local drive in RcloneView" class="img-large img-center" />
 

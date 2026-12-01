@@ -53,13 +53,13 @@ Si la aplicación sigue sin abrirse, desinstale RcloneView por completo desde la
 
 ## Verifique la instalación y conecte su primer remoto
 
-Una vez que RcloneView se abra, revise la barra de pie de página para ver la versión del rclone integrado y el estado de la conexión — esto confirma que la aplicación se inició correctamente y que rclone se está ejecutando en su dirección local predeterminada. Desde ahí, use **New Remote** (Nuevo remoto) para conectar su primera cuenta en la nube. A diferencia de las herramientas solo de montaje, RcloneView también sincroniza y compara carpetas — disponible con la licencia FREE, de modo que la misma instalación le permite examinar, montar y programar transferencias sin necesidad de actualizar.
+Una vez que RcloneView se abra, revise la barra de pie de página para ver la versión del rclone integrado y el estado de la conexión — esto confirma que la aplicación se inició correctamente y que rclone se está ejecutando en su dirección local predeterminada. Desde ahí, use **New Remote** (Nuevo remoto) para conectar su primera cuenta en la nube. A diferencia de las herramientas solo de montaje, RcloneView también sincroniza y compara carpetas — disponible con la licencia FREE, de modo que la misma instalación le permite examinar, montar y ejecutar transferencias sin necesidad de actualizar (programarlas requiere PLUS).
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Montaje de un remoto en la nube desde el Mount Manager en Windows" class="img-large img-center" />
 
 ## Evite futuros problemas de instalación
 
-Las compilaciones de RcloneView para Windows y Linux no se actualizan automáticamente — solo macOS lo hace a través de su actualizador integrado Sparkle — por lo que los usuarios de Windows deben descargar manualmente las nuevas versiones desde el sitio oficial cuando se les indique en la comprobación de actualizaciones dentro de la aplicación. Mantener actualizado el redistribuible VC++ junto con su versión de RcloneView evita fallos de inicio repetidos tras futuras actualizaciones.
+La compilación de RcloneView para Windows se actualiza sola mediante el actualizador automático integrado en la aplicación (macOS usa su actualizador integrado Sparkle); solo las compilaciones para Linux no se actualizan automáticamente y requieren descargar manualmente las nuevas versiones desde el sitio oficial. Mantener actualizado el redistribuible VC++ junto con su versión de RcloneView evita fallos de inicio repetidos tras futuras actualizaciones.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Job History mostrando trabajos de sincronización completados tras la instalación de RcloneView" class="img-large img-center" />
 

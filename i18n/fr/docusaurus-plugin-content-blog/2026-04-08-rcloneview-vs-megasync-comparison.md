@@ -97,7 +97,7 @@ RcloneView fournit une surveillance des transferts en temps réel avec des stati
 
 MEGA offre 20 Go de stockage gratuit, l'un des forfaits gratuits les plus généreux disponibles. Les forfaits payants débutent à environ 5,50 $/mois pour 400 Go. MEGAsync lui-même est gratuit avec tout compte MEGA.
 
-RcloneView est entièrement gratuit, quels que soient les fournisseurs que vous connectez. Comme il s'agit d'un outil de gestion plutôt que d'un fournisseur de stockage, vos coûts de stockage dépendent des fournisseurs que vous choisissez. Vous pourriez connecter les 20 Go gratuits de MEGA en plus du stockage à faible coût de Backblaze B2 et du forfait gratuit de 15 Go de Google Drive, combinant ainsi efficacement plusieurs offres gratuites sous une seule interface.
+La licence FREE de RcloneView fonctionne quels que soient les fournisseurs que vous connectez. Comme il s'agit d'un outil de gestion plutôt que d'un fournisseur de stockage, vos coûts de stockage dépendent des fournisseurs que vous choisissez. Vous pourriez connecter les 20 Go gratuits de MEGA en plus du stockage à faible coût de Backblaze B2 et du forfait gratuit de 15 Go de Google Drive, combinant ainsi efficacement plusieurs offres gratuites sous une seule interface.
 
 ## Résumé comparatif des fonctionnalités
 

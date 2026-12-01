@@ -183,7 +183,6 @@ Tout le monde n'utilise pas Slack. RcloneView v1.3 a également amélioré les n
 - Une mise en page plus claire et un meilleur formatage
 - Des informations détaillées sur l'état des jobs (fichiers transférés, erreurs, durée)
 - La correction de problèmes d'interface dans le panneau de configuration des e-mails
-- Les notifications par e-mail fonctionnent désormais même après la fin d'un essai gratuit
 
 Cela signifie que vous pouvez configurer des notifications pour différents publics — Slack pour l'équipe des opérations, e-mail pour la direction.
 

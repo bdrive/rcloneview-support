@@ -49,7 +49,7 @@ Un bon remplaçant doit couvrir les plateformes que vous utilisez, faire plus qu
 
 ## RcloneView — Monter et synchroniser, gratuitement, sur tous les systèmes
 
-RcloneView est une interface graphique construite sur rclone qui fonctionne sous Windows, macOS et Linux. Elle monte le stockage cloud comme lecteur local ou virtuel *et* ajoute une synchronisation à sens unique ainsi qu'une comparaison de dossiers — dans la licence GRATUITE. Elle connecte plus de 90 fournisseurs, et l'accès en lecture/écriture à Amazon S3, Azure et Backblaze B2 est disponible gratuitement, sans publicité. Son explorateur multi-panneaux permet d'ouvrir plusieurs comptes d'un même fournisseur côte à côte. Les fonctionnalités avancées — synchronisation planifiée, multi-fenêtres et opérations par lots (Bêta) — sont réservées à la licence PLUS, tandis que tout le reste ci-dessus est gratuit.
+RcloneView est une interface graphique construite sur rclone qui fonctionne sous Windows, macOS et Linux. Elle monte le stockage cloud comme lecteur local ou virtuel *et* ajoute une synchronisation à sens unique ainsi qu'une comparaison de dossiers — dans la licence GRATUITE. Elle connecte plus de 90 fournisseurs, et l'accès en lecture/écriture à Amazon S3, Azure et Backblaze B2 est disponible gratuitement, sans publicité. Son explorateur multi-panneaux permet d'ouvrir plusieurs comptes d'un même fournisseur côte à côte. Les fonctionnalités avancées — synchronisation planifiée, multi-fenêtres et opérations par lots — sont réservées à la licence PLUS, tandis que tout le reste ci-dessus est gratuit.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Mounting cloud storage as a local drive in RcloneView" class="img-large img-center" />
 

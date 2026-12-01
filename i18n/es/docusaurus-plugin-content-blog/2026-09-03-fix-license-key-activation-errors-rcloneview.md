@@ -46,7 +46,7 @@ Una segunda causa frecuente es aplicar un cupón de descuento por segunda vez. L
 
 ## Resolver errores de clave inválida y discrepancia de correo
 
-Abre Help > Activate License y vuelve a escribir la dirección de correo manualmente en lugar de pegarla — esto elimina espacios en blanco ocultos o caracteres de formato que puede introducir una copia desde un cliente de correo. Para la clave de licencia en sí, pégala directamente desde el correo de confirmación en lugar de volver a escribirla, ya que las claves son largas y fáciles de transcribir mal a mano.
+Abre Help > Register License Key y vuelve a escribir la dirección de correo manualmente en lugar de pegarla — esto elimina espacios en blanco ocultos o caracteres de formato que puede introducir una copia desde un cliente de correo. Para la clave de licencia en sí, pégala directamente desde el correo de confirmación en lugar de volver a escribirla, ya que las claves son largas y fáciles de transcribir mal a mano.
 
 Si la clave sigue sin activarse, revisa la barra de estado en la parte inferior de la ventana principal — muestra el estado actual de la licencia (FREE o PLUS) junto con la versión de la app y la información de conexión de rclone. Un estado FREE confirmado tras la activación suele indicar que la solicitud no llegó al servidor de licencias, lo que apunta más a un problema de red o firewall que a una clave incorrecta.
 
@@ -61,7 +61,7 @@ Una vez que la activación se ha completado, verifícalo comprobando directament
 ## Primeros pasos
 
 1. **Descarga RcloneView** desde [rcloneview.com](https://rcloneview.com/src/download.html).
-2. Abre Help > Activate License e introduce tu correo exactamente como lo usaste en la compra.
+2. Abre Help > Register License Key e introduce tu correo exactamente como lo usaste en la compra.
 3. Pega la clave de licencia directamente desde tu correo de confirmación en lugar de volver a escribirla.
 4. Comprueba la barra de estado para confirmar el estado PLUS antes de seguir solucionando problemas.
 

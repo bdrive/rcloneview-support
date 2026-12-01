@@ -62,7 +62,7 @@ RcloneView 可以在一个窗口中跨 Windows、macOS 和 Linux 挂载并同步
 
 ## 回退到外部 Rclone 实例
 
-如果内置引擎在某台机器上持续崩溃 —— 通常发生在资源受限的硬件上 —— 你可以让 RcloneView 改为连接到外部 rclone 实例。在终端中运行 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572`，然后使用该地址和凭据在 Settings 标签页 > Connect Manager > New Connection 下添加它。这样可以将 rclone 进程的生命周期与 RcloneView 应用解耦，使 GUI 问题不会拖垮你的传输引擎，反之亦然。
+如果内置引擎在某台机器上持续崩溃 —— 通常发生在资源受限的硬件上 —— 你可以让 RcloneView 改为连接到外部 rclone 实例。在终端中运行 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572`，然后使用该地址和凭据在 Settings 标签页 > Rclone Connections > New Connection 下添加它。这样可以将 rclone 进程的生命周期与 RcloneView 应用解耦，使 GUI 问题不会拖垮你的传输引擎，反之亦然。
 
 ## 快速上手
 

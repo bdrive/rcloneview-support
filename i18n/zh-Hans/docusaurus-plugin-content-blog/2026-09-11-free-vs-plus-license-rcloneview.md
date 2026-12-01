@@ -38,7 +38,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## FREE 许可证已经包含的内容
 
-FREE 许可证并不是精简版试用 —— 它是一套完整的日常工具集。挂载和卸载云盘、完整的文件资源管理器操作(复制、移动、删除、重命名)、基础 Folder Compare,以及整个 Sync & Job Management 系统,全部免费包含。这意味着 1:N 同步(一个源镜像到多个目标)、带详细日志的 Job History、执行同步前的 Dry Run 预览,以及作业配置的导出/导入,在 FREE 版本中都可以使用。
+FREE 许可证并不是精简版试用 —— 它是一套完整的日常工具集。挂载和卸载云盘、完整的文件资源管理器操作(复制、移动、删除、重命名)、基础 Folder Compare,以及整个 Sync & Job Management 系统,全部免费包含。这意味着 1:N 同步(一个源镜像到多个目标)、带详细日志的 Job History 以及执行同步前的 Dry Run 预览,在 FREE 版本中都可以使用。作业配置的导出/导入自 1.7 版起成为 PLUS 功能,FREE 用户可试用 7 天。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="RcloneView job history showing completed sync jobs on the FREE license" class="img-large img-center" />
 
@@ -63,7 +63,7 @@ PLUS 专为需要让 RcloneView 无人值守运行,或同时在多个环境中�
 1. **下载 RcloneView**:从 [rcloneview.com](https://rcloneview.com/src/download.html) 下载。
 2. 设置好远程账户,并运行一次手动同步或挂载,确认 FREE 功能集是否满足你的日常使用需求。
 3. 如果你发现自己每天在同一时间重复执行相同的传输,不妨试着建立一个计划任务,看看 PLUS 的计划功能是否适合你。
-4. 确定哪个层级适合你的工作流程后,在 Help > Activate License 中激活许可证密钥。
+4. 确定哪个层级适合你的工作流程后,在 Help > Register License Key 中激活许可证密钥。
 
 让许可证匹配你实际的使用习惯 —— 而不是反过来 —— 能让你的云存储设置保持简单且可预测。
 

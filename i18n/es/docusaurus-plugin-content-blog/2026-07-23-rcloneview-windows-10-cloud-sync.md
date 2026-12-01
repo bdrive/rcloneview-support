@@ -54,7 +54,7 @@ En lugar de configurar por separado el Programador de tareas de Windows y los in
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Programando un trabajo de copia de seguridad en RcloneView en Windows 10" class="img-large img-center" />
 
-Vale la pena señalar una advertencia específica para los usuarios de Windows 10: la actualización automática dentro de la aplicación de RcloneView actualmente solo funciona en macOS mediante Sparkle. En Windows, incluido Windows 10, al buscar actualizaciones se dirige a la página de descargas en lugar de instalar automáticamente, por lo que volver a descargar el instalador periódicamente mantiene la aplicación actualizada.
+Una nota para los usuarios de Windows 10: la actualización automática dentro de la aplicación de RcloneView funciona en Windows, incluido Windows 10, igual que en macOS, por lo que Check for Updates puede instalar una nueva versión por ti sin que tengas que volver a descargar el instalador manualmente.
 
 ## Primeros pasos
 

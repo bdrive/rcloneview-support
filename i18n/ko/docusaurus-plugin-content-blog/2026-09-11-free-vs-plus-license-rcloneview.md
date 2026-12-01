@@ -38,7 +38,7 @@ FREE와 PLUS 라이선스 중 선택하는 데 추측이 필요해서는 안 됩
 
 ## FREE 라이선스가 이미 포함하는 것
 
-FREE 라이선스는 축소된 체험판이 아닙니다 — 완전한 일상용 도구 모음입니다. 클라우드 드라이브 마운트 및 언마운트, 전체 파일 탐색기 작업(복사, 이동, 삭제, 이름 변경), 기본 Folder Compare, 그리고 전체 Sync & Job Management 시스템이 모두 무료로 포함됩니다. 즉 1:N 동기화(하나의 소스를 여러 대상에 미러링), 상세 로그가 포함된 Job History, 동기화 실행 전 Dry Run 미리보기, 작업 구성의 내보내기/가져오기가 모두 FREE에서 작동합니다.
+FREE 라이선스는 축소된 체험판이 아닙니다 — 완전한 일상용 도구 모음입니다. 클라우드 드라이브 마운트 및 언마운트, 전체 파일 탐색기 작업(복사, 이동, 삭제, 이름 변경), 기본 Folder Compare, 그리고 전체 Sync & Job Management 시스템이 모두 무료로 포함됩니다. 즉 1:N 동기화(하나의 소스를 여러 대상에 미러링), 상세 로그가 포함된 Job History, 동기화 실행 전 Dry Run 미리보기가 모두 FREE에서 작동합니다. 작업 구성의 내보내기/가져오기는 버전 1.7부터 PLUS 기능이 되었으며, FREE에서는 7일 체험으로 사용할 수 있습니다.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="RcloneView job history showing completed sync jobs on the FREE license" class="img-large img-center" />
 
@@ -63,7 +63,7 @@ PLUS는 RcloneView가 무인으로 실행되거나 여러 컨텍스트에서 동
 1. **RcloneView 다운로드**: [rcloneview.com](https://rcloneview.com/src/download.html)에서 다운로드하세요.
 2. 리모트를 설정하고 수동 동기화나 마운트를 실행하여 FREE 기능 세트가 일상적인 사용에 적합한지 확인하세요.
 3. 매일 같은 시간에 동일한 전송을 반복하고 있다면, 예약을 만들어 PLUS 예약 기능이 적합한지 확인해보세요.
-4. 어떤 등급이 워크플로우에 맞는지 결정한 후 Help > Activate License에서 라이선스 키를 활성화하세요.
+4. 어떤 등급이 워크플로우에 맞는지 결정한 후 Help > Register License Key에서 라이선스 키를 활성화하세요.
 
 실제 습관에 라이선스를 맞추는 것 — 그 반대가 아니라 — 이 클라우드 스토리지 설정을 단순하고 예측 가능하게 유지합니다.
 

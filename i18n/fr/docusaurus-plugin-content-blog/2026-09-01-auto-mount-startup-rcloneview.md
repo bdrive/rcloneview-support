@@ -60,7 +60,7 @@ Le Montage automatique au démarrage fonctionne mieux associé à « Démarrer r
 
 ## Prise en main
 
-1. **Téléchargez RcloneView** depuis [rcloneview.com](https://rcloneview.com/src/download.html) et confirmez que votre licence PLUS est active sous Help > Activate License.
+1. **Téléchargez RcloneView** depuis [rcloneview.com](https://rcloneview.com/src/download.html) et confirmez que votre licence PLUS est active sous Help > Register License Key.
 2. Ouvrez Mount Manager et sélectionnez le montage que vous souhaitez reconnecter automatiquement.
 3. Activez l'interrupteur Auto mount dans les paramètres de ce montage et enregistrez.
 4. Activez « Démarrer à l'ouverture de session » dans les paramètres généraux pour que RcloneView — et ses lecteurs montés automatiquement — soient prêts avant même que vous vous installiez.

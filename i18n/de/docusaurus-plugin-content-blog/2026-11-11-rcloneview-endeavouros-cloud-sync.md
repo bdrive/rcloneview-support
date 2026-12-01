@@ -49,7 +49,7 @@ RcloneView ist eine Flutter-Desktop-App, keine Qt-App. Sie benötigt GTK+3, eine
 
 <img src="/support/images/en/blog/new-remote.png" alt="Neues Cloud-Remote in RcloneView unter EndeavourOS hinzufügen" class="img-large img-center" />
 
-Da das AppImage in sich geschlossen ist, ersetzt ein rollendes `pacman -Syu` es nicht. Automatische Updates gibt es nur unter macOS; unter Linux laden Sie zum Aktualisieren das neuere AppImage von derselben Seite herunter.
+Da das AppImage in sich geschlossen ist, ersetzt ein rollendes `pacman -Syu` es nicht. Unter Linux gibt es kein In-App-Auto-Update (nur unter Windows und macOS); zum Aktualisieren laden Sie das neuere AppImage von derselben Seite herunter.
 
 ## Remotes verbinden und Laufwerke einbinden
 
@@ -65,7 +65,7 @@ Stellen Sie sich eine Entwickler-Workstation mit `~/Projects` und `~/Documents` 
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Live-Überwachung der Übertragung in RcloneView während eines Linux-Backup-Jobs" class="img-large img-center" />
 
-Mit einer PLUS-Lizenz kommt in Step 4 eine Planung im crontab-Stil hinzu, sodass der Job jede Nacht läuft, während RcloneView im Tray liegt. RcloneView benötigt Ihre Desktop-Sitzung und kann nicht als systemd-Dienst laufen. Auf einem headless Arch-Server führen Sie dort `rclone rcd` aus und verbinden sich vom Desktop aus über den Connect Manager.
+Mit einer PLUS-Lizenz kommt in Step 4 eine Planung im crontab-Stil hinzu, sodass der Job jede Nacht läuft, während RcloneView im Tray liegt. RcloneView benötigt Ihre Desktop-Sitzung und kann nicht als systemd-Dienst laufen. Auf einem headless Arch-Server führen Sie dort `rclone rcd` aus und verbinden sich vom Desktop aus über Settings > Rclone Connections.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Geplanten Sync-Job in RcloneView erstellen" class="img-large img-center" />
 

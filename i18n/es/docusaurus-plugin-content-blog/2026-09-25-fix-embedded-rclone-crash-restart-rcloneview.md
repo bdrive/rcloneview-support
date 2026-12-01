@@ -62,7 +62,7 @@ Confirma también que el campo Global Rclone Flags de la misma sección de ajust
 
 ## Recurrir a una instancia de rclone externa
 
-Si el motor integrado sigue bloqueándose en una máquina concreta — algo habitual en hardware con recursos limitados —, puedes hacer que RcloneView apunte a una instancia de rclone externa en su lugar. Ejecuta `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` desde una terminal, y luego añádela en Settings > Connect Manager > New Connection usando esa dirección y esas credenciales. Esto desacopla el ciclo de vida del proceso de rclone de la aplicación RcloneView, de modo que un problema de la interfaz gráfica no pueda tumbar tu motor de transferencia, y viceversa.
+Si el motor integrado sigue bloqueándose en una máquina concreta — algo habitual en hardware con recursos limitados —, puedes hacer que RcloneView apunte a una instancia de rclone externa en su lugar. Ejecuta `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` desde una terminal, y luego añádela en Settings > Rclone Connections > New Connection usando esa dirección y esas credenciales. Esto desacopla el ciclo de vida del proceso de rclone de la aplicación RcloneView, de modo que un problema de la interfaz gráfica no pueda tumbar tu motor de transferencia, y viceversa.
 
 ## Primeros pasos
 

@@ -38,7 +38,7 @@ Choosing between the FREE and PLUS license shouldn't require guesswork. RcloneVi
 
 ## What the FREE License Already Includes
 
-The FREE license is not a stripped-down trial — it's a complete daily-driver toolset. Mounting and unmounting cloud drives, full file explorer operations (copy, move, delete, rename), basic Folder Compare, and the entire Sync & Job Management system are all included at no cost. That means 1:N synchronization (one source mirrored to multiple destinations), Job History with detailed logs, Dry Run previews before executing a sync, and Export/Import of job configurations all work on FREE.
+The FREE license is not a stripped-down trial — it's a complete daily-driver toolset. Mounting and unmounting cloud drives, full file explorer operations (copy, move, delete, rename), basic Folder Compare, and the entire Sync & Job Management system are all included at no cost. That means 1:N synchronization (one source mirrored to multiple destinations), Job History with detailed logs, and Dry Run previews before executing a sync all work on FREE. Export/Import of job configurations moved to PLUS in version 1.7, with a 7-day trial on FREE.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="RcloneView job history showing completed sync jobs on the FREE license" class="img-large img-center" />
 
@@ -63,7 +63,7 @@ If you manually trigger transfers, browse cloud storage like a file manager, and
 1. **Download RcloneView** from [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Set up your remotes and run a manual sync or mount to confirm the FREE feature set fits your daily use.
 3. If you find yourself repeating the same transfer at the same time each day, try building a schedule to see whether PLUS scheduling fits.
-4. Activate a license key under Help > Activate License once you've decided which tier matches your workflow.
+4. Activate a license key under Help > Register License Key once you've decided which tier matches your workflow.
 
 Matching the license to your actual habits — not the other way around — keeps your cloud storage setup simple and predictable.
 

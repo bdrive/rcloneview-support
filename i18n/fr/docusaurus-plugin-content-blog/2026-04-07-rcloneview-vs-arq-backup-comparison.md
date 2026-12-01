@@ -31,7 +31,7 @@ import RvCta from '@site/src/components/RvCta';
 
 # RcloneView vs Arq Backup : comparaison de la gestion multi-cloud
 
-> Arq Backup excelle dans les sauvegardes versionnées et dédupliquées vers le stockage cloud. RcloneView est un gestionnaire de fichiers multi-cloud complet avec synchronisation, transferts, montage et planification sur plus de 70 fournisseurs — gratuitement.
+> Arq Backup excelle dans les sauvegardes versionnées et dédupliquées vers le stockage cloud. RcloneView est un gestionnaire de fichiers multi-cloud complet avec synchronisation, transferts et montage sur plus de 70 fournisseurs avec la licence FREE, la planification des tâches étant disponible avec PLUS.
 
 Arq Backup et RcloneView interagissent tous deux avec le stockage cloud, mais résolvent des problèmes différents. Arq est une application de sauvegarde spécialisée offrant versionnage, déduplication et politiques de rétention. RcloneView est une plateforme de gestion de fichiers multi-cloud construite sur rclone qui gère la synchronisation, la copie, le déplacement, le montage, la comparaison et la planification sur plus de 70 fournisseurs cloud. Comprendre les points forts de chaque outil vous aide à choisir le bon — ou à décider d'utiliser les deux.
 
@@ -114,7 +114,7 @@ Les deux outils offrent un chiffrement robuste. Le chiffrement d'Arq est étroit
 
 **Arq 7** est disponible en achat unique à 49,99 $, couvrant un ordinateur. **Arq Premium** est un abonnement à 59,99 $/an qui inclut le logiciel plus 1 To de stockage cloud géré par Arq. Il n'y a pas de niveau gratuit au-delà d'une période d'essai.
 
-**RcloneView** est entièrement gratuit, sans restrictions de fonctionnalités, sans limite d'appareils et sans abonnement. Il est construit sur rclone, un logiciel open source. Pour les équipes ou les utilisateurs disposant de plusieurs machines, la différence de coût s'accumule rapidement.
+**RcloneView** dispose d'une licence FREE qui couvre le montage, la synchronisation, les transferts et la comparaison de dossiers sans abonnement ; la planification des tâches et les autres fonctions d'automatisation nécessitent une licence PLUS. Il est construit sur rclone, un logiciel open source. Pour les équipes ou les utilisateurs disposant de plusieurs machines, la différence de coût s'accumule rapidement.
 
 ## Prise en charge multiplateforme
 
@@ -156,7 +156,7 @@ Par exemple, vous pourriez sauvegarder votre dossier de projet local vers Backbl
 2. **Ajoutez vos remotes cloud** — connectez-vous à l'un des plus de 70 fournisseurs pris en charge.
 3. **Parcourez, transférez, synchronisez et montez** votre stockage cloud via une interface visuelle.
 
-Si vous avez besoin d'une sauvegarde dédiée avec versionnage et déduplication, Arq est un outil compétent. Si vous avez besoin d'une gestion multi-cloud complète avec synchronisation, montage, planification et transferts cloud-à-cloud, RcloneView couvre bien plus de terrain — gratuitement.
+Si vous avez besoin d'une sauvegarde dédiée avec versionnage et déduplication, Arq est un outil compétent. Si vous avez besoin d'une gestion multi-cloud complète avec synchronisation, montage et transferts cloud-à-cloud, RcloneView couvre bien plus de terrain avec la licence FREE, la planification des tâches étant disponible avec PLUS.
 
 ---
 

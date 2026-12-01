@@ -93,9 +93,9 @@ RcloneViewはWindows、macOS、Linuxで動作します。RaiDriveはWindows専�
 
 RcloneViewは、任意のS3互換エンドポイント、セルフホスト型クラウド、ニッチなサービスを含む70以上のクラウドプロバイダーに対応しています。
 
-### 制限なしの完全無料
+### コア機能はFREEライセンスで無料
 
-RcloneViewは完全に無料です。RaiDriveの無料プランには制限があり、Pro機能にはサブスクリプションが必要です。
+RcloneViewのFREEライセンスでマウント、同期、転送を利用でき、PLUSではスケジューリングと自動化が加わります。RaiDriveの無料プランには制限があり、Pro機能にはサブスクリプションが必要です。
 
 ## RcloneViewを始める
 

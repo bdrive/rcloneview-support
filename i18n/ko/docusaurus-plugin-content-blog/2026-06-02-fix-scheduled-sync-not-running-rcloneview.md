@@ -39,7 +39,7 @@ import RvCta from '@site/src/components/RvCta';
 
 예약 기반 동기화는 PLUS 또는 평생 라이선스에서만 제공되는 기능입니다. FREE 라이선스는 크론탭 예약을 활성화하지 않으며, FREE 라이선스로 저장된 작업은 일정이 조용히 비활성화됩니다. RcloneView 창 하단의 푸터 바를 확인하세요 — rclone 버전 및 연결 정보와 함께 "FREE License" 또는 "PLUS License"가 표시됩니다.
 
-라이선스가 FREE로 표시되거나 만료된 경우, **Help → Activate License**로 이동하여 이메일 주소와 라이선스 키를 다시 입력하세요. 할인 쿠폰은 이메일 주소당 1회만 사용할 수 있으므로, 동일한 쿠폰으로 중복 활성화를 시도해도 구독이 연장되지 않습니다 — 최근 갱신 후에도 키가 유효하지 않은 것으로 표시되면 지원팀에 문의하세요.
+라이선스가 FREE로 표시되거나 만료된 경우, **Help → Register License Key**로 이동하여 이메일 주소와 라이선스 키를 다시 입력하세요. 할인 쿠폰은 이메일 주소당 1회만 사용할 수 있으므로, 동일한 쿠폰으로 중복 활성화를 시도해도 구독이 연장되지 않습니다 — 최근 갱신 후에도 키가 유효하지 않은 것으로 표시되면 지원팀에 문의하세요.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Verifying a sync job is configured and ready to run in RcloneView" class="img-large img-center" />
 

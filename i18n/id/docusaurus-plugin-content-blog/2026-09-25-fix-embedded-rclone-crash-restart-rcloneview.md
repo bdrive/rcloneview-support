@@ -62,7 +62,7 @@ Pastikan juga kolom Global Rclone Flags pada bagian pengaturan yang sama tidak b
 
 ## Beralih ke Instance Rclone Eksternal
 
-Jika mesin bawaan terus mengalami crash pada mesin tertentu — umum terjadi pada perangkat keras dengan sumber daya terbatas — Anda dapat mengarahkan RcloneView ke instance rclone eksternal sebagai gantinya. Jalankan `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` dari terminal, lalu tambahkan di Settings > Connect Manager > New Connection menggunakan alamat dan kredensial tersebut. Ini memisahkan siklus hidup proses rclone dari aplikasi RcloneView, sehingga masalah pada GUI tidak dapat mematikan mesin transfer Anda, dan sebaliknya.
+Jika mesin bawaan terus mengalami crash pada mesin tertentu — umum terjadi pada perangkat keras dengan sumber daya terbatas — Anda dapat mengarahkan RcloneView ke instance rclone eksternal sebagai gantinya. Jalankan `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` dari terminal, lalu tambahkan di Settings > Rclone Connections > New Connection menggunakan alamat dan kredensial tersebut. Ini memisahkan siklus hidup proses rclone dari aplikasi RcloneView, sehingga masalah pada GUI tidak dapat mematikan mesin transfer Anda, dan sebaliknya.
 
 ## Memulai
 

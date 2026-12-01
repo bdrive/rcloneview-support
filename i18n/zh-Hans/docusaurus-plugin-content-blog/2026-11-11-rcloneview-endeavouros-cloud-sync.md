@@ -49,7 +49,7 @@ RcloneView 是 Flutter 桌面应用，而不是 Qt 应用。它需要 GTK+3、�
 
 <img src="/support/images/en/blog/new-remote.png" alt="在 EndeavourOS 上的 RcloneView 中添加新的云远程" class="img-large img-center" />
 
-由于 AppImage 是自包含的，滚动更新 `pacman -Syu` 不会替换它。自动更新仅适用于 macOS，因此在 Linux 上需要从同一页面下载较新的 AppImage 进行更新。
+由于 AppImage 是自包含的，滚动更新 `pacman -Syu` 不会替换它。应用内自动更新仅适用于 Windows 和 macOS，Linux 上没有，因此在 Linux 上需要从同一页面下载较新的 AppImage 进行更新。
 
 ## 连接远程并挂载云盘
 
@@ -65,7 +65,7 @@ RcloneView 是 Flutter 桌面应用，而不是 Qt 应用。它需要 GTK+3、�
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Linux 备份任务期间 RcloneView 的传输进度监控" class="img-large img-center" />
 
-使用 PLUS 许可证时，Step 4 会增加 crontab 风格的定时功能，这样在 RcloneView 驻留托盘期间，任务会每晚运行。RcloneView 需要桌面会话才能运行，不能作为 systemd 服务运行。在无头 Arch 服务器上，请在服务器上运行 `rclone rcd`，然后从桌面通过 Connect Manager 连接。
+使用 PLUS 许可证时，Step 4 会增加 crontab 风格的定时功能，这样在 RcloneView 驻留托盘期间，任务会每晚运行。RcloneView 需要桌面会话才能运行，不能作为 systemd 服务运行。在无头 Arch 服务器上，请在服务器上运行 `rclone rcd`，然后从桌面通过 Settings > Rclone Connections 连接。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="在 RcloneView 中创建定时同步任务" class="img-large img-center" />
 

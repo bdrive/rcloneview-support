@@ -39,7 +39,7 @@ La synchronisation planifiée est l'une des fonctionnalités PLUS les plus prati
 
 La synchronisation planifiée est une fonctionnalité exclusive aux licences PLUS ou Lifetime. La licence FREE n'active pas la planification crontab, et une tâche enregistrée sous une licence FREE aura son planning silencieusement inactif. Vérifiez la barre de pied de page en bas de la fenêtre RcloneView — elle affiche soit « FREE License » soit « PLUS License », ainsi que la version de rclone et les informations de connexion.
 
-Si la licence apparaît comme FREE ou expirée, allez dans **Help → Activate License** et ressaisissez votre adresse e-mail et votre clé de licence. Les coupons de réduction sont à usage unique par adresse e-mail, donc une tentative d'activation en double avec le même coupon ne prolongera pas l'abonnement — contactez le support si la clé semble invalide après un renouvellement récent.
+Si la licence apparaît comme FREE ou expirée, allez dans **Help → Register License Key** et ressaisissez votre adresse e-mail et votre clé de licence. Les coupons de réduction sont à usage unique par adresse e-mail, donc une tentative d'activation en double avec le même coupon ne prolongera pas l'abonnement — contactez le support si la clé semble invalide après un renouvellement récent.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Verifying a sync job is configured and ready to run in RcloneView" class="img-large img-center" />
 

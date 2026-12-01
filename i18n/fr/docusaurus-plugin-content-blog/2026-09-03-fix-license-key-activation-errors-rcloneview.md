@@ -46,7 +46,7 @@ Une deuxième cause fréquente consiste à appliquer un coupon de réduction une
 
 ## Résoudre les erreurs de clé invalide et d'incompatibilité d'e-mail
 
-Ouvrez Help > Activate License et ressaisissez manuellement l'adresse e-mail plutôt que de la coller — cela élimine les espaces cachés ou les caractères de mise en forme qu'une copie depuis un client de messagerie peut introduire. Pour la clé de licence elle-même, collez-la directement depuis l'e-mail de confirmation plutôt que de la ressaisir, car les clés sont longues et faciles à mal retranscrire à la main.
+Ouvrez Help > Register License Key et ressaisissez manuellement l'adresse e-mail plutôt que de la coller — cela élimine les espaces cachés ou les caractères de mise en forme qu'une copie depuis un client de messagerie peut introduire. Pour la clé de licence elle-même, collez-la directement depuis l'e-mail de confirmation plutôt que de la ressaisir, car les clés sont longues et faciles à mal retranscrire à la main.
 
 Si la clé ne s'active toujours pas, vérifiez la barre de pied de page en bas de la fenêtre principale — elle affiche l'état actuel de la licence (FREE ou PLUS) ainsi que la version de l'application et les informations de connexion rclone. Un état FREE confirmé après l'activation signifie généralement que la requête n'a pas atteint le serveur de licences, ce qui indique plutôt un problème réseau ou de pare-feu qu'une clé erronée.
 
@@ -61,7 +61,7 @@ Une fois l'activation réussie, vérifiez-le en contrôlant directement une fonc
 ## Pour commencer
 
 1. **Téléchargez RcloneView** depuis [rcloneview.com](https://rcloneview.com/src/download.html).
-2. Ouvrez Help > Activate License et saisissez votre e-mail exactement comme utilisé à l'achat.
+2. Ouvrez Help > Register License Key et saisissez votre e-mail exactement comme utilisé à l'achat.
 3. Collez la clé de licence directement depuis votre e-mail de confirmation plutôt que de la ressaisir.
 4. Vérifiez la barre de pied de page pour confirmer le statut PLUS avant de poursuivre le dépannage.
 

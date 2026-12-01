@@ -39,7 +39,7 @@ Selectel Object Storage는 rclone의 S3 호환 프로토콜을 통해 접근하�
 
 ## Selectel을 S3 호환 리모트로 연결하기
 
-RcloneView에서 Selectel을 추가하는 과정은 다른 S3 호환 서비스에 사용하는 자격 증명 입력 흐름과 동일합니다: Remote 탭 > New Remote를 열고 S3 호환 옵션을 선택한 뒤 Access Key ID, Secret Access Key, Selectel 엔드포인트를 입력합니다. Selectel 연동이 이미 서버의 공유 rclone 데몬을 통해 이루어지고 있다면, Connect Manager를 사용해 임베디드 rclone 대신 외부 rclone 인스턴스를 가리키도록 RcloneView를 설정할 수도 있습니다.
+RcloneView에서 Selectel을 추가하는 과정은 다른 S3 호환 서비스에 사용하는 자격 증명 입력 흐름과 동일합니다: Remote 탭 > New Remote를 열고 S3 호환 옵션을 선택한 뒤 Access Key ID, Secret Access Key, Selectel 엔드포인트를 입력합니다. Selectel 연동이 이미 서버의 공유 rclone 데몬을 통해 이루어지고 있다면, Settings > Rclone Connections를 사용해 임베디드 rclone 대신 외부 rclone 인스턴스를 가리키도록 RcloneView를 설정할 수도 있습니다.
 
 저장이 완료되면 해당 리모트는 이미 구성된 다른 클라우드나 로컬 스토리지 옆에 자체 탭으로 표시됩니다. Alias 리모트를 사용하면 깊이 중첩된 버킷 경로를 일상적인 탐색이 더 쉬운 짧은 이름으로 줄일 수 있습니다.
 

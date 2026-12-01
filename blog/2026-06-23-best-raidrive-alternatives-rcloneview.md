@@ -49,7 +49,7 @@ A good replacement should cover the platforms you use, do more than just mount, 
 
 ## RcloneView — Mount and Sync, Free, on Every OS
 
-RcloneView is a GUI built on rclone that runs on Windows, macOS, and Linux. It mounts cloud storage as a local or virtual drive *and* adds one-way sync plus folder compare—on the FREE license. It connects 90+ providers, and read/write access to Amazon S3, Azure, and Backblaze B2 is available for free, with no ads. Its multi-panel explorer can open several accounts of the same provider side by side. Advanced extras—scheduled sync, multi-window, and batch operations (Beta)—are reserved for the PLUS license, while everything above is free.
+RcloneView is a GUI built on rclone that runs on Windows, macOS, and Linux. It mounts cloud storage as a local or virtual drive *and* adds one-way sync plus folder compare—on the FREE license. It connects 90+ providers, and read/write access to Amazon S3, Azure, and Backblaze B2 is available for free, with no ads. Its multi-panel explorer can open several accounts of the same provider side by side. Advanced extras—scheduled sync, multi-window, and batch operations—are reserved for the PLUS license, while everything above is free.
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="Mounting cloud storage as a local drive in RcloneView" class="img-large img-center" />
 

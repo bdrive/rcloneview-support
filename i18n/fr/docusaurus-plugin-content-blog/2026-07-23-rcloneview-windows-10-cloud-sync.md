@@ -54,7 +54,7 @@ Plutôt que de configurer séparément le Planificateur de tâches Windows et de
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Planification d'une tâche de sauvegarde dans RcloneView sur Windows 10" class="img-large img-center" />
 
-Une mise en garde mérite d'être soulignée spécifiquement pour les utilisateurs de Windows 10 : la mise à jour automatique intégrée de RcloneView ne fonctionne actuellement que sous macOS via Sparkle. Sous Windows, y compris Windows 10, la vérification des mises à jour redirige vers la page de téléchargement plutôt que d'installer automatiquement, donc retélécharger périodiquement l'installateur permet de garder l'application à jour.
+Une remarque pour les utilisateurs de Windows 10 : la mise à jour automatique intégrée de RcloneView fonctionne sous Windows, y compris Windows 10, tout comme sous macOS ; Check for Updates peut donc installer une nouvelle version pour vous sans que vous ayez à retélécharger l'installateur manuellement.
 
 ## Premiers pas
 

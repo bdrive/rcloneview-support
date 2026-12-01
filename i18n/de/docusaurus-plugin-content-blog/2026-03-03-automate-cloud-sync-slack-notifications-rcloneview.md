@@ -183,7 +183,6 @@ Nicht jeder nutzt Slack. RcloneView v1.3 hat auch die E-Mail-Benachrichtigungen 
 - Übersichtlicherem Layout und besserer Formatierung
 - Detaillierten Job-Statusinformationen (übertragene Dateien, Fehler, Dauer)
 - Behobenen UI-Problemen im E-Mail-Konfigurationsbereich
-- E-Mail-Benachrichtigungen funktionieren jetzt auch nach Ablauf einer kostenlosen Testphase
 
 Das bedeutet, du kannst Benachrichtigungen für unterschiedliche Zielgruppen einrichten — Slack für das Ops-Team, E-Mail für das Management.
 

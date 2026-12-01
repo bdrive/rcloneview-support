@@ -62,7 +62,7 @@ Prüfen Sie außerdem, ob das Feld Global Rclone Flags im selben Einstellungsber
 
 ## Auf eine externe Rclone-Instanz ausweichen
 
-Stürzt die eingebettete Engine auf einer bestimmten Maschine immer wieder ab — häufig bei ressourcenbeschränkter Hardware — können Sie RcloneView stattdessen auf eine externe rclone-Instanz verweisen. Führen Sie `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` in einem Terminal aus und fügen Sie sie dann unter Settings > Connect Manager > New Connection mit dieser Adresse und diesen Zugangsdaten hinzu. Dadurch wird der Lebenszyklus des rclone-Prozesses vom RcloneView-App entkoppelt, sodass ein GUI-Problem Ihre Übertragungs-Engine nicht lahmlegen kann — und umgekehrt.
+Stürzt die eingebettete Engine auf einer bestimmten Maschine immer wieder ab — häufig bei ressourcenbeschränkter Hardware — können Sie RcloneView stattdessen auf eine externe rclone-Instanz verweisen. Führen Sie `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` in einem Terminal aus und fügen Sie sie dann unter Settings > Rclone Connections > New Connection mit dieser Adresse und diesen Zugangsdaten hinzu. Dadurch wird der Lebenszyklus des rclone-Prozesses vom RcloneView-App entkoppelt, sodass ein GUI-Problem Ihre Übertragungs-Engine nicht lahmlegen kann — und umgekehrt.
 
 ## Erste Schritte
 

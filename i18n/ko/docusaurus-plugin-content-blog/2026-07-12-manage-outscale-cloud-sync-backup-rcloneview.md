@@ -39,7 +39,7 @@ Outscale Object Storage는 rclone의 S3 호환 프로토콜을 통해 액세스�
 
 ## Outscale을 S3 호환 리모트로 연결하기
 
-RcloneView에서 Outscale을 추가하는 과정은 다른 S3 호환 서비스와 동일한 자격 증명 입력 흐름을 따릅니다. Remote 탭 > New Remote를 열고, S3 호환 유형을 선택한 다음, Access Key ID, Secret Access Key, Outscale 엔드포인트를 입력하세요. Connect Manager를 사용하면 이미 서버의 공유 rclone 데몬을 통해 Outscale 연동을 운영 중인 경우 RcloneView를 외부 rclone 인스턴스에 연결할 수도 있습니다.
+RcloneView에서 Outscale을 추가하는 과정은 다른 S3 호환 서비스와 동일한 자격 증명 입력 흐름을 따릅니다. Remote 탭 > New Remote를 열고, S3 호환 유형을 선택한 다음, Access Key ID, Secret Access Key, Outscale 엔드포인트를 입력하세요. Settings > Rclone Connections를 사용하면 이미 서버의 공유 rclone 데몬을 통해 Outscale 연동을 운영 중인 경우 RcloneView를 외부 rclone 인스턴스에 연결할 수도 있습니다.
 
 리모트가 저장되면 Explorer 패널에 이미 설정된 다른 클라우드나 로컬 스토리지와 나란히 별도의 탭으로 표시됩니다. Alias 리모트로 연결 이름을 변경하면 깊이 중첩된 버킷 경로를 매일 탐색하기 쉬운 이름으로 줄일 수 있습니다.
 

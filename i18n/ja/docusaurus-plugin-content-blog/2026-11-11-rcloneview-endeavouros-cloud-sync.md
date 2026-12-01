@@ -49,7 +49,7 @@ RcloneView は Qt アプリではなく Flutter のデスクトップアプリ�
 
 <img src="/support/images/en/blog/new-remote.png" alt="EndeavourOS 上の RcloneView で新しいクラウドリモートを追加する" class="img-large img-center" />
 
-AppImage は自己完結型なので、ローリングの `pacman -Syu` で置き換えられることはありません。自動アップデートは macOS 専用のため、Linux では同じページから新しい AppImage をダウンロードして更新します。
+AppImage は自己完結型なので、ローリングの `pacman -Syu` で置き換えられることはありません。アプリ内自動アップデートは Windows と macOS のみで Linux にはないため、Linux では同じページから新しい AppImage をダウンロードして更新します。
 
 ## リモートの接続とドライブのマウント
 
@@ -65,7 +65,7 @@ Dolphin や Thunar でクラウドのファイルを扱うには、リモート�
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Linux のバックアップジョブ中の RcloneView のライブ転送モニタリング" class="img-large img-center" />
 
-PLUS ライセンスでは Step 4 に crontab 形式のスケジュール機能が加わり、RcloneView がトレイにある間、ジョブが毎晩実行されます。RcloneView はデスクトップセッション上で動作する必要があり、systemd サービスとしては実行できません。ヘッドレスの Arch サーバーでは、サーバー側で `rclone rcd` を実行し、デスクトップから Connect Manager で接続してください。
+PLUS ライセンスでは Step 4 に crontab 形式のスケジュール機能が加わり、RcloneView がトレイにある間、ジョブが毎晩実行されます。RcloneView はデスクトップセッション上で動作する必要があり、systemd サービスとしては実行できません。ヘッドレスの Arch サーバーでは、サーバー側で `rclone rcd` を実行し、デスクトップから Settings > Rclone Connections で接続してください。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="RcloneView でスケジュール付き同期ジョブを作成する" class="img-large img-center" />
 

@@ -9,7 +9,7 @@ keywords:
   - RcloneView rclone eksternal
   - rclone remote control tidak terhubung
   - rclone rcd port 5572
-  - RcloneView connect manager
+  - RcloneView rclone connections
   - rclone rcd autentikasi gagal
   - atasi koneksi rclone rc
   - rclone rcd firewall
@@ -29,7 +29,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > Ketika RcloneView tidak dapat menjangkau server rclone eksternal Anda, penyebabnya hampir selalu salah satu dari lima hal yang dapat diperiksa dalam hitungan menit.
 
-RcloneView menyertakan rclone bawaan, tetapi banyak pengguna mengarahkannya ke rclone eksternal yang berjalan di NAS, VPS, atau instans AWS EC2 melalui Connect Manager. Ketika koneksi itu gagal dengan "connection refused", timeout, atau error autentikasi, daftar periksa singkat dapat menemukan penyebabnya.
+RcloneView menyertakan rclone bawaan, tetapi banyak pengguna mengarahkannya ke rclone eksternal yang berjalan di NAS, VPS, atau instans AWS EC2 melalui Settings > Rclone Connections. Ketika koneksi itu gagal dengan "connection refused", timeout, atau error autentikasi, daftar periksa singkat dapat menemukan penyebabnya.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -51,9 +51,9 @@ Kegagalan autentikasi adalah hal yang terpisah: username dan password yang dimas
 
 <img src="/support/images/en/blog/new-remote.png" alt="Memasukkan detail koneksi eksternal di RcloneView" class="img-large img-center" />
 
-## Verifikasi Pengaturan di Connect Manager
+## Verifikasi Pengaturan di Rclone Connections
 
-Buka Settings > Connect Manager > New Connection, lalu isi Display Name, alamat dalam format `http://<host>:5572`, dan kredensial Anda. Jika server Anda menggunakan sertifikat self-signed, opsi untuk menonaktifkan verifikasi sertifikat SSL memungkinkan koneksi dilanjutkan. Tekan Test Connection sebelum menyimpan agar hasilnya langsung terlihat.
+Buka Settings > Rclone Connections > New Connection, lalu isi Display Name, alamat dalam format `http://<host>:5572`, dan kredensial Anda. Jika server Anda menggunakan sertifikat self-signed, opsi untuk menonaktifkan verifikasi sertifikat SSL memungkinkan koneksi dilanjutkan. Tekan Test Connection sebelum menyimpan agar hasilnya langsung terlihat.
 
 Jika masih gagal, aktifkan logging rclone di Settings > Embedded Rclone, atur level ke DEBUG, mulai ulang, dan reproduksi masalah untuk menangkap log.
 
@@ -64,7 +64,7 @@ Jika masih gagal, aktifkan logging rclone di Settings > Embedded Rclone, atur le
 1. **Unduh RcloneView** dari [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Jalankan `rclone rcd` di server dengan user, password, dan alamat yang dapat dijangkau.
 3. Buka port di firewall atau security group Anda.
-4. Tambahkan koneksi di Connect Manager lalu tekan Test Connection.
+4. Tambahkan koneksi di Rclone Connections lalu tekan Test Connection.
 
 Setelah koneksi stabil, Anda dapat mengelola penyimpanan cloud server jarak jauh dari desktop Anda.
 

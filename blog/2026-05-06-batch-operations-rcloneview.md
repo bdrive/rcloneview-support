@@ -31,7 +31,7 @@ import RvCta from '../src/components/RvCta';
 
 > RcloneView's Batch Operations feature lets you chain cloud tasks — create folders, copy files, sync, verify, move, and clean up — into a single automated workflow that runs from start to finish.
 
-Most cloud management tasks aren't single-step operations. A typical file processing workflow might involve creating a staging folder, copying source files into it, running a sync to a production bucket, verifying the transfer, and then removing the staging content. Doing each step manually in sequence is tedious and error-prone. RcloneView's Batch Operations feature (Beta) automates exactly this kind of multi-step workflow by chaining operations in a defined sequence with variable piping between steps.
+Most cloud management tasks aren't single-step operations. A typical file processing workflow might involve creating a staging folder, copying source files into it, running a sync to a production bucket, verifying the transfer, and then removing the staging content. Doing each step manually in sequence is tedious and error-prone. RcloneView's Batch Operations feature (PLUS) automates exactly this kind of multi-step workflow by chaining operations in a defined sequence with variable piping between steps.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -79,9 +79,9 @@ Step-by-step progress tracking shows which step is currently executing and the r
 
 <img src="/support/images/en/howto/rcloneview-basic/compare-display-select.png" alt="Monitoring batch operation step-by-step progress in RcloneView" class="img-large img-center" />
 
-## Important Note: Beta Status
+## Important Note: PLUS Feature
 
-Batch Operations is a Beta feature in RcloneView. While the core functionality is confirmed and available in the application, stability may vary for complex multi-step workflows. Test batch workflows thoroughly in non-production environments before deploying them for critical data pipelines.
+Batch Operations (Batch Jobs in the app) left Beta in RcloneView 1.7 and are now a PLUS feature; on the FREE license you can try them with a 7-day trial. As with any automation, test batch workflows thoroughly in non-production environments before deploying them for critical data pipelines.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Reviewing batch operation execution status in RcloneView" class="img-large img-center" />
 

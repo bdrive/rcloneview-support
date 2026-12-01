@@ -60,7 +60,7 @@ Auto Mount saat Startup bekerja paling baik bila dipadukan dengan "Start minimiz
 
 ## Memulai
 
-1. **Unduh RcloneView** dari [rcloneview.com](https://rcloneview.com/src/download.html) dan pastikan lisensi PLUS Anda aktif di Help > Activate License.
+1. **Unduh RcloneView** dari [rcloneview.com](https://rcloneview.com/src/download.html) dan pastikan lisensi PLUS Anda aktif di Help > Register License Key.
 2. Buka Mount Manager dan pilih mount yang ingin Anda sambungkan kembali secara otomatis.
 3. Aktifkan toggle Auto mount pada pengaturan mount tersebut lalu simpan.
 4. Nyalakan "Launch at login" pada pengaturan General agar RcloneView — beserta drive yang di-auto-mount — siap sebelum Anda mulai bekerja.

@@ -39,7 +39,7 @@ Selectel Object Storage is accessed through rclone's S3-compatible protocol, whi
 
 ## Connecting Selectel as an S3-Compatible Remote
 
-Adding Selectel in RcloneView follows the same credential-entry flow used for other S3-compatible services: open Remote tab > New Remote, choose the S3-compatible option, and enter the Access Key ID, Secret Access Key, and the Selectel endpoint. Connect Manager also lets RcloneView point at an external rclone instance if your Selectel integration already runs through a shared rclone daemon on a server rather than the embedded rclone.
+Adding Selectel in RcloneView follows the same credential-entry flow used for other S3-compatible services: open Remote tab > New Remote, choose the S3-compatible option, and enter the Access Key ID, Secret Access Key, and the Selectel endpoint. The Settings > Rclone Connections screen also lets RcloneView point at an external rclone instance if your Selectel integration already runs through a shared rclone daemon on a server rather than the embedded rclone.
 
 Once saved, the remote shows up as its own tab in the Explorer panel next to any other cloud or local storage already configured. An Alias remote can shorten deeply nested bucket paths into a short name that's easier to navigate during daily browsing.
 

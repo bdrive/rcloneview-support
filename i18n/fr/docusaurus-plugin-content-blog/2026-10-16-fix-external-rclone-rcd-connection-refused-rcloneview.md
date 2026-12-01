@@ -9,7 +9,7 @@ keywords:
   - RcloneView rclone externe
   - rclone contrôle à distance ne se connecte pas
   - rclone rcd port 5572
-  - RcloneView Connect Manager
+  - RcloneView Rclone Connections
   - rclone rcd authentification échouée
   - corriger connexion rclone rc
   - rclone rcd pare-feu
@@ -29,7 +29,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > Lorsque RcloneView ne parvient pas à joindre votre serveur rclone externe, la cause est presque toujours l'un des cinq points ci-dessous, vérifiables en quelques minutes.
 
-RcloneView est fourni avec un rclone intégré, mais de nombreux utilisateurs le relient à un rclone externe exécuté sur un NAS, un VPS ou une instance AWS EC2 via le Connect Manager. Lorsque cette liaison échoue avec « connection refused », un délai dépassé ou une erreur d'authentification, une courte liste de contrôle permet d'identifier la cause.
+RcloneView est fourni avec un rclone intégré, mais de nombreux utilisateurs le relient à un rclone externe exécuté sur un NAS, un VPS ou une instance AWS EC2 via Settings > Rclone Connections. Lorsque cette liaison échoue avec « connection refused », un délai dépassé ou une erreur d'authentification, une courte liste de contrôle permet d'identifier la cause.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -51,9 +51,9 @@ Les échecs d'authentification sont un cas distinct : le nom d'utilisateur et le
 
 <img src="/support/images/en/blog/new-remote.png" alt="Saisie des informations de connexion externe dans RcloneView" class="img-large img-center" />
 
-## Vérifier les paramètres dans le Connect Manager
+## Vérifier les paramètres dans Rclone Connections
 
-Ouvrez Settings > Connect Manager > New Connection et renseignez le nom d'affichage, l'adresse au format `http://<host>:5572` et vos identifiants. Si votre serveur utilise un certificat auto-signé, l'option de désactivation de la vérification du certificat SSL permet à la connexion de se poursuivre. Cliquez sur Test Connection avant d'enregistrer afin de voir le résultat immédiatement.
+Ouvrez Settings > Rclone Connections > New Connection et renseignez le nom d'affichage, l'adresse au format `http://<host>:5572` et vos identifiants. Si votre serveur utilise un certificat auto-signé, l'option de désactivation de la vérification du certificat SSL permet à la connexion de se poursuivre. Cliquez sur Test Connection avant d'enregistrer afin de voir le résultat immédiatement.
 
 Si l'échec persiste, activez la journalisation de rclone dans Settings > Embedded Rclone, réglez le niveau sur DEBUG, redémarrez et reproduisez le problème pour obtenir un journal.
 
@@ -64,7 +64,7 @@ Si l'échec persiste, activez la journalisation de rclone dans Settings > Embedd
 1. **Téléchargez RcloneView** depuis [rcloneview.com](https://rcloneview.com/src/download.html).
 2. Démarrez `rclone rcd` sur le serveur avec un utilisateur, un mot de passe et une adresse accessible.
 3. Ouvrez le port dans votre pare-feu ou groupe de sécurité.
-4. Ajoutez la connexion dans le Connect Manager et cliquez sur Test Connection.
+4. Ajoutez la connexion dans Rclone Connections et cliquez sur Test Connection.
 
 Une fois la liaison stable, vous pouvez gérer le stockage cloud d'un serveur distant depuis votre poste de travail.
 

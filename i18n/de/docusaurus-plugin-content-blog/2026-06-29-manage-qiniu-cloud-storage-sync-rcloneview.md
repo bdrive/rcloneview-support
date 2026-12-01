@@ -42,7 +42,7 @@ Qiniu Cloud (七牛云) ist einer der führenden Cloud-Infrastrukturanbieter Chi
 
 Um Qiniu Kodo hinzuzufügen, öffnen Sie den Tab **Remote** und klicken Sie auf **New Remote**. Wählen Sie das S3-Protokoll aus der Anbieterliste und dann **Qiniu** als S3-Anbieter. Sie benötigen drei Anmeldedaten aus Ihrer Qiniu Cloud Console: Ihren **Access Key**, Ihren **Secret Key** und den **regionalen Endpunkt** für die Zone des Buckets. Nach der Eingabe speichert RcloneView die Konfiguration in Ihrer lokalen rclone-Konfigurationsdatei, und der Remote erscheint sofort im Explorer-Bereich.
 
-Eine separate rclone-Installation ist nicht erforderlich — RcloneView wird mit einer eingebetteten rclone-Binärdatei ausgeliefert, die die gesamte API-Kommunikation übernimmt. Wenn Sie rclone bereits extern verwalten, können Sie RcloneView stattdessen über Settings > Connect Manager mit dieser Instanz verbinden.
+Eine separate rclone-Installation ist nicht erforderlich — RcloneView wird mit einer eingebetteten rclone-Binärdatei ausgeliefert, die die gesamte API-Kommunikation übernimmt. Wenn Sie rclone bereits extern verwalten, können Sie RcloneView stattdessen über Settings > Rclone Connections mit dieser Instanz verbinden.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Adding a new Qiniu Cloud S3 remote in RcloneView" class="img-large img-center" />
 

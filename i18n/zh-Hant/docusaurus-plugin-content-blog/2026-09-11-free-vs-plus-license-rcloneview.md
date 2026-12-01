@@ -38,7 +38,7 @@ import RvCta from '@site/src/components/RvCta';
 
 ## FREE 授權已經包含的內容
 
-FREE 授權並不是精簡版試用 —— 它是一套完整的日常工具集。掛載與卸載雲端硬碟、完整的檔案總管操作(複製、移動、刪除、重新命名)、基本 Folder Compare,以及整個 Sync & Job Management 系統,全部免費包含。這表示 1:N 同步(一個來源鏡像到多個目的地)、帶詳細記錄的 Job History、執行同步前的 Dry Run 預覽,以及工作設定的匯出/匯入,在 FREE 版本中都可以使用。
+FREE 授權並不是精簡版試用 —— 它是一套完整的日常工具集。掛載與卸載雲端硬碟、完整的檔案總管操作(複製、移動、刪除、重新命名)、基本 Folder Compare,以及整個 Sync & Job Management 系統,全部免費包含。這表示 1:N 同步(一個來源鏡像到多個目的地)、帶詳細記錄的 Job History 以及執行同步前的 Dry Run 預覽,在 FREE 版本中都可以使用。工作設定的匯出/匯入自 1.7 版起成為 PLUS 功能,FREE 使用者可試用 7 天。
 
 <img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="RcloneView job history showing completed sync jobs on the FREE license" class="img-large img-center" />
 
@@ -63,7 +63,7 @@ PLUS 專為需要讓 RcloneView 無人值守運作,或同時在多個環境中�
 1. **下載 RcloneView**:從 [rcloneview.com](https://rcloneview.com/src/download.html) 下載。
 2. 設定好遠端帳戶,並執行一次手動同步或掛載,確認 FREE 功能集是否符合你的日常使用需求。
 3. 如果你發現自己每天在同一時間重複執行相同的傳輸,不妨試著建立排程,看看 PLUS 的排程功能是否適合你。
-4. 確定哪個層級適合你的工作流程後,在 Help > Activate License 中啟用授權金鑰。
+4. 確定哪個層級適合你的工作流程後,在 Help > Register License Key 中啟用授權金鑰。
 
 讓授權配合你實際的使用習慣 —— 而不是反過來 —— 能讓你的雲端儲存設定保持簡單且可預測。
 

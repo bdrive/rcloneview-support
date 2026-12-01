@@ -32,7 +32,7 @@ import RvCta from '@site/src/components/RvCta';
 
 # RcloneView vs CloudMounter : comparatif du montage multi-cloud et de la gestion de fichiers
 
-> CloudMounter est un outil macOS/Windows soigné pour monter des lecteurs cloud. RcloneView va plus loin avec la synchronisation, les transferts, la planification et la prise en charge de plus de 70 fournisseurs — le tout gratuitement.
+> CloudMounter est un outil macOS/Windows soigné pour monter des lecteurs cloud. RcloneView va plus loin avec la synchronisation, les transferts et la prise en charge de plus de 70 fournisseurs avec la licence FREE, plus la planification des tâches avec PLUS.
 
 CloudMounter, édité par Eltima (désormais partie d'Electronic Team), s'est forgé une solide réputation auprès des utilisateurs macOS souhaitant monter un stockage cloud comme un lecteur local sans tout synchroniser sur le disque. RcloneView adopte une philosophie différente : plutôt que de se limiter au montage, il propose une plateforme complète de gestion de fichiers cloud construite sur le moteur de rclone. Ce comparatif vous aide à comprendre dans quel cas chaque outil est pertinent.
 
@@ -96,7 +96,7 @@ RcloneView inclut un gestionnaire de fichiers à deux volets complet, permettant
 
 CloudMounter est un produit payant. Eltima propose soit un achat unique à 44,99 $, soit un abonnement annuel à 29,99 $/an. Le pack d'abonnement Setapp inclut également CloudMounter pour les utilisateurs macOS. Il n'existe pas de niveau gratuit au-delà d'un essai limité.
 
-RcloneView est entièrement gratuit, sans restriction de fonctionnalités, sans limite d'appareils et sans abonnement requis. Pour les équipes ou les utilisateurs gérant plusieurs machines, cette différence se fait rapidement sentir.
+La licence FREE de RcloneView couvre le montage, la synchronisation, les transferts et la comparaison de dossiers sans abonnement requis ; l'automatisation, comme la planification des tâches, nécessite une licence PLUS. Pour les équipes ou les utilisateurs gérant plusieurs machines, cette différence se fait rapidement sentir.
 
 ## Prise en charge multiplateforme
 
@@ -136,7 +136,7 @@ RcloneView inclut une planification de tâches intégrée prenant en charge les 
 3. **Montez des lecteurs** depuis le Mount Manager ou l'explorateur de remotes.
 4. **Transférez et synchronisez** des fichiers entre clouds avec un suivi de progression en temps réel.
 
-Si le montage est tout ce dont vous avez besoin et que vous êtes sur macOS, CloudMounter est un outil compétent. Si vous avez besoin d'une plateforme de gestion cloud plus complète avec synchronisation, planification, chiffrement et plus de 70 fournisseurs, RcloneView couvre bien plus de terrain — gratuitement.
+Si le montage est tout ce dont vous avez besoin et que vous êtes sur macOS, CloudMounter est un outil compétent. Si vous avez besoin d'une plateforme de gestion cloud plus complète avec synchronisation, chiffrement et plus de 70 fournisseurs, RcloneView couvre bien plus de terrain avec la licence FREE, la planification des tâches étant disponible avec PLUS.
 
 ---
 

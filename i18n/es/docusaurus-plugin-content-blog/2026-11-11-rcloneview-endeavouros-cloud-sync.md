@@ -49,7 +49,7 @@ RcloneView es una aplicación de escritorio Flutter, no una aplicación Qt. Nece
 
 <img src="/support/images/en/blog/new-remote.png" alt="Añadir un nuevo remoto en la nube en RcloneView sobre EndeavourOS" class="img-large img-center" />
 
-Como el AppImage es autocontenido, un `pacman -Syu` continuo no lo reemplazará. La actualización automática solo existe en macOS, así que para actualizar en Linux descarga el AppImage más reciente desde la misma página.
+Como el AppImage es autocontenido, un `pacman -Syu` continuo no lo reemplazará. Linux no tiene actualización automática dentro de la aplicación (solo Windows y macOS la tienen), así que para actualizar en Linux descarga el AppImage más reciente desde la misma página.
 
 ## Conectar remotos y montar unidades
 
@@ -65,7 +65,7 @@ Imagina una estación de trabajo de desarrollo con `~/Projects` y `~/Documents`.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Supervisión de la transferencia en vivo en RcloneView durante una copia de seguridad en Linux" class="img-large img-center" />
 
-Con una licencia PLUS, el Step 4 añade programación al estilo crontab, de modo que el trabajo se ejecuta cada noche mientras RcloneView permanece en la bandeja. RcloneView necesita tu sesión de escritorio para funcionar y no puede ejecutarse como servicio de systemd. En un servidor Arch sin interfaz gráfica, ejecuta `rclone rcd` allí y conéctate desde tu escritorio mediante Connect Manager.
+Con una licencia PLUS, el Step 4 añade programación al estilo crontab, de modo que el trabajo se ejecuta cada noche mientras RcloneView permanece en la bandeja. RcloneView necesita tu sesión de escritorio para funcionar y no puede ejecutarse como servicio de systemd. En un servidor Arch sin interfaz gráfica, ejecuta `rclone rcd` allí y conéctate desde tu escritorio mediante Settings > Rclone Connections.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Crear un trabajo de sincronización programado en RcloneView" class="img-large img-center" />
 

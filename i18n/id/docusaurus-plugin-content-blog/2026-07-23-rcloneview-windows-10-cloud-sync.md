@@ -54,7 +54,7 @@ Alih-alih menyusun Task Scheduler Windows dan flag baris perintah rclone secara 
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Menjadwalkan tugas cadangan di RcloneView pada Windows 10" class="img-large img-center" />
 
-Satu catatan yang perlu ditandai khusus untuk pengguna Windows 10: pembaruan otomatis dalam aplikasi RcloneView saat ini hanya berjalan di macOS melalui Sparkle. Di Windows, termasuk Windows 10, memeriksa pembaruan akan mengarah ke halaman unduhan alih-alih menginstal secara otomatis, sehingga mengunduh ulang installer secara berkala membuat aplikasi tetap terkini.
+Satu catatan untuk pengguna Windows 10: pembaruan otomatis dalam aplikasi RcloneView berjalan di Windows, termasuk Windows 10, sama seperti di macOS, sehingga Check for Updates dapat memasang versi baru untuk Anda tanpa perlu mengunduh ulang installer secara manual.
 
 ## Memulai
 

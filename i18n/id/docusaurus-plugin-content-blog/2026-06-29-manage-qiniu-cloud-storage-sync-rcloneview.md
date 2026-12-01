@@ -42,7 +42,7 @@ Qiniu Cloud (七牛云) adalah salah satu penyedia infrastruktur cloud terkemuka
 
 Untuk menambahkan Qiniu Kodo, buka tab **Remote** dan klik **New Remote**. Pilih protokol S3 dari daftar penyedia, lalu pilih **Qiniu** sebagai penyedia S3. Anda memerlukan tiga kredensial dari Qiniu Cloud Console: **Access Key**, **Secret Key**, dan **regional endpoint** untuk zona bucket tersebut. Setelah dimasukkan, RcloneView menyimpan konfigurasi ke file konfigurasi rclone lokal Anda dan remote langsung muncul di panel explorer.
 
-Tidak diperlukan instalasi rclone terpisah — RcloneView dilengkapi dengan binary rclone tertanam yang menangani semua komunikasi API. Jika Anda sudah mengelola rclone secara eksternal, Anda dapat menghubungkan RcloneView ke instance tersebut melalui Settings > Connect Manager.
+Tidak diperlukan instalasi rclone terpisah — RcloneView dilengkapi dengan binary rclone tertanam yang menangani semua komunikasi API. Jika Anda sudah mengelola rclone secara eksternal, Anda dapat menghubungkan RcloneView ke instance tersebut melalui Settings > Rclone Connections.
 
 <img src="/support/images/en/blog/new-remote.png" alt="Adding a new Qiniu Cloud S3 remote in RcloneView" class="img-large img-center" />
 

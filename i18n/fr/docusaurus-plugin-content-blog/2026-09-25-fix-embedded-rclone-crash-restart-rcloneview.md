@@ -62,7 +62,7 @@ Vérifiez également que le champ Global Rclone Flags de cette même section de 
 
 ## Basculer vers une instance rclone externe
 
-Si le moteur intégré continue de planter sur une machine en particulier — souvent sur du matériel aux ressources limitées —, vous pouvez faire pointer RcloneView vers une instance rclone externe à la place. Exécutez `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` depuis un terminal, puis ajoutez-la sous Settings > Connect Manager > New Connection en utilisant cette adresse et ces identifiants. Cela découple le cycle de vie du processus rclone de l'application RcloneView, si bien qu'un problème d'interface graphique ne peut pas faire tomber votre moteur de transfert, et inversement.
+Si le moteur intégré continue de planter sur une machine en particulier — souvent sur du matériel aux ressources limitées —, vous pouvez faire pointer RcloneView vers une instance rclone externe à la place. Exécutez `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` depuis un terminal, puis ajoutez-la sous Settings > Rclone Connections > New Connection en utilisant cette adresse et ces identifiants. Cela découple le cycle de vie du processus rclone de l'application RcloneView, si bien qu'un problème d'interface graphique ne peut pas faire tomber votre moteur de transfert, et inversement.
 
 ## Pour commencer
 

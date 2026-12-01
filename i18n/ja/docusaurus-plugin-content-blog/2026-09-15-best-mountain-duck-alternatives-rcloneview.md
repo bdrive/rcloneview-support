@@ -49,7 +49,7 @@ Mountain Duckは1つの役割をうまくこなします。それは、クラウ
 
 ## RcloneView — すべてのOSで無料でマウントと同期
 
-RcloneViewはrcloneの上に構築されたGUIで、Windows、macOS、Linuxで動作します。マウント専用ツールとは異なり、RcloneViewはFREEライセンスでもフォルダの同期と比較ができるため、マウントされたドライブだけがファイルを移動する方法ではありません。90以上のプロバイダーに接続でき、Amazon S3、Azure、Backblaze B2への読み書きアクセスが広告なしで無料で利用できます。マルチパネルのエクスプローラーは複数のリモートを同時に開いて比較や移行ができ、Dry Runは実際に変更が加えられる前に同期が何を変更するかを正確にプレビューします。スケジュール同期、マルチウィンドウ、バッチ操作(ベータ)はPLUSライセンス専用ですが、マウント、同期、比較は無料のままです。
+RcloneViewはrcloneの上に構築されたGUIで、Windows、macOS、Linuxで動作します。マウント専用ツールとは異なり、RcloneViewはFREEライセンスでもフォルダの同期と比較ができるため、マウントされたドライブだけがファイルを移動する方法ではありません。90以上のプロバイダーに接続でき、Amazon S3、Azure、Backblaze B2への読み書きアクセスが広告なしで無料で利用できます。マルチパネルのエクスプローラーは複数のリモートを同時に開いて比較や移行ができ、Dry Runは実際に変更が加えられる前に同期が何を変更するかを正確にプレビューします。スケジュール同期、マルチウィンドウ、バッチ操作はPLUSライセンス専用ですが、マウント、同期、比較は無料のままです。
 
 <img src="/support/images/en/howto/rcloneview-basic/mount-from-mount-manager.png" alt="RcloneViewでクラウドストレージをローカルドライブとしてマウントする" class="img-large img-center" />
 

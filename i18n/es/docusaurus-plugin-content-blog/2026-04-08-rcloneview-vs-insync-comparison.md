@@ -54,7 +54,7 @@ RcloneView soporta más de 70 proveedores, incluyendo los tres que soporta Insyn
 
 Insync utiliza un modelo de compra única, pero no es gratuito. Una sola licencia cuesta alrededor de $30 por cuenta de Google o OneDrive, con costos adicionales para funciones de Teams o empresariales. Si gestionas múltiples cuentas en varios proveedores, el costo se acumula.
 
-RcloneView es gratuito. Está construido sobre rclone, que es software de código abierto. No hay tarifas por cuenta, ni cargos de suscripción, ni funciones bloqueadas. Todas las capacidades -- desde el soporte de montaje hasta la programación de tareas y el cifrado -- están disponibles sin costo alguno.
+RcloneView ofrece una licencia FREE. Está construido sobre rclone, que es software de código abierto. No hay tarifas por cuenta, y las capacidades principales -- desde el soporte de montaje hasta la sincronización y el cifrado -- están disponibles sin costo alguno. La programación de tareas y otras funciones de automatización requieren una licencia PLUS.
 
 ## Funciones de sincronización
 

@@ -39,7 +39,7 @@ Sinkronisasi berbasis jadwal adalah salah satu fitur PLUS RcloneView yang paling
 
 Sinkronisasi berbasis jadwal hanya tersedia untuk lisensi PLUS atau Lifetime. Lisensi FREE tidak mengaktifkan penjadwalan crontab, dan tugas yang disimpan di bawah lisensi FREE akan memiliki jadwal yang secara diam-diam tidak aktif. Periksa bilah footer di bagian bawah jendela RcloneView — bilah ini menampilkan "FREE License" atau "PLUS License" beserta versi rclone dan informasi koneksi.
 
-Jika lisensi menunjukkan status FREE atau kedaluwarsa, buka **Help → Activate License** dan masukkan kembali alamat email serta kunci lisensi Anda. Kupon diskon hanya dapat digunakan sekali per alamat email, sehingga percobaan aktivasi ulang dengan kupon yang sama tidak akan memperpanjang langganan — hubungi dukungan jika kunci tampak tidak valid setelah perpanjangan baru-baru ini.
+Jika lisensi menunjukkan status FREE atau kedaluwarsa, buka **Help → Register License Key** dan masukkan kembali alamat email serta kunci lisensi Anda. Kupon diskon hanya dapat digunakan sekali per alamat email, sehingga percobaan aktivasi ulang dengan kupon yang sama tidak akan memperpanjang langganan — hubungi dukungan jika kunci tampak tidak valid setelah perpanjangan baru-baru ini.
 
 <img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Verifying a sync job is configured and ready to run in RcloneView" class="img-large img-center" />
 

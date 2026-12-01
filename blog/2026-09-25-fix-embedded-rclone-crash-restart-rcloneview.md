@@ -62,7 +62,7 @@ Also confirm the Global Rclone Flags field in the same settings section doesn't 
 
 ## Falling Back to an External Rclone Instance
 
-If the embedded engine keeps crashing on a particular machine — commonly on resource-constrained hardware — you can point RcloneView at an external rclone instance instead. Run `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` from a terminal, then add it under Settings tab > Connect Manager > New Connection using that address and credentials. This decouples the rclone process's lifecycle from the RcloneView app, so a GUI issue can't take down your transfer engine, and vice versa.
+If the embedded engine keeps crashing on a particular machine — commonly on resource-constrained hardware — you can point RcloneView at an external rclone instance instead. Run `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` from a terminal, then add it under Settings tab > Rclone Connections > New Connection using that address and credentials. This decouples the rclone process's lifecycle from the RcloneView app, so a GUI issue can't take down your transfer engine, and vice versa.
 
 ## Getting Started
 

@@ -93,9 +93,9 @@ RcloneView funktioniert unter Windows, macOS und Linux. RaiDrive gibt es nur fü
 
 RcloneView unterstützt über 70 Cloud-Anbieter, darunter jeden S3-kompatiblen Endpunkt, selbst gehostete Clouds und Nischendienste.
 
-### Kostenlos ohne Einschränkungen
+### FREE-Lizenz für die Kernfunktionen
 
-RcloneView ist vollständig kostenlos. Die kostenlose Version von RaiDrive hat Einschränkungen; Pro-Funktionen erfordern ein Abonnement.
+Die FREE-Lizenz von RcloneView deckt Mounting, Synchronisation und Übertragungen ab; PLUS ergänzt Zeitplanung und Automatisierung. Die kostenlose Version von RaiDrive hat Einschränkungen; Pro-Funktionen erfordern ein Abonnement.
 
 ## Erste Schritte mit RcloneView
 

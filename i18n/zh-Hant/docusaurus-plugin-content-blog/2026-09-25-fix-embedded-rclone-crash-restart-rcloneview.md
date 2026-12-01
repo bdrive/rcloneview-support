@@ -62,7 +62,7 @@ RcloneView 可在單一視窗中跨 Windows、macOS 及 Linux 掛載並同步 90
 
 ## 回退至外部 Rclone 執行個體
 
-若內建引擎在特定機器上持續當機 —— 通常發生在資源受限的硬體上 —— 你可以改讓 RcloneView 連接至外部 rclone 執行個體。在終端機中執行 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572`，接著使用該位址與憑證，在 Settings 分頁 > Connect Manager > New Connection 中新增連線。如此可將 rclone 處理程序的生命週期與 RcloneView 應用程式脫鉤，讓 GUI 問題不會拖垮你的傳輸引擎，反之亦然。
+若內建引擎在特定機器上持續當機 —— 通常發生在資源受限的硬體上 —— 你可以改讓 RcloneView 連接至外部 rclone 執行個體。在終端機中執行 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572`，接著使用該位址與憑證，在 Settings 分頁 > Rclone Connections > New Connection 中新增連線。如此可將 rclone 處理程序的生命週期與 RcloneView 應用程式脫鉤，讓 GUI 問題不會拖垮你的傳輸引擎，反之亦然。
 
 ## 快速上手
 

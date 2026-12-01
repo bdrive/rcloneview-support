@@ -62,7 +62,7 @@ Settingsタブ > Embedded Rcloneに移動し、そこにある再起動コント
 
 ## 外部Rcloneインスタンスへのフォールバック
 
-特定のマシンで組み込みエンジンが繰り返しクラッシュする場合 — 多くはリソースが限られたハードウェアで発生します — 代わりにRcloneViewを外部rcloneインスタンスに接続できます。ターミナルで `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` を実行し、そのアドレスと認証情報を使ってSettingsタブ > Connect Manager > New Connectionに追加してください。これにより、rcloneプロセスのライフサイクルがRcloneViewアプリから切り離され、GUI側の問題が転送エンジンを道連れにすることがなくなり、その逆も同様です。
+特定のマシンで組み込みエンジンが繰り返しクラッシュする場合 — 多くはリソースが限られたハードウェアで発生します — 代わりにRcloneViewを外部rcloneインスタンスに接続できます。ターミナルで `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=127.0.0.1:5572` を実行し、そのアドレスと認証情報を使ってSettingsタブ > Rclone Connections > New Connectionに追加してください。これにより、rcloneプロセスのライフサイクルがRcloneViewアプリから切り離され、GUI側の問題が転送エンジンを道連れにすることがなくなり、その逆も同様です。
 
 ## はじめに
 

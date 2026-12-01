@@ -39,7 +39,7 @@ Outscale Object Storage se accede a través del protocolo compatible con S3 de r
 
 ## Conectar Outscale como Remoto Compatible con S3
 
-Añadir Outscale en RcloneView sigue el mismo flujo de introducción de credenciales que se usa para otros servicios compatibles con S3: abre la pestaña Remote > New Remote, elige el tipo S3-compatible e introduce el Access Key ID, el Secret Access Key y el endpoint de Outscale. Connect Manager también permite apuntar RcloneView a una instancia externa de rclone si tu integración con Outscale ya funciona a través de un daemon de rclone compartido en un servidor.
+Añadir Outscale en RcloneView sigue el mismo flujo de introducción de credenciales que se usa para otros servicios compatibles con S3: abre la pestaña Remote > New Remote, elige el tipo S3-compatible e introduce el Access Key ID, el Secret Access Key y el endpoint de Outscale. Settings > Rclone Connections también permite apuntar RcloneView a una instancia externa de rclone si tu integración con Outscale ya funciona a través de un daemon de rclone compartido en un servidor.
 
 Una vez guardado el remoto, aparece como su propia pestaña en el panel Explorer, junto a cualquier otro almacenamiento local o en la nube ya configurado. Puedes renombrar la conexión con un remoto Alias para acortar rutas de bucket muy anidadas y convertirlas en algo más fácil de navegar en el día a día.
 

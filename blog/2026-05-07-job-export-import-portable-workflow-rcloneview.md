@@ -55,7 +55,7 @@ This workflow is particularly valuable after a computer migration. Instead of ma
 
 For teams managing multiple cloud destinations, consistency in sync job configuration is critical. If each team member configures their own jobs manually, discrepancies in filter rules or destination paths can lead to missed files or unintended overwrites. By maintaining a master job export file and importing it to all team machines, you ensure everyone is running identical workflows.
 
-The export/import feature also serves as a lightweight disaster recovery mechanism for your sync configuration. If RcloneView needs to be reinstalled or a machine is replaced, restoring your entire workflow is a two-step process: import the rclone remote configuration and import the job JSON. RcloneView's export/import is available in the free tier — no PLUS license is required for this feature.
+The export/import feature also serves as a lightweight disaster recovery mechanism for your sync configuration. If RcloneView needs to be reinstalled or a machine is replaced, restoring your entire workflow is a two-step process: import the rclone remote configuration and import the job JSON. Job Export and Import is a PLUS feature since RcloneView 1.7; on the FREE license you can try it with a 7-day trial.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Standardized sync jobs shared across team machines in RcloneView" class="img-large img-center" />
 

@@ -90,7 +90,7 @@ Wenn eine externe Instanz ausfällt oder sich fehlerhaft verhält, wechseln Sie 
 
 ## Schritt für Schritt: Eine externe rclone-Verbindung hinzufügen
 
-1) Öffnen Sie **Settings -> Connection Manager**.
+1) Öffnen Sie **Settings -> Rclone Connections**.
 2) Klicken Sie auf **New Connection**.
 3) Geben Sie die Remote-Adresse für `rclone rcd` ein.
 

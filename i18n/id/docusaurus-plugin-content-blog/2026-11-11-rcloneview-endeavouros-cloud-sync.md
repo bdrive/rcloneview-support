@@ -49,7 +49,7 @@ RcloneView adalah aplikasi desktop Flutter, bukan aplikasi Qt. Aplikasi ini meme
 
 <img src="/support/images/en/blog/new-remote.png" alt="Menambahkan remote cloud baru di RcloneView pada EndeavourOS" class="img-large img-center" />
 
-Karena AppImage bersifat mandiri, `pacman -Syu` pada rolling release tidak akan menggantikannya. Pembaruan otomatis hanya tersedia di macOS, jadi untuk memperbarui di Linux Anda mengunduh AppImage yang lebih baru dari halaman yang sama.
+Karena AppImage bersifat mandiri, `pacman -Syu` pada rolling release tidak akan menggantikannya. Linux tidak memiliki pembaruan otomatis dalam aplikasi (hanya Windows dan macOS yang memilikinya), jadi untuk memperbarui di Linux Anda mengunduh AppImage yang lebih baru dari halaman yang sama.
 
 ## Menghubungkan Remote dan Melakukan Mount Drive
 
@@ -65,7 +65,7 @@ Bayangkan sebuah workstation developer dengan `~/Projects` dan `~/Documents`. Bu
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Pemantauan transfer langsung di RcloneView selama job pencadangan Linux" class="img-large img-center" />
 
-Dengan lisensi PLUS, Step 4 menambahkan penjadwalan bergaya crontab, sehingga job berjalan setiap malam selama RcloneView berada di tray. RcloneView memerlukan sesi desktop Anda untuk berjalan dan tidak dapat dijalankan sebagai layanan systemd. Pada server Arch headless, jalankan `rclone rcd` di server tersebut dan hubungkan dari desktop Anda melalui Connect Manager.
+Dengan lisensi PLUS, Step 4 menambahkan penjadwalan bergaya crontab, sehingga job berjalan setiap malam selama RcloneView berada di tray. RcloneView memerlukan sesi desktop Anda untuk berjalan dan tidak dapat dijalankan sebagai layanan systemd. Pada server Arch headless, jalankan `rclone rcd` di server tersebut dan hubungkan dari desktop Anda melalui Settings > Rclone Connections.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Membuat job sinkronisasi terjadwal di RcloneView" class="img-large img-center" />
 

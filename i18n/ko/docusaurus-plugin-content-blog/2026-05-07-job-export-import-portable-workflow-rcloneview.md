@@ -55,7 +55,7 @@ import RvCta from '@site/src/components/RvCta';
 
 여러 클라우드 대상을 관리하는 팀에게는 동기화 작업 구성의 일관성이 매우 중요합니다. 각 팀원이 각자 수동으로 작업을 구성하면 필터 규칙이나 대상 경로에 불일치가 생겨 파일 누락이나 의도치 않은 덮어쓰기가 발생할 수 있습니다. 마스터 작업 내보내기 파일을 유지하고 이를 모든 팀 컴퓨터에 가져오면 모든 사람이 동일한 워크플로우를 실행하도록 보장할 수 있습니다.
 
-내보내기/가져오기 기능은 동기화 구성을 위한 경량 재해 복구 메커니즘 역할도 합니다. RcloneView를 재설치해야 하거나 컴퓨터를 교체해야 하는 경우, 전체 워크플로우를 복원하는 과정은 rclone 리모트 구성을 가져오고 작업 JSON을 가져오는 두 단계로 끝납니다. RcloneView의 내보내기/가져오기는 무료 버전에서도 사용할 수 있으며, 이 기능을 사용하는 데 PLUS 라이선스가 필요하지 않습니다.
+내보내기/가져오기 기능은 동기화 구성을 위한 경량 재해 복구 메커니즘 역할도 합니다. RcloneView를 재설치해야 하거나 컴퓨터를 교체해야 하는 경우, 전체 워크플로우를 복원하는 과정은 rclone 리모트 구성을 가져오고 작업 JSON을 가져오는 두 단계로 끝납니다. 작업 내보내기/가져오기는 RcloneView 1.7부터 PLUS 기능이며, FREE 라이선스에서는 7일 체험으로 사용해 볼 수 있습니다.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Standardized sync jobs shared across team machines in RcloneView" class="img-large img-center" />
 

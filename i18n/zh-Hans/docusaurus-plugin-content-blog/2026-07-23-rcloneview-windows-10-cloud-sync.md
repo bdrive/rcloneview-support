@@ -54,7 +54,7 @@ RcloneView 的 Job Manager 通过引导式向导构建同步、复制和备份�
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="在 Windows 10 上使用 RcloneView 安排备份任务" class="img-large img-center" />
 
-有一点特别值得 Windows 10 用户注意:RcloneView 的应用内自动更新目前仅在 macOS 上通过 Sparkle 运行。在包括 Windows 10 在内的 Windows 系统上,检查更新只会跳转到下载页面而不会自动安装,因此需要定期重新下载安装程序以保持应用为最新版本。
+有一点值得 Windows 10 用户了解:RcloneView 的应用内自动更新在 Windows(包括 Windows 10)上与在 macOS 上一样可用,因此 Check for Updates 可以直接为你安装新版本,无需手动重新下载安装程序。
 
 ## 快速上手
 

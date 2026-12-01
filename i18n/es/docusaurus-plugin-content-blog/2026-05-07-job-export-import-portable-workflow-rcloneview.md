@@ -55,7 +55,7 @@ Este flujo de trabajo es especialmente valioso después de una migración de ord
 
 Para equipos que gestionan múltiples destinos en la nube, la consistencia en la configuración de los trabajos de sincronización es fundamental. Si cada miembro del equipo configura sus propios trabajos manualmente, las discrepancias en las reglas de filtro o las rutas de destino pueden provocar archivos perdidos o sobrescrituras no deseadas. Al mantener un archivo maestro de exportación de trabajos e importarlo en todas las máquinas del equipo, garantizas que todos ejecuten flujos de trabajo idénticos.
 
-La función de exportación/importación también sirve como un mecanismo ligero de recuperación ante desastres para tu configuración de sincronización. Si es necesario reinstalar RcloneView o se reemplaza una máquina, restaurar todo tu flujo de trabajo es un proceso de dos pasos: importar la configuración de remotos de rclone e importar el JSON del trabajo. La exportación/importación de RcloneView está disponible en el nivel gratuito; no se requiere una licencia PLUS para esta función.
+La función de exportación/importación también sirve como un mecanismo ligero de recuperación ante desastres para tu configuración de sincronización. Si es necesario reinstalar RcloneView o se reemplaza una máquina, restaurar todo tu flujo de trabajo es un proceso de dos pasos: importar la configuración de remotos de rclone e importar el JSON del trabajo. La exportación/importación de trabajos es una función PLUS desde RcloneView 1.7; con la licencia FREE puedes probarla con una prueba de 7 días.
 
 <img src="/support/images/en/blog/cloud-to-cloud-transfer-default.png" alt="Standardized sync jobs shared across team machines in RcloneView" class="img-large img-center" />
 
