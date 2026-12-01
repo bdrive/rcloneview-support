@@ -46,7 +46,7 @@ The lock prevents a running drive from having its target, cache mode, or remote 
 
 ## Unmount Safely, Then Edit
 
-1. Close any files or applications using the mounted drive, and let pending uploads finish. With the default **writes** cache mode, recently saved files may still be uploading — check the **Transferring** tab.
+1. Close any files or applications using the mounted drive, and let pending uploads finish. With the default **writes** cache mode, recently saved files may still be uploading in the background, so give them time to finish before unmounting.
 2. In Mount Manager, select the drive and click **Unmount**. You can also toggle it from the system tray icon's Mount menu.
 3. The entry now shows as Unmounted, and **Edit** and **Delete** become available.
 4. Click **Edit**, change what you need, then **Save and mount** to bring the drive back with new settings.
@@ -79,7 +79,7 @@ Deleting a mount entry removes only the mount configuration — not the remote a
 3. Close open files, then **Unmount** the drive to unlock Edit and Delete.
 4. Edit the settings and click **Save and mount** to apply them.
 
-Once you know the mounted/unmounted rule, changing a cloud drive takes seconds instead of guesswork.
+Once you know the mounted/unmounted rule, changing a cloud drive's settings becomes a routine task instead of guesswork.
 
 ---
 
