@@ -1,9 +1,11 @@
-# support 사이트 빌드 → rcloneview_www/support 동기화 PR 생성
+# support 사이트 빌드 → rcloneview_www/support 동기화 → 자동 머지
 #
 # 흐름: main push → 9로케일 빌드 → www 체크아웃 → support/ 통째 교체
-#       → deploy/support 브랜치 force-push → PR 생성/갱신 → 사람이 머지
+#       → deploy/support 브랜치 force-push → PR 생성/갱신 → 자동 머지
 #       → Cloudflare Pages 가 www main 을 자동 배포
-# PR 이벤트에서는 빌드 검증만 하고 배포하지 않는다.
+# PR 이벤트에서는 빌드 검증만 하고 배포하지 않는다. 단, 블로그 루틴의
+# blog/verified/* PR 은 빌드가 통과하고 blog-pr-gate 를 지나면 auto-merge-blog 잡이
+# 머지한 뒤 main 배포를 직접 호출한다 (GITHUB_TOKEN 머지는 push 이벤트를 만들지 않는다).
 #
 # 필요한 시크릿은 .github/workflows/README.md 참고.
 #
@@ -116,6 +118,7 @@ jobs:
         run: git -C www push --force origin deploy/support
 
       - name: Create or update PR
+        id: www-pr
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && steps.sync.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
@@ -130,24 +133,39 @@ jobs:
           - support/ 파일 수: ${FILE_COUNT}
           - 워크플로 실행: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}
 
-          이 PR 은 자동 생성됩니다. support main 에 새 푸시가 들어오면 같은 브랜치가
-          갱신되고 이 본문도 최신 소스 커밋으로 교체됩니다.
+          이 PR 은 자동 생성되고 곧바로 자동 머지됩니다. 머지가 실패해 열려 있는 경우
+          support main 에 새 푸시가 들어오면 같은 브랜치가 갱신되고 이 본문도 최신 소스
+          커밋으로 교체됩니다.
           EOF
 
           PR=$(gh pr list -R bdrive/rcloneview_www --head deploy/support \
                  --state open --json number --jq '.[0].number // empty')
           if [ -z "$PR" ]; then
-            gh pr create -R bdrive/rcloneview_www --base main --head deploy/support \
-              --title "deploy(support): 빌드 산출물 동기화" --body-file body.md
+            URL=$(gh pr create -R bdrive/rcloneview_www --base main --head deploy/support \
+                    --title "deploy(support): 빌드 산출물 동기화" --body-file body.md)
+            PR="${URL##*/}"
           else
             gh pr edit "$PR" -R bdrive/rcloneview_www --body-file body.md
           fi
+          echo "number=${PR}" >> "$GITHUB_OUTPUT"
 
-      - name: Mark stale PR
-        # changed=false 는 "빌드 결과가 www main 과 같다"는 뜻이지 "열린 PR 이 최신"이라는
-        # 뜻이 아니다. 이전 실행이 만든 PR 은 그대로 열려 있고, 그 사이 소스가 원래대로
-        # 되돌아온 경우 그 PR 을 머지하면 이미 철회된 내용이 프로덕션에 나간다.
-        # 사람이 머지 버튼을 누르기 전에 표시해 둔다.
+      - name: Merge www PR
+        # 사람 확인 없이 프로덕션에 나간다 (2026-12 결정). support main 에 들어온 것은
+        # 이미 사람이 머지했거나 blog-pr-gate 를 통과한 블로그 PR 이다.
+        # --match-head-commit: 방금 push 한 커밋이 아니면(누가 그 사이 브랜치를 바꿨으면)
+        # 머지하지 않는다. 실패하면 아래 Report failure 가 이슈를 남긴다.
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && steps.sync.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          PR: ${{ steps.www-pr.outputs.number }}
+        run: |
+          HEAD_SHA=$(git -C www rev-parse HEAD)
+          gh pr merge "$PR" -R bdrive/rcloneview_www --merge --match-head-commit "$HEAD_SHA"
+
+      - name: Close stale PR
+        # changed=false 는 "빌드 결과가 www main 과 같다"는 뜻이지 "열린 PR 이 없다"는
+        # 뜻이 아니다. 이전 실행의 머지가 실패해 PR 이 열려 있고, 그 사이 소스가 원래대로
+        # 되돌아온 경우 그 PR 을 머지하면 이미 철회된 내용이 프로덕션에 나간다. 닫는다.
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && steps.sync.outputs.changed == 'false'
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
@@ -160,16 +178,16 @@ jobs:
           fi
 
           cat > stale.md <<EOF
-          ⚠️ 이 PR 은 더 이상 최신 소스와 일치하지 않습니다.
+          이 PR 은 더 이상 최신 소스와 일치하지 않아 자동으로 닫습니다.
 
           이후 support 커밋(${GITHUB_SHA})의 빌드 결과가 www main 과 같아져 반영할
-          변경이 없습니다. 이 PR 은 그보다 앞선 빌드를 담고 있으므로 **머지하지 말고
-          닫아 주세요.** 머지하면 이미 되돌려진 내용이 배포됩니다.
+          변경이 없습니다. 이 PR 은 그보다 앞선 빌드를 담고 있어, 머지하면 이미 되돌려진
+          내용이 배포됩니다.
 
           실행 로그: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}
           EOF
 
-          gh pr comment "$PR" -R bdrive/rcloneview_www --body-file stale.md
+          gh pr close "$PR" -R bdrive/rcloneview_www --comment "$(cat stale.md)"
 
       - name: Report failure
         if: failure() && github.event_name != 'pull_request'
@@ -190,4 +208,92 @@ jobs:
           else
             gh issue comment "$ISSUE" -R "${GITHUB_REPOSITORY}" \
               --body "커밋 ${GITHUB_SHA} 에서 다시 실패했습니다: ${RUN_URL}"
+          fi
+
+  # 블로그 루틴 PR 자동 머지 (2026-12 결정).
+  # build-and-sync 가 PR 빌드(prebuild 게이트 포함)를 통과해야 머지한다. 빌드가 실패해도
+  # 이 잡은 돌아서 실패 이슈를 남긴다 — 사람이 PR 을 들여다보지 않게 됐으므로 실패한
+  # 블로그 PR 이 조용히 쌓이면 안 된다. 취소(같은 PR 의 새 push 가 대체)는 알리지 않는다.
+  # 머지는 GITHUB_TOKEN 으로 하므로 main push 워크플로가 저절로 돌지 않는다. 그래서
+  # workflow_dispatch 로 main 배포를 직접 호출한다 (workflow_dispatch 는 GITHUB_TOKEN 으로도
+  # 새 실행을 만드는 예외다).
+  auto-merge-blog:
+    needs: build-and-sync
+    # 포크 PR 은 애초에 쓰기 토큰을 못 받지만, 조건으로도 같은 저장소의 루틴 브랜치만 받는다
+    if: >-
+      !cancelled() &&
+      github.event_name == 'pull_request' &&
+      startsWith(github.head_ref, 'blog/verified/') &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # PR 머지
+      pull-requests: write # PR 머지
+      actions: write # main 배포 workflow_dispatch
+      issues: write # 실패 알림
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+
+    steps:
+      - name: Require PR build success
+        env:
+          BUILD_RESULT: ${{ needs.build-and-sync.result }}
+        run: |
+          if [ "$BUILD_RESULT" != "success" ]; then
+            echo "::error::PR 빌드가 통과하지 못했다 (${BUILD_RESULT}) — 자동 머지하지 않는다"
+            exit 1
+          fi
+
+      # 게이트 스크립트는 PR 이 아니라 base 커밋에서 가져온다.
+      # PR 이 blog-pr-gate.mjs 를 고쳐 자기 자신을 통과시키지 못하게 하려는 것이다.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          sparse-checkout: scripts
+          persist-credentials: false
+
+      - name: Gate
+        id: gate
+        run: |
+          # 라벨은 이벤트 페이로드가 아니라 지금 상태로 읽는다 — 빌드가 도는 25분 사이에
+          # 사람이 hold 를 붙일 수 있다
+          LABELS=$(gh pr view "$PR" -R "$GITHUB_REPOSITORY" --json labels --jq '.labels[].name')
+          if printf '%s\n' "$LABELS" | grep -qx hold; then
+            echo "::notice::hold 라벨이 붙어 있어 자동 머지를 건너뛴다 — 사람이 직접 머지할 것"
+            echo "merge=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          gh api --paginate "repos/${GITHUB_REPOSITORY}/pulls/${PR}/files" \
+            --jq '.[] | [.status, .filename] | @tsv' > files.tsv
+          node scripts/blog-pr-gate.mjs files.tsv
+          echo "merge=true" >> "$GITHUB_OUTPUT"
+
+      - name: Merge blog PR
+        # --match-head-commit: 빌드한 커밋 뒤에 새 커밋이 올라왔으면 머지하지 않는다.
+        # 그 새 커밋의 PR 빌드가 다시 이 잡을 돌린다.
+        if: steps.gate.outputs.merge == 'true'
+        run: gh pr merge "$PR" -R "$GITHUB_REPOSITORY" --merge --match-head-commit "$HEAD_SHA"
+
+      - name: Dispatch main deploy
+        if: steps.gate.outputs.merge == 'true'
+        run: gh workflow run deploy-www.yml -R "$GITHUB_REPOSITORY" --ref main
+
+      - name: Report failure
+        if: failure()
+        run: |
+          RUN_URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          gh label create deploy-failure --force -R "${GITHUB_REPOSITORY}" \
+            -c B60205 -d "support 배포 자동화 실패"
+          MSG="블로그 PR #${PR} 자동 머지(또는 머지 뒤 배포 호출)가 멈췄습니다. 로그의 사유를 확인하고, PR 이 열려 있으면 직접 머지하거나 닫고, 머지됐으면 Actions 에서 배포를 수동 실행해 주세요: ${RUN_URL}"
+          ISSUE=$(gh issue list -R "${GITHUB_REPOSITORY}" --label deploy-failure \
+                    --state open --json number --jq '.[0].number // empty')
+          if [ -z "$ISSUE" ]; then
+            gh issue create -R "${GITHUB_REPOSITORY}" --label deploy-failure \
+              --title "support 배포 자동화 실패" --body "$MSG"
+          else
+            gh issue comment "$ISSUE" -R "${GITHUB_REPOSITORY}" --body "$MSG"
           fi

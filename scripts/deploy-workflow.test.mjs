@@ -14,6 +14,8 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const wfPath = path.join(here, '..', '.github', 'workflows', 'deploy-www.yml');
 const wf = yaml.load(fs.readFileSync(wfPath, 'utf8'));
 const job = wf.jobs['build-and-sync'];
+const merge = wf.jobs['auto-merge-blog'];
+const allSteps = Object.values(wf.jobs).flatMap((j) => j.steps);
 
 test('트리거가 push(main), pull_request(main), workflow_dispatch 다', () => {
   // js-yaml 4 는 YAML 1.2 core schema 라 on 키가 boolean 으로 바뀌지 않는다
@@ -32,7 +34,11 @@ test('동시성 그룹이 잡혀 있고 이전 실행을 취소한다', () => {
 test('어떤 if 표현식에도 secrets 컨텍스트를 쓰지 않는다', () => {
   // 2026-07-18 의 구 deploy.yml 이 secrets 를 step if 에 써서
   // 잡 생성 단계에서 통째로 실패했다. 그 재발을 막는다.
-  const conditions = [wf.on.if, job.if, ...job.steps.map((s) => s.if)].filter(Boolean);
+  const conditions = [
+    wf.on.if,
+    ...Object.values(wf.jobs).map((j) => j.if),
+    ...allSteps.map((s) => s.if),
+  ].filter(Boolean);
   for (const c of conditions) {
     assert.ok(!String(c).includes('secrets'), `if 에 secrets 사용: ${c}`);
   }
@@ -95,18 +101,33 @@ test('앱 토큰은 www 저장소 하나로만 범위가 좁혀져 있다', () =
   assert.equal(t.with.repositories, 'rcloneview_www');
 });
 
-test('push 와 PR 생성은 변경이 있을 때만 돈다', () => {
+test('push·PR 생성·머지는 변경이 있을 때만 돈다', () => {
   const gated = job.steps.filter((s) =>
     String(s.if ?? '').includes("steps.sync.outputs.changed == 'true'"),
   );
   const bodies = gated.map((s) => s.run ?? '').join('\n');
-  assert.equal(gated.length, 2, 'push 스텝과 PR 스텝 두 개여야 한다');
+  assert.equal(gated.length, 3, 'push·PR·머지 스텝 세 개여야 한다');
   assert.ok(bodies.includes('push --force origin deploy/support'));
   assert.ok(bodies.includes('gh pr create'));
   assert.ok(bodies.includes('gh pr edit'));
+  assert.ok(bodies.includes('gh pr merge'));
 });
 
-test('변경이 없으면 열린 PR 에 stale 표시를 남긴다', () => {
+test('www PR 은 방금 push 한 커밋일 때만 앱 토큰으로 머지한다', () => {
+  const create = job.steps.find((s) => s.id === 'www-pr');
+  assert.ok(create, 'PR 생성 스텝에 id 가 있어야 머지 스텝이 번호를 받는다');
+  assert.ok(create.run.includes('number=${PR}'), 'PR 번호를 출력해야 한다');
+
+  const m = job.steps.find((s) => (s.run ?? '').includes('gh pr merge'));
+  const idx = (s) => job.steps.indexOf(s);
+  assert.ok(idx(m) > idx(create), '머지는 PR 생성 뒤에 온다');
+  assert.equal(m.env.GH_TOKEN, '${{ steps.app-token.outputs.token }}');
+  assert.equal(m.env.PR, '${{ steps.www-pr.outputs.number }}');
+  assert.ok(m.run.includes('-R bdrive/rcloneview_www'));
+  assert.ok(m.run.includes('--match-head-commit'), '다른 커밋을 머지하지 않게 고정해야 한다');
+});
+
+test('변경이 없으면 열린 낡은 PR 을 닫는다', () => {
   // hasStagedChanges 는 인덱스를 www main 과 비교하지 열린 PR 과 비교하지 않는다.
   // 그래서 changed=false 여도 이전 실행이 남긴 PR 이 낡은 채로 열려 있을 수 있다.
   const stale = job.steps.find((s) =>
@@ -116,13 +137,14 @@ test('변경이 없으면 열린 PR 에 stale 표시를 남긴다', () => {
   assert.ok(String(stale.if).includes("github.event_name != 'pull_request'"));
   assert.ok(stale.run.includes('gh pr list'), '열린 PR 을 먼저 찾아야 한다');
   assert.ok(stale.run.includes('.[0].number // empty'), '기존 PR 스텝과 같은 관용구를 쓴다');
-  assert.ok(stale.run.includes('gh pr comment'), '코멘트로 stale 표시를 남겨야 한다');
+  assert.ok(stale.run.includes('gh pr close'), '낡은 PR 은 닫아야 한다 — 자동 머지 체계에선 열어 둘 이유가 없다');
+  assert.ok(!stale.run.includes('gh pr merge'), '낡은 PR 을 머지하면 안 된다');
 });
 
 test('모든 run 블록이 bash 문법 검사를 통과한다', () => {
   // 구조 단언으로는 heredoc 이나 따옴표 깨짐이 보이지 않는다
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'wf-lint-'));
-  const runs = job.steps.filter((s) => s.run);
+  const runs = allSteps.filter((s) => s.run);
   assert.ok(runs.length > 0, 'run 블록이 하나는 있어야 한다');
 
   runs.forEach((s, i) => {
@@ -146,4 +168,70 @@ test('실패 알림 스텝이 있고 기본 GITHUB_TOKEN 을 쓴다', () => {
   assert.ok(notify.run.includes('gh issue create'));
   assert.ok(notify.run.includes('gh issue comment'), '중복 이슈 대신 코멘트를 달아야 한다');
   assert.ok(notify.run.includes('gh label create'), '라벨이 없으면 issue create 가 실패한다');
+});
+
+// ---------- auto-merge-blog ----------
+
+test('auto-merge-blog 는 build-and-sync 뒤에, 같은 저장소의 blog/verified PR 에서만 돈다', () => {
+  assert.ok(merge, 'auto-merge-blog 잡이 있어야 한다');
+  assert.equal(merge.needs, 'build-and-sync');
+  const cond = String(merge.if);
+  assert.ok(cond.includes('!cancelled()'), '빌드가 실패해도 돌아서 알림을 남겨야 한다 (취소만 제외)');
+  assert.ok(cond.includes("github.event_name == 'pull_request'"));
+  assert.ok(cond.includes("startsWith(github.head_ref, 'blog/verified/')"));
+  assert.ok(cond.includes('github.event.pull_request.head.repo.full_name == github.repository'), '포크 PR 배제');
+});
+
+test('auto-merge-blog 는 필요한 권한만 잡 단위로 받는다', () => {
+  assert.deepEqual(merge.permissions, {
+    contents: 'write',
+    'pull-requests': 'write',
+    actions: 'write',
+    issues: 'write',
+  });
+  // build-and-sync 는 여전히 읽기 권한(+이슈)만 쓴다
+  assert.equal(job.permissions, undefined);
+  assert.equal(wf.permissions.contents, 'read');
+});
+
+test('빌드가 성공하지 않았으면 첫 스텝에서 멈춘다', () => {
+  const first = merge.steps[0];
+  assert.equal(first.env.BUILD_RESULT, '${{ needs.build-and-sync.result }}');
+  assert.ok(first.run.includes('!= "success"'));
+  assert.ok(first.run.includes('exit 1'));
+});
+
+test('게이트 스크립트는 PR 이 아니라 base 커밋에서 가져온다', () => {
+  const co = merge.steps.find((s) => String(s.uses ?? '').startsWith('actions/checkout'));
+  assert.equal(co.with.ref, '${{ github.event.pull_request.base.sha }}');
+  assert.equal(co.with['persist-credentials'], false);
+});
+
+test('게이트는 hold 라벨을 먼저 보고, PR 파일 목록을 blog-pr-gate 로 검사한다', () => {
+  const gate = merge.steps.find((s) => s.id === 'gate');
+  const run = gate.run;
+  assert.ok(run.indexOf('hold') < run.indexOf('blog-pr-gate.mjs'), 'hold 확인이 먼저다');
+  assert.ok(run.includes('gh api --paginate'), '파일이 많아도 전부 받아야 한다');
+  assert.ok(run.includes('node scripts/blog-pr-gate.mjs files.tsv'));
+  assert.ok(run.includes('merge=true') && run.includes('merge=false'));
+});
+
+test('머지는 빌드한 커밋으로 고정하고, 머지 뒤 main 배포를 직접 호출한다', () => {
+  const m = merge.steps.find((s) => (s.run ?? '').includes('gh pr merge'));
+  const d = merge.steps.find((s) => (s.run ?? '').includes('gh workflow run'));
+  assert.equal(m.if, "steps.gate.outputs.merge == 'true'");
+  assert.equal(d.if, "steps.gate.outputs.merge == 'true'");
+  assert.ok(m.run.includes('--match-head-commit "$HEAD_SHA"'));
+  assert.equal(merge.env.HEAD_SHA, '${{ github.event.pull_request.head.sha }}');
+  assert.ok(merge.steps.indexOf(m) < merge.steps.indexOf(d), '머지 다음에 배포');
+  assert.ok(d.run.includes('deploy-www.yml') && d.run.includes('--ref main'));
+});
+
+test('auto-merge-blog 가 멈추면 deploy-failure 이슈로 알린다', () => {
+  const notify = merge.steps.find((s) => String(s.if ?? '') === 'failure()');
+  assert.ok(notify, '실패 알림 스텝이 있어야 한다');
+  assert.equal(merge.env.GH_TOKEN, '${{ github.token }}');
+  assert.ok(notify.run.includes('gh label create deploy-failure'));
+  assert.ok(notify.run.includes('gh issue create'));
+  assert.ok(notify.run.includes('gh issue comment'));
 });

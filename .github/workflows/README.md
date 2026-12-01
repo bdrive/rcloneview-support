@@ -3,10 +3,13 @@
 ## deploy-www.yml — support 빌드 산출물을 rcloneview_www 로 동기화
 
 `rcloneview-support` main 이 갱신되면 9로케일 빌드를 돌리고, 그 결과로
-`bdrive/rcloneview_www` 의 `support/` 를 통째로 교체하는 PR 을 만든다.
-PR 을 사람이 머지하면 Cloudflare Pages 가 프로덕션에 배포한다.
+`bdrive/rcloneview_www` 의 `support/` 를 통째로 교체하는 PR 을 만들어 곧바로 머지한다.
+Cloudflare Pages 가 www main 을 프로덕션에 배포한다.
 
-설계 배경은 `specs/2026-07-28-support-www-sync-design.md` 를 참고한다.
+블로그 루틴이 올린 `blog/verified/*` PR 도 사람 손 없이 머지된다 (2026-12 부터).
+아래 "블로그 PR 자동 머지" 참고.
+
+설계 배경은 비공개 리포 `bdrive/rcloneview-blog-automation` 의 `specs/2026-07-28-support-www-sync-design.md` 를 참고한다.
 
 ## 최초 1회 설정 (사람이 수행)
 
@@ -45,6 +48,39 @@ bdrive 조직 → Settings → Developer settings → GitHub Apps → **New GitH
 Actions 탭 → **Deploy support build to www** → Run workflow 로 수동 실행한 뒤,
 `bdrive/rcloneview_www` 에 `deploy/support` 브랜치와 PR 이 생기는지 확인한다.
 
+## 블로그 PR 자동 머지
+
+```
+루틴 → blog/verified/{날짜} PR → build-and-sync (npm test + prebuild 게이트 + 9로케일 빌드)
+     → auto-merge-blog: hold 라벨? → blog-pr-gate → 머지 → main 배포 workflow_dispatch
+     → build-and-sync (main) → www PR 생성 → www PR 머지 → Cloudflare Pages
+```
+
+자동 머지 조건 (`scripts/blog-pr-gate.mjs`):
+
+- 같은 저장소의 `blog/verified/*` 브랜치이고 PR 빌드가 성공했다
+- 모든 파일이 **새로 추가된** `blog/YYYY-MM-DD-*.md` 와 그 8로케일 번역뿐이다
+  (기존 글 수정, tags.yml·설정·스크립트·워크플로·이미지 변경이 있으면 멈춘다)
+- 원문마다 8개 번역이 다 있다
+- PR 에 `hold` 라벨이 없다
+
+빌드에서 막는 것 (prebuild — 루틴의 로컬 빌드와 PR 빌드 양쪽에서 돈다):
+
+- `check-image-refs.mjs` — 없는 이미지 참조
+- `check-provider-support.mjs` — 미지원 스토리지, Google Photos 라이브러리 이전
+- `check-duplicate-slugs.mjs` — 이미 있는 slug 로 다시 발행 (2026-11 중복 발행 사고)
+
+**자동 머지를 멈추려면** 빌드가 끝나기 전(PR 생성 후 약 25분 안)에 PR 에 `hold` 라벨을
+붙인다. 이미 지나갔으면 support 에서 revert 한다(아래 "문제가 생기면"). `hold` 를 뗀 뒤에는
+자동으로 다시 돌지 않으므로 사람이 머지한다.
+
+**자동 머지가 멈추면**(빌드 실패, 게이트 불통과, 머지 실패) `deploy-failure` 이슈에 PR 번호와
+로그가 남는다. PR 은 열린 채로 남으니 사유를 보고 직접 머지하거나 닫는다.
+
+GITHUB_TOKEN 으로 머지하면 GitHub 이 main push 워크플로를 만들지 않는다. 그래서
+auto-merge-blog 가 머지 직후 `gh workflow run deploy-www.yml --ref main` 으로 배포를
+직접 호출한다. 게이트 스크립트는 PR 이 스스로를 통과시키지 못하도록 base 커밋에서 실행한다.
+
 ## 왜 support(public) 에서 도는가
 
 bdrive 조직은 Free 플랜이라 private 저장소의 Actions 는 월 2,000분 한도다.
@@ -71,7 +107,7 @@ support 가 public 이어도 포크 PR 에 시크릿이 새지 않는 이유는 
   www 만 revert 하면 다음 push 때 바뀌지 않은 소스로 다시 빌드돼 방금 되돌린 내용이
   그대로 되살아난다. 순서는 이렇다.
   1. support 에서 문제 커밋을 revert 하거나 내용을 고쳐 main 에 머지한다.
-     자동화가 새 PR 을 만들고, 그걸 머지하면 정상 상태가 배포된다.
+     자동화가 www PR 을 만들어 바로 머지하므로 정상 상태가 배포된다.
   2. 그때까지 기다릴 수 없으면 1번과 별개로 www 의 해당 머지 커밋을 revert 한다.
      Pages 가 즉시 재배포하므로 프로덕션은 바로 복구되지만, 1번을 하지 않으면
      다음 배포에서 되돌아온다.
@@ -79,6 +115,10 @@ support 가 public 이어도 포크 PR 에 시크릿이 새지 않는 이유는 
 
 ## 알려진 제약
 
+- 블로그 하루치는 PR 빌드 1회 + main 빌드 1회로 Actions 빌드가 두 번 돈다 (public 이라 무료).
+- 자동 머지를 통째로 끄려면 Disable workflow 대신 deploy-www.yml 의 `auto-merge-blog` 잡을
+  지우는 PR 을 머지한다 (Disable 하면 배포까지 멈춘다). www 자동 머지만 끄려면 `Merge www PR`
+  스텝을 지운다.
 - `deploy/support` 브랜치에도 Cloudflare Pages 가 프리뷰 배포를 붙인다.
   배포 1사이클당 CF 빌드가 프리뷰 1회 + 프로덕션 1회로 총 2회 소모된다.
 - 머지된 배포 1건마다 www 저장소가 약 40MB 커진다. 자세한 내용과 대응책은
