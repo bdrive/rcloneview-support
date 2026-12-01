@@ -160,7 +160,17 @@ jobs:
           PR: ${{ steps.www-pr.outputs.number }}
         run: |
           HEAD_SHA=$(git -C www rev-parse HEAD)
-          gh pr merge "$PR" -R bdrive/rcloneview_www --merge --match-head-commit "$HEAD_SHA"
+          # gh 가 머지를 끝낸 뒤 응답을 받다 끊기면(EOF) 실패를 돌려준다(2026-12-01 #266).
+          # 실패하면 PR 상태를 다시 읽어, 같은 커밋으로 이미 머지됐으면 성공으로 본다.
+          if ! gh pr merge "$PR" -R bdrive/rcloneview_www --merge --match-head-commit "$HEAD_SHA"; then
+            sleep 5
+            STATE=$(gh pr view "$PR" -R bdrive/rcloneview_www --json state,headRefOid --jq '.state + " " + .headRefOid')
+            if [ "$STATE" != "MERGED $HEAD_SHA" ]; then
+              echo "::error::www PR #$PR 머지 실패 (상태: $STATE)"
+              exit 1
+            fi
+            echo "::warning::gh pr merge 가 실패를 보고했지만 PR #$PR 은 이미 머지됐다"
+          fi
 
       - name: Close stale PR
         # changed=false 는 "빌드 결과가 www main 과 같다"는 뜻이지 "열린 PR 이 없다"는
@@ -276,7 +286,17 @@ jobs:
         # --match-head-commit: 빌드한 커밋 뒤에 새 커밋이 올라왔으면 머지하지 않는다.
         # 그 새 커밋의 PR 빌드가 다시 이 잡을 돌린다.
         if: steps.gate.outputs.merge == 'true'
-        run: gh pr merge "$PR" -R "$GITHUB_REPOSITORY" --merge --match-head-commit "$HEAD_SHA"
+        run: |
+          # 위 www 머지와 같은 이유로, 실패 보고 뒤 실제 상태를 다시 확인한다
+          if ! gh pr merge "$PR" -R "$GITHUB_REPOSITORY" --merge --match-head-commit "$HEAD_SHA"; then
+            sleep 5
+            STATE=$(gh pr view "$PR" -R "$GITHUB_REPOSITORY" --json state,headRefOid --jq '.state + " " + .headRefOid')
+            if [ "$STATE" != "MERGED $HEAD_SHA" ]; then
+              echo "::error::블로그 PR #$PR 머지 실패 (상태: $STATE)"
+              exit 1
+            fi
+            echo "::warning::gh pr merge 가 실패를 보고했지만 PR #$PR 은 이미 머지됐다"
+          fi
 
       - name: Dispatch main deploy
         if: steps.gate.outputs.merge == 'true'

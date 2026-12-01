@@ -235,3 +235,17 @@ test('auto-merge-blog 가 멈추면 deploy-failure 이슈로 알린다', () => {
   assert.ok(notify.run.includes('gh issue create'));
   assert.ok(notify.run.includes('gh issue comment'));
 });
+
+test('머지 명령이 실패를 보고해도 이미 머지됐으면 성공으로 본다', () => {
+  // gh pr merge 가 머지 뒤 응답 수신 중 EOF 로 실패한 사례(2026-12-01 www #266)
+  const steps = [
+    job.steps.find((s) => (s.run ?? '').includes('gh pr merge')),
+    merge.steps.find((s) => (s.run ?? '').includes('gh pr merge')),
+  ];
+  for (const s of steps) {
+    assert.ok(s.run.includes('if ! gh pr merge'), `${s.name}: 실패를 바로 끝내지 않아야 한다`);
+    assert.ok(s.run.includes('--json state,headRefOid'), `${s.name}: 상태를 다시 읽어야 한다`);
+    assert.ok(s.run.includes('"MERGED $HEAD_SHA"'), `${s.name}: 같은 커밋으로 머지됐는지 확인해야 한다`);
+    assert.ok(s.run.includes('exit 1'), `${s.name}: 정말 실패면 실패해야 한다`);
+  }
+});
