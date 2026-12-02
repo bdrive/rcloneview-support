@@ -41,7 +41,7 @@ Use this when generating new RcloneView articles. Keep CTAs, imports, imagery, a
 
 ## RcloneView App Screenshots — Capture Catalog
 
-App screenshots for new posts come from the capture catalog, `rcloneview-blog-automation/captures/catalog.json`: real, current RcloneView screens, each in a dark and a light version. Use the capture ids listed on the post's topic row (`captures` in `topics/topics.json`). The image path is `/support/images/en/captures/<os>/<id>.png` (the entry's `file` with `static` replaced by `/support`); base the alt text on the entry's `shows` and respect its `limits`. Do not guess file names. The older images under `static/images/en/` stay in place because existing posts still use them.
+App screenshots for new posts come from the capture catalog (`captures/catalog.json`): real, current RcloneView screens, each in a dark and a light version. Use the capture ids listed on the post's topic row (`captures` in `topics/topics.json`). The image path is `/support/images/en/captures/<os>/<id>.png` (the entry's `file` with `static` replaced by `/support`); base the alt text on the entry's `shows` and respect its `limits`. Do not guess file names. The older images under `static/images/en/` stay in place because existing posts still use them.
 
 ## Core How-to Links (use descriptive link text)
 
