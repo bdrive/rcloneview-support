@@ -30,7 +30,7 @@ import RvCta from '../src/components/RvCta';
 
 > A personal OAuth client ID gives your Google Drive remote its own API quota instead of sharing one with every other rclone user.
 
-If you already run rclone from the command line, you have probably seen Google Drive listings crawl or fail with 403 errors. The usual cause is rclone's shared client ID, which thousands of users hit at once. RcloneView uses the same rclone engine and the same `rclone.conf`, so the fix is identical: create your own client ID once, then enter it in the remote. RcloneView mounts AND syncs 90+ providers from one window, on Windows, macOS, and Linux — and it reminds you when a Drive remote is still on the shared ID.
+If you already run rclone from the command line, you have probably seen Google Drive listings crawl or fail with 403 errors. The usual cause is rclone's shared client ID, whose API quota is shared by every user who has not set up their own. RcloneView uses the same rclone engine and the same `rclone.conf`, so the fix is identical: create your own client ID once, then enter it in the remote. RcloneView mounts AND syncs 90+ providers from one window, on Windows, macOS, and Linux — and it reminds you when a Drive remote is still on the shared ID.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -38,7 +38,7 @@ If you already run rclone from the command line, you have probably seen Google D
 
 ## Why RcloneView Warns About an Empty client_id
 
-In version 1.7 or later, when the `client_id` field of a Google Drive remote is empty, **New Remote** and **Edit Remote** show a notice: rclone's shared client ID can be slow or return 403. Next to it is the link **How to create your own client ID**, which opens rclone's official guide at `rclone.org/drive/#making-your-own-client-id`. RcloneView does not ship a verified client ID of its own — the credentials you create belong to your Google account.
+In current RcloneView builds (version 1.7 or later — update if you do not see it), when the `client_id` field of a Google Drive remote is empty, **New Remote** and **Edit Remote** show a notice: rclone's shared client ID can be slow or return 403. Next to it is the link **How to create your own client ID**, which opens rclone's official guide at `rclone.org/drive/#making-your-own-client-id`. RcloneView does not ship a verified client ID of its own — the credentials you create belong to your Google account.
 
 The notice also appears on Google Drive mounts created with the **Media streaming** kind, where slow listings show up first as stuttering playback.
 
@@ -79,7 +79,7 @@ A personal client ID removes the shared-quota bottleneck, but Google's ~750 GB/d
 3. Paste `client_id` and `client_secret` into New Remote or Edit Remote, then re-authenticate.
 4. Browse the drive, run a Dry Run, then start your copy or sync job.
 
-Ten minutes in Google Cloud Console buys a Drive remote that answers on its own quota.
+A short setup in Google Cloud Console buys a Drive remote that answers on its own quota.
 
 ---
 
