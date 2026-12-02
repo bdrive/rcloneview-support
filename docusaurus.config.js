@@ -5,6 +5,8 @@
 // See: https://docusaurus.io/docs/api/docusaurus-config
 
 import {themes as prismThemes} from 'prism-react-renderer';
+// 한 개짜리 물결표(2~4개) 범위가 취소선이 되지 않게 한다 — src/remark/single-tilde.mjs
+import remarkSingleTilde from './src/remark/single-tilde.mjs';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -69,6 +71,7 @@ const config = {
         path: 'howto',                       // 폴더 경로 (Help Guides 콘텐츠)
         routeBasePath: 'howto',              // URL 경로
         sidebarPath: require.resolve('./sidebarsHowto.js'),
+        remarkPlugins: [remarkSingleTilde],
         // ... (기타 옵션 필요 시 지정)
 
       },
@@ -80,6 +83,7 @@ const config = {
         path: 'tutorials',
         routeBasePath: 'tutorials',
         sidebarPath: require.resolve('./sidebarsTutorials.js'),
+        remarkPlugins: [remarkSingleTilde],
         // ... (기타 옵션 필요 시 지정)
 
       },
@@ -91,6 +95,7 @@ const config = {
         path: 'release-notes',
         routeBasePath: 'release-notes',
         sidebarPath: require.resolve('./sidebarsReleaseNotes.js'),
+        remarkPlugins: [remarkSingleTilde],
       },
     ],
 
@@ -116,6 +121,7 @@ const config = {
        /* blog: false,  */
         
         blog: {
+          remarkPlugins: [remarkSingleTilde],
           showReadingTime: true,
           feedOptions: {
             type: ['rss', 'atom'],
