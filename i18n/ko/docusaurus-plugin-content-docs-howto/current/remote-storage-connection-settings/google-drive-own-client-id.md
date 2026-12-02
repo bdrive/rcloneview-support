@@ -33,6 +33,12 @@ Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클
 
 이 가이드는 Google Cloud 콘솔에서 자체 클라이언트 ID와 클라이언트 시크릿을 만들어 RcloneView에 입력하고 다시 로그인하는 방법을 설명합니다. 1~5단계는 Google Cloud 콘솔에서, 6~7단계는 RcloneView에서 진행합니다.
 
+영상으로 보고 싶다면 아래 모든 단계를 따라가는 3분짜리 영상(영어 자막)을 참고하세요.
+
+<div style={{position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden', marginBottom: '1.5rem'}}>
+  <iframe src="https://www.youtube-nocookie.com/embed/Oi2yuvnki4s" title="Google Drive Client ID for rclone: Step-by-Step Setup in RcloneView" style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: 0}} allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen loading="lazy"></iframe>
+</div>
+
 아래 절차는 rclone 가이드 [Making your own client_id](https://rclone.org/drive/#making-your-own-client-id)(**How to create your own client ID** 링크가 여는 페이지)를 따르며, 2026년 12월 기준 Google Cloud 콘솔 화면에 맞춰져 있습니다. Google은 콘솔 화면을 수시로 바꾸므로, 아래 이름이 화면과 다르면 rclone 가이드를 확인하세요.
 
 ---

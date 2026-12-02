@@ -33,6 +33,12 @@ Cuando `client_id` está vacío, RcloneView muestra este aviso en los diálogos 
 
 Esta guía explica cómo crear tu propio ID de cliente y secreto de cliente en la consola de Google Cloud, introducirlos en RcloneView y volver a iniciar sesión. Los pasos 1 a 5 se hacen en la consola de Google Cloud; los pasos 6 y 7, en RcloneView.
 
+¿Prefieres verlo? Este video de 3 minutos sigue cada paso de abajo, con subtítulos en inglés.
+
+<div style={{position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden', marginBottom: '1.5rem'}}>
+  <iframe src="https://www.youtube-nocookie.com/embed/Oi2yuvnki4s" title="Google Drive Client ID for rclone: Step-by-Step Setup in RcloneView" style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: 0}} allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen loading="lazy"></iframe>
+</div>
+
 Estos pasos siguen la guía de rclone [Making your own client_id](https://rclone.org/drive/#making-your-own-client-id) (la página que abre el enlace **How to create your own client ID**) y corresponden a la consola de Google Cloud de diciembre de 2026. Google cambia su consola de vez en cuando; si alguna etiqueta no coincide con lo que ves, consulta la guía de rclone.
 
 ---
