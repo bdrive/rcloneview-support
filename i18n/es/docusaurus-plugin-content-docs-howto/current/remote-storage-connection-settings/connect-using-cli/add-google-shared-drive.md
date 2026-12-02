@@ -72,11 +72,11 @@ name> mySharedDrive
 Storage> 20
 ```
 
-- **client_id y client_secret**: Déjalos en blanco a menos que tengas credenciales específicas.
+- **client_id y client_secret**: Introduce aquí tu propio ID de cliente y secreto de cliente. Si los dejas en blanco, rclone usa su ID de cliente compartido, que puede ir lento o fallar con errores 403. Consulta [Usar tu propio ID de cliente de Google Drive](../google-drive-own-client-id.md).
 
 ```
-client_id> (press Enter)
-client_secret> (press Enter)
+client_id> (paste your client ID)
+client_secret> (paste your client secret)
 ```
 
 - **Scope**: Ingresa `1` para otorgar acceso completo a tu Google Drive.
