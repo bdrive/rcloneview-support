@@ -12,7 +12,7 @@ keywords:
   - Fehlerbehebung bei Sync-Job-Benachrichtigungen
   - Port 587 blockiert SMTP
   - Backup-Benachrichtigung nicht erhalten
-  - RcloneView PLUS Benachrichtigungen
+  - RcloneView E-Mail-Benachrichtigungseinstellungen
 tags:
   - RcloneView
   - troubleshooting
@@ -38,34 +38,34 @@ E-Mail-Benachrichtigungen sind nur nützlich, wenn sie auch tatsächlich ankomme
 
 Die häufigste Ursache für ausbleibende Benachrichtigungen ist eine falsche SMTP-Authentifizierung. Wenn Ihr E-Mail-Anbieter ein anwendungsspezifisches Passwort verlangt (üblich bei Gmail- und Microsoft-365-Konten mit aktivierter Zwei-Faktor-Authentifizierung), schlägt die Verbindung fehl, wenn Sie Ihr reguläres Kontopasswort eingeben — auch wenn das Feld den Wert ohne offensichtlichen Fehler akzeptiert. Erzeugen Sie stattdessen ein App-Passwort in den Sicherheitseinstellungen Ihres Anbieters.
 
-Überprüfen Sie auch das Feld **SMTP-Host** — ein Tippfehler wie `smtp.gmial.com` oder die Verwendung des IMAP-Hosts anstelle des SMTP-Hosts führt zu einem fehlgeschlagenen Verbindungsaufbau. Verwenden Sie nach der Korrektur der Anmeldedaten immer die Schaltfläche **Test**, bevor Sie sich für echte Jobs auf die Konfiguration verlassen — so lassen sich Authentifizierungsprobleme von Problemen auf Job-Ebene trennen.
+Überprüfen Sie auch das Feld **SMTP host** — ein Tippfehler wie `smtp.gmial.com` oder die Verwendung des IMAP-Hosts anstelle des SMTP-Hosts führt zu einem fehlgeschlagenen Verbindungsaufbau. Klicken Sie nach der Korrektur der Anmeldedaten immer auf **Send test email**, bevor Sie sich für echte Jobs auf die Konfiguration verlassen — so lassen sich Authentifizierungsprobleme von Problemen mit Empfängern und Schwellenwert trennen.
 
-<img src="/support/images/en/blog/new-remote.png" alt="Testing SMTP authentication settings in RcloneView notification configuration" class="img-large img-center" />
+<img src="/support/images/en/captures/macos/email-notifications-mac-dark-02.png" alt="SMTP host, port, username, from email address, and Password / App key fields in RcloneView email notification settings" class="img-large img-center" />
 
 ## Port-Blockaden und Netzwerkprobleme
 
 RcloneView empfiehlt **Port 587** mit STARTTLS für die SMTP-Zustellung. Wenn Sie RcloneView in einem Netzwerk mit restriktiven ausgehenden Firewall-Regeln betreiben — üblich in Unternehmensnetzwerken, bei manchen VPS-Anbietern und bestimmten privaten Internetanbietern — kann Port 587 (und besonders Port 25) komplett blockiert sein, sodass die Test-E-Mail in ein Timeout läuft, statt mit einem klaren Fehler zu scheitern.
 
-Wenn der Test durchgängig ein Timeout statt eines Authentifizierungsfehlers liefert, liegt das Problem fast sicher auf Netzwerkebene, nicht bei den Zugangsdaten. Versuchen Sie, auf Port 465 (SSL) zu wechseln, falls Ihr Anbieter das unterstützt, oder lassen Sie von Ihrem Netzwerkadministrator prüfen, ob ausgehender SMTP-Verkehr erlaubt ist. Wenn Sie sich mit einer externen rclone-Instanz auf einem entfernten Server oder in einem Docker-Container verbinden, stellen Sie sicher, dass auch dessen ausgehende Regeln SMTP-Verkehr zulassen, da die Verbindung von dort ausgeht, wo rclone tatsächlich läuft.
+Wenn der Test durchgängig ein Timeout statt eines Authentifizierungsfehlers liefert, liegt das Problem fast sicher auf Netzwerkebene, nicht bei den Zugangsdaten. Versuchen Sie, auf Port 465 (SSL) zu wechseln, falls Ihr Anbieter das unterstützt, oder lassen Sie von Ihrem Netzwerkadministrator prüfen, ob ausgehender SMTP-Verkehr erlaubt ist. RcloneView versendet die E-Mail selbst, von dem Computer, auf dem die App läuft – auch wenn sie mit einem externen rclone auf einem anderen Server verbunden ist. Das Netzwerk dieses Computers muss daher ausgehendes SMTP erlauben.
 
-<img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Reviewing job notification settings after an SMTP connection failure" class="img-large img-center" />
+<img src="/support/images/en/captures/macos/email-notifications-mac-dark-01.png" alt="Email Service Type with Own SMTP Server selected and SMTP host and port fields in RcloneView Settings" class="img-large img-center" />
 
 ## Fehlkonfigurierte Schwellenwerte und Empfänger
 
-Wenn SMTP erfolgreich verbindet und testet, Benachrichtigungen für tatsächliche Jobs aber nie ankommen, prüfen Sie den Benachrichtigungsschwellenwert auf Job-Ebene. RcloneView lässt Sie eine Mindestübertragungsgröße (in MB oder GB) festlegen, bevor eine Benachrichtigung gesendet wird — nützlich, um die Benachrichtigungsmüdigkeit bei häufig laufenden Jobs mit wenig oder keiner Datenbewegung zu reduzieren, bedeutet aber auch, dass ein Job, der nur wenige Dateien überträgt, unter dem Schwellenwert bleiben und gar keine E-Mail erzeugen kann. Setzen Sie den Schwellenwert vorübergehend herab oder entfernen Sie ihn, um dies auszuschließen.
+Wenn SMTP erfolgreich verbindet und testet, Benachrichtigungen für tatsächliche Jobs aber nie ankommen, prüfen Sie die Einstellung **Only send email for jobs larger than**. Dieser Schwellenwert (in MB oder GB) gilt für alle Jobs — nützlich, um die Benachrichtigungsmüdigkeit bei häufig laufenden Jobs mit wenig oder keiner Datenbewegung zu reduzieren, bedeutet aber auch, dass ein Job, der nur wenige Dateien überträgt, unter dem Schwellenwert bleiben und gar keine E-Mail erzeugen kann. Setzen Sie den Schwellenwert vorübergehend herab oder entfernen Sie ihn, um dies auszuschließen.
 
-Überprüfen Sie außerdem, ob die Empfängeradressen nicht nur in den globalen SMTP-Einstellungen, sondern auch auf Job-Ebene korrekt eingetragen sind — RcloneView verlangt, dass Benachrichtigungsempfänger pro Job konfiguriert werden, sodass eine global funktionierende SMTP-Verbindung ohne zugewiesene Empfänger für einen bestimmten Job niemals eine Benachrichtigung für diesen Job sendet. E-Mail-Benachrichtigungen sind ein PLUS-Lizenzfeature — wenn SMTP, Empfänger und Schwellenwerte alle stimmen, Benachrichtigungen aber trotzdem nie ankommen, prüfen Sie zunächst Ihre Lizenzstufe, bevor Sie weiter fehlersuchen.
+Überprüfen Sie außerdem die Adressen unter **Notification recipients** im selben Abschnitt. Die Empfänger bilden eine einzige globale Liste — eine Empfängereinstellung pro Job gibt es nicht —, sodass bei leerer Liste oder einer falsch geschriebenen Adresse keine Job-Benachrichtigung in diesem Postfach ankommt. Prüfen Sie dann den **Email Service Type**: Der **RcloneView Email Relay Service** erfordert PLUS; ist er mit einer Free-Lizenz ausgewählt, wird keine E-Mail gesendet — wechseln Sie zu **Own SMTP Server** (kostenlos) oder aktivieren Sie PLUS. Und wenn manuelle Läufe E-Mails senden, geplante Läufe aber nie, prüfen Sie, ob Ihre PLUS-Lizenz aktiv ist, denn die Job-Planung selbst ist eine PLUS-Funktion.
 
-<img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Checking job history and notification recipients for a completed sync job" class="img-large img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Checking job history for a completed sync job in RcloneView" class="img-large img-center" />
 
 ## Erste Schritte
 
-1. **RcloneView herunterladen** von [rcloneview.com](https://rcloneview.com/src/download.html), falls noch nicht geschehen, und die Benachrichtigungseinstellungen öffnen.
-2. SMTP-Zugangsdaten erneut eingeben, bei Bedarf mit einem anwendungsspezifischen Passwort, und dann auf **Test** klicken.
+1. **RcloneView herunterladen** von [rcloneview.com](https://rcloneview.com/src/download.html), falls noch nicht geschehen, und **Settings** → **Interfaces & Notifications** → **Email notifications** öffnen.
+2. SMTP-Zugangsdaten erneut eingeben, bei Bedarf mit einem anwendungsspezifischen Passwort, und dann auf **Send test email** klicken.
 3. Läuft der Test in ein Timeout, von Port 587 auf Port 465 wechseln oder Firewall-Regeln prüfen, die ausgehendes SMTP blockieren.
-4. Den Benachrichtigungsschwellenwert und die Empfängerliste jedes Jobs überprüfen, um sicherzustellen, dass sie wie erwartet konfiguriert sind.
+4. Die Liste **Notification recipients** und den Schwellenwert **Only send email for jobs larger than** überprüfen und ohne PLUS **Own SMTP Server** ausgewählt lassen.
 
-Sobald SMTP-Zugangsdaten, Netzwerkzugriff und Einstellungen auf Job-Ebene überprüft sind, werden E-Mail-Benachrichtigungen zu einem verlässlichen Sicherheitsnetz für jede im Hintergrund laufende geplante Synchronisation.
+Sobald SMTP-Zugangsdaten, Netzwerkzugriff und Benachrichtigungseinstellungen überprüft sind, werden E-Mail-Benachrichtigungen zu einem verlässlichen Sicherheitsnetz für jede im Hintergrund laufende geplante Synchronisation.
 
 ---
 

@@ -61,7 +61,7 @@ Jalankan simulasi dry-run terlebih dahulu—RcloneView menampilkan dengan tepat 
 
 Dengan lisensi RcloneView PLUS, otomatisasi pencadangan OneDrive-ke-Hetzner Anda pada jadwal crontab. Mengatur sinkronisasi harian pada pukul 03:00 memastikan file OneDrive Anda dicadangkan ke Hetzner setiap malam tanpa intervensi manual. Simulator jadwal dalam wizard menampilkan pratinjau waktu eksekusi berikutnya sehingga Anda dapat memastikan polanya sebelum menyimpan pekerjaan.
 
-Riwayat pekerjaan menyimpan log audit lengkap—setiap proses mencatat waktu mulai, durasi, kecepatan transfer, jumlah file, dan hasilnya. Jika pencadangan gagal karena masalah jaringan sementara, logika coba ulang (retry) RcloneView yang dapat dikonfigurasi akan mencoba menjalankan pekerjaan tersebut lagi secara otomatis. Dengan notifikasi penyelesaian pekerjaan (tersedia dengan PLUS), tim Anda akan diberi tahu tentang kegagalan apa pun sebelum hari kerja berikutnya dimulai—sehingga tidak ada jendela pencadangan yang terlewat tanpa disadari.
+Riwayat pekerjaan menyimpan log audit lengkap—setiap proses mencatat waktu mulai, durasi, kecepatan transfer, jumlah file, dan hasilnya. Jika pencadangan gagal karena masalah jaringan sementara, logika coba ulang (retry) RcloneView yang dapat dikonfigurasi akan mencoba menjalankan pekerjaan tersebut lagi secara otomatis. Dengan notifikasi email penyelesaian pekerjaan (gratis dengan server SMTP Anda sendiri), tim Anda akan diberi tahu tentang kegagalan apa pun sebelum hari kerja berikutnya dimulai—sehingga tidak ada jendela pencadangan yang terlewat tanpa disadari.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Scheduling daily OneDrive to Hetzner Storage Box sync in RcloneView" class="img-large img-center" />
 

@@ -61,7 +61,7 @@ Advanced Settings 단계에서는 연결 속도에 맞게 동시 전송 수를 �
 
 RcloneView PLUS 라이선스가 있으면 crontab 일정으로 OneDrive-to-Hetzner 백업을 자동화할 수 있습니다. 매일 오전 03:00에 동기화를 설정하면 수동 개입 없이 매일 밤 OneDrive 파일이 Hetzner에 백업됩니다. 마법사의 일정 시뮬레이터는 다음 실행 시간을 미리 보여주므로 작업을 저장하기 전에 패턴을 확인할 수 있습니다.
 
-작업 기록은 전체 감사 로그를 유지합니다—각 실행마다 시작 시간, 소요 시간, 전송 속도, 파일 수, 결과가 기록됩니다. 일시적인 네트워크 문제로 백업이 실패하면 RcloneView의 구성 가능한 재시도 로직이 자동으로 작업을 다시 시도합니다. 작업 완료 알림(PLUS에서 제공)을 사용하면 팀이 다음 영업일이 시작되기 전에 모든 실패를 알림받을 수 있습니다—따라서 어떤 백업 창도 조용히 지나치지 않습니다.
+작업 기록은 전체 감사 로그를 유지합니다—각 실행마다 시작 시간, 소요 시간, 전송 속도, 파일 수, 결과가 기록됩니다. 일시적인 네트워크 문제로 백업이 실패하면 RcloneView의 구성 가능한 재시도 로직이 자동으로 작업을 다시 시도합니다. 작업 완료 이메일 알림(자체 SMTP 서버로 무료 사용 가능)을 사용하면 팀이 다음 영업일이 시작되기 전에 모든 실패를 알림받을 수 있습니다—따라서 어떤 백업 창도 조용히 지나치지 않습니다.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Scheduling daily OneDrive to Hetzner Storage Box sync in RcloneView" class="img-large img-center" />
 
