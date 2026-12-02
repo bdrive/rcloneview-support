@@ -12,7 +12,7 @@ keywords:
   - 同期ジョブ通知 トラブルシューティング
   - ポート587 ブロック SMTP
   - バックアップアラート未受信
-  - RcloneView PLUS 通知
+  - RcloneView メール通知設定
 tags:
   - RcloneView
   - troubleshooting
@@ -38,9 +38,9 @@ import RvCta from '@site/src/components/RvCta';
 
 無音の通知失敗の最も多い原因は、SMTP認証の誤りです。メールプロバイダーがアプリ専用パスワードを要求する場合(二要素認証が有効なGmailやMicrosoft 365アカウントで一般的)、通常のアカウントパスワードを入力すると、フィールドが明確なエラーなくその値を受け付けても接続に失敗します。プロバイダーのセキュリティ設定からアプリパスワードを生成し、代わりに使用してください。
 
-**SMTPホスト**フィールドも再確認してください — `smtp.gmial.com`のようなタイプミスや、SMTPホストの代わりにプロバイダーのIMAPホストを使用すると接続が失敗します。認証情報を修正した後は、実際のジョブに設定を使用する前に必ず**テスト**ボタンを使用してください。これにより認証の問題とジョブレベルの設定の問題を切り分けられます。
+**SMTP host**フィールドも再確認してください — `smtp.gmial.com`のようなタイプミスや、SMTPホストの代わりにプロバイダーのIMAPホストを使用すると接続が失敗します。認証情報を修正した後は、実際のジョブに設定を使用する前に必ず**Send test email**をクリックしてください。これにより認証の問題と受信者・しきい値の問題を切り分けられます。
 
-<img src="/support/images/en/blog/new-remote.png" alt="Testing SMTP authentication settings in RcloneView notification configuration" class="img-large img-center" />
+<img src="/support/images/en/captures/macos/email-notifications-mac-dark-02.png" alt="SMTP host, port, username, from email address, and Password / App key fields in RcloneView email notification settings" class="img-large img-center" />
 
 ## ポートのブロックとネットワークの問題
 
@@ -48,24 +48,24 @@ RcloneViewはSMTP配信にSTARTTLSを使用する**ポート587**を推奨して
 
 テストが認証エラーを返す代わりに一貫してタイムアウトする場合、問題はほぼ間違いなく認証情報レベルではなくネットワークレベルです。プロバイダーが対応していればポート465(SSL)への切り替えを試すか、ネットワーク管理者にアウトバウンドSMTPトラフィックが許可されているか確認してください。リモートサーバーやDockerコンテナ上の外部rcloneインスタンスに接続している場合、接続は実際にrcloneが実行されている場所から発信されるため、そのサーバーのアウトバウンドルールもSMTPトラフィックを許可しているか確認してください。
 
-<img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Reviewing job notification settings after an SMTP connection failure" class="img-large img-center" />
+<img src="/support/images/en/captures/macos/email-notifications-mac-dark-01.png" alt="Email Service Type with Own SMTP Server selected and SMTP host and port fields in RcloneView Settings" class="img-large img-center" />
 
 ## しきい値と受信者の設定ミス
 
-SMTPが接続してテストが成功するのに、実際のジョブの通知が届かない場合は、ジョブレベルの通知しきい値を確認してください。RcloneViewでは通知が送信される前の最小転送サイズ(MBまたはGB単位)を設定できます — これは頻繁に実行され、データ移動がほとんどないジョブでアラート疲れを軽減するのに役立ちますが、逆に数ファイルしか転送しないジョブはしきい値を下回り、メールがまったく生成されないことがあります。これが原因かどうかを確認するために、一時的にしきい値を下げるか削除してください。
+SMTPが接続してテストが成功するのに、実際のジョブの通知が届かない場合は、**Only send email for jobs larger than**の設定を確認してください。このしきい値(MBまたはGB単位)はすべてのジョブに適用されます — 頻繁に実行され、データ移動がほとんどないジョブでアラート疲れを軽減するのに役立ちますが、逆に数ファイルしか転送しないジョブはしきい値を下回り、メールがまったく生成されないことがあります。これが原因かどうかを確認するために、一時的にしきい値を下げるか削除してください。
 
-グローバルSMTP設定だけでなく、ジョブレベルでも受信者アドレスが正しく入力されているか確認してください — RcloneViewは通知の受信者をジョブごとに設定する必要があり、特定のジョブに受信者が割り当てられていないと、グローバルには正常に動作しているSMTP接続でもそのジョブのアラートは送信されません。メール通知はPLUSライセンスの機能なので、SMTP、受信者、しきい値がすべて問題ないのにアラートが届かない場合は、さらにトラブルシューティングする前にライセンスのレベルを確認してください。
+同じセクションの**Notification recipients**に入力されたアドレスも確認してください。受信者は全体で1つのリストで、ジョブごとの受信者設定はありません。そのため、リストが空だったりアドレスにタイプミスがあったりすると、どのジョブのアラートもその受信トレイには届きません。次に**Email Service Type**を確認してください。**RcloneView Email Relay Service**はPLUSが必要なため、Freeライセンスで選択しているとメールは送信されません。**Own SMTP Server**(無料)に切り替えるか、PLUSを有効化してください。最後に、手動実行ではメールが届くのにスケジュール実行では届かない場合は、ジョブのスケジュール実行自体がPLUS機能なので、PLUSライセンスが有効か確認してください。
 
-<img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Checking job history and notification recipients for a completed sync job" class="img-large img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Checking job history for a completed sync job in RcloneView" class="img-large img-center" />
 
 ## はじめに
 
-1. まだダウンロードしていない場合は[rcloneview.com](https://rcloneview.com/src/download.html)から**RcloneViewをダウンロード**し、通知設定を開きます。
-2. プロバイダーがアプリ専用パスワードを要求する場合はそれを使用してSMTP認証情報を再入力し、**テスト**をクリックします。
+1. まだダウンロードしていない場合は[rcloneview.com](https://rcloneview.com/src/download.html)から**RcloneViewをダウンロード**し、**Settings** → **Interfaces & Notifications** → **Email notifications**を開きます。
+2. プロバイダーがアプリ専用パスワードを要求する場合はそれを使用してSMTP認証情報を再入力し、**Send test email**をクリックします。
 3. テストがタイムアウトする場合は、ポート587からポート465に切り替えるか、アウトバウンドSMTPをブロックしているファイアウォールルールを確認します。
-4. 各ジョブの通知しきい値と受信者リストが想定通りに設定されているか確認します。
+4. **Notification recipients**のリストと**Only send email for jobs larger than**のしきい値を確認し、PLUSがない場合は**Own SMTP Server**が選択されていることを確認します。
 
-SMTP認証情報、ネットワークアクセス、ジョブレベルの設定がすべて確認できれば、メール通知はバックグラウンドで実行されるすべてのスケジュール同期にとって信頼できる安全網になります。
+SMTP認証情報、ネットワークアクセス、通知設定がすべて確認できれば、メール通知はバックグラウンドで実行されるすべてのスケジュール同期にとって信頼できる安全網になります。
 
 ---
 

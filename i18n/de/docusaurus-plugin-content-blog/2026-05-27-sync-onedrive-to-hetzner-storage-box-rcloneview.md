@@ -61,7 +61,7 @@ Führen Sie zunächst eine Trockenlauf-Simulation durch – RcloneView zeigt gen
 
 Mit einer RcloneView-PLUS-Lizenz können Sie Ihr OneDrive-zu-Hetzner-Backup nach einem Crontab-Zeitplan automatisieren. Eine tägliche Synchronisation um 03:00 Uhr stellt sicher, dass Ihre OneDrive-Dateien jede Nacht ohne manuellen Eingriff auf Hetzner gesichert werden. Der Zeitplan-Simulator im Assistenten zeigt eine Vorschau der nächsten Ausführungszeiten, sodass Sie das Muster vor dem Speichern des Jobs überprüfen können.
 
-Der Job-Verlauf führt ein vollständiges Prüfprotokoll – jeder Lauf zeichnet Startzeit, Dauer, Übertragungsgeschwindigkeit, Dateianzahl und Ergebnis auf. Schlägt ein Backup aufgrund eines vorübergehenden Netzwerkproblems fehl, versucht die konfigurierbare Wiederholungslogik von RcloneView den Job automatisch erneut auszuführen. Mit Benachrichtigungen zum Job-Abschluss (verfügbar mit PLUS) wird Ihr Team über etwaige Fehler informiert, bevor der nächste Geschäftstag beginnt – sodass kein Backup-Fenster unbemerkt bleibt.
+Der Job-Verlauf führt ein vollständiges Prüfprotokoll – jeder Lauf zeichnet Startzeit, Dauer, Übertragungsgeschwindigkeit, Dateianzahl und Ergebnis auf. Schlägt ein Backup aufgrund eines vorübergehenden Netzwerkproblems fehl, versucht die konfigurierbare Wiederholungslogik von RcloneView den Job automatisch erneut auszuführen. Mit E-Mail-Benachrichtigungen zum Job-Abschluss (kostenlos mit Ihrem eigenen SMTP-Server) wird Ihr Team über etwaige Fehler informiert, bevor der nächste Geschäftstag beginnt – sodass kein Backup-Fenster unbemerkt bleibt.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Scheduling daily OneDrive to Hetzner Storage Box sync in RcloneView" class="img-large img-center" />
 

@@ -12,7 +12,7 @@ keywords:
   - sync job notification troubleshooting
   - port 587 blocked SMTP
   - backup alert not received
-  - RcloneView PLUS notifications
+  - RcloneView email notification settings
 tags:
   - RcloneView
   - troubleshooting
@@ -38,9 +38,9 @@ Email alerts are only useful if they actually arrive. When a scheduled backup si
 
 The most frequent cause of silent notification failures is incorrect SMTP authentication. If your email provider requires an app-specific password (common with Gmail and Microsoft 365 accounts that have two-factor authentication enabled), entering your regular account password will fail the connection even though the field accepts it without an obvious error. Generate an app password from your provider's security settings and use that instead.
 
-Double-check the **SMTP Host** field as well — a typo like `smtp.gmial.com` or using your provider's IMAP host instead of the SMTP host will cause the connection to fail. After correcting credentials, always use the **Test** button before relying on the configuration for real jobs; it isolates authentication problems from job-level configuration problems.
+Double-check the **SMTP host** field as well — a typo like `smtp.gmial.com` or using your provider's IMAP host instead of the SMTP host will cause the connection to fail. After correcting credentials, always click **Send test email** before relying on the configuration for real jobs; it isolates authentication problems from recipient and threshold problems.
 
-<img src="/support/images/en/blog/new-remote.png" alt="Testing SMTP authentication settings in RcloneView notification configuration" class="img-large img-center" />
+<img src="/support/images/en/captures/macos/email-notifications-mac-dark-02.png" alt="SMTP host, port, username, from email address, and Password / App key fields in RcloneView email notification settings" class="img-large img-center" />
 
 ## Port Blocking and Network Issues
 
@@ -48,24 +48,24 @@ RcloneView recommends **port 587** with STARTTLS for SMTP delivery. If you're ru
 
 If the test consistently times out rather than returning an authentication error, the issue is almost certainly network-level, not credential-level. Try switching to port 465 (SSL) if your provider supports it, or verify with your network administrator that outbound SMTP traffic is permitted. If you're connecting to an external rclone instance on a remote server or Docker container, confirm that server's outbound rules allow SMTP traffic as well, since the connection originates from wherever rclone is actually running.
 
-<img src="/support/images/en/howto/rcloneview-basic/job-run-click.png" alt="Reviewing job notification settings after an SMTP connection failure" class="img-large img-center" />
+<img src="/support/images/en/captures/macos/email-notifications-mac-dark-01.png" alt="Email Service Type with Own SMTP Server selected and SMTP host and port fields in RcloneView Settings" class="img-large img-center" />
 
 ## Threshold and Recipient Misconfiguration
 
-If SMTP connects and tests successfully but notifications for actual jobs never arrive, check the job-level notification threshold. RcloneView lets you set a minimum transfer size (in MB or GB) before a notification is sent — this is useful for reducing alert fatigue on jobs that run frequently with little or no data movement, but it also means a job that transfers only a few files may fall below the threshold and produce no email at all. Lower or remove the threshold temporarily to confirm this isn't the cause.
+If SMTP connects and tests successfully but notifications for actual jobs never arrive, check the **Only send email for jobs larger than** setting. This threshold (in MB or GB) applies to every job — it is useful for reducing alert fatigue on jobs that run frequently with little or no data movement, but it also means a job that transfers only a few files may fall below the threshold and produce no email at all. Lower or remove the threshold temporarily to confirm this isn't the cause.
 
-Also verify that recipient addresses are entered correctly at the job level, not just in the global SMTP settings — RcloneView requires notification recipients to be configured per job, so a globally working SMTP connection with no recipients assigned to a specific job will never send an alert for that job. Email notifications are a PLUS license feature, so if SMTP, recipients, and thresholds all check out but alerts still never arrive, confirm your license tier before troubleshooting further.
+Also verify the addresses under **Notification recipients** in the same section. Recipients are a single global list — there is no per-job recipient setting — so if the list is empty or an address is mistyped, no job alert will reach that inbox. Then check the **Email Service Type**: the **RcloneView Email Relay Service** requires PLUS, so if it is selected on a Free license, no email is sent; switch to **Own SMTP Server** (free) or activate PLUS. Finally, if manual runs send email but scheduled runs never do, confirm your PLUS license is active, since job scheduling itself is a PLUS feature.
 
-<img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Checking job history and notification recipients for a completed sync job" class="img-large img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/job-history.png" alt="Checking job history for a completed sync job in RcloneView" class="img-large img-center" />
 
 ## Getting Started
 
-1. **Download RcloneView** from [rcloneview.com](https://rcloneview.com/src/download.html) if you haven't already, and open Notification Settings.
-2. Re-enter SMTP credentials using an app-specific password if your provider requires one, then click **Test**.
+1. **Download RcloneView** from [rcloneview.com](https://rcloneview.com/src/download.html) if you haven't already, and open **Settings** → **Interfaces & Notifications** → **Email notifications**.
+2. Re-enter SMTP credentials using an app-specific password if your provider requires one, then click **Send test email**.
 3. If the test times out, switch from port 587 to port 465 or check firewall rules blocking outbound SMTP.
-4. Review each job's notification threshold and recipient list to confirm they're configured as expected.
+4. Review the **Notification recipients** list and the **Only send email for jobs larger than** threshold, and keep **Own SMTP Server** selected unless you have PLUS.
 
-With SMTP credentials, network access, and job-level settings all verified, email notifications become a dependable safety net for every scheduled sync running in the background.
+With SMTP credentials, network access, and notification settings all verified, email notifications become a dependable safety net for every scheduled sync running in the background.
 
 ---
 

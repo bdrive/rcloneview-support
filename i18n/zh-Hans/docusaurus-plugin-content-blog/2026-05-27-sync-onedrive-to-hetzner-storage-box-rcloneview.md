@@ -61,7 +61,7 @@ Hetzner Storage Box 通过 SFTP 连接。在 New Remote 对话框中选择 **SFT
 
 使用 RcloneView PLUS 许可证，您可以按 crontab 计划自动执行 OneDrive 到 Hetzner 的备份。将每日同步设置为凌晨 03:00，即可确保每晚都能自动将 OneDrive 文件备份到 Hetzner，无需人工干预。向导中的计划模拟器会预览下一次执行时间，方便您在保存任务前确认设置是否符合预期。
 
-任务历史记录会保留完整的审计日志——每次运行都会记录开始时间、持续时长、传输速度、文件数量和结果。如果备份因暂时性网络问题而失败，RcloneView 可配置的重试逻辑会自动再次尝试执行该任务。借助任务完成通知功能（PLUS 版本提供），您的团队可以在下一个工作日开始前收到任何失败提醒——确保不会有备份窗口被悄然忽略。
+任务历史记录会保留完整的审计日志——每次运行都会记录开始时间、持续时长、传输速度、文件数量和结果。如果备份因暂时性网络问题而失败，RcloneView 可配置的重试逻辑会自动再次尝试执行该任务。借助任务完成邮件通知（使用您自己的 SMTP 服务器即可免费使用），您的团队可以在下一个工作日开始前收到任何失败提醒——确保不会有备份窗口被悄然忽略。
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Scheduling daily OneDrive to Hetzner Storage Box sync in RcloneView" class="img-large img-center" />
 

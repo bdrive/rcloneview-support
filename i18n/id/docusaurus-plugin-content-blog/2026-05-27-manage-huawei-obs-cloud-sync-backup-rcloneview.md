@@ -61,7 +61,7 @@ Jalankan simulasi dry-run sebelum eksekusi langsung pertama—RcloneView menunju
 
 Dengan lisensi RcloneView PLUS, pencadangan Huawei OBS Anda berjalan secara otomatis menggunakan penjadwalan bergaya crontab. Konfigurasikan pencadangan diferensial setiap malam pukul 02:00 pada setiap hari kerja, sinkronisasi bucket penuh mingguan setiap Minggu, atau kadensi apa pun yang sesuai dengan siklus hidup data Anda. Simulator jadwal di wizard menampilkan pratinjau lima waktu eksekusi berikutnya sehingga Anda dapat memverifikasi pola sebelum menerapkannya.
 
-Riwayat tugas menyediakan jejak audit lengkap untuk setiap eksekusi—waktu mulai, durasi, kecepatan transfer, jumlah file, total ukuran yang ditransfer, dan status akhir (Completed, Errored, atau Canceled). Bagi tim yang mengelola pengarsipan kepatuhan di beberapa region OBS, log ini juga berfungsi sebagai dokumentasi untuk audit internal. Pemegang lisensi PLUS juga dapat mengonfigurasi notifikasi penyelesaian tugas sehingga orang yang tepat diberi tahu segera setelah tugas selesai atau gagal.
+Riwayat tugas menyediakan jejak audit lengkap untuk setiap eksekusi—waktu mulai, durasi, kecepatan transfer, jumlah file, total ukuran yang ditransfer, dan status akhir (Completed, Errored, atau Canceled). Bagi tim yang mengelola pengarsipan kepatuhan di beberapa region OBS, log ini juga berfungsi sebagai dokumentasi untuk audit internal. Notifikasi email penyelesaian tugas gratis dengan server SMTP Anda sendiri, sehingga orang yang tepat diberi tahu segera setelah tugas selesai atau gagal.
 
 <img src="/support/images/en/howto/rcloneview-advanced/create-job-schedule.png" alt="Scheduling automated Huawei OBS sync jobs in RcloneView" class="img-large img-center" />
 
