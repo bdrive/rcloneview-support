@@ -33,6 +33,12 @@ Jika `client_id` kosong, RcloneView menampilkan pemberitahuan ini di dialog **Ad
 
 Panduan ini menjelaskan cara membuat client ID dan client secret Anda sendiri di Google Cloud console, memasukkannya ke RcloneView, lalu masuk kembali. Langkah 1 sampai 5 dilakukan di Google Cloud console; Langkah 6 dan 7 dilakukan di RcloneView.
 
+Lebih suka menonton? Video 3 menit ini mengikuti setiap langkah di bawah, dengan teks bahasa Inggris.
+
+<div style={{position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden', marginBottom: '1.5rem'}}>
+  <iframe src="https://www.youtube-nocookie.com/embed/Oi2yuvnki4s" title="Google Drive Client ID for rclone: Step-by-Step Setup in RcloneView" style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: 0}} allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen loading="lazy"></iframe>
+</div>
+
 Langkah-langkah ini mengikuti panduan rclone [Making your own client_id](https://rclone.org/drive/#making-your-own-client-id) (halaman yang dibuka oleh tautan **How to create your own client ID**) dan sesuai dengan tampilan Google Cloud console per Desember 2026. Google sesekali mengubah console-nya; jika ada label di bawah yang tidak sesuai dengan yang Anda lihat, periksa panduan rclone.
 
 ---

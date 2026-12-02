@@ -33,6 +33,12 @@ Ist `client_id` leer, zeigt RcloneView in den Dialogen **Add Google Drive** und 
 
 Diese Anleitung zeigt, wie Sie in der Google Cloud Console eine eigene Client-ID und ein Client-Secret erstellen, sie in RcloneView eintragen und sich erneut anmelden. Die Schritte 1 bis 5 erledigen Sie in der Google Cloud Console, die Schritte 6 und 7 in RcloneView.
 
+Lieber ansehen? Dieses 3-minütige Video zeigt jeden der folgenden Schritte, mit englischen Untertiteln.
+
+<div style={{position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden', marginBottom: '1.5rem'}}>
+  <iframe src="https://www.youtube-nocookie.com/embed/Oi2yuvnki4s" title="Google Drive Client ID for rclone: Step-by-Step Setup in RcloneView" style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: 0}} allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen loading="lazy"></iframe>
+</div>
+
 Diese Schritte folgen der rclone-Anleitung [Making your own client_id](https://rclone.org/drive/#making-your-own-client-id) (die Seite, die der Link **How to create your own client ID** öffnet) und entsprechen der Google Cloud Console mit Stand Dezember 2026. Google ändert seine Konsole gelegentlich; wenn eine Bezeichnung unten nicht mit Ihrer Ansicht übereinstimmt, sehen Sie in der rclone-Anleitung nach.
 
 ---

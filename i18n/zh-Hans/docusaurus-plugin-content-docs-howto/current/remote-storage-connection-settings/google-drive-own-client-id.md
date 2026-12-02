@@ -33,6 +33,12 @@ author: Jay
 
 本指南介绍如何在 Google Cloud 控制台中创建你自己的客户端 ID 和客户端密钥，将其填入 RcloneView，然后重新登录。第 1～5 步在 Google Cloud 控制台中完成，第 6～7 步在 RcloneView 中完成。
 
+更喜欢看视频？这段 3 分钟的视频（英文字幕）演示了下面的每一个步骤。
+
+<div style={{position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden', marginBottom: '1.5rem'}}>
+  <iframe src="https://www.youtube-nocookie.com/embed/Oi2yuvnki4s" title="Google Drive Client ID for rclone: Step-by-Step Setup in RcloneView" style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: 0}} allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen loading="lazy"></iframe>
+</div>
+
 以下步骤依据 rclone 的指南 [Making your own client_id](https://rclone.org/drive/#making-your-own-client-id)（即 **How to create your own client ID** 链接打开的页面），并与 2026 年 12 月的 Google Cloud 控制台界面一致。Google 会不时调整控制台界面；如果下面的名称与你看到的不一致，请查看 rclone 的指南。
 
 ---
