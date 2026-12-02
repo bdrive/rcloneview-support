@@ -25,7 +25,7 @@ author: Jay
 
 # Utiliser votre propre ID client Google Drive
 
-Lorsqu'un remote Google Drive n'a pas de `client_id`, rclone se connecte avec l'**ID client partagé de rclone**. De nombreux utilisateurs de rclone se partagent la limite de requêtes de cet ID client ; un remote qui l'utilise peut donc être lent ou échouer avec des erreurs **403**. La documentation de rclone indique aussi que l'ID client partagé est en cours de retrait et cessera de fonctionner au cours de 2026.
+Lorsqu'un remote Google Drive n'a pas de `client_id`, rclone se connecte avec l'**ID client partagé de rclone**. De nombreux utilisateurs de rclone se partagent la limite de requêtes de cet ID client ; un remote qui l'utilise peut donc être lent ou échouer avec des erreurs **403**. La documentation de rclone indique que l'ID client partagé est en cours de retrait, et le 26 novembre 2026 l'auteur de rclone [a annoncé sur le forum de rclone](https://forum.rclone.org/t/google-drive-and-google-photos-users-action-required/54005/28) que Google le conservera, mais le limitera très fortement à partir du 1er avril 2027.
 
 Lorsque `client_id` est vide, RcloneView affiche cet avis dans les boîtes de dialogue **Add Google Drive** et **Edit Remote** :
 

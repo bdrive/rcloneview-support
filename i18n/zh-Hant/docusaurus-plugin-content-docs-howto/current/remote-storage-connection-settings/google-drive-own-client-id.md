@@ -25,7 +25,7 @@ author: Jay
 
 # 使用您自己的 Google Drive 用戶端 ID
 
-當 Google Drive 遠端沒有 `client_id` 時，rclone 會以 **rclone 的共用用戶端 ID** 登入。這個用戶端 ID 的請求配額由眾多 rclone 使用者共同使用，因此使用它的遠端可能會變慢，或因 **403** 錯誤而失敗。rclone 文件也指出，共用用戶端 ID 正在停用，將於 2026 年內停止運作。
+當 Google Drive 遠端沒有 `client_id` 時，rclone 會以 **rclone 的共用用戶端 ID** 登入。這個用戶端 ID 的請求配額由眾多 rclone 使用者共同使用，因此使用它的遠端可能會變慢，或因 **403** 錯誤而失敗。rclone 文件指出，共用用戶端 ID 正在停用；2026 年 11 月 26 日，rclone 的作者在 [rclone 論壇上宣布](https://forum.rclone.org/t/google-drive-and-google-photos-users-action-required/54005/28)，Google 會保留它，但自 2027 年 4 月 1 日起將對其實施嚴格的速率限制。
 
 當 `client_id` 為空時，RcloneView 會在 **Add Google Drive** 與 **Edit Remote** 對話框中顯示以下提示：
 
