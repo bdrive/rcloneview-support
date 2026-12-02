@@ -25,7 +25,7 @@ author: Jay
 
 # Gunakan Client ID Google Drive Anda Sendiri
 
-Jika remote Google Drive tidak memiliki `client_id`, rclone masuk dengan **client ID bersama milik rclone**. Batas permintaan client ID tersebut dipakai bersama oleh banyak pengguna rclone, sehingga remote yang memakainya bisa lambat atau gagal dengan error **403**. Dokumentasi rclone juga menyebutkan bahwa client ID bersama sedang dihentikan dan akan berhenti berfungsi selama tahun 2026.
+Jika remote Google Drive tidak memiliki `client_id`, rclone masuk dengan **client ID bersama milik rclone**. Batas permintaan client ID tersebut dipakai bersama oleh banyak pengguna rclone, sehingga remote yang memakainya bisa lambat atau gagal dengan error **403**. Dokumentasi rclone menyebutkan bahwa client ID bersama sedang dihentikan, dan pada 26 November 2026 pembuat rclone [mengumumkan di forum rclone](https://forum.rclone.org/t/google-drive-and-google-photos-users-action-required/54005/28) bahwa Google akan mempertahankannya, tetapi membatasinya dengan ketat mulai 1 April 2027.
 
 Jika `client_id` kosong, RcloneView menampilkan pemberitahuan ini di dialog **Add Google Drive** dan **Edit Remote**:
 

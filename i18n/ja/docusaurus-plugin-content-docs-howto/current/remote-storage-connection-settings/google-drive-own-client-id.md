@@ -25,7 +25,7 @@ author: Jay
 
 # Google Drive で独自のクライアント ID を使う
 
-Google Drive リモートに `client_id` がない場合、rclone は **rclone の共有クライアント ID** でサインインします。このクライアント ID のリクエスト上限は多くの rclone ユーザーで共有されているため、共有 ID を使うリモートは遅くなったり、**403** エラーで失敗したりすることがあります。rclone のドキュメントによると、共有クライアント ID は廃止が進められており、2026 年中に動作しなくなります。
+Google Drive リモートに `client_id` がない場合、rclone は **rclone の共有クライアント ID** でサインインします。このクライアント ID のリクエスト上限は多くの rclone ユーザーで共有されているため、共有 ID を使うリモートは遅くなったり、**403** エラーで失敗したりすることがあります。rclone のドキュメントには、共有クライアント ID は廃止が進められていると記されており、2026 年 11 月 26 日には rclone の作者が、Google はこれを維持するものの 2027 年 4 月 1 日から厳しくレート制限すると [rclone フォーラムで告知](https://forum.rclone.org/t/google-drive-and-google-photos-users-action-required/54005/28)しました。
 
 `client_id` が空の場合、RcloneView は **Add Google Drive** ダイアログと **Edit Remote** ダイアログに次の案内を表示します。
 

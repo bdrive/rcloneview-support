@@ -25,7 +25,7 @@ author: Jay
 
 # 使用你自己的 Google Drive 客户端 ID
 
-当 Google Drive 远程没有 `client_id` 时，rclone 会使用 **rclone 的共享客户端 ID** 登录。这个客户端 ID 的请求配额由众多 rclone 用户共同使用，因此使用它的远程可能会变慢，或因 **403** 错误而失败。rclone 文档还指出，共享客户端 ID 正在停用，将在 2026 年内停止工作。
+当 Google Drive 远程没有 `client_id` 时，rclone 会使用 **rclone 的共享客户端 ID** 登录。这个客户端 ID 的请求配额由众多 rclone 用户共同使用，因此使用它的远程可能会变慢，或因 **403** 错误而失败。rclone 文档指出，共享客户端 ID 正在停用；2026 年 11 月 26 日，rclone 的作者在 [rclone 论坛上宣布](https://forum.rclone.org/t/google-drive-and-google-photos-users-action-required/54005/28)，Google 会保留它，但自 2027 年 4 月 1 日起将对其实施严格的速率限制。
 
 当 `client_id` 为空时，RcloneView 会在 **Add Google Drive** 和 **Edit Remote** 对话框中显示以下提示：
 

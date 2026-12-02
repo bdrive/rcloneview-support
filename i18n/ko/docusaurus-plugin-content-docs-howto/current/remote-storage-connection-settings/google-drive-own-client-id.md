@@ -25,7 +25,7 @@ author: Jay
 
 # Google Drive 자체 클라이언트 ID 사용하기
 
-Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클라이언트 ID**로 로그인합니다. 이 클라이언트 ID의 요청 한도는 많은 rclone 사용자가 함께 쓰기 때문에, 공용 ID를 쓰는 리모트는 느려지거나 **403** 오류로 실패할 수 있습니다. rclone 문서에 따르면 공용 클라이언트 ID는 폐기 중이며 2026년 중에 동작을 멈춥니다.
+Google Drive 리모트에 `client_id`가 없으면 rclone은 **rclone 공용 클라이언트 ID**로 로그인합니다. 이 클라이언트 ID의 요청 한도는 많은 rclone 사용자가 함께 쓰기 때문에, 공용 ID를 쓰는 리모트는 느려지거나 **403** 오류로 실패할 수 있습니다. rclone 문서에는 공용 클라이언트 ID가 폐기 중이라고 되어 있으며, 2026년 11월 26일 rclone 제작자는 Google이 이를 유지하되 2027년 4월 1일부터 요청을 강하게 제한할 것이라고 [rclone 포럼에 공지](https://forum.rclone.org/t/google-drive-and-google-photos-users-action-required/54005/28)했습니다.
 
 `client_id`가 비어 있으면 RcloneView는 **Add Google Drive** 대화상자와 **Edit Remote** 대화상자에 다음 안내를 표시합니다.
 
