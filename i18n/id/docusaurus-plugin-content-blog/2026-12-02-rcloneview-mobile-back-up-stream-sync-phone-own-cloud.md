@@ -41,7 +41,11 @@ Sebagian besar aplikasi pencadangan ponsel mendorong Anda ke cloud milik mereka 
 
 Kedua opsi gratis. **Add manually** membuka pemilih "Add a cloud", yang dikelompokkan menjadi Frequently used, Object Storage, File Servers, Cloud Drives, dan Wrappers. Google Drive dan OneDrive masuk melalui browser; Amazon S3 meminta kunci akses Anda; Synology NAS dapat ditambahkan dari File Servers, misalnya melalui SFTP atau WebDAV.
 
+<img src="/support/images/en/captures/ios/add-cloud-picker-ios-dark-01.png" alt="RcloneView Mobile di iPhone: pemilih Add a cloud dengan grup Frequently used dan Object Storage" class="img-phone img-center" />
+
 **Import from Desktop** lebih cepat jika Anda sudah menggunakan RcloneView di komputer. Pilih **Send to Mobile** di desktop, pindai kode QR dengan "Start QR Scan", lalu masukkan PIN 6 digit. QR dienkripsi dan kedaluwarsa setelah 60 detik, dan tidak ada yang melewati server. Kredensial tetap tersimpan di iOS Keychain atau Android Keystore.
+
+<img src="/support/images/en/captures/ios/qr-import-desktop-ios-dark-01.png" alt="RcloneView Mobile di iPhone: langkah Import from Desktop dengan tombol Start QR Scan" class="img-phone img-center" />
 
 Di versi gratis, Anda dapat menjelajah, mengunggah, mengunduh, mengganti nama, dan menghapus file di setiap cloud yang terhubung.
 
@@ -49,15 +53,23 @@ Di versi gratis, Anda dapat menjelajah, mengunggah, mengunduh, mengganti nama, d
 
 **Media Backup** (PLUS) mengunggah foto dan video baru maupun yang sudah ada ke satu folder cloud pilihan Anda. Penyiapan menanyakan "Where do we back up?", lalu tata letak folder — "Year / Month folders" adalah bawaannya. File tetap dalam format aslinya (HEIC tidak dikonversi), dan aplikasi tidak pernah menghapus file di cloud.
 
+<img src="/support/images/en/captures/ios/media-backup-destination-ios-dark-01.png" alt="Media Backup RcloneView Mobile di iPhone: memilih tempat mencadangkan foto dan video" class="img-phone img-center" />
+
 Pengaturan bawaan melindungi paket data Anda: "Only on Wi-Fi" aktif dan "Minimum battery" adalah 30%. Di Android, pencadangan berjalan sebagai layanan latar depan; di iPhone, iOS yang menentukan kapan aplikasi boleh bekerja di latar belakang, sehingga sebagian besar pengunggahan terjadi saat aplikasi terbuka. Setelah item diverifikasi di cloud, **Free up space** (PLUS, Android 11+ di Android) hanya menghapus salinan yang cocok dari ponsel Anda.
+
+<img src="/support/images/en/captures/ios/media-backup-rules-ios-dark-01.png" alt="Aturan pencadangan RcloneView Mobile di iPhone: Only on Wi-Fi dan baterai minimum 30%" class="img-phone img-center" />
 
 ## Streaming Tanpa Mengunduh
 
 **Streaming** (PLUS) memutar video, musik, dan foto langsung dari cloud — video liburan di OneDrive atau folder musik di S3 — tanpa menyimpan file ke ponsel. Titik lanjut putar, subtitel, dan audio latar belakang sudah termasuk.
 
+<img src="/support/images/en/captures/ios/video-player-ios-dark-01.png" alt="RcloneView Mobile di iPhone memutar video langsung dari NAS, dengan kontrol subtitel dan audio" class="img-phone img-center" />
+
 ## Jaga Folder Tetap Sinkron
 
-**Sync tab** (PLUS) menjalankan pekerjaan folder antar-cloud atau antara ponsel dan cloud. Pilih **Backup** (tujuan tidak pernah dihapus) atau **Sync** (tujuan disamakan dengan sumber), dan periksa "Preview changes" sebelum menjalankan pertama kali. Jadwal dapat menggunakan "Notify me", yang mengirim pengingat yang Anda ketuk untuk menjalankan. Di Android, "Run automatically" juga dapat memulai pekerjaan tepat waktu dengan sendirinya.
+**Sync tab** (PLUS) menjalankan pekerjaan folder antar-cloud atau antara ponsel dan cloud. Pilih **Backup** (tujuan tidak pernah dihapus) atau **Sync** (tujuan disamakan dengan sumber), dan periksa "Preview changes" sebelum menjalankan pertama kali. Jadwal dapat menggunakan "Notify me", yang mengirim pengingat yang Anda ketuk untuk menjalankan. "Run automatically" memulai pekerjaan dengan sendirinya: di Android pada waktu yang ditetapkan; di iPhone, iOS yang menentukan kapan dijalankan, dan jika tidak dapat berjalan dalam satu jam, Anda menerima notifikasi yang diketuk untuk menjalankannya.
+
+<img src="/support/images/en/captures/ios/sync-new-job-schedule-ios-dark-01.png" alt="RcloneView Mobile di iPhone: memilih Manual only, Notify me, atau Run automatically untuk pekerjaan Sync" class="img-phone img-center" />
 
 ## Memulai
 

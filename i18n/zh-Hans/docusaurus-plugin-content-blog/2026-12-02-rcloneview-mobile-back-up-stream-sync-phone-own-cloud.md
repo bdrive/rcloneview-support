@@ -41,7 +41,11 @@ import RvCta from '@site/src/components/RvCta';
 
 两种方式都免费。**Add manually** 会打开 "Add a cloud" 选择器,分为 Frequently used、Object Storage、File Servers、Cloud Drives 和 Wrappers。Google Drive 和 OneDrive 通过浏览器登录;Amazon S3 需要输入访问密钥;Synology NAS 可以从 File Servers 中添加,例如通过 SFTP 或 WebDAV。
 
+<img src="/support/images/en/captures/ios/add-cloud-picker-ios-dark-01.png" alt="iPhone 上的 RcloneView Mobile:带有 Frequently used 和 Object Storage 分组的 Add a cloud 选择界面" class="img-phone img-center" />
+
 如果你已经在电脑上使用 RcloneView,**Import from Desktop** 会更快。在桌面端选择 **Send to Mobile**,用 "Start QR Scan" 扫描二维码并输入 6 位 PIN。二维码经过加密,60 秒后失效,且不经过任何服务器。凭据保存在 iOS Keychain 或 Android Keystore 中。
+
+<img src="/support/images/en/captures/ios/qr-import-desktop-ios-dark-01.png" alt="iPhone 上的 RcloneView Mobile:带有 Start QR Scan 按钮的 Import from Desktop 步骤界面" class="img-phone img-center" />
 
 在免费版中,你可以在每个已连接的云中浏览、上传、下载、重命名和删除文件。
 
@@ -49,15 +53,23 @@ import RvCta from '@site/src/components/RvCta';
 
 **Media Backup**(PLUS)会将新的和已有的照片、视频上传到你选择的一个云文件夹。设置时会询问 "Where do we back up?",然后选择文件夹布局 — 默认为 "Year / Month folders"。文件保持原始格式(HEIC 不会被转换),应用绝不会删除云端文件。
 
+<img src="/support/images/en/captures/ios/media-backup-destination-ios-dark-01.png" alt="iPhone 上 RcloneView Mobile 的 Media Backup:选择照片和视频的备份位置" class="img-phone img-center" />
+
 默认设置会保护你的流量:"Only on Wi-Fi" 处于开启状态,"Minimum battery" 为 30%。在 Android 上,备份作为前台服务运行;在 iPhone 上,由 iOS 决定应用何时可以在后台工作,因此大部分上传发生在应用打开时。项目在云端验证后,**Free up space**(PLUS,在 Android 上需要 Android 11+)只会从手机中移除匹配的副本。
+
+<img src="/support/images/en/captures/ios/media-backup-rules-ios-dark-01.png" alt="iPhone 上 RcloneView Mobile 的备份规则:Only on Wi-Fi 和最低电量 30%" class="img-phone img-center" />
 
 ## 无需下载即可串流
 
 **Streaming**(PLUS)可直接从云端播放视频、音乐和照片 — 比如 OneDrive 上的度假视频或 S3 上的音乐文件夹 — 而无需将文件保存到手机。支持续播位置、字幕和后台音频。
 
+<img src="/support/images/en/captures/ios/video-player-ios-dark-01.png" alt="iPhone 上的 RcloneView Mobile 直接从 NAS 播放视频,带字幕和音频控制" class="img-phone img-center" />
+
 ## 保持文件夹同步
 
-**Sync tab**(PLUS)可在云与云之间,或手机与云之间运行文件夹任务。选择 **Backup**(目标永不删除)或 **Sync**(目标与源保持一致),并在首次运行前查看 "Preview changes"。计划可以使用 "Notify me",它会发送一条提醒,点按即可运行。在 Android 上,"Run automatically" 还可以让任务按时自动启动。
+**Sync tab**(PLUS)可在云与云之间,或手机与云之间运行文件夹任务。选择 **Backup**(目标永不删除)或 **Sync**(目标与源保持一致),并在首次运行前查看 "Preview changes"。计划可以使用 "Notify me",它会发送一条提醒,点按即可运行。"Run automatically" 会自动启动任务:在 Android 上按设定时间运行;在 iPhone 上由 iOS 决定何时运行,若一小时内无法运行,你会收到一条点按即可运行的通知。
+
+<img src="/support/images/en/captures/ios/sync-new-job-schedule-ios-dark-01.png" alt="iPhone 上的 RcloneView Mobile:为 Sync 任务选择 Manual only、Notify me 或 Run automatically" class="img-phone img-center" />
 
 ## 快速开始
 
