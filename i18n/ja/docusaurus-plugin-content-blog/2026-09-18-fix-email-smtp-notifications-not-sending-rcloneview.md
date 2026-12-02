@@ -46,7 +46,7 @@ import RvCta from '@site/src/components/RvCta';
 
 RcloneViewはSMTP配信にSTARTTLSを使用する**ポート587**を推奨しています。送信を制限するファイアウォールルールを持つネットワーク(企業ネットワーク、一部のVPSプロバイダー、特定の住宅用ISPで一般的)でRcloneViewを実行している場合、ポート587(特にポート25)が完全にブロックされ、明確なエラーではなくテストメールがタイムアウトすることがあります。
 
-テストが認証エラーを返す代わりに一貫してタイムアウトする場合、問題はほぼ間違いなく認証情報レベルではなくネットワークレベルです。プロバイダーが対応していればポート465(SSL)への切り替えを試すか、ネットワーク管理者にアウトバウンドSMTPトラフィックが許可されているか確認してください。リモートサーバーやDockerコンテナ上の外部rcloneインスタンスに接続している場合、接続は実際にrcloneが実行されている場所から発信されるため、そのサーバーのアウトバウンドルールもSMTPトラフィックを許可しているか確認してください。
+テストが認証エラーを返す代わりに一貫してタイムアウトする場合、問題はほぼ間違いなく認証情報レベルではなくネットワークレベルです。プロバイダーが対応していればポート465(SSL)への切り替えを試すか、ネットワーク管理者にアウトバウンドSMTPトラフィックが許可されているか確認してください。メールはrcloneではなくRcloneViewアプリ自体が送信します。外部rcloneに接続している場合でも、アプリが動作しているコンピューターから送信されるため、そのコンピューターのネットワークでアウトバウンドSMTPが許可されている必要があります。
 
 <img src="/support/images/en/captures/macos/email-notifications-mac-dark-01.png" alt="Email Service Type with Own SMTP Server selected and SMTP host and port fields in RcloneView Settings" class="img-large img-center" />
 

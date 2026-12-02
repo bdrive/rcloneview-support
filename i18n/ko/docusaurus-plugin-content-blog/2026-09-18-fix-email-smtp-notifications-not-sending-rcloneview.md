@@ -46,7 +46,7 @@ import RvCta from '@site/src/components/RvCta';
 
 RcloneView는 SMTP 전송에 STARTTLS를 사용하는 **포트 587**을 권장합니다. 아웃바운드 방화벽 규칙이 제한적인 네트워크(기업 네트워크, 일부 VPS 제공업체, 특정 가정용 ISP에서 흔함)에서 RcloneView를 실행하는 경우, 포트 587(특히 포트 25)이 완전히 차단되어 명확한 오류 대신 테스트 이메일이 시간 초과될 수 있습니다.
 
-테스트가 인증 오류를 반환하는 대신 계속 시간 초과된다면, 문제는 자격 증명 수준이 아니라 거의 확실히 네트워크 수준입니다. 제공업체가 지원하는 경우 포트 465(SSL)로 전환해 보거나, 네트워크 관리자에게 아웃바운드 SMTP 트래픽이 허용되는지 확인하세요. 원격 서버나 Docker 컨테이너의 외부 rclone 인스턴스에 연결하는 경우, 연결이 실제로 rclone이 실행되는 위치에서 시작되므로 해당 서버의 아웃바운드 규칙도 SMTP 트래픽을 허용하는지 확인하세요.
+테스트가 인증 오류를 반환하는 대신 계속 시간 초과된다면, 문제는 자격 증명 수준이 아니라 거의 확실히 네트워크 수준입니다. 제공업체가 지원하는 경우 포트 465(SSL)로 전환해 보거나, 네트워크 관리자에게 아웃바운드 SMTP 트래픽이 허용되는지 확인하세요. 메일은 rclone이 아니라 RcloneView 앱이 직접 보냅니다. 외부 rclone에 연결해 쓰더라도 앱이 실행되는 컴퓨터에서 메일이 나가므로, 그 컴퓨터의 네트워크가 아웃바운드 SMTP를 허용해야 합니다.
 
 <img src="/support/images/en/captures/macos/email-notifications-mac-dark-01.png" alt="Email Service Type with Own SMTP Server selected and SMTP host and port fields in RcloneView Settings" class="img-large img-center" />
 

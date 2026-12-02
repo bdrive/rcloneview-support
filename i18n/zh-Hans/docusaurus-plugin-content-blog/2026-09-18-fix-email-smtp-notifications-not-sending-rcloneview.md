@@ -46,7 +46,7 @@ import RvCta from '@site/src/components/RvCta';
 
 RcloneView 建议在 SMTP 投递中使用带 STARTTLS 的**端口 587**。如果你在出站防火墙规则较严格的网络上运行 RcloneView(企业网络、部分 VPS 提供商和某些家庭 ISP 中很常见),端口 587(尤其是端口 25)可能被完全阻止,导致测试邮件超时而不是返回明确的错误。
 
-如果测试始终超时而不是返回身份验证错误,问题几乎可以肯定出在网络层面,而非凭据层面。如果你的提供商支持,可尝试切换到端口 465(SSL),或与网络管理员确认出站 SMTP 流量是否被允许。如果你连接的是远程服务器或 Docker 容器上的外部 rclone 实例,由于连接实际上是从 rclone 运行的位置发起的,请同时确认该服务器的出站规则也允许 SMTP 流量。
+如果测试始终超时而不是返回身份验证错误,问题几乎可以肯定出在网络层面,而非凭据层面。如果你的提供商支持,可尝试切换到端口 465(SSL),或与网络管理员确认出站 SMTP 流量是否被允许。邮件由 RcloneView 应用本身发送,而不是 rclone。即使连接的是外部 rclone,邮件也从运行应用的电脑发出,因此该电脑的网络必须允许出站 SMTP。
 
 <img src="/support/images/en/captures/macos/email-notifications-mac-dark-01.png" alt="Email Service Type with Own SMTP Server selected and SMTP host and port fields in RcloneView Settings" class="img-large img-center" />
 

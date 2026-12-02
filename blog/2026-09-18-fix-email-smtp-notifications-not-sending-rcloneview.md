@@ -46,7 +46,7 @@ Double-check the **SMTP host** field as well — a typo like `smtp.gmial.com` or
 
 RcloneView recommends **port 587** with STARTTLS for SMTP delivery. If you're running RcloneView on a network with restrictive outbound firewall rules — common on corporate networks, some VPS providers, and certain residential ISPs — port 587 (and especially port 25) may be blocked entirely, causing the test email to time out rather than fail with a clear error.
 
-If the test consistently times out rather than returning an authentication error, the issue is almost certainly network-level, not credential-level. Try switching to port 465 (SSL) if your provider supports it, or verify with your network administrator that outbound SMTP traffic is permitted. If you're connecting to an external rclone instance on a remote server or Docker container, confirm that server's outbound rules allow SMTP traffic as well, since the connection originates from wherever rclone is actually running.
+If the test consistently times out rather than returning an authentication error, the issue is almost certainly network-level, not credential-level. Try switching to port 465 (SSL) if your provider supports it, or verify with your network administrator that outbound SMTP traffic is permitted. RcloneView sends the email itself, from the computer where the app runs, even when it is connected to an external rclone on another server, so that computer's network must allow outbound SMTP.
 
 <img src="/support/images/en/captures/macos/email-notifications-mac-dark-01.png" alt="Email Service Type with Own SMTP Server selected and SMTP host and port fields in RcloneView Settings" class="img-large img-center" />
 
