@@ -108,7 +108,7 @@ RcloneView의 모든 클라우드 프로바이더는 "리모트"로 시작합니
 
 **관련 가이드:**
 
-- [연결 관리자 가이드](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView의 Rclone Connections — 내장 및 외부 rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [클라우드 백업 암호화](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 - [가상 리모트: Combine, Union, Alias](https://rcloneview.com/support/blog/virtual-remotes-combine-union-alias-rcloneview)
 

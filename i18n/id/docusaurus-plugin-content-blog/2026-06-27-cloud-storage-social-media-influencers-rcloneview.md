@@ -65,7 +65,7 @@ Fitur Folder Compare membantu Anda mengaudit konten di berbagai penyedia. Buka d
 
 Pencadangan manual sering terlewat saat periode sibuk — mengotomatiskannya menghilangkan faktor kelalaian manusia. Pemegang lisensi PLUS dapat melampirkan jadwal bergaya cron ke tugas sinkronisasi mana pun, mengaturnya untuk berjalan setiap malam atau setelah setiap sesi editing. Padukan ini dengan notifikasi email atau Telegram agar Anda mendapat pemberitahuan konfirmasi saat pencadangan selesai, atau peringatan jika ada yang tidak beres.
 
-Bagi kreator yang sering bepergian, Connection Manager milik RcloneView memungkinkan Anda mengarahkan aplikasi ke instance rclone eksternal yang berjalan di NAS rumah atau server cloud. Ini berarti tugas pencadangan Anda dapat mengalihkan transfer besar ke jaringan rumah sementara Anda mengerjakan tugas yang lebih ringan dari jarak jauh, sehingga tagihan data seluler Anda tetap terkendali.
+Bagi kreator yang sering bepergian, Rclone Connections di RcloneView memungkinkan Anda mengarahkan aplikasi ke instance rclone eksternal yang berjalan di NAS rumah atau server cloud. Ini berarti tugas pencadangan Anda dapat mengalihkan transfer besar ke jaringan rumah sementara Anda mengerjakan tugas yang lebih ringan dari jarak jauh, sehingga tagihan data seluler Anda tetap terkendali.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitoring real-time content upload progress in RcloneView" class="img-large img-center" />
 

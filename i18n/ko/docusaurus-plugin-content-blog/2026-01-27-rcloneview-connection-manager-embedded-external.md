@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-connection-manager-embedded-external
-title: "RcloneView 연결 관리자: 더 안전한 클라우드 작업을 위한 내장 rclone과 외부 rclone 전환"
+title: "RcloneView의 Rclone Connections: 더 안전한 클라우드 작업을 위한 내장 rclone과 외부 rclone 전환"
 authors:
   - tayson
-description: "RcloneView 연결 관리자를 사용해 내장(Embedded) rclone과 외부(External) rclone 인스턴스를 전환하고, 환경을 격리하며, 더 안전하고 추적 가능한 워크플로를 실행하세요."
+description: "RcloneView의 Rclone Connections를 사용해 내장(Embedded) rclone과 외부(External) rclone 인스턴스를 전환하고, 환경을 격리하며, 더 안전하고 추적 가능한 워크플로를 실행하세요."
 keywords:
   - rcloneview connection manager
   - embedded rclone
@@ -27,9 +27,9 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# RcloneView 연결 관리자: 더 안전한 클라우드 작업을 위한 내장 rclone과 외부 rclone 전환
+# RcloneView의 Rclone Connections: 더 안전한 클라우드 작업을 위한 내장 rclone과 외부 rclone 전환
 
-> 개인 작업, 프로덕션 데이터, 테스트 환경을 깔끔하게 분리하고 싶으신가요? RcloneView 연결 관리자를 사용하면 CLI 위험 없이 몇 초 만에 rclone 인스턴스를 전환할 수 있습니다.
+> 개인 작업, 프로덕션 데이터, 테스트 환경을 깔끔하게 분리하고 싶으신가요? RcloneView의 Rclone Connections를 사용하면 CLI 위험 없이 몇 초 만에 rclone 인스턴스를 전환할 수 있습니다.
 
 RcloneView에는 내장(Embedded) rclone 엔진이 포함되어 있지만, 외부(External) rclone 인스턴스(로컬, 원격, 또는 컨테이너)에도 연결할 수 있습니다. 이를 통해 설정을 다시 작성하거나 여러 터미널을 오가지 않고도 환경을 안전하게 격리하고, 변경 사항을 테스트하고, 엔터프라이즈 규모로 운영할 수 있습니다.
 
@@ -37,7 +37,7 @@ RcloneView에는 내장(Embedded) rclone 엔진이 포함되어 있지만, 외�
 
 <!-- truncate -->
 
-## 연결 관리자가 중요한 이유
+## Rclone Connections가 중요한 이유
 
 대부분의 rclone 사용자는 결국 다음 문제 중 하나를 겪게 됩니다.
 
@@ -45,7 +45,7 @@ RcloneView에는 내장(Embedded) rclone 엔진이 포함되어 있지만, 외�
 - 한 컴퓨터가 다른 컴퓨터와 다른 자격 증명을 필요로 함
 - PC는 깨끗하게 유지하면서 원격 서버가 전송을 처리하기를 원함
 
-연결 관리자는 클릭 한 번으로 **내장(Embedded)**과 **외부(External)** rclone 인스턴스를 전환할 수 있게 하여 이 문제를 해결합니다.
+Rclone Connections는 클릭 한 번으로 **내장(Embedded)**과 **외부(External)** rclone 인스턴스를 전환할 수 있게 하여 이 문제를 해결합니다.
 
 ## 내장 rclone과 외부 rclone (간단한 개념 정리)
 
@@ -59,16 +59,16 @@ RcloneView에는 내장(Embedded) rclone 엔진이 포함되어 있지만, 외�
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="External rclone model" class="img-large img-center" />
 </div>
 
-## 연결 관리자가 하는 일
+## Rclone Connections가 하는 일
 
-연결 관리자를 사용하면 다음이 가능합니다.
+Rclone Connections를 사용하면 다음이 가능합니다.
 
 - 사용 가능한 모든 rclone 인스턴스 확인
 - 한 번에 하나씩 연결
 - 내장과 외부 사이를 즉시 전환
 - 인스턴스별로 설정을 격리하여 유지
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Connection Manager with embedded rclone" class="img-large img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone" class="img-large img-center" />
 
 ## 팀에게 이 워크플로가 가치 있는 이유
 
@@ -134,10 +134,10 @@ RcloneView에는 내장(Embedded) rclone 엔진이 포함되어 있지만, 외�
 - 관련 없는 팀들이 하나의 외부 인스턴스를 공유하는 것
 - 현재 활성화된 인스턴스를 잊어버리는 것
 
-연결 관리자는 시각적 컨텍스트와 빠른 전환으로 이런 문제 대부분을 해결합니다.
+Rclone Connections는 시각적 컨텍스트와 빠른 전환으로 이런 문제 대부분을 해결합니다.
 
 ## 결론
 
-RcloneView 연결 관리자는 rclone을 안전한 다중 환경 시스템으로 만들어 줍니다. 내장 인스턴스는 일상적인 사용에 적합하고, 외부 인스턴스는 격리, 서버 측 전송, 엔터프라이즈 워크플로에 이상적입니다. 필요에 따라 전환하며 작업을 깔끔하게 유지하세요.
+RcloneView의 Rclone Connections는 rclone을 안전한 다중 환경 시스템으로 만들어 줍니다. 내장 인스턴스는 일상적인 사용에 적합하고, 외부 인스턴스는 격리, 서버 측 전송, 엔터프라이즈 워크플로에 이상적입니다. 필요에 따라 전환하며 작업을 깔끔하게 유지하세요.
 
 <CloudSupportGrid />

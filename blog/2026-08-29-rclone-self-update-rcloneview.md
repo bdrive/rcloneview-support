@@ -71,7 +71,7 @@ Keeping the embedded engine current is a small habit that prevents a surprising 
 
 **Related Guides:**
 
-- [RcloneView Connection Manager — Embedded and External Rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections in RcloneView — Embedded and External rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Rclone RC API — Remote Control with RcloneView](https://rcloneview.com/support/blog/rclone-rc-api-remote-control-rcloneview)
 - [Custom Rclone Flags — Advanced Options in RcloneView](https://rcloneview.com/support/blog/custom-rclone-flags-advanced-options-rcloneview)
 

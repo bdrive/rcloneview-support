@@ -72,7 +72,7 @@ Settings > Rclone Connections > New Connectionを開き、表示名、`http://<h
 
 **関連ガイド：**
 
-- [RcloneView接続マネージャー — 組み込みと外部](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneViewのRclone Connections — 組み込みrcloneと外部rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [SSL/TLS証明書エラーの修正](https://rcloneview.com/support/blog/fix-ssl-tls-certificate-errors-cloud-rcloneview)
 - [SFTP接続拒否とタイムアウトの修正](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 

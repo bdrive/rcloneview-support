@@ -59,7 +59,7 @@ Der Ablauf: Erzeugen Sie ein OneDrive-OAuth-Token auf einem Rechner mit Browser 
 
 Öffnen Sie ein **neues Fenster** oder verwenden Sie Ihre aktuelle Sitzung in RcloneView, um eine Verbindung zu Ihrem auf EC2 gehosteten Rclone herzustellen:
 
-- Öffnen Sie `Einstellungen` -> **`Verbindungsmanager`**, um entweder eine neue Verbindung zu Ihrem auf EC2 gehosteten Rclone zu erstellen oder eine Verbindung zu einer bereits konfigurierten herzustellen.
+- Öffnen Sie `Einstellungen` -> **`Rclone Connections`**, um entweder eine neue Verbindung zu Ihrem auf EC2 gehosteten Rclone zu erstellen oder eine Verbindung zu einer bereits konfigurierten herzustellen.
 
 👉 Mehr erfahren: [Externes Rclone verbinden](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 👉 Mehr erfahren: [Neues-Fenster-Funktion](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)
@@ -90,7 +90,7 @@ Sobald die Konfiguration abgeschlossen ist, kann Ihr EC2-basiertes Rclone auch o
 ## Verwandte Links
 
 - [Rclone-Engine auf AWS EC2 ausführen](/howto/cloud-storage-setting/run-rclone-on-aws-ec2)  
-- [Verbindungsmanager](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
+- [Rclone Connections](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 - [Verwendung mehrerer Fenster](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)  
 - [Synchronisationsaufgaben erstellen](/howto/rcloneview-basic/create-sync-jobs)  
 - [Aufgaben ausführen und verwalten](/howto/rcloneview-basic/execute-manage-job)  

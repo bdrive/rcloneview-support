@@ -99,7 +99,7 @@ rclone rcd --rc-addr=0.0.0.0:5572 --rc-user=admin --rc-pass=admin --log-level IN
 
 在**新打开的窗口**中，按以下步骤连接到你 EC2 上托管的外部 Rclone：
 
-1. 在新窗口中，打开 **Settings → Connection Manager**。
+1. 在新窗口中，打开 **Settings → Rclone Connections**。
 2. 点击 **New Connection** 并填写以下表单：
 
 | 字段          | 值                              |

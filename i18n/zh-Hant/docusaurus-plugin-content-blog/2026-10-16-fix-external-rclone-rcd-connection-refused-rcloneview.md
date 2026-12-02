@@ -72,7 +72,7 @@ RcloneView 透過以 `rclone rcd` 啟動的遠端控制（Remote Control）API �
 
 **相關指南：**
 
-- [RcloneView Rclone Connections — 內建與外部](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView 的 Rclone Connections — 內建與外部 rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [修復 SSL/TLS 憑證錯誤](https://rcloneview.com/support/blog/fix-ssl-tls-certificate-errors-cloud-rcloneview)
 - [修復 SFTP 連線被拒絕與逾時](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 

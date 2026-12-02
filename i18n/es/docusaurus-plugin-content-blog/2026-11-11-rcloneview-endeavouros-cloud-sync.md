@@ -84,6 +84,6 @@ Un escritorio de lanzamiento continuo y una sola ventana multinube forman una co
 
 - [Rendimiento del montaje con caché VFS](https://rcloneview.com/support/blog/vfs-cache-mount-performance-rcloneview)
 - [Solucionar errores de FUSE al montar con Rclone](https://rcloneview.com/support/blog/fix-rclone-mount-fuse-errors-rcloneview)
-- [Connection Manager — Rclone integrado y externo](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections de RcloneView — rclone integrado y externo](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 
 <CloudSupportGrid />

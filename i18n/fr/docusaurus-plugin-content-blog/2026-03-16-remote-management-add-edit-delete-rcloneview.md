@@ -108,7 +108,7 @@ Une bonne gestion des distants est le fondement d'une bonne gestion du cloud.
 
 **Guides connexes :**
 
-- [Guide du gestionnaire de connexions](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections de RcloneView — rclone intégré et externe](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Chiffrer les sauvegardes cloud](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 - [Distants virtuels : Combine, Union, Alias](https://rcloneview.com/support/blog/virtual-remotes-combine-union-alias-rcloneview)
 

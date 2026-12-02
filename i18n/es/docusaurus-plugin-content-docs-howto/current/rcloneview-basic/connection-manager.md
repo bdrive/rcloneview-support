@@ -1,6 +1,6 @@
 ---
 sidebar_position: 9
-description: Aprenda a configurar y alternar entre instancias de Rclone Integrado y Externo usando el Gestor de Conexiones de RcloneView.
+description: Aprenda a configurar y alternar entre instancias de Rclone Integrado y Externo usando Rclone Connections en RcloneView.
 keywords:
   - rcloneview
   - connection
@@ -31,18 +31,18 @@ import TabItem from '@theme/TabItem';
 
 RcloneView es un gestor de archivos con interfaz gráfica para almacenamiento en la nube que se comunica con **Rclone** a través de su API de Control Remoto (RC). Por defecto, viene incluido con una instancia de **Rclone Integrado**, pero también admite la conexión a instancias externas de Rclone (**Rclone Externo**).
 
-Esta guía explica cómo gestionar estas conexiones usando el **Gestor de Conexiones**.
+Esta guía explica cómo gestionar estas conexiones en **Rclone Connections**, que se abre desde la pestaña **Settings**.
 
-## Descripción general del Gestor de Conexiones
+## Descripción general de Rclone Connections
 
 RcloneView se comunica con Rclone en dos modos:
 
 - **Rclone Integrado** (predeterminado, incorporado)
 - **Rclone Externo** (configurado por el usuario, conectado a la red)
 
-El **Gestor de Conexiones** le permite ver, alternar y gestionar estas instancias de Rclone.
+**Rclone Connections** le permite ver, alternar y gestionar estas instancias de Rclone.
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="connection manager with embedded rclone only" class="img-medium img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone only" class="img-medium img-center" />
 
 ### Rclone Integrado
 
@@ -84,7 +84,7 @@ Cada entrada muestra:
 
 ### Indicador de selección actual
 
-En la parte superior del cuadro de diálogo del Gestor de Conexiones:
+En la parte superior del cuadro de diálogo Rclone Connections:
 
 - `Selected: Embedded Rclone` – la instancia integrada predeterminada está activa  
 - `Selected: aws-rclone` – se está usando una instancia externa personalizada
@@ -110,7 +110,7 @@ Para conectarse a un servidor `rclone rcd` en ejecución:
 
 <img src="/support/images/en/howto/rcloneview-basic/new-connection-form.png" alt="new connection form" class="img-medium img-center" />
 
-1. Haga clic en **New Connection** en la parte inferior del Gestor de Conexiones.
+1. Haga clic en **New Connection** en la parte inferior del cuadro de diálogo Rclone Connections.
 2. Complete el formulario:
 
 | Campo | Descripción |

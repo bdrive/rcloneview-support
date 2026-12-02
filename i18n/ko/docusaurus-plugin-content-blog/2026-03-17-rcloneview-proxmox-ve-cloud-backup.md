@@ -48,13 +48,21 @@ Proxmox의 로컬 백업은 VM 손상과 실수로 인한 삭제로부터 보호
 
 ## 배포 옵션
 
-### Proxmox에서 Docker 컨테이너로 실행
+RcloneView는 Windows, macOS, Linux용 데스크톱 GUI 앱입니다. 그래픽 데스크톱 환경이 필요하므로 Proxmox 호스트에서 헤드리스 Docker 또는 LXC 컨테이너로는 실행되지 않습니다. 대신 다음 구성을 사용하세요:
 
-Proxmox 호스트 내부의 경량 LXC 컨테이너 안에서 RcloneView를 Docker 컨테이너로 실행합니다.
+### LXC 컨테이너의 rclone + 데스크톱의 RcloneView
 
-### 전용 LXC 컨테이너
+백업 스토리지에 접근할 수 있는 작은 LXC 컨테이너를 만들고, 그 안에 rclone을 설치한 뒤 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572`로 원격 제어 데몬을 시작합니다. 컴퓨터의 RcloneView에서 **Settings > Rclone Connections > New Connection**을 열고 `http://<container-ip>:5572`와 같은 사용자 이름·비밀번호를 입력한 뒤 **Test Connection**을 누르고 저장하세요. 이후 전송은 백업 바로 옆인 컨테이너 안에서 실행됩니다. 5572 포트는 로컬 네트워크에서만 접근할 수 있도록 하세요.
 
-백업 스토리지에 접근할 수 있는, RcloneView 전용의 최소한의 LXC 컨테이너를 생성합니다.
+### Linux 데스크톱 VM
+
+RcloneView의 Linux 빌드(x86_64 및 ARM64)는 데스크톱 환경이 있는 VM에서 실행됩니다. Linux 데스크톱 VM을 만들고 백업 스토리지에 접근할 수 있게 한 뒤, Proxmox 콘솔이나 원격 데스크톱 세션으로 RcloneView를 사용하세요.
+
+### 워크스테이션의 RcloneView
+
+자신의 컴퓨터에서 RcloneView를 실행하고 Proxmox 백업 스토리지를 SFTP 리모트로 연결할 수도 있습니다.
+
+예약 작업은 RcloneView가 직접 시작하므로, 어떤 구성을 선택하든 야간 예약이 실행되도록 앱을 실행 상태로 두세요.
 
 ## 주요 워크플로
 
@@ -93,7 +101,7 @@ VM 백업에는 민감한 데이터가 포함될 수 있습니다. 업로드 전
 
 ## 시작하기
 
-1. Proxmox에서 컨테이너로 **RcloneView를 배포**하세요.
+1. **RcloneView를 구성**하세요 — LXC 컨테이너의 `rclone rcd`에 데스크톱의 RcloneView를 연결하거나, Linux 데스크톱 VM을 쓰거나, 워크스테이션에서 SFTP로 연결합니다.
 2. 백업 대상을 위한 **클라우드 계정을 추가**하세요.
 3. 백업 스토리지를 대상으로 하는 **동기화 작업을 생성**하세요.
 4. 로컬 백업 완료 후 **실행되도록 예약**하세요.
@@ -105,7 +113,7 @@ VM 백업에는 민감한 데이터가 포함될 수 있습니다. 업로드 전
 
 **관련 가이드:**
 
-- [Docker에서 RcloneView 실행하기](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [RcloneView로 설정하고 Docker에서 Rclone 실행하기](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [랜섬웨어로부터 보호하기](https://rcloneview.com/support/blog/protect-cloud-storage-ransomware-backup-rcloneview)
 - [클라우드 백업 암호화하기](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 

@@ -46,15 +46,23 @@ Pencadangan lokal Proxmox melindungi dari kerusakan VM dan penghapusan tidak sen
 - **Bencana fisik** — kebakaran, banjir, pencurian
 - **Kegagalan situs** — datacenter atau home lab hilang
 
-## Opsi Deployment
+## Opsi Penerapan
 
-### Container Docker di Proxmox
+RcloneView adalah aplikasi GUI desktop untuk Windows, macOS, dan Linux. Aplikasi ini memerlukan desktop grafis, sehingga tidak berjalan sebagai container Docker atau LXC headless di host Proxmox. Sebagai gantinya, gunakan pengaturan berikut:
 
-Jalankan RcloneView sebagai container Docker di dalam container LXC yang ringan pada host Proxmox Anda.
+### rclone di container LXC, RcloneView di desktop Anda
 
-### Container LXC khusus
+Buat container LXC kecil yang memiliki akses ke penyimpanan cadangan Anda, instal rclone di dalamnya, lalu mulai daemon remote control dengan `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572`. Di RcloneView pada komputer Anda, buka **Settings > Rclone Connections > New Connection**, masukkan `http://<container-ip>:5572` dengan nama pengguna dan kata sandi yang sama, tekan **Test Connection**, lalu simpan. Transfer kemudian berjalan di dalam container, tepat di samping cadangan Anda. Pastikan port 5572 hanya dapat dijangkau dari jaringan lokal Anda.
 
-Buat container LXC minimal yang didedikasikan untuk RcloneView dengan akses ke penyimpanan pencadangan Anda.
+### VM desktop Linux
+
+Build Linux RcloneView (x86_64 dan ARM64) berjalan di VM yang memiliki lingkungan desktop. Buat VM desktop Linux, beri akses ke penyimpanan cadangan Anda, lalu gunakan RcloneView melalui konsol Proxmox atau sesi remote desktop.
+
+### RcloneView di workstation Anda
+
+Anda juga dapat menjalankan RcloneView di komputer sendiri dan menjangkau penyimpanan cadangan Proxmox sebagai remote SFTP.
+
+RcloneView memulai job terjadwal sendiri, jadi apa pun pengaturan yang Anda pilih, biarkan aplikasi tetap berjalan untuk jadwal malam Anda.
 
 ## Alur Kerja Utama
 
@@ -93,7 +101,7 @@ Pencadangan VM dapat berisi data sensitif. Gunakan remote crypt untuk mengenkrip
 
 ## Memulai
 
-1. **Deploy RcloneView** sebagai container di Proxmox.
+1. **Siapkan RcloneView** — `rclone rcd` di container LXC dengan RcloneView terhubung dari desktop Anda, VM desktop Linux, atau SFTP dari workstation Anda.
 2. **Tambahkan akun cloud** untuk tujuan pencadangan.
 3. **Buat job sinkronisasi** yang mengarah ke penyimpanan pencadangan Anda.
 4. **Jadwalkan setelah pencadangan lokal** selesai.
@@ -105,7 +113,7 @@ Pencadangan lokal menyelamatkan Anda dari kesalahan. Pencadangan cloud menyelama
 
 **Panduan Terkait:**
 
-- [Jalankan RcloneView di Docker](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Menjalankan Rclone di Docker, Dikonfigurasi dengan RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [Lindungi dari Ransomware](https://rcloneview.com/support/blog/protect-cloud-storage-ransomware-backup-rcloneview)
 - [Enkripsi Pencadangan Cloud](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 

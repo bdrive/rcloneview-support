@@ -231,6 +231,6 @@ Les postes de travail Fedora et les serveurs RHEL sont des citoyens de première
 
 - [Installer RcloneView sur Ubuntu et Debian Linux](https://rcloneview.com/support/blog/install-rcloneview-ubuntu-debian-linux)
 - [Exécuter RcloneView sur Linux ARM](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
-- [Exécuter RcloneView dans Docker](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Exécuter Rclone dans Docker, configuré avec RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

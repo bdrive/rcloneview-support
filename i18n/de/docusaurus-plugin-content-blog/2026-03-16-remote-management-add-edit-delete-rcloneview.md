@@ -108,7 +108,7 @@ Gute Remote-Verwaltung ist die Grundlage für gutes Cloud-Management.
 
 **Weiterführende Anleitungen:**
 
-- [Anleitung zum Verbindungsmanager](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections in RcloneView — eingebettetes und externes rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Cloud-Backups verschlüsseln](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 - [Virtuelle Remotes: Combine, Union, Alias](https://rcloneview.com/support/blog/virtual-remotes-combine-union-alias-rcloneview)
 

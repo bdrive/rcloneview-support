@@ -46,15 +46,23 @@ Proxmox 的本機備份可防範 VM 損毀與誤刪。雲端備份則可防範:
 - **實體災害** — 火災、水災、竊盜
 - **站點故障** — 資料中心或家用實驗室全毀
 
-## 部署選項
+## 部署方式
 
-### 在 Proxmox 上執行 Docker 容器
+RcloneView 是適用於 Windows、macOS 與 Linux 的桌面 GUI 應用程式。它需要圖形化桌面環境，因此無法在 Proxmox 主機上以無介面的 Docker 或 LXC 容器形式執行。請改用以下方案：
 
-在 Proxmox 主機上的輕量 LXC 容器內,以 Docker 容器的形式執行 RcloneView。
+### LXC 容器中的 rclone + 桌面上的 RcloneView
 
-### 專用 LXC 容器
+建立一個可存取備份儲存的小型 LXC 容器，在其中安裝 rclone，並以 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572` 啟動遠端控制常駐程式。在您電腦上的 RcloneView 中開啟 **Settings > Rclone Connections > New Connection**，輸入 `http://<container-ip>:5572` 及相同的使用者名稱與密碼，按下 **Test Connection** 並儲存。之後傳輸會在緊鄰備份資料的容器內執行。請讓 5572 連接埠僅能從區域網路存取。
 
-建立一個專門用於 RcloneView 的最小化 LXC 容器,並賦予其存取備份儲存空間的權限。
+### Linux 桌面虛擬機
+
+RcloneView 的 Linux 版本（x86_64 與 ARM64）可在具備桌面環境的虛擬機中執行。建立一台 Linux 桌面虛擬機，讓它能存取備份儲存，然後透過 Proxmox 主控台或遠端桌面工作階段使用 RcloneView。
+
+### 工作站上的 RcloneView
+
+您也可以在自己的電腦上執行 RcloneView，並將 Proxmox 備份儲存作為 SFTP 遠端進行存取。
+
+排程工作由 RcloneView 自行啟動，因此無論選擇哪種方案，都請讓應用程式保持執行，以便執行夜間排程。
 
 ## 主要工作流程
 
@@ -93,7 +101,7 @@ VM 備份可能包含敏感資料。請使用 crypt 遠端在上傳前進行加�
 
 ## 開始使用
 
-1. 在 Proxmox 上**部署 RcloneView** 容器。
+1. **設定 RcloneView** — 在 LXC 容器中執行 `rclone rcd` 並從桌面上的 RcloneView 連線、使用 Linux 桌面虛擬機，或從工作站透過 SFTP 存取。
 2. **新增雲端帳戶**作為備份目的地。
 3. **建立同步工作**,指向您的備份儲存空間。
 4. **在本機備份完成後排程執行**。
@@ -105,7 +113,7 @@ VM 備份可能包含敏感資料。請使用 crypt 遠端在上傳前進行加�
 
 **相關指南:**
 
-- [在 Docker 中執行 RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [以 RcloneView 設定，在 Docker 中執行 Rclone](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [防範勒索軟體攻擊](https://rcloneview.com/support/blog/protect-cloud-storage-ransomware-backup-rcloneview)
 - [加密雲端備份](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 

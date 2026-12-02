@@ -71,7 +71,7 @@ RcloneView 要求 rclone 的最低版本为 v1.69.1 或更高,因为较新的应
 
 **相关指南:**
 
-- [RcloneView 连接管理器 — 内置与外部 Rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView 的 Rclone Connections — 内置与外部 rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Rclone RC API — 通过 RcloneView 进行远程控制](https://rcloneview.com/support/blog/rclone-rc-api-remote-control-rcloneview)
 - [自定义 Rclone 标志 — RcloneView 中的高级选项](https://rcloneview.com/support/blog/custom-rclone-flags-advanced-options-rcloneview)
 

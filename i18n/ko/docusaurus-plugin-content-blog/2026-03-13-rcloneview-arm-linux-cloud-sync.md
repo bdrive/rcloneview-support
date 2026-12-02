@@ -117,7 +117,7 @@ ARM 성능 최적화를 위한 팁:
 **관련 가이드:**
 
 - [Raspberry Pi에서 RcloneView 실행하기](https://rcloneview.com/support/blog/rcloneview-on-raspberry-pi-cloud-backup-rcloneview)
-- [Docker에서 RcloneView 실행하기](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [RcloneView로 설정하고 Docker에서 Rclone 실행하기](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [작업 예약](https://rcloneview.com/support/howto/rcloneview-advanced/job-scheduling-and-execution)
 
 <CloudSupportGrid />

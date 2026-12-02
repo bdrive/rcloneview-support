@@ -84,6 +84,6 @@ RcloneView 是 Flutter 桌面應用程式，而不是 Qt 應用程式。它需�
 
 - [VFS 快取掛載效能](https://rcloneview.com/support/blog/vfs-cache-mount-performance-rcloneview)
 - [修正 Rclone 掛載 FUSE 錯誤](https://rcloneview.com/support/blog/fix-rclone-mount-fuse-errors-rcloneview)
-- [Connection Manager — 內建與外部 Rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView 的 Rclone Connections — 內建與外部 rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 
 <CloudSupportGrid />

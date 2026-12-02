@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-connection-manager-embedded-external
-title: "RcloneView Connection Manager: Switch Embedded vs External rclone for Safer Cloud Operations"
+title: "Rclone Connections in RcloneView: Switch Embedded vs External rclone for Safer Cloud Operations"
 authors:
   - tayson
-description: "Use RcloneView Connection Manager to switch between Embedded and External rclone instances, isolate environments, and run safer, auditable workflows."
+description: "Use Rclone Connections in RcloneView to switch between Embedded and External rclone instances, isolate environments, and run safer, auditable workflows."
 keywords:
   - rcloneview connection manager
   - embedded rclone
@@ -27,9 +27,9 @@ import CloudSupportGrid from '../src/components/CloudSupportGrid';
 import cloudIcons from '../src/contexts/cloudIcons';
 import RvCta from '../src/components/RvCta';
 
-# RcloneView Connection Manager: Switch Embedded vs External rclone for Safer Cloud Operations
+# Rclone Connections in RcloneView: Switch Embedded vs External rclone for Safer Cloud Operations
 
-> Need a clean separation between personal jobs, production data, and test environments? RcloneView Connection Manager lets you switch rclone instances in seconds -- no CLI risk.
+> Need a clean separation between personal jobs, production data, and test environments? Rclone Connections in RcloneView lets you switch rclone instances in seconds -- no CLI risk.
 
 RcloneView includes an Embedded rclone engine, but it also connects to External rclone instances (local, remote, or container). This gives you a safe way to isolate environments, test changes, and operate at enterprise scale without rewriting configs or juggling terminals.
 
@@ -37,7 +37,7 @@ RcloneView includes an Embedded rclone engine, but it also connects to External 
 
 <!-- truncate -->
 
-## Why Connection Manager matters
+## Why Rclone Connections matters
 
 Most rclone users eventually face one of these problems:
 
@@ -45,7 +45,7 @@ Most rclone users eventually face one of these problems:
 - One machine needs different credentials than another
 - You want a remote server to do transfers while your PC stays clean
 
-Connection Manager solves this by letting you switch between **Embedded** and **External** rclone instances with a single click.
+Rclone Connections solves this by letting you switch between **Embedded** and **External** rclone instances with a single click.
 
 ## Embedded vs External rclone (quick mental model)
 
@@ -59,16 +59,16 @@ This is the foundation for safe workflows: isolate environments instead of mixin
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="External rclone model" class="img-large img-center" />
 </div>
 
-## What the Connection Manager does
+## What Rclone Connections does
 
-Connection Manager lets you:
+Rclone Connections lets you:
 
 - See all available rclone instances
 - Connect to one at a time
 - Switch between Embedded and External instantly
 - Keep configurations isolated per instance
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Connection Manager with embedded rclone" class="img-large img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone" class="img-large img-center" />
 
 ## Why this is a high-value workflow for teams
 
@@ -134,10 +134,10 @@ Open a new RcloneView window to manage another instance without switching.
 - Sharing one external instance for unrelated teams
 - Forgetting which instance is currently active
 
-Connection Manager fixes most of these with visual context and quick switching.
+Rclone Connections fixes most of these with visual context and quick switching.
 
 ## Conclusion
 
-RcloneView Connection Manager turns rclone into a safe, multi-environment system. Embedded is perfect for everyday use. External is ideal for isolation, server-side transfers, and enterprise workflows. Switch as needed and keep operations clean.
+Rclone Connections in RcloneView turns rclone into a safe, multi-environment system. Embedded is perfect for everyday use. External is ideal for isolation, server-side transfers, and enterprise workflows. Switch as needed and keep operations clean.
 
 <CloudSupportGrid />

@@ -71,7 +71,7 @@ RcloneView는 최소 v1.69.1 이상의 rclone 버전을 요구하는데, 이는 
 
 **관련 가이드:**
 
-- [RcloneView 연결 관리자 — 내장 및 외부 Rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView의 Rclone Connections — 내장 및 외부 rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Rclone RC API — RcloneView를 통한 원격 제어](https://rcloneview.com/support/blog/rclone-rc-api-remote-control-rcloneview)
 - [커스텀 Rclone 플래그 — RcloneView의 고급 옵션](https://rcloneview.com/support/blog/custom-rclone-flags-advanced-options-rcloneview)
 

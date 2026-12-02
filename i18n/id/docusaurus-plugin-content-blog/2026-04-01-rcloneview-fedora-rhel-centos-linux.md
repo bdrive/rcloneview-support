@@ -231,6 +231,6 @@ Workstation Fedora dan server RHEL adalah warga kelas satu dalam dukungan Linux 
 
 - [Instal RcloneView di Ubuntu dan Debian Linux](https://rcloneview.com/support/blog/install-rcloneview-ubuntu-debian-linux)
 - [Jalankan RcloneView di Linux ARM](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
-- [Jalankan RcloneView di Docker](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Menjalankan Rclone di Docker, Dikonfigurasi dengan RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

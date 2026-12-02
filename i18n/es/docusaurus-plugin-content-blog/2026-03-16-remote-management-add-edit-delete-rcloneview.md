@@ -108,7 +108,7 @@ Una buena gestión de remotos es la base de una buena gestión en la nube.
 
 **Guías relacionadas:**
 
-- [Guía del gestor de conexiones](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections de RcloneView — rclone integrado y externo](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Cifrar copias de seguridad en la nube](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 - [Remotos virtuales: Combine, Union, Alias](https://rcloneview.com/support/blog/virtual-remotes-combine-union-alias-rcloneview)
 

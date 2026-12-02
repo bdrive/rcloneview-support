@@ -76,7 +76,7 @@ La barre d'outils change dynamiquement en fonction de l'onglet de menu sélectio
 
 | Bouton             | Description                                                                                                  |
 | ------------------ | ------------------------------------------------------------------------------------------------------------ |
-| `Connect Manager`  | Gère et bascule entre les connexions au daemon Rclone intégré ou externe                                     |
+| `Rclone Connections` | Gère et bascule entre les connexions au daemon Rclone intégré ou externe                                     |
 | `General settings` | Configure la langue de l'application, les chemins de fichiers, le thème, le comportement du glisser-déposer, les options du Rclone intégré, etc. |
 | `Layout`           | Bascule entre les dispositions horizontale et verticale des volets pour l'arborescence des dossiers et la vue liste des fichiers                   |
 | `View count`       | Bascule entre les vues à un seul volet et à deux volets de l'explorateur de fichiers                                                 |

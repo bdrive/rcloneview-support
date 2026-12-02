@@ -84,6 +84,6 @@ A rolling-release desktop and a single multi-cloud window make a low-maintenance
 
 - [VFS Cache Mount Performance](https://rcloneview.com/support/blog/vfs-cache-mount-performance-rcloneview)
 - [Fix Rclone Mount FUSE Errors](https://rcloneview.com/support/blog/fix-rclone-mount-fuse-errors-rcloneview)
-- [Connection Manager — Embedded and External Rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections in RcloneView — Embedded and External rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 
 <CloudSupportGrid />

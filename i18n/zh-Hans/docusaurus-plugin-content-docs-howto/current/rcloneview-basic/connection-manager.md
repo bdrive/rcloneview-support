@@ -1,6 +1,6 @@
 ---
 sidebar_position: 9
-description: "了解如何使用 RcloneView 连接管理器配置并在内置 Rclone 和外部 Rclone 实例之间切换。"
+description: "了解如何使用 RcloneView 的 Rclone Connections 配置并在内置 Rclone 和外部 Rclone 实例之间切换。"
 keywords:
   - rcloneview
   - connection
@@ -31,18 +31,18 @@ import TabItem from '@theme/TabItem';
 
 RcloneView 是一款基于图形界面的云存储文件管理器，通过其远程控制（RC）API 与 **Rclone** 通信。默认情况下，它内置了 **内置 Rclone（Embedded Rclone）** 实例，同时也支持连接外部 Rclone 实例（**外部 Rclone，External Rclone**）。
 
-本指南将说明如何使用 **连接管理器（Connection Manager）** 管理这些连接。
+本指南将说明如何在 **Rclone Connections**（从 **Settings** 选项卡打开）中管理这些连接。
 
-## 连接管理器概览
+## Rclone Connections 概览
 
 RcloneView 通过两种模式与 Rclone 通信：
 
 - **内置 Rclone**（默认，内建）
 - **外部 Rclone**（用户自行配置，通过网络连接）
 
-**连接管理器** 允许你查看、切换并管理这些 Rclone 实例。
+**Rclone Connections** 允许你查看、切换并管理这些 Rclone 实例。
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="connection manager with embedded rclone only" class="img-medium img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone only" class="img-medium img-center" />
 
 ### 内置 Rclone
 
@@ -84,7 +84,7 @@ RcloneView 内置了一个预安装的 Rclone 二进制文件，称为 **内置 
 
 ### 当前选择指示器
 
-在连接管理器对话框的顶部：
+在 Rclone Connections 对话框的顶部：
 
 - `Selected: Embedded Rclone` —— 表示默认的内置实例处于活动状态
 - `Selected: aws-rclone` —— 表示正在使用自定义的外部实例
@@ -110,7 +110,7 @@ RcloneView 内置了一个预安装的 Rclone 二进制文件，称为 **内置 
 
 <img src="/support/images/en/howto/rcloneview-basic/new-connection-form.png" alt="new connection form" class="img-medium img-center" />
 
-1. 点击连接管理器底部的 **新建连接（New Connection）**。
+1. 点击 Rclone Connections 对话框底部的 **新建连接（New Connection）**。
 2. 填写表单：
 
 | 字段 | 说明 |

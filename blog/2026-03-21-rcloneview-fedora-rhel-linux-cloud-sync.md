@@ -144,6 +144,6 @@ Red Hat-based Linux users get the same RcloneView power as everyone else—now w
 
 - [RcloneView on ARM Linux — Cloud Sync for Raspberry Pi and Edge Devices](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
 - [RcloneView on FreeBSD — Cloud Sync Beyond Linux](https://rcloneview.com/support/blog/rcloneview-freebsd-cloud-sync)
-- [Run RcloneView in Docker Container — Containerized Cloud Sync](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Run Rclone in Docker, Configured with RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

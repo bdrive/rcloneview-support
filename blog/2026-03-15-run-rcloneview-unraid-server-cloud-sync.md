@@ -1,9 +1,9 @@
 ---
 slug: run-rcloneview-unraid-server-cloud-sync
-title: "Run RcloneView on Unraid — Cloud Backup and Multi-Cloud Sync for Your Server"
+title: "Use RcloneView with Unraid — Cloud Backup and Multi-Cloud Sync for Your Server"
 authors:
   - tayson
-description: "Unraid makes home and small business servers easy. Add RcloneView via Docker to sync your Unraid shares to cloud storage for offsite backup and multi-cloud management."
+description: "Unraid makes home and small business servers easy. Connect RcloneView to your Unraid shares to sync them to cloud storage for offsite backup and multi-cloud management."
 keywords:
   - unraid cloud backup
   - unraid rclone
@@ -27,11 +27,11 @@ import CloudSupportGrid from '../src/components/CloudSupportGrid';
 import cloudIcons from '../src/contexts/cloudIcons';
 import RvCta from '../src/components/RvCta';
 
-# Run RcloneView on Unraid — Cloud Backup and Multi-Cloud Sync for Your Server
+# Use RcloneView with Unraid — Cloud Backup and Multi-Cloud Sync for Your Server
 
 > Unraid is brilliant for local storage. But parity drives don't protect against fires, theft, or ransomware. Add RcloneView to back up your shares to the cloud with a visual file manager.
 
-Unraid is one of the most popular home and small business server platforms. Its parity-based storage protects against drive failures, but local protection isn't enough. For true data safety, you need offsite backups. RcloneView runs as a Docker container on Unraid, adding visual cloud management and automated backup capabilities to your server.
+Unraid is one of the most popular home and small business server platforms. Its parity-based storage protects against drive failures, but local protection isn't enough. For true data safety, you need offsite backups. RcloneView, a desktop app that connects to your Unraid server, adds visual cloud management and scheduled backups to it.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -42,16 +42,19 @@ Unraid is one of the most popular home and small business server platforms. Its 
 Unraid's Community Apps include basic rclone plugins, but they're often CLI-only or limited in scope. RcloneView provides:
 
 - **Visual file browser** — see your Unraid shares alongside cloud storage
-- **70+ cloud providers** — connect to any cloud from your Unraid server
+- **90+ cloud providers** — connect to any cloud from your Unraid server
 - **Scheduled backups** — automate offsite protection
 - **Folder Comparison** — verify backup integrity
 - **Encrypted backups** — crypt remotes keep data private
 
-## Install via Docker
+## How RcloneView Connects to Unraid
 
-RcloneView runs as a Docker container on Unraid. Install it through Community Apps or manually configure the container.
+RcloneView is a desktop app for Windows, macOS, and Linux. It is not distributed as a Docker image or Unraid app and cannot run headless on the server, so connect it to Unraid in one of two ways:
 
-Map your Unraid shares as volumes so RcloneView can access your data.
+- **Shares as remotes (simplest)** — run RcloneView on your computer and add your Unraid shares as an SMB or SFTP remote. Nothing is installed on the server.
+- **rclone on Unraid** — run plain rclone in a Docker container on Unraid (for example rclone's official `rclone/rclone` image) with your shares mapped as volumes, and start it as `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572`. In RcloneView, open **Settings > Rclone Connections > New Connection**, enter `http://<unraid-ip>:5572` with the same username and password, press **Test Connection**, and save. Transfers then run on the server. Keep port 5572 reachable only from your local network.
+
+RcloneView starts scheduled jobs itself, so keep it running on a computer that stays on (it can sit in the system tray).
 
 ## Key Workflows
 
@@ -75,7 +78,7 @@ Parity protects local data. Use Folder Comparison to verify cloud backups:
 
 ### Encrypt sensitive data
 
-Use crypt remotes to encrypt backups before they leave your server. Your cloud provider never sees unencrypted data.
+Use crypt remotes to encrypt backups before they are uploaded to the cloud. Your cloud provider never sees unencrypted data.
 
 ### Multi-cloud backup strategy
 
@@ -96,8 +99,8 @@ Check job history to ensure backups complete successfully:
 
 ## Getting Started
 
-1. **Install RcloneView** as a Docker container on Unraid.
-2. **Map your shares** as container volumes.
+1. **Install RcloneView** on your Windows, macOS, or Linux computer.
+2. **Connect your shares** as SMB or SFTP remotes, or connect to `rclone rcd` on Unraid through Rclone Connections.
 3. **Add cloud accounts** in the remote manager.
 4. **Create backup jobs** for critical shares.
 5. **Schedule and verify** with Folder Comparison.
@@ -108,8 +111,8 @@ Parity protects against drive failure. Cloud backups protect against everything 
 
 **Related Guides:**
 
-- [Run RcloneView in Docker](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
-- [Run RcloneView on TrueNAS](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup-sync)
+- [Run Rclone in Docker, Configured with RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Pair RcloneView with TrueNAS](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup-sync)
 - [Back Up NAS to Multiple Clouds](https://rcloneview.com/support/blog/backup-nas-to-multiple-clouds-rcloneview)
 
 <CloudSupportGrid />

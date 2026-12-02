@@ -72,7 +72,7 @@ Ist die Verbindung stabil, können Sie den Cloud-Speicher eines entfernten Serve
 
 **Verwandte Anleitungen:**
 
-- [RcloneView Connection Manager — eingebettet und extern](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections in RcloneView — eingebettetes und externes rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [SSL/TLS-Zertifikatsfehler beheben](https://rcloneview.com/support/blog/fix-ssl-tls-certificate-errors-cloud-rcloneview)
 - [SFTP-Verbindung verweigert und Timeout beheben](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 

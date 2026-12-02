@@ -144,6 +144,6 @@ Nutzer von Red-Hat-basiertem Linux erhalten dieselbe RcloneView-Leistung wie all
 
 - [RcloneView auf ARM Linux — Cloud-Synchronisation für Raspberry Pi und Edge-Geräte](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
 - [RcloneView unter FreeBSD — Cloud-Synchronisation jenseits von Linux](https://rcloneview.com/support/blog/rcloneview-freebsd-cloud-sync)
-- [RcloneView in Docker-Container ausführen — Containerisierte Cloud-Synchronisation](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Rclone in Docker ausführen, mit RcloneView konfiguriert](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

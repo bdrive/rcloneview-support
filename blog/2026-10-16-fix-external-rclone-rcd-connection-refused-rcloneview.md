@@ -72,7 +72,7 @@ Once the link is stable, you can manage a remote server's cloud storage from you
 
 **Related Guides:**
 
-- [RcloneView Connection Manager — Embedded and External](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections in RcloneView — Embedded and External rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Fix SSL/TLS Certificate Errors](https://rcloneview.com/support/blog/fix-ssl-tls-certificate-errors-cloud-rcloneview)
 - [Fix SFTP Connection Refused and Timeout](https://rcloneview.com/support/blog/fix-sftp-connection-refused-timeout-rcloneview)
 

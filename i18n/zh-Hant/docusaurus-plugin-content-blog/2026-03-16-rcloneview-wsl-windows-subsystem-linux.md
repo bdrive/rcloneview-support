@@ -107,6 +107,6 @@ Linux 工具、Windows 桌面，雲端無所不在。
 
 - [在 Ubuntu/Debian 上安裝 RcloneView](https://rcloneview.com/support/blog/install-rcloneview-ubuntu-debian-linux)
 - [在 ARM Linux 上使用 RcloneView](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
-- [在 Docker 中執行 RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [以 RcloneView 設定，在 Docker 中執行 Rclone](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

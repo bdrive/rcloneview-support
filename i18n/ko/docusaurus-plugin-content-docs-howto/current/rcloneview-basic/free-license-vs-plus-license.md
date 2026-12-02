@@ -7,7 +7,7 @@ keywords:
   - free license
   - plus license
   - license comparison
-  - activate license
+  - register license key
   - premium features
 tags:
   - RcloneView
@@ -47,7 +47,7 @@ RcloneView는 사용 수준에 맞게 두 가지 유형의 라이선스를 제�
 ## 플러스 라이선스 활성화 방법
 
 1. [요금제 페이지](https://rcloneview.com/src/pricing.html)를 방문하여 라이선스를 구매합니다.
-2. RcloneView에서 **도움말 > 라이선스 활성화**로 이동합니다.
+2. RcloneView에서 **Help > Register License Key**로 이동합니다.
 3. **이메일**과 발급받은 **라이선스 키**를 입력합니다.
 
 활성화가 완료되면 프리미엄 기능이 자동으로 해제됩니다.

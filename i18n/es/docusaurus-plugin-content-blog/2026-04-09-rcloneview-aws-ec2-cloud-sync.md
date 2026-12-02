@@ -96,7 +96,7 @@ Las instancias EC2 normalmente no tienen un navegador local para los flujos OAut
 2. Copia el token resultante.
 3. En la instancia EC2, pega el token en la configuración del remoto de RcloneView.
 
-Como alternativa, configura RcloneView con una instancia externa de rclone y establece el token OAuth a través del gestor de conexiones de RcloneView.
+Como alternativa, conecta RcloneView a una instancia externa de rclone mediante Rclone Connections y añade el token OAuth al remoto en esa instancia.
 
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="Configuring external rclone on EC2 for RcloneView" class="img-large img-center" />
 

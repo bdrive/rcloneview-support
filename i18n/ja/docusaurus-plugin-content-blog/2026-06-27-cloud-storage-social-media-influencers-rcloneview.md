@@ -65,7 +65,7 @@ RcloneViewは、Google Drive、Dropbox、OneDrive、Amazon S3、Backblaze B2な�
 
 手動でのバックアップは、忙しい時期にはつい後回しにされがちです。自動化することで、こうした人為的な失敗の原因を取り除けます。PLUSライセンス保有者は、任意の同期ジョブにcron形式のスケジュールを設定し、毎晩、あるいは編集セッションごとに実行させることができます。これにメールやTelegram通知を組み合わせれば、バックアップ完了時に確認通知を受け取ったり、問題が発生した際にアラートを受け取ったりできます。
 
-頻繁に移動するクリエイター向けに、RcloneViewの接続マネージャーを使えば、自宅のNASやクラウドサーバー上で稼働している外部のrcloneインスタンスにアプリを接続できます。これにより、バックアップジョブの重い転送処理を自宅のネットワークにオフロードしながら、リモートでは軽い作業に集中でき、モバイルデータ通信量を抑えられます。
+頻繁に移動するクリエイター向けに、RcloneViewのRclone Connectionsを使えば、自宅のNASやクラウドサーバー上で稼働している外部のrcloneインスタンスにアプリを接続できます。これにより、バックアップジョブの重い転送処理を自宅のネットワークにオフロードしながら、リモートでは軽い作業に集中でき、モバイルデータ通信量を抑えられます。
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitoring real-time content upload progress in RcloneView" class="img-large img-center" />
 

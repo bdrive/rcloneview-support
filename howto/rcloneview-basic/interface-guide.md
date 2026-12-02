@@ -76,7 +76,7 @@ The toolbar changes dynamically based on the selected menu tab:
 
 | Button             | Description                                                                                                  |
 | ------------------ | ------------------------------------------------------------------------------------------------------------ |
-| `Connect Manager`  | Manage and switch between embedded or external Rclone daemon connections                                     |
+| `Rclone Connections` | Manage and switch between embedded or external Rclone daemon connections                                     |
 | `General settings` | Configure application language, file paths, theme, drag-and-drop behavior, embedded Rclone options and more. |
 | `Layout`           | Toggle between horizontal and vertical pane layouts for the folder tree and file list view                   |
 | `View count`       | Toggle between single-pane and dual-pane file explorer views                                                 |

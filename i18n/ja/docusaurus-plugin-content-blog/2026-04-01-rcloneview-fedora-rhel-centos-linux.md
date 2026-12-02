@@ -231,6 +231,6 @@ FedoraワークステーションとRHELサーバーは、RcloneViewのLinuxサ�
 
 - [Ubuntu と Debian Linux に RcloneView をインストールする](https://rcloneview.com/support/blog/install-rcloneview-ubuntu-debian-linux)
 - [ARM Linux で RcloneView を実行する](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
-- [Docker で RcloneView を実行する](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [RcloneViewで設定してDockerでrcloneを実行](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

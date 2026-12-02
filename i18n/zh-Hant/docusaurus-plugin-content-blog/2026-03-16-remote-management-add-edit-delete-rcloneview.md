@@ -108,7 +108,7 @@ RcloneView 中的每個雲端服務供應商都是以「遠端」的形式開始
 
 **相關指南：**
 
-- [連線管理員指南](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView 的 Rclone Connections — 內建與外部 rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [加密雲端備份](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 - [虛擬遠端：Combine、Union、Alias](https://rcloneview.com/support/blog/virtual-remotes-combine-union-alias-rcloneview)
 

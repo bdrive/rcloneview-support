@@ -48,13 +48,21 @@ Proxmox 的本地备份可防止虚拟机损坏和意外删除。而云备份可
 
 ## 部署方式
 
-### 在 Proxmox 上运行 Docker 容器
+RcloneView 是一款适用于 Windows、macOS 和 Linux 的桌面 GUI 应用。它需要图形桌面环境，因此无法在 Proxmox 主机上以无头 Docker 或 LXC 容器的形式运行。请改用以下方案：
 
-在 Proxmox 主机上的轻量级 LXC 容器内，将 RcloneView 作为 Docker 容器运行。
+### LXC 容器中的 rclone + 桌面上的 RcloneView
 
-### 专用 LXC 容器
+创建一个可以访问备份存储的小型 LXC 容器，在其中安装 rclone，并通过 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572` 启动远程控制守护进程。在您电脑上的 RcloneView 中打开 **Settings > Rclone Connections > New Connection**，输入 `http://<container-ip>:5572` 以及相同的用户名和密码，点击 **Test Connection** 并保存。之后传输将在紧挨备份数据的容器内运行。请确保 5572 端口只能从本地网络访问。
 
-创建一个专门用于 RcloneView 的最小化 LXC 容器，并授予其访问备份存储的权限。
+### Linux 桌面虚拟机
+
+RcloneView 的 Linux 版本（x86_64 和 ARM64）可以在带有桌面环境的虚拟机中运行。创建一台 Linux 桌面虚拟机，让它可以访问备份存储，然后通过 Proxmox 控制台或远程桌面会话使用 RcloneView。
+
+### 工作站上的 RcloneView
+
+您也可以在自己的电脑上运行 RcloneView，并将 Proxmox 备份存储作为 SFTP 远程进行访问。
+
+计划任务由 RcloneView 自身启动，因此无论选择哪种方案，都请让应用保持运行，以便执行夜间计划。
 
 ## 关键工作流程
 
@@ -93,7 +101,7 @@ Proxmox 的本地备份可防止虚拟机损坏和意外删除。而云备份可
 
 ## 快速上手
 
-1. 在 Proxmox 上**部署 RcloneView** 容器。
+1. **配置 RcloneView** — 在 LXC 容器中运行 `rclone rcd` 并从桌面上的 RcloneView 连接、使用 Linux 桌面虚拟机，或从工作站通过 SFTP 访问。
 2. **添加云账户**作为备份目标。
 3. **创建同步任务**，指向您的备份存储。
 4. **安排在本地备份完成后**执行。
@@ -105,7 +113,7 @@ Proxmox 的本地备份可防止虚拟机损坏和意外删除。而云备份可
 
 **相关指南：**
 
-- [在 Docker 中运行 RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [用 RcloneView 配置，在 Docker 中运行 Rclone](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [防范勒索软件攻击](https://rcloneview.com/support/blog/protect-cloud-storage-ransomware-backup-rcloneview)
 - [加密云备份](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 

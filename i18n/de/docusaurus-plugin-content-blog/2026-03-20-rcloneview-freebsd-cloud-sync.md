@@ -74,6 +74,6 @@ Bringen Sie mit Zuversicht Cloud-Verwaltung auf Ihre BSD-Systeme.
 
 - [RcloneView auf ARM Linux](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
 - [RcloneView unter WSL (Windows Subsystem for Linux)](https://rcloneview.com/support/blog/rcloneview-wsl-windows-subsystem-linux)
-- [RcloneView im Docker-Container ausführen](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Rclone in Docker ausführen, mit RcloneView konfiguriert](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

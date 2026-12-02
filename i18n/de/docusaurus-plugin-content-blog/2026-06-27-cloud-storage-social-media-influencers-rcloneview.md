@@ -65,7 +65,7 @@ Die Funktion Ordnervergleich hilft Ihnen, Content über Anbieter hinweg zu über
 
 Manuelle Backups werden in stressigen Phasen gerne mal übersprungen — durch Automatisierung entfällt diese menschliche Fehlerquelle. Inhaber einer PLUS-Lizenz können jedem Sync-Job einen Cron-artigen Zeitplan zuweisen und ihn nächtlich oder nach jeder Bearbeitungssitzung ausführen lassen. Kombinieren Sie dies mit E-Mail- oder Telegram-Benachrichtigungen, damit Sie eine Bestätigung erhalten, sobald das Backup abgeschlossen ist, oder eine Warnung, falls etwas schiefgeht.
 
-Für Creator, die häufig unterwegs sind, ermöglicht der Connection Manager von RcloneView, die App auf eine externe rclone-Instanz zu verweisen, die auf einem Heim-NAS oder Cloud-Server läuft. So können Ihre Backup-Jobs umfangreiche Übertragungen an das Heimnetzwerk auslagern, während Sie remote leichtere Aufgaben erledigen — und behalten Ihre mobilen Datenkosten im Blick.
+Für Creator, die häufig unterwegs sind, ermöglicht Rclone Connections in RcloneView, die App auf eine externe rclone-Instanz zu verweisen, die auf einem Heim-NAS oder Cloud-Server läuft. So können Ihre Backup-Jobs umfangreiche Übertragungen an das Heimnetzwerk auslagern, während Sie remote leichtere Aufgaben erledigen — und behalten Ihre mobilen Datenkosten im Blick.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitoring real-time content upload progress in RcloneView" class="img-large img-center" />
 

@@ -69,7 +69,7 @@ Setiap jendela RcloneView dapat dipasangkan dengan instance Rclone yang berbeda.
 
 Pada jendela baru:
 
-1. Buka **Settings -> Connection Manager** -> **New Connection**.  
+1. Buka **Settings -> Rclone Connections** -> **New Connection**.  
 2. Isi:
 
 | Field          | Value                              |

@@ -48,13 +48,21 @@ Proxmox's local backups protect against VM corruption and accidental deletion. C
 
 ## Deployment Options
 
-### Docker container on Proxmox
+RcloneView is a desktop GUI app for Windows, macOS, and Linux. It needs a graphical desktop, so it does not run as a headless Docker or LXC container on the Proxmox host. These setups work instead:
 
-Run RcloneView as a Docker container inside a lightweight LXC container on your Proxmox host.
+### rclone in an LXC container, RcloneView on your desktop
 
-### Dedicated LXC container
+Create a small LXC container with access to your backup storage, install rclone in it, and start the remote-control daemon with `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572`. In RcloneView on your computer, open **Settings > Rclone Connections > New Connection**, enter `http://<container-ip>:5572` with the same username and password, press **Test Connection**, and save. Transfers then run inside the container, next to your backups. Keep port 5572 reachable only from your local network.
 
-Create a minimal LXC container specifically for RcloneView with access to your backup storage.
+### A Linux desktop VM
+
+RcloneView's Linux builds (x86_64 and ARM64) run in a VM that has a desktop environment. Create a Linux desktop VM, give it access to your backup storage, and use RcloneView through the Proxmox console or a remote desktop session.
+
+### RcloneView on your workstation
+
+You can also run RcloneView on your own computer and reach the Proxmox backup storage as an SFTP remote.
+
+RcloneView starts scheduled jobs itself, so whichever setup you choose, keep the app running for your nightly schedules.
 
 ## Key Workflows
 
@@ -93,7 +101,7 @@ VM backups can contain sensitive data. Use crypt remotes to encrypt before uploa
 
 ## Getting Started
 
-1. **Deploy RcloneView** as a container on Proxmox.
+1. **Set up RcloneView** — `rclone rcd` in an LXC container with RcloneView connected from your desktop, a Linux desktop VM, or SFTP from your workstation.
 2. **Add cloud accounts** for backup destinations.
 3. **Create sync jobs** pointing at your backup storage.
 4. **Schedule after local backups** complete.
@@ -105,7 +113,7 @@ Local backups save you from mistakes. Cloud backups save you from disasters.
 
 **Related Guides:**
 
-- [Run RcloneView in Docker](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Run Rclone in Docker, Configured with RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [Protect Against Ransomware](https://rcloneview.com/support/blog/protect-cloud-storage-ransomware-backup-rcloneview)
 - [Encrypt Cloud Backups](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 

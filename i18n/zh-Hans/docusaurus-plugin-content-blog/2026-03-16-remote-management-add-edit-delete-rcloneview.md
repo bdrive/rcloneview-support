@@ -108,7 +108,7 @@ import RvCta from '@site/src/components/RvCta';
 
 **相关指南：**
 
-- [连接管理器指南](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneView 的 Rclone Connections — 内置与外部 rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [加密云备份](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 - [虚拟远程：Combine、Union、Alias](https://rcloneview.com/support/blog/virtual-remotes-combine-union-alias-rcloneview)
 

@@ -119,7 +119,7 @@ curl -X POST -u admin:admin "http://<EC2-PUBLIC-IP-or-DNS>:5572/rc/noop"
 
 **新しく開いたウィンドウ**で、以下の手順に従ってEC2でホストされている外部Rcloneに接続します。
 
-1. `Settings`メニューから**`Connection Manager`**を開く。
+1. `Settings`メニューから**`Rclone Connections`**を開く。
 
 2. **`New Connection`**をクリックして、新しいRclone接続プロファイルを作成する。
 

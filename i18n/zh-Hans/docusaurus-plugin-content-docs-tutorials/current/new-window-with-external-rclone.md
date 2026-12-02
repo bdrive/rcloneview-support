@@ -119,7 +119,7 @@ curl -X POST -u admin:admin "http://<EC2-PUBLIC-IP-or-DNS>:5572/rc/noop"
 
 在**新打开的窗口**中，按照以下步骤连接到你在 EC2 上托管的外部 Rclone：
 
-1. 从 `Settings` 菜单打开 **`Connection Manager`**。
+1. 从 `Settings` 菜单打开 **`Rclone Connections`**。
 
 2. 点击 **`New Connection`** 创建一个新的 Rclone 连接配置文件。
 

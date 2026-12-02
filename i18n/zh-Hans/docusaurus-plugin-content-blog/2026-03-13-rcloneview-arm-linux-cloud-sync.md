@@ -117,7 +117,7 @@ ARM 设备在处理云同步时表现良好，因为瓶颈通常在于网络速�
 **相关指南：**
 
 - [在树莓派上运行 RcloneView](https://rcloneview.com/support/blog/rcloneview-on-raspberry-pi-cloud-backup-rcloneview)
-- [在 Docker 中运行 RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [用 RcloneView 配置，在 Docker 中运行 Rclone](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [任务调度](https://rcloneview.com/support/howto/rcloneview-advanced/job-scheduling-and-execution)
 
 <CloudSupportGrid />

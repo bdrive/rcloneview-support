@@ -65,7 +65,7 @@ La fonctionnalité de comparaison de dossiers vous aide à auditer le contenu en
 
 Les sauvegardes manuelles sont facilement oubliées pendant les périodes de rush — les automatiser élimine ce risque d'erreur humaine. Les titulaires d'une licence PLUS peuvent associer une planification de type cron à n'importe quelle tâche de synchronisation, en la configurant pour s'exécuter chaque nuit ou après chaque session de montage. Associez cela à des notifications par e-mail ou Telegram pour recevoir une confirmation lorsque la sauvegarde est terminée, ou une alerte en cas de problème.
 
-Pour les créateurs qui voyagent fréquemment, le gestionnaire de connexions de RcloneView permet de pointer l'application vers une instance rclone externe exécutée sur un NAS domestique ou un serveur cloud. Ainsi, vos tâches de sauvegarde peuvent décharger les transferts lourds vers le réseau domestique pendant que vous travaillez à distance sur des tâches plus légères, ce qui préserve votre forfait de données mobiles.
+Pour les créateurs qui voyagent fréquemment, Rclone Connections de RcloneView permet de pointer l'application vers une instance rclone externe exécutée sur un NAS domestique ou un serveur cloud. Ainsi, vos tâches de sauvegarde peuvent décharger les transferts lourds vers le réseau domestique pendant que vous travaillez à distance sur des tâches plus légères, ce qui préserve votre forfait de données mobiles.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitoring real-time content upload progress in RcloneView" class="img-large img-center" />
 

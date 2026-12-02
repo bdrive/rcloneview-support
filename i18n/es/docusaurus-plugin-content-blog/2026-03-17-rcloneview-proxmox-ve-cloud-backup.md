@@ -46,15 +46,23 @@ Las copias de seguridad locales de Proxmox protegen contra la corrupción de VM 
 - **Desastre físico** — incendio, inundación, robo
 - **Fallo del sitio** — el centro de datos o el home lab desaparece
 
-## Opciones de implementación
+## Opciones de despliegue
 
-### Contenedor Docker en Proxmox
+RcloneView es una aplicación de escritorio con interfaz gráfica para Windows, macOS y Linux. Necesita un escritorio gráfico, por lo que no se ejecuta como contenedor Docker o LXC sin interfaz (headless) en el host de Proxmox. En su lugar, funcionan estas configuraciones:
 
-Ejecuta RcloneView como un contenedor Docker dentro de un contenedor LXC ligero en tu host de Proxmox.
+### rclone en un contenedor LXC, RcloneView en tu escritorio
 
-### Contenedor LXC dedicado
+Crea un pequeño contenedor LXC con acceso a tu almacenamiento de copias de seguridad, instala rclone en él e inicia el demonio de control remoto con `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572`. En RcloneView, en tu equipo, abre **Settings > Rclone Connections > New Connection**, introduce `http://<container-ip>:5572` con el mismo usuario y contraseña, pulsa **Test Connection** y guarda. Así las transferencias se ejecutan dentro del contenedor, junto a tus copias de seguridad. Mantén el puerto 5572 accesible solo desde tu red local.
 
-Crea un contenedor LXC mínimo específicamente para RcloneView con acceso a tu almacenamiento de copias de seguridad.
+### Una VM de escritorio Linux
+
+Las compilaciones de RcloneView para Linux (x86_64 y ARM64) funcionan en una VM con entorno de escritorio. Crea una VM de escritorio Linux, dale acceso a tu almacenamiento de copias de seguridad y usa RcloneView a través de la consola de Proxmox o de una sesión de escritorio remoto.
+
+### RcloneView en tu estación de trabajo
+
+También puedes ejecutar RcloneView en tu propio equipo y acceder al almacenamiento de copias de seguridad de Proxmox como un remoto SFTP.
+
+RcloneView inicia por sí mismo los trabajos programados, así que, elijas la configuración que elijas, mantén la aplicación abierta para tus programaciones nocturnas.
 
 ## Flujos de trabajo clave
 
@@ -93,7 +101,7 @@ Las copias de seguridad de VM pueden contener datos sensibles. Usa remotos crypt
 
 ## Primeros pasos
 
-1. **Implementa RcloneView** como un contenedor en Proxmox.
+1. **Configura RcloneView**: `rclone rcd` en un contenedor LXC con RcloneView conectado desde tu escritorio, una VM de escritorio Linux o SFTP desde tu estación de trabajo.
 2. **Agrega cuentas en la nube** para los destinos de la copia de seguridad.
 3. **Crea trabajos de sincronización** que apunten a tu almacenamiento de copias de seguridad.
 4. **Prográmalos después** de que se completen las copias de seguridad locales.
@@ -105,7 +113,7 @@ Las copias de seguridad locales te salvan de errores. Las copias de seguridad en
 
 **Guías relacionadas:**
 
-- [Ejecuta RcloneView en Docker](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Ejecuta Rclone en Docker con la configuración de RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [Protégete contra el ransomware](https://rcloneview.com/support/blog/protect-cloud-storage-ransomware-backup-rcloneview)
 - [Cifra tus copias de seguridad en la nube](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 

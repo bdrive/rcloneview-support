@@ -99,7 +99,7 @@ Um Verbindungen organisiert zu halten, ermöglicht RcloneView jedem Fenster den 
 
 Folgen Sie im **neu geöffneten Fenster** diesen Schritten, um sich mit Ihrem auf EC2 gehosteten externen Rclone zu verbinden:
 
-1. Öffnen Sie im neuen Fenster **Settings → Connection Manager**.
+1. Öffnen Sie im neuen Fenster **Settings → Rclone Connections**.
 2. Klicken Sie auf **New Connection** und füllen Sie das Formular aus:
 
 | Feld           | Wert                                |

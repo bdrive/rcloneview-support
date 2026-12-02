@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-openmediavault-nas-cloud-backup
-title: "Ejecuta RcloneView en OpenMediaVault — Copia de Seguridad en la Nube para tu NAS DIY"
+title: "Usa RcloneView con OpenMediaVault — Copia de seguridad en la nube para tu NAS DIY"
 authors:
   - tayson
-description: "OpenMediaVault convierte cualquier PC en un NAS. Añade RcloneView mediante Docker para sincronizar tus recursos compartidos de OMV con almacenamiento en la nube para copias de seguridad externas y gestión multi-nube."
+description: "OpenMediaVault convierte cualquier PC en un NAS. Conecta RcloneView a tus recursos compartidos de OMV para sincronizarlos con el almacenamiento en la nube, con copias de seguridad externas y gestión multi-nube."
 keywords:
   - copia de seguridad en la nube openmediavault
   - openmediavault rclone
@@ -27,11 +27,11 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# Ejecuta RcloneView en OpenMediaVault — Copia de Seguridad en la Nube para tu NAS DIY
+# Usa RcloneView con OpenMediaVault — Copia de seguridad en la nube para tu NAS DIY
 
 > OpenMediaVault (OMV) te ofrece un NAS potente con hardware económico. Pero el almacenamiento local por sí solo no es seguro. Añade RcloneView para enviar los datos de tu NAS a la nube y así tener recuperación ante desastres.
 
-OpenMediaVault es el sistema operativo NAS de referencia para creadores DIY — ejecútalo en un PC antiguo, una Raspberry Pi o hardware específico. Ofrece RAID, uso compartido SMB/NFS y una interfaz web. Lo que no ofrece es copia de seguridad en la nube. RcloneView llena ese vacío, ejecutándose como un contenedor Docker en OMV y sincronizando tus recursos compartidos con cualquiera de más de 70 proveedores de la nube.
+OpenMediaVault es el sistema operativo NAS de referencia para creadores DIY — ejecútalo en un PC antiguo, una Raspberry Pi o hardware específico. Ofrece RAID, uso compartido SMB/NFS y una interfaz web. Lo que no ofrece es copia de seguridad en la nube. RcloneView llena ese vacío desde tu escritorio, conectándose a tus recursos compartidos de OMV y sincronizándolos con cualquiera de más de 90 proveedores de la nube.
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -41,15 +41,20 @@ OpenMediaVault es el sistema operativo NAS de referencia para creadores DIY — 
 
 Las funciones integradas de OMV gestionan bien el almacenamiento local, pero la integración con la nube es limitada. RcloneView añade:
 
-- **Más de 70 proveedores de la nube** — Google Drive, S3, B2, Wasabi y más
+- **Más de 90 proveedores de la nube** — Google Drive, S3, B2, Wasabi y más
 - **Gestión visual de archivos** — explora el NAS junto al almacenamiento en la nube
 - **Copias de seguridad programadas** — protección externa automatizada
 - **Verificación** — la Comparación de Carpetas confirma la integridad de la copia de seguridad
 - **Cifrado** — remotos crypt para copias de seguridad privadas
 
-## Instalación mediante Docker
+## Cómo conectar RcloneView a OMV
 
-OMV admite Docker a través del plugin omv-extras. Ejecuta RcloneView como un contenedor con tus carpetas compartidas montadas como volúmenes.
+RcloneView es una aplicación de escritorio para Windows, macOS y Linux, no una imagen de Docker, así que no se ejecuta dentro de OMV. Elige una de estas dos configuraciones:
+
+- **Recursos compartidos como remotos (lo más sencillo)** — ejecuta RcloneView en tu equipo y añade tus carpetas compartidas de OMV como remoto SMB o SFTP.
+- **rclone en OMV** — OMV admite Docker a través del plugin omv-extras. Ejecuta la imagen oficial de rclone `rclone/rclone` con tus carpetas compartidas montadas como volúmenes e iníciala con `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572`. Después, añádela en RcloneView en **Settings > Rclone Connections > New Connection** con `http://<omv-ip>:5572` y el mismo usuario y contraseña, pulsa **Test Connection** y guarda. Así las transferencias se ejecutan en el NAS. Mantén el puerto 5572 accesible solo desde tu red local.
+
+RcloneView inicia por sí mismo los trabajos programados, así que mantenlo abierto en un equipo que permanezca encendido.
 
 ## Flujos de Trabajo Clave
 
@@ -80,11 +85,10 @@ Usa remotos crypt para cifrar las copias de seguridad antes de que salgan de tu 
 
 ## Primeros Pasos
 
-1. **Instala Docker** en OMV mediante omv-extras.
-2. **Despliega RcloneView** como un contenedor.
-3. **Monta tus recursos compartidos** como volúmenes del contenedor.
-4. **Añade cuentas en la nube** y crea trabajos de copia de seguridad.
-5. **Programa y verifica**.
+1. **Instala RcloneView** en tu equipo con Windows, macOS o Linux.
+2. **Conecta tus recursos compartidos de OMV** como remotos SMB o SFTP, o ejecuta `rclone rcd` con la imagen de Docker de rclone en OMV (Docker mediante omv-extras) y añádelo en Rclone Connections.
+3. **Añade cuentas en la nube** y crea trabajos de copia de seguridad.
+4. **Programa y verifica**.
 
 NAS DIY, copia de seguridad en la nube de nivel profesional.
 
@@ -92,8 +96,8 @@ NAS DIY, copia de seguridad en la nube de nivel profesional.
 
 **Guías Relacionadas:**
 
-- [Ejecuta RcloneView en Docker](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
-- [Ejecuta RcloneView en TrueNAS](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup-sync)
-- [Ejecuta RcloneView en Unraid](https://rcloneview.com/support/blog/run-rcloneview-unraid-server-cloud-sync)
+- [Ejecuta Rclone en Docker con la configuración de RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [Combina RcloneView con TrueNAS](https://rcloneview.com/support/blog/rcloneview-truenas-cloud-backup-sync)
+- [Usa RcloneView con Unraid](https://rcloneview.com/support/blog/run-rcloneview-unraid-server-cloud-sync)
 
 <CloudSupportGrid />

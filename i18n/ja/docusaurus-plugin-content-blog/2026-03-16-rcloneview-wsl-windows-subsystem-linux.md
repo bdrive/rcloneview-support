@@ -107,6 +107,6 @@ Linuxツール、Windowsデスクトップ、どこでもクラウド。
 
 - [Ubuntu/DebianにRcloneViewをインストール](https://rcloneview.com/support/blog/install-rcloneview-ubuntu-debian-linux)
 - [ARM LinuxでのRcloneView](https://rcloneview.com/support/blog/rcloneview-arm-linux-cloud-sync)
-- [DockerでRcloneViewを実行](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [RcloneViewで設定してDockerでrcloneを実行](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 
 <CloudSupportGrid />

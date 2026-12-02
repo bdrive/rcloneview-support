@@ -108,7 +108,7 @@ RcloneViewでは、各クラウドプロバイダーは「リモート」とし�
 
 **関連ガイド:**
 
-- [接続マネージャーガイド](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [RcloneViewのRclone Connections — 組み込みrcloneと外部rclone](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [クラウドバックアップの暗号化](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 - [仮想リモート: Combine, Union, Alias](https://rcloneview.com/support/blog/virtual-remotes-combine-union-alias-rcloneview)
 

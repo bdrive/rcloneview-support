@@ -108,7 +108,7 @@ Manajemen remote yang baik adalah fondasi dari manajemen cloud yang baik.
 
 **Panduan Terkait:**
 
-- [Panduan Connection Manager](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections di RcloneView — rclone Embedded dan External](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [Mengenkripsi Cadangan Cloud](https://rcloneview.com/support/blog/encrypt-cloud-backups-crypt-remote-guide-rcloneview)
 - [Remote Virtual: Combine, Union, Alias](https://rcloneview.com/support/blog/virtual-remotes-combine-union-alias-rcloneview)
 

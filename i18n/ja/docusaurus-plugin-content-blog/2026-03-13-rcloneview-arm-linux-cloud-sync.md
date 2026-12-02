@@ -117,7 +117,7 @@ ARM パフォーマンスを最適化するためのヒント:
 **関連ガイド:**
 
 - [Raspberry Pi で RcloneView を実行する](https://rcloneview.com/support/blog/rcloneview-on-raspberry-pi-cloud-backup-rcloneview)
-- [Docker で RcloneView を実行する](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [RcloneViewで設定してDockerでrcloneを実行](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [ジョブスケジューリング](https://rcloneview.com/support/howto/rcloneview-advanced/job-scheduling-and-execution)
 
 <CloudSupportGrid />

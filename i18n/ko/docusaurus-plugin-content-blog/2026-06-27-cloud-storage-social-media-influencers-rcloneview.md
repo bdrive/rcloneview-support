@@ -65,7 +65,7 @@ RcloneView는 이미 사용 중인 모든 클라우드 계정 — Google Drive, 
 
 작업이 몰리는 시기에는 수동 백업이 누락되기 쉽습니다 — 자동화하면 사람의 실수라는 실패 지점을 제거할 수 있습니다. PLUS 라이선스 사용자는 모든 동기화 작업에 cron 방식의 일정을 연결하여 매일 밤이나 편집 세션이 끝날 때마다 실행되도록 설정할 수 있습니다. 여기에 이메일이나 Telegram 알림을 결합하면 백업이 완료되었을 때 확인 알림을 받거나, 문제가 발생했을 때 경고를 받을 수 있습니다.
 
-자주 이동하는 크리에이터를 위해 RcloneView의 연결 관리자(Connection Manager)를 사용하면 홈 NAS나 클라우드 서버에서 실행 중인 외부 rclone 인스턴스를 앱이 가리키도록 설정할 수 있습니다. 이렇게 하면 원격에서 가벼운 작업을 하는 동안 백업 작업의 무거운 전송은 홈 네트워크로 오프로드되어 모바일 데이터 요금을 절약할 수 있습니다.
+자주 이동하는 크리에이터를 위해 RcloneView의 Rclone Connections를 사용하면 홈 NAS나 클라우드 서버에서 실행 중인 외부 rclone 인스턴스를 앱이 가리키도록 설정할 수 있습니다. 이렇게 하면 원격에서 가벼운 작업을 하는 동안 백업 작업의 무거운 전송은 홈 네트워크로 오프로드되어 모바일 데이터 요금을 절약할 수 있습니다.
 
 <img src="/support/images/en/tutorials/wasabi-real-time-monitoring-transferring.png" alt="Monitoring real-time content upload progress in RcloneView" class="img-large img-center" />
 

@@ -67,7 +67,7 @@ Der Ablauf: Generieren Sie ein Google Drive OAuth-Token auf einem Rechner mit Br
 
 Öffnen Sie ein **`neues Fenster`** oder verwenden Sie Ihre aktuelle Sitzung in RcloneView, um eine Verbindung zu Ihrem auf EC2 gehosteten Rclone herzustellen:
 
-- Öffnen Sie `Einstellungen` -> **`Verbindungs-Manager`**, um entweder eine neue Verbindung zu Ihrem auf EC2 gehosteten Rclone zu erstellen oder sich mit einer bereits konfigurierten Verbindung zu verbinden.
+- Öffnen Sie `Einstellungen` -> **`Rclone Connections`**, um entweder eine neue Verbindung zu Ihrem auf EC2 gehosteten Rclone zu erstellen oder sich mit einer bereits konfigurierten Verbindung zu verbinden.
 
 👉 Mehr erfahren: [Externes Rclone verbinden](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 👉 Mehr erfahren: [Funktion „Neues Fenster"](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)

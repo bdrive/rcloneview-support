@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-connection-manager-embedded-external
-title: "Gestor de Conexiones de RcloneView: cambia entre rclone Integrado y Externo para operaciones en la nube más seguras"
+title: "Rclone Connections de RcloneView: cambia entre rclone Integrado y Externo para operaciones en la nube más seguras"
 authors:
   - tayson
-description: "Usa el Gestor de Conexiones de RcloneView para alternar entre instancias de rclone Integradas y Externas, aislar entornos y ejecutar flujos de trabajo más seguros y auditables."
+description: "Usa Rclone Connections de RcloneView para alternar entre instancias de rclone Integradas y Externas, aislar entornos y ejecutar flujos de trabajo más seguros y auditables."
 keywords:
   - gestor de conexiones rcloneview
   - rclone integrado
@@ -27,9 +27,9 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# Gestor de Conexiones de RcloneView: cambia entre rclone Integrado y Externo para operaciones en la nube más seguras
+# Rclone Connections de RcloneView: cambia entre rclone Integrado y Externo para operaciones en la nube más seguras
 
-> ¿Necesitas una separación clara entre trabajos personales, datos de producción y entornos de prueba? El Gestor de Conexiones de RcloneView te permite cambiar de instancia de rclone en segundos, sin riesgo de CLI.
+> ¿Necesitas una separación clara entre trabajos personales, datos de producción y entornos de prueba? Rclone Connections de RcloneView te permite cambiar de instancia de rclone en segundos, sin riesgo de CLI.
 
 RcloneView incluye un motor de rclone Integrado, pero también se conecta a instancias de rclone Externas (local, remota o en contenedor). Esto te ofrece una forma segura de aislar entornos, probar cambios y operar a escala empresarial sin reescribir configuraciones ni hacer malabares con terminales.
 
@@ -37,7 +37,7 @@ RcloneView incluye un motor de rclone Integrado, pero también se conecta a inst
 
 <!-- truncate -->
 
-## Por qué importa el Gestor de Conexiones
+## Por qué importa Rclone Connections
 
 La mayoría de los usuarios de rclone terminan enfrentando uno de estos problemas:
 
@@ -45,7 +45,7 @@ La mayoría de los usuarios de rclone terminan enfrentando uno de estos problema
 - Una máquina necesita credenciales distintas a otra
 - Quieres que un servidor remoto haga las transferencias mientras tu PC se mantiene limpio
 
-El Gestor de Conexiones resuelve esto permitiéndote cambiar entre instancias de rclone **Integradas** y **Externas** con un solo clic.
+Rclone Connections resuelve esto permitiéndote cambiar entre instancias de rclone **Integradas** y **Externas** con un solo clic.
 
 ## rclone Integrado vs Externo (modelo mental rápido)
 
@@ -59,16 +59,16 @@ Esta es la base de los flujos de trabajo seguros: aislar entornos en lugar de me
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="External rclone model" class="img-large img-center" />
 </div>
 
-## Qué hace el Gestor de Conexiones
+## Qué hace Rclone Connections
 
-El Gestor de Conexiones te permite:
+Rclone Connections te permite:
 
 - Ver todas las instancias de rclone disponibles
 - Conectarte a una a la vez
 - Alternar entre Integrado y Externo al instante
 - Mantener las configuraciones aisladas por instancia
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Connection Manager with embedded rclone" class="img-large img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone" class="img-large img-center" />
 
 ## Por qué es un flujo de trabajo de alto valor para equipos
 
@@ -134,10 +134,10 @@ Abre una nueva ventana de RcloneView para gestionar otra instancia sin cambiar d
 - Compartir una instancia externa entre equipos no relacionados
 - Olvidar cuál instancia está activa actualmente
 
-El Gestor de Conexiones corrige la mayoría de estos problemas con contexto visual y cambio rápido.
+Rclone Connections corrige la mayoría de estos problemas con contexto visual y cambio rápido.
 
 ## Conclusión
 
-El Gestor de Conexiones de RcloneView convierte a rclone en un sistema seguro y multientorno. Integrado es perfecto para el uso diario. Externo es ideal para el aislamiento, las transferencias del lado del servidor y los flujos de trabajo empresariales. Cambia según lo necesites y mantén las operaciones limpias.
+Rclone Connections de RcloneView convierte a rclone en un sistema seguro y multientorno. Integrado es perfecto para el uso diario. Externo es ideal para el aislamiento, las transferencias del lado del servidor y los flujos de trabajo empresariales. Cambia según lo necesites y mantén las operaciones limpias.
 
 <CloudSupportGrid />

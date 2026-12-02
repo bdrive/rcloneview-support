@@ -69,7 +69,7 @@ curl -u admin:admin -X POST "http://<SERVER-IP>:5572/rc/noop"
 
 新しいウィンドウで以下を行います。
 
-1. **Settings -> Connection Manager** -> **New Connection**を開きます。  
+1. **Settings -> Rclone Connections** -> **New Connection**を開きます。  
 2. 以下を入力します。
 
 | Field          | Value                              |

@@ -71,7 +71,7 @@ Garder le moteur intégré à jour est une petite habitude qui évite une part s
 
 **Guides connexes :**
 
-- [Gestionnaire de connexions RcloneView — Rclone intégré et externe](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections de RcloneView — rclone intégré et externe](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 - [API RC de Rclone — Contrôle à distance avec RcloneView](https://rcloneview.com/support/blog/rclone-rc-api-remote-control-rcloneview)
 - [Indicateurs Rclone personnalisés — Options avancées dans RcloneView](https://rcloneview.com/support/blog/custom-rclone-flags-advanced-options-rcloneview)
 

@@ -96,7 +96,7 @@ EC2 執行個體通常沒有本機瀏覽器可以執行 OAuth 流程。對於需
 2. 複製產生的權杖（token）。
 3. 在 EC2 執行個體上，將該權杖貼到 RcloneView 的遠端設定中。
 
-或者，您也可以將 RcloneView 設定為使用外部 rclone 執行個體，並透過 RcloneView 的連線管理員設定 OAuth 權杖。
+或者，您也可以透過 Rclone Connections 將 RcloneView 連線至外部 rclone 執行個體，並在該執行個體上為遠端新增 OAuth 權杖。
 
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="Configuring external rclone on EC2 for RcloneView" class="img-large img-center" />
 

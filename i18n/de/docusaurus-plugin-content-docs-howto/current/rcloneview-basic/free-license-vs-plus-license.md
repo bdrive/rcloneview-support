@@ -7,7 +7,7 @@ keywords:
   - free license
   - plus license
   - license comparison
-  - activate license
+  - register license key
   - premium features
 tags:
   - RcloneView
@@ -47,7 +47,7 @@ Die folgende Tabelle vergleicht die verfügbaren Funktionen und Einschränkungen
 ## So aktivieren Sie die Plus-Lizenz
 
 1. Besuchen Sie die [Preisseite](https://rcloneview.com/src/pricing.html) und erwerben Sie eine Lizenz.
-2. Gehen Sie in RcloneView zu **Help > Activate License**.
+2. Gehen Sie in RcloneView zu **Help > Register License Key**.
 3. Geben Sie Ihre **E-Mail-Adresse** und den bereitgestellten **Lizenzschlüssel** ein.
 
 Nach der Aktivierung werden die Premium-Funktionen automatisch freigeschaltet.

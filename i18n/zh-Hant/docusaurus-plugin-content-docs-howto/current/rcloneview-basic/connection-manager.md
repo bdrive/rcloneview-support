@@ -1,6 +1,6 @@
 ---
 sidebar_position: 9
-description: "了解如何使用 RcloneView 連線管理員在內建 Rclone 與外部 Rclone 執行個體之間進行設定與切換。"
+description: "了解如何使用 RcloneView 的 Rclone Connections 在內建 Rclone 與外部 Rclone 執行個體之間進行設定與切換。"
 keywords:
   - rcloneview
   - connection
@@ -31,18 +31,18 @@ import TabItem from '@theme/TabItem';
 
 RcloneView 是一款以 GUI 為基礎的雲端儲存檔案管理工具,透過 Remote Control(RC)API 與 **Rclone** 通訊。預設情況下,它內建了一個**內建 Rclone**執行個體,同時也支援連線至外部 Rclone 執行個體(**外部 Rclone**)。
 
-本指南說明如何使用**連線管理員**來管理這些連線。
+本指南說明如何在 **Rclone Connections**（從 **Settings** 分頁開啟）中管理這些連線。
 
-## 連線管理員概觀
+## Rclone Connections 概觀
 
 RcloneView 以兩種模式與 Rclone 通訊:
 
 - **內建 Rclone**(預設,內建於程式中)
 - **外部 Rclone**(由使用者設定,透過網路連線)
 
-**連線管理員**可讓你檢視、切換及管理這些 Rclone 執行個體。
+**Rclone Connections** 可讓你檢視、切換及管理這些 Rclone 執行個體。
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="connection manager with embedded rclone only" class="img-medium img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone only" class="img-medium img-center" />
 
 ### 內建 Rclone
 
@@ -84,7 +84,7 @@ RcloneView 內含一個預先安裝的 Rclone 執行檔,稱為**內建 Rclone**,
 
 ### 目前選取指示器
 
-在連線管理員對話框頂端:
+在 Rclone Connections 對話框頂端:
 
 - `Selected: Embedded Rclone` – 表示目前使用的是預設內建執行個體
 - `Selected: aws-rclone` – 表示目前使用的是自訂外部執行個體
@@ -110,7 +110,7 @@ RcloneView 內含一個預先安裝的 Rclone 執行檔,稱為**內建 Rclone**,
 
 <img src="/support/images/en/howto/rcloneview-basic/new-connection-form.png" alt="new connection form" class="img-medium img-center" />
 
-1. 點選連線管理員底部的**新增連線**。
+1. 點選 Rclone Connections 對話框底部的 **New Connection**。
 2. 填寫表單:
 
 | 欄位 | 說明 |

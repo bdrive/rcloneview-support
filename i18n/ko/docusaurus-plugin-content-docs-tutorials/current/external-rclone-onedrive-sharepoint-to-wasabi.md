@@ -69,7 +69,7 @@ curl -u admin:admin -X POST "http://<SERVER-IP>:5572/rc/noop"
 
 새 창에서:
 
-1. **Settings -> Connection Manager** -> **New Connection**을 엽니다.  
+1. **Settings -> Rclone Connections** -> **New Connection**을 엽니다.  
 2. 다음 항목을 입력합니다.
 
 | 필드          | 값                              |

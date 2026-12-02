@@ -76,7 +76,7 @@ Die Symbolleiste ändert sich dynamisch je nach ausgewähltem Menüregister:
 
 | Schaltfläche       | Beschreibung                                                                                                  |
 | ------------------ | ------------------------------------------------------------------------------------------------------------ |
-| `Connect Manager`  | Verwaltet und wechselt zwischen eingebetteten oder externen Rclone-Daemon-Verbindungen                                     |
+| `Rclone Connections` | Verwaltet und wechselt zwischen eingebetteten oder externen Rclone-Daemon-Verbindungen                                     |
 | `General settings` | Konfiguriert Anwendungssprache, Dateipfade, Design, Drag-and-Drop-Verhalten, Optionen für eingebettetes Rclone und mehr. |
 | `Layout`           | Wechselt zwischen horizontalem und vertikalem Fensterlayout für die Ordnerbaum- und Dateilistenansicht                   |
 | `View count`       | Wechselt zwischen Einzel- und Zweifenster-Ansicht des Datei-Explorers                                                 |

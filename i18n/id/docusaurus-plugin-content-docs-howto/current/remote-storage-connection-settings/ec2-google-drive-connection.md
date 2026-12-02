@@ -67,7 +67,7 @@ Prosesnya: buat token OAuth Google Drive di mesin dengan browser, lalu tempel to
 
 Buka **`jendela baru`** atau gunakan sesi Anda saat ini di RcloneView untuk terhubung ke Rclone yang di-hosting di EC2 Anda:
 
-- Buka `Settings` -> **`Connection Manager`** untuk membuat koneksi baru ke Rclone yang di-hosting di EC2 Anda, atau terhubung ke koneksi yang sudah ada jika sudah dikonfigurasi.
+- Buka `Settings` -> **`Rclone Connections`** untuk membuat koneksi baru ke Rclone yang di-hosting di EC2 Anda, atau terhubung ke koneksi yang sudah ada jika sudah dikonfigurasi.
 
 👉 Pelajari selengkapnya: [Menghubungkan Rclone Eksternal](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)  
 👉 Pelajari selengkapnya: [Fitur Jendela Baru](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)

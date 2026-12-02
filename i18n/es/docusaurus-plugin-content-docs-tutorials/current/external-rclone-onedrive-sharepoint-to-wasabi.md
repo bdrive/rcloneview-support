@@ -69,7 +69,7 @@ Cada ventana de RcloneView puede emparejarse con una instancia distinta de Rclon
 
 En la nueva ventana:
 
-1. Abre **Settings -> Connection Manager** -> **New Connection**.  
+1. Abre **Settings -> Rclone Connections** -> **New Connection**.  
 2. Completa:
 
 | Campo          | Valor                              |

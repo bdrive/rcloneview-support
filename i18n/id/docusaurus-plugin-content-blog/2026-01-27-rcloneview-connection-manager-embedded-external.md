@@ -1,9 +1,9 @@
 ---
 slug: rcloneview-connection-manager-embedded-external
-title: "RcloneView Connection Manager: Beralih antara rclone Embedded dan External untuk Operasi Cloud yang Lebih Aman"
+title: "Rclone Connections di RcloneView: Beralih antara rclone Embedded dan External untuk Operasi Cloud yang Lebih Aman"
 authors:
   - tayson
-description: "Gunakan RcloneView Connection Manager untuk beralih antara instance rclone Embedded dan External, mengisolasi environment, dan menjalankan workflow yang lebih aman dan dapat diaudit."
+description: "Gunakan Rclone Connections di RcloneView untuk beralih antara instance rclone Embedded dan External, mengisolasi environment, dan menjalankan workflow yang lebih aman dan dapat diaudit."
 keywords:
   - rcloneview connection manager
   - embedded rclone
@@ -27,9 +27,9 @@ import CloudSupportGrid from '@site/src/components/CloudSupportGrid';
 import cloudIcons from '@site/src/contexts/cloudIcons';
 import RvCta from '@site/src/components/RvCta';
 
-# RcloneView Connection Manager: Beralih antara rclone Embedded dan External untuk Operasi Cloud yang Lebih Aman
+# Rclone Connections di RcloneView: Beralih antara rclone Embedded dan External untuk Operasi Cloud yang Lebih Aman
 
-> Butuh pemisahan yang bersih antara pekerjaan pribadi, data produksi, dan environment pengujian? RcloneView Connection Manager memungkinkan Anda beralih instance rclone dalam hitungan detik -- tanpa risiko CLI.
+> Butuh pemisahan yang bersih antara pekerjaan pribadi, data produksi, dan environment pengujian? Rclone Connections di RcloneView memungkinkan Anda beralih instance rclone dalam hitungan detik -- tanpa risiko CLI.
 
 RcloneView menyertakan engine rclone Embedded, tetapi juga dapat terhubung ke instance rclone External (lokal, remote, atau container). Ini memberi Anda cara yang aman untuk mengisolasi environment, menguji perubahan, dan beroperasi pada skala enterprise tanpa harus menulis ulang konfigurasi atau berpindah-pindah terminal.
 
@@ -37,7 +37,7 @@ RcloneView menyertakan engine rclone Embedded, tetapi juga dapat terhubung ke in
 
 <!-- truncate -->
 
-## Mengapa Connection Manager penting
+## Mengapa Rclone Connections penting
 
 Sebagian besar pengguna rclone pada akhirnya menghadapi salah satu masalah berikut:
 
@@ -45,7 +45,7 @@ Sebagian besar pengguna rclone pada akhirnya menghadapi salah satu masalah berik
 - Satu mesin membutuhkan kredensial yang berbeda dari mesin lain
 - Anda ingin server remote yang melakukan transfer sementara PC Anda tetap bersih
 
-Connection Manager mengatasi hal ini dengan memungkinkan Anda beralih antara instance rclone **Embedded** dan **External** hanya dengan satu klik.
+Rclone Connections mengatasi hal ini dengan memungkinkan Anda beralih antara instance rclone **Embedded** dan **External** hanya dengan satu klik.
 
 ## Embedded vs External rclone (model mental singkat)
 
@@ -59,16 +59,16 @@ Ini adalah fondasi untuk workflow yang aman: mengisolasi environment alih-alih m
 <img src="/support/images/en/howto/rcloneview-advanced/external-rclone-model.png" alt="External rclone model" class="img-large img-center" />
 </div>
 
-## Apa yang dilakukan Connection Manager
+## Apa yang dilakukan Rclone Connections
 
-Connection Manager memungkinkan Anda untuk:
+Rclone Connections memungkinkan Anda untuk:
 
 - Melihat semua instance rclone yang tersedia
 - Terhubung ke satu instance pada satu waktu
 - Beralih antara Embedded dan External secara instan
 - Menjaga konfigurasi tetap terisolasi per instance
 
-<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Connection Manager with embedded rclone" class="img-large img-center" />
+<img src="/support/images/en/howto/rcloneview-basic/connection-manager-with-embedded-rclone-only.png" alt="Rclone Connections with embedded rclone" class="img-large img-center" />
 
 ## Mengapa ini adalah workflow yang sangat berharga bagi tim
 
@@ -134,10 +134,10 @@ Buka jendela RcloneView baru untuk mengelola instance lain tanpa perlu beralih.
 - Membagikan satu instance external untuk tim yang tidak berkaitan
 - Lupa instance mana yang sedang aktif
 
-Connection Manager mengatasi sebagian besar masalah ini dengan konteks visual dan peralihan cepat.
+Rclone Connections mengatasi sebagian besar masalah ini dengan konteks visual dan peralihan cepat.
 
 ## Kesimpulan
 
-RcloneView Connection Manager mengubah rclone menjadi sistem multi-environment yang aman. Embedded sempurna untuk penggunaan sehari-hari. External ideal untuk isolasi, transfer sisi server, dan workflow enterprise. Beralihlah sesuai kebutuhan dan jaga operasi tetap bersih.
+Rclone Connections di RcloneView mengubah rclone menjadi sistem multi-environment yang aman. Embedded sempurna untuk penggunaan sehari-hari. External ideal untuk isolasi, transfer sisi server, dan workflow enterprise. Beralihlah sesuai kebutuhan dan jaga operasi tetap bersih.
 
 <CloudSupportGrid />

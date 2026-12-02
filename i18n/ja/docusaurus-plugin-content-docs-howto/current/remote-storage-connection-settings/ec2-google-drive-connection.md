@@ -67,7 +67,7 @@ EC2 インスタンスに Rclone をインストールして実行する方法�
 
 RcloneView で **`new window`** を開くか、現在のセッションを使用して、EC2 でホストされている Rclone に接続します。
 
-- `Settings` -> **`Connection Manager`** を開き、EC2 でホストされている Rclone への新しい接続を作成するか、既に設定済みの接続があればそれに接続します。
+- `Settings` -> **`Rclone Connections`** を開き、EC2 でホストされている Rclone への新しい接続を作成するか、既に設定済みの接続があればそれに接続します。
 
 👉 詳しくは: [外部 Rclone に接続する](/howto/rcloneview-basic/connection-manager#add-a-new-external-rclone)
 👉 詳しくは: [新規ウィンドウ機能](/howto/rcloneview-advanced/multi-window#new-window-feature-managing-both-models)

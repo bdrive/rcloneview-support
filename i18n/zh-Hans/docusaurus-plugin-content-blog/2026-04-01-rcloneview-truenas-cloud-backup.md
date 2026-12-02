@@ -33,7 +33,7 @@ import RvCta from '@site/src/components/RvCta';
 
 > TrueNAS 内置了由 rclone 驱动的 Cloud Sync 任务——但其内置界面功能有限。将 RcloneView 与 TrueNAS 搭配运行,可以解锁 rclone 的完整功能集:多云管理、Crypt 远程、Bisync、过滤规则、文件夹比较等等。
 
-TrueNAS CORE 和 SCALE 都在底层集成了 rclone,用于其 Cloud Sync 任务功能。但其网页 GUI 只暴露了 rclone 一小部分能力——提供商选项有限、没有加密层、没有 bisync、也没有跨云任务。通过在 TrueNAS 上运行 RcloneView(借助 Docker、虚拟机或远程工作站),你可以在继续使用 TrueNAS 作为主要存储平台的同时,获得 rclone 的完整功能集。
+TrueNAS CORE 和 SCALE 都在底层集成了 rclone,用于其 Cloud Sync 任务功能。但其网页 GUI 只暴露了 rclone 一小部分能力——提供商选项有限、没有加密层、没有 bisync、也没有跨云任务。通过将 RcloneView 与 TrueNAS 搭配使用(从工作站访问 NAS,或连接到 NAS 上运行的 rclone),你可以在继续使用 TrueNAS 作为主要存储平台的同时,获得 rclone 的完整功能集。
 
 <RvCta imageSrc="/img/rcloneview-preview.png" downloadUrl="https://rcloneview.com/src/download.html" />
 
@@ -41,15 +41,15 @@ TrueNAS CORE 和 SCALE 都在底层集成了 rclone,用于其 Cloud Sync 任务�
 
 ## TrueNAS + RcloneView:两种集成方式
 
-### 方式一 —— 在 TrueNAS SCALE 容器(Docker)中运行 RcloneView
+### 方式一 —— TrueNAS SCALE 上的 rclone + 作为控制面板的 RcloneView
 
-TrueNAS SCALE 通过其 Apps 界面原生支持 Docker 容器。你可以将 RcloneView 作为持久化容器运行:
+RcloneView 本身是桌面应用,而不是 Docker 镜像,因此不会在 TrueNAS 内部运行。能在 NAS 上运行的是以远程控制模式工作的普通 rclone:
 
-1. 在 TrueNAS SCALE 中,导航到 **Apps → Available Applications**,或使用 **Custom App** 选项。
-2. 部署 RcloneView 的 Docker 镜像,并将卷挂载指向你的 TrueNAS 数据集路径。
-3. 从浏览器访问 RcloneView 的网页界面。
+1. 在 TrueNAS SCALE 上运行 rclone —— 例如使用 rclone 官方 Docker 镜像 `rclone/rclone`,将数据集路径挂载为卷 —— 并以 `rclone rcd --rc-user=<user> --rc-pass=<pass> --rc-addr=0.0.0.0:5572` 启动。
+2. 在桌面上的 RcloneView 中打开 **Settings > Rclone Connections > New Connection**,输入 `http://<truenas-ip>:5572` 以及相同的用户名和密码,点击 **Test Connection** 并保存。
+3. 连接到它。现在 RcloneView 通过 NAS 上的 rclone 工作,传输在 TrueNAS 上运行,而不经过你的桌面电脑。
 
-这样可以让 RcloneView 保留在 NAS 本机上运行,备份任务无需依赖单独的机器。
+请确保 5572 端口只能从本地网络访问。计划任务由 RcloneView 自身启动,因此如果依赖计划任务,请让桌面应用保持运行(可以驻留在系统托盘中)。
 
 ### 方式二 —— 在工作站上运行 RcloneView,将 NAS 作为远程
 
@@ -101,7 +101,7 @@ TrueNAS SCALE 通过其 Apps 界面原生支持 Docker 容器。你可以将 Rcl
 
 1. 创建一个包裹你的 S3 远程的 Crypt 远程。
 2. 将 Crypt 远程设置为目标,而不是原始的 S3 远程。
-3. 文件会在离开 TrueNAS 之前完成客户端加密。
+3. 文件会在上传到云端之前完成客户端加密。
 
 ### 多云备份
 
@@ -114,7 +114,7 @@ TrueNAS SCALE 通过其 Apps 界面原生支持 Docker 容器。你可以将 Rcl
 
 | 功能 | TrueNAS Cloud Sync | RcloneView |
 |---------|-------------------|-----------|
-| 提供商支持 | 约 20 个提供商 | 70+ 个提供商 |
+| 提供商支持 | 约 20 个提供商 | 90+ 个提供商 |
 | Crypt / 加密层 | ✗ | ✓ |
 | Bisync(双向同步) | ✗ | ✓ |
 | 过滤规则 | 有限 | 完整的 rclone 过滤支持 |
@@ -145,7 +145,7 @@ TrueNAS 是出色的 NAS 软件。将它与 RcloneView 搭配使用,你将获得
 **相关指南:**
 
 - [在 Synology NAS 上运行 RcloneView](https://rcloneview.com/support/blog/rcloneview-synology-rclone-gui)
-- [在 Docker 中运行 RcloneView](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
+- [用 RcloneView 配置，在 Docker 中运行 Rclone](https://rcloneview.com/support/blog/run-rcloneview-docker-container-cloud-sync)
 - [将 NAS 备份到多个云](https://rcloneview.com/support/blog/backup-nas-to-multiple-clouds-rcloneview)
 
 <CloudSupportGrid />

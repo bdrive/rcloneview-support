@@ -84,6 +84,6 @@ Un bureau en publication continue et une seule fenêtre multi-cloud forment une 
 
 - [Performances du montage avec le cache VFS](https://rcloneview.com/support/blog/vfs-cache-mount-performance-rcloneview)
 - [Corriger les erreurs FUSE lors d'un montage Rclone](https://rcloneview.com/support/blog/fix-rclone-mount-fuse-errors-rcloneview)
-- [Connection Manager — Rclone intégré et externe](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
+- [Rclone Connections de RcloneView — rclone intégré et externe](https://rcloneview.com/support/blog/rcloneview-connection-manager-embedded-external)
 
 <CloudSupportGrid />

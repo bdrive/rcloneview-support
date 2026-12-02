@@ -76,7 +76,7 @@ La barra de herramientas cambia dinámicamente según la pestaña de menú selec
 
 | Botón              | Descripción                                                                                                  |
 | ------------------ | ------------------------------------------------------------------------------------------------------------ |
-| `Connect Manager`  | Gestiona y cambia entre conexiones del daemon de Rclone integradas o externas                                     |
+| `Rclone Connections` | Gestiona y cambia entre conexiones del daemon de Rclone integradas o externas                                     |
 | `General settings` | Configura el idioma de la aplicación, las rutas de archivos, el tema, el comportamiento de arrastrar y soltar, las opciones de Rclone integrado y más. |
 | `Layout`           | Alterna entre diseños de panel horizontal y vertical para la vista del árbol de carpetas y la lista de archivos                   |
 | `View count`       | Alterna entre las vistas del explorador de archivos de panel único y panel doble                                                 |
