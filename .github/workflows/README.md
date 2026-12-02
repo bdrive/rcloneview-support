@@ -6,10 +6,9 @@
 `bdrive/rcloneview_www` 의 `support/` 를 통째로 교체하는 PR 을 만들어 곧바로 머지한다.
 Cloudflare Pages 가 www main 을 프로덕션에 배포한다.
 
-블로그 루틴이 올린 `blog/verified/*` PR 도 사람 손 없이 머지된다 (2026-12 부터).
+블로그 PR(`blog/verified/*`)도 사람 손 없이 머지된다 (2026-12 부터).
 아래 "블로그 PR 자동 머지" 참고.
 
-설계 배경은 비공개 리포 `bdrive/rcloneview-blog-automation` 의 `specs/2026-07-28-support-www-sync-design.md` 를 참고한다.
 
 ## 최초 1회 설정 (사람이 수행)
 
@@ -51,7 +50,7 @@ Actions 탭 → **Deploy support build to www** → Run workflow 로 수동 실�
 ## 블로그 PR 자동 머지
 
 ```
-루틴 → blog/verified/{날짜} PR → build-and-sync (npm test + prebuild 게이트 + 9로케일 빌드)
+blog/verified/{날짜} PR → build-and-sync (npm test + prebuild 게이트 + 9로케일 빌드)
      → auto-merge-blog: hold 라벨? → blog-pr-gate → 머지 → main 배포 workflow_dispatch
      → build-and-sync (main) → www PR 생성 → www PR 머지 → Cloudflare Pages
 ```
@@ -64,7 +63,7 @@ Actions 탭 → **Deploy support build to www** → Run workflow 로 수동 실�
 - 원문마다 8개 번역이 다 있다
 - PR 에 `hold` 라벨이 없다
 
-빌드에서 막는 것 (prebuild — 루틴의 로컬 빌드와 PR 빌드 양쪽에서 돈다):
+빌드에서 막는 것 (prebuild — 로컬 빌드와 PR 빌드 양쪽에서 돈다):
 
 - `check-image-refs.mjs` — 없는 이미지 참조
 - `check-provider-support.mjs` — 미지원 스토리지, Google Photos 라이브러리 이전

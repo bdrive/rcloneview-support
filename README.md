@@ -42,4 +42,4 @@ If you are using GitHub pages for hosting, this command is a convenient way to b
 
 ## 운영 문서
 
-블로그 자동화·운영 문서(프롬프트·가이드라인·스펙)는 비공개 리포 `bdrive/rcloneview-blog-automation` 에 있다.
+블로그 운영 문서는 별도의 비공개 저장소에서 관리한다.

@@ -1,9 +1,7 @@
 #!/usr/bin/env node
 // 블로그가 rclone/RcloneView 가 지원하지 않는 스토리지 서비스를 다루거나
 // 언급하지 않는지, 그리고 지원은 되지만 "할 수 없는 일"을 약속하지 않는지 검사한다.
-// 지원 목록의 근거는 bdrive/rcloneview-blog-automation 의 RCLONEVIEW_FEATURE_SPEC.md
-// Section 10 (BLOG_FACTCHECK_GUIDELINE.md Section 1.7), 프로바이더별 제한은
-// Section 19.5 (GUIDELINE Section 1.8) 참조.
+// 지원 목록과 프로바이더별 제한의 근거는 내부 기능 명세·팩트체크 가이드라인이다.
 //
 // 재발 방지 장치 1 (2026-08): 블로그 봇이 rclone 백엔드가 없는 TeraBox 를 "provider
 // 목록에서 선택 + OAuth" 라는 날조된 절차로 소개해 포럼 컴플레인이 발생했다.

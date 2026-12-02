@@ -3,7 +3,7 @@
 # 흐름: main push → 9로케일 빌드 → www 체크아웃 → support/ 통째 교체
 #       → deploy/support 브랜치 force-push → PR 생성/갱신 → 자동 머지
 #       → Cloudflare Pages 가 www main 을 자동 배포
-# PR 이벤트에서는 빌드 검증만 하고 배포하지 않는다. 단, 블로그 루틴의
+# PR 이벤트에서는 빌드 검증만 하고 배포하지 않는다. 단, 블로그의
 # blog/verified/* PR 은 빌드가 통과하고 blog-pr-gate 를 지나면 auto-merge-blog 잡이
 # 머지한 뒤 main 배포를 직접 호출한다 (GITHUB_TOKEN 머지는 push 이벤트를 만들지 않는다).
 #
@@ -220,7 +220,7 @@ jobs:
               --body "커밋 ${GITHUB_SHA} 에서 다시 실패했습니다: ${RUN_URL}"
           fi
 
-  # 블로그 루틴 PR 자동 머지 (2026-12 결정).
+  # 블로그 PR 자동 머지 (2026-12 결정).
   # build-and-sync 가 PR 빌드(prebuild 게이트 포함)를 통과해야 머지한다. 빌드가 실패해도
   # 이 잡은 돌아서 실패 이슈를 남긴다 — 사람이 PR 을 들여다보지 않게 됐으므로 실패한
   # 블로그 PR 이 조용히 쌓이면 안 된다. 취소(같은 PR 의 새 push 가 대체)는 알리지 않는다.
@@ -229,7 +229,7 @@ jobs:
   # 새 실행을 만드는 예외다).
   auto-merge-blog:
     needs: build-and-sync
-    # 포크 PR 은 애초에 쓰기 토큰을 못 받지만, 조건으로도 같은 저장소의 루틴 브랜치만 받는다
+    # 포크 PR 은 애초에 쓰기 토큰을 못 받지만, 조건으로도 같은 저장소의 blog/verified 브랜치만 받는다
     if: >-
       !cancelled() &&
       github.event_name == 'pull_request' &&
