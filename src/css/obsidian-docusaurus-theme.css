@@ -48,6 +48,13 @@
   display: block !important;
 }
 
+/* 휴대폰 세로 캡처(644×1400) — img-large 로는 폭이 230px 정도라 글자가 안 읽힌다 */
+.img-phone {
+  max-height: 720px !important;
+  width: auto !important;
+  display: block !important;
+}
+
 /* 📘 Docusaurus Classic Theme-inspired styles for Obsidian preview */
 
 /* 기본 이미지 스타일 (개별 이미지일 경우 적용됨) */
