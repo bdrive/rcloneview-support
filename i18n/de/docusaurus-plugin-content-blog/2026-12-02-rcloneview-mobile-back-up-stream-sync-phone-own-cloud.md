@@ -41,7 +41,11 @@ Die meisten Backup-Apps für Smartphones drängen Sie in ihre eigene Cloud. Rclo
 
 Beide Wege sind kostenlos. **Add manually** öffnet die Auswahl "Add a cloud", gegliedert in Frequently used, Object Storage, File Servers, Cloud Drives und Wrappers. Google Drive und OneDrive melden sich über einen Browser an; Amazon S3 fragt nach Ihren Zugriffsschlüsseln; ein Synology NAS lässt sich unter File Servers hinzufügen, zum Beispiel über SFTP oder WebDAV.
 
+<img src="/support/images/en/captures/ios/add-cloud-picker-ios-dark-01.png" alt="RcloneView Mobile auf dem iPhone: die Auswahl „Add a cloud“ mit den Gruppen Frequently used und Object Storage" class="img-phone img-center" />
+
 **Import from Desktop** ist schneller, wenn Sie RcloneView bereits auf einem Computer verwenden. Wählen Sie am Desktop **Send to Mobile**, scannen Sie den QR-Code mit "Start QR Scan" und geben Sie die 6-stellige PIN ein. Der QR-Code ist verschlüsselt und läuft nach 60 Sekunden ab, und nichts läuft über einen Server. Die Anmeldedaten bleiben im iOS Keychain bzw. im Android Keystore.
+
+<img src="/support/images/en/captures/ios/qr-import-desktop-ios-dark-01.png" alt="RcloneView Mobile auf dem iPhone: die Schritte für Import from Desktop mit der Schaltfläche Start QR Scan" class="img-phone img-center" />
 
 In der kostenlosen Version können Sie in jeder verbundenen Cloud Dateien durchsuchen, hochladen, herunterladen, umbenennen und löschen.
 
@@ -49,15 +53,23 @@ In der kostenlosen Version können Sie in jeder verbundenen Cloud Dateien durchs
 
 **Media Backup** (PLUS) lädt neue und vorhandene Fotos und Videos in einen von Ihnen gewählten Cloud-Ordner hoch. Die Einrichtung fragt "Where do we back up?" und dann nach der Ordnerstruktur — "Year / Month folders" ist der Standard. Dateien behalten ihr Originalformat (HEIC wird nicht konvertiert), und die App löscht niemals Cloud-Dateien.
 
+<img src="/support/images/en/captures/ios/media-backup-destination-ios-dark-01.png" alt="Media Backup in RcloneView Mobile auf dem iPhone: Auswahl, wohin Fotos und Videos gesichert werden" class="img-phone img-center" />
+
 Die Standardeinstellungen schonen Ihr Datenvolumen: "Only on Wi-Fi" ist aktiviert und "Minimum battery" liegt bei 30 %. Unter Android läuft das Backup als Vordergrunddienst; auf dem iPhone entscheidet iOS, wann die App im Hintergrund arbeiten darf, daher erfolgt der Großteil des Hochladens, während die App geöffnet ist. Sobald Elemente in der Cloud verifiziert sind, entfernt **Free up space** (PLUS, unter Android ab Android 11+) nur die übereinstimmenden Kopien von Ihrem Smartphone.
+
+<img src="/support/images/en/captures/ios/media-backup-rules-ios-dark-01.png" alt="Backup-Regeln in RcloneView Mobile auf dem iPhone: Only on Wi-Fi und mindestens 30 % Akku" class="img-phone img-center" />
 
 ## Streamen ohne Herunterladen
 
 **Streaming** (PLUS) spielt Videos, Musik und Fotos direkt aus der Cloud ab — ein Urlaubsvideo auf OneDrive oder einen Musikordner auf S3 — ohne Dateien auf dem Smartphone zu speichern. Fortsetzungspunkte, Untertitel und Audio im Hintergrund sind inklusive.
 
+<img src="/support/images/en/captures/ios/video-player-ios-dark-01.png" alt="RcloneView Mobile auf dem iPhone spielt ein Video direkt vom NAS ab, mit Untertitel- und Audiosteuerung" class="img-phone img-center" />
+
 ## Ordner synchron halten
 
-Der **Sync tab** (PLUS) führt Ordner-Jobs zwischen Clouds oder zwischen Smartphone und Cloud aus. Wählen Sie **Backup** (das Ziel wird nie gelöscht) oder **Sync** (das Ziel entspricht der Quelle) und prüfen Sie vor dem ersten Lauf "Preview changes". Ein Zeitplan kann "Notify me" verwenden, das eine Erinnerung sendet, die Sie zum Ausführen antippen. Unter Android kann "Run automatically" Jobs außerdem pünktlich von selbst starten.
+Der **Sync tab** (PLUS) führt Ordner-Jobs zwischen Clouds oder zwischen Smartphone und Cloud aus. Wählen Sie **Backup** (das Ziel wird nie gelöscht) oder **Sync** (das Ziel entspricht der Quelle) und prüfen Sie vor dem ersten Lauf "Preview changes". Ein Zeitplan kann "Notify me" verwenden, das eine Erinnerung sendet, die Sie zum Ausführen antippen. "Run automatically" startet den Job von selbst: unter Android zur eingestellten Zeit; auf dem iPhone entscheidet iOS, wann er läuft, und kann er nicht innerhalb einer Stunde laufen, erhalten Sie eine Benachrichtigung, die Sie zum Ausführen antippen.
+
+<img src="/support/images/en/captures/ios/sync-new-job-schedule-ios-dark-01.png" alt="RcloneView Mobile auf dem iPhone: Auswahl von Manual only, Notify me oder Run automatically für einen Sync-Job" class="img-phone img-center" />
 
 ## Erste Schritte
 

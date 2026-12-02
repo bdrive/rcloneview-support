@@ -41,7 +41,11 @@ import RvCta from '@site/src/components/RvCta';
 
 두 방법 모두 무료입니다. **Add manually**는 "Add a cloud" 선택 화면을 열며, Frequently used, Object Storage, File Servers, Cloud Drives, Wrappers로 분류되어 있습니다. Google Drive와 OneDrive는 브라우저로 로그인하고, Amazon S3는 액세스 키를 입력하며, Synology NAS는 File Servers에서 SFTP나 WebDAV 등으로 추가할 수 있습니다.
 
+<img src="/support/images/en/captures/ios/add-cloud-picker-ios-dark-01.png" alt="iPhone의 RcloneView Mobile: Frequently used·Object Storage 그룹이 있는 Add a cloud 선택 화면" class="img-phone img-center" />
+
 컴퓨터에서 이미 RcloneView를 사용하고 있다면 **Import from Desktop**이 더 빠릅니다. 데스크톱에서 **Send to Mobile**을 선택하고, "Start QR Scan"으로 QR 코드를 스캔한 뒤 6자리 PIN을 입력하세요. QR은 암호화되어 있고 60초 후 만료되며, 어떤 서버도 거치지 않습니다. 자격 증명은 iOS Keychain 또는 Android Keystore에 보관됩니다.
+
+<img src="/support/images/en/captures/ios/qr-import-desktop-ios-dark-01.png" alt="iPhone의 RcloneView Mobile: Start QR Scan 버튼이 있는 Import from Desktop 안내 화면" class="img-phone img-center" />
 
 무료 버전에서도 연결된 모든 클라우드에서 파일을 탐색, 업로드, 다운로드, 이름 변경, 삭제할 수 있습니다.
 
@@ -49,15 +53,23 @@ import RvCta from '@site/src/components/RvCta';
 
 **Media Backup**(PLUS)은 새 사진과 동영상, 기존 사진과 동영상을 선택한 하나의 클라우드 폴더로 업로드합니다. 설정 과정에서 "Where do we back up?"을 묻고, 이어서 폴더 구성을 정합니다 — 기본값은 "Year / Month folders"입니다. 파일은 원본 형식을 유지하며(HEIC는 변환되지 않음), 앱은 클라우드 파일을 절대 삭제하지 않습니다.
 
+<img src="/support/images/en/captures/ios/media-backup-destination-ios-dark-01.png" alt="iPhone의 RcloneView Mobile Media Backup: 사진과 동영상을 백업할 위치를 고르는 화면" class="img-phone img-center" />
+
 기본 설정이 데이터 요금을 보호합니다. "Only on Wi-Fi"가 켜져 있고 "Minimum battery"는 30%입니다. Android에서는 백업이 포그라운드 서비스로 실행되며, iPhone에서는 앱이 백그라운드에서 언제 작업할지 iOS가 결정하므로 대부분의 업로드는 앱이 열려 있는 동안 이루어집니다. 항목이 클라우드에서 검증되면 **Free up space**(PLUS, Android에서는 Android 11+)가 일치하는 사본만 휴대폰에서 제거합니다.
+
+<img src="/support/images/en/captures/ios/media-backup-rules-ios-dark-01.png" alt="iPhone의 RcloneView Mobile 백업 규칙: Only on Wi-Fi와 최소 배터리 30%" class="img-phone img-center" />
 
 ## 다운로드 없이 스트리밍하기
 
 **Streaming**(PLUS)은 휴대폰에 파일을 저장하지 않고 클라우드에서 바로 동영상, 음악, 사진을 재생합니다 — OneDrive의 여행 동영상이나 S3의 음악 폴더 같은 것들입니다. 이어보기 지점, 자막, 백그라운드 오디오가 포함됩니다.
 
+<img src="/support/images/en/captures/ios/video-player-ios-dark-01.png" alt="iPhone의 RcloneView Mobile에서 NAS의 동영상을 바로 재생하는 화면(자막·오디오 조작 포함)" class="img-phone img-center" />
+
 ## 폴더 동기화 유지하기
 
-**Sync tab**(PLUS)은 클라우드 간 또는 휴대폰과 클라우드 간에 폴더 작업을 실행합니다. **Backup**(대상은 절대 삭제되지 않음) 또는 **Sync**(대상을 소스와 일치시킴)를 선택하고, 첫 실행 전에 "Preview changes"를 확인하세요. 일정에는 "Notify me"를 사용할 수 있으며, 이는 탭하면 실행되는 알림을 보내 줍니다. Android에서는 "Run automatically"로 작업이 예정된 시간에 스스로 시작되게 할 수도 있습니다.
+**Sync tab**(PLUS)은 클라우드 간 또는 휴대폰과 클라우드 간에 폴더 작업을 실행합니다. **Backup**(대상은 절대 삭제되지 않음) 또는 **Sync**(대상을 소스와 일치시킴)를 선택하고, 첫 실행 전에 "Preview changes"를 확인하세요. 일정에는 "Notify me"를 사용할 수 있으며, 이는 탭하면 실행되는 알림을 보내 줍니다. "Run automatically"는 작업을 스스로 시작합니다. Android에서는 정해진 시간에 실행되고, iPhone에서는 iOS가 실행 시점을 정하며 1시간 안에 실행하지 못하면 탭해서 실행하는 알림이 옵니다.
+
+<img src="/support/images/en/captures/ios/sync-new-job-schedule-ios-dark-01.png" alt="iPhone의 RcloneView Mobile: Sync 작업에 Manual only, Notify me, Run automatically 중 하나를 고르는 화면" class="img-phone img-center" />
 
 ## 시작하기
 
