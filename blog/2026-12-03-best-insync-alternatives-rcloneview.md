@@ -54,7 +54,7 @@ Insync facts as of December 2026, from the [Insync pricing page](https://www.ins
 
 ## Where Insync is stronger
 
-- **A long-established Linux client.** Insync has been the polished Google Drive and OneDrive client on Linux for years. If your whole need is one account kept in a local folder, a dedicated sync client is the shorter path.
+- **A long-established Linux client.** Insync is a long-established, polished Google Drive and OneDrive client for Linux. If your whole need is one account kept in a local folder, a dedicated sync client is the shorter path.
 - **Servers without a screen.** Insync lists a headless server option. RcloneView is a GUI app that cannot run headless; on a server you would use the rclone CLI directly, or connect RcloneView on your desktop to an rclone running there.
 
 ## Where RcloneView fits

@@ -111,7 +111,7 @@ token_url     = https://login.microsoftonline.com/<TENANT_ID>/oauth2/v2.0/token
 
 <img src="/support/images/en/captures/macos/new-remote-onedrive-mac-dark-02.png" alt="Add Microsoft OneDrive with advanced options shown: client_id, client_secret, token, auth_url, token_url, client_credentials and region fields" class="img-large img-center" />
 
-3. Click **Add Remote** (or **Save** for an existing remote) and sign in with the work account in the browser.
+3. Click **Add Remote** (for an existing remote, save the **Edit Remote** dialog) and sign in with the work account in the browser.
 
 You should now see the consent screen of your own app, or no prompt at all if the admin granted consent in Step 3, and the new remote opens in an Explorer pane.
 
