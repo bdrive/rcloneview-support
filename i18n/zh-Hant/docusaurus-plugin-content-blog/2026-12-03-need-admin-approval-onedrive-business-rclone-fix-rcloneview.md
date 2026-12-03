@@ -121,7 +121,7 @@ token_url     = https://login.microsoftonline.com/<TENANT_ID>/oauth2/v2.0/token
 
 1. 在 Explorer 窗格中開啟 OneDrive 遠端並瀏覽幾個資料夾。麵包屑路徑列會顯示該磁碟的可用空間。
 2. 做一個小測試：在 **Home** 分頁按 **Copy**，選擇一個本機資料夾作為來源、OneDrive 上的一個測試資料夾作為目的地，然後按 **Dry run**。預覽會列出將要傳輸的內容。按 **Run** 進行實際複製。
-3. 查看視窗底部的 **Transferring** 分頁。複製完成後會顯示 **Completed at** 時間。
+3. 查看視窗底部的 **Transfer** 分頁。複製完成後會顯示 **Completed at** 時間。
 
 <RvCta title="一次解決同意問題，然後自動化" subtitle="RcloneView 將租用戶 ID、用戶端 ID 與密碼變成四個表單欄位，並在同一視窗中執行你的 OneDrive 備份作業。" bullets={["client_id、auth_url、token_url 進階欄位", "每次複製前的 Dry run 預覽", "使用作業排程（PLUS）每晚執行"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

@@ -106,7 +106,7 @@ La captura se tomó en Windows con un alias de MEGA como destino; en tu equipo e
 
 4. Haz clic en **Run** para iniciar exactamente el trabajo que previsualizaste.
 
-Ahora ves el progreso del trabajo en la pestaña **Transferring**, con una hora en **Completed at** cuando termina. Para conservar el trabajo, usa **Save to Jobs** y ejecútalo después desde **Job Manager** ([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)).
+Ahora ves el progreso del trabajo en la pestaña **Transfer**, con una hora en **Completed at** cuando termina. Para conservar el trabajo, usa **Save to Jobs** y ejecútalo después desde **Job Manager** ([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)).
 
 <RvCta title="Monta y sincroniza tus nubes en Linux" subtitle="RcloneView monta Google Drive y OneDrive en tu gestor de archivos y ejecuta trabajos de sincronización unidireccional previsualizados entre ellos con la licencia FREE." bullets={["Compilaciones nativas .deb, .rpm y AppImage", "Vista previa con Dry run antes de cada sincronización", "Ejecuciones nocturnas con la programación de trabajos (PLUS)"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

@@ -106,7 +106,7 @@ RcloneView が **Welcome to RcloneView** ウィザードとともに起動しま
 
 4. **Run** をクリックすると、プレビューしたジョブがそのまま開始されます。
 
-**Transferring** タブでジョブの進行状況が表示され、完了すると **Completed at** の時刻が表示されます。ジョブを残すには **Save to Jobs** を使い、後で **Job Manager** から実行します（[Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)）。
+**Transfer** タブでジョブの進行状況が表示され、完了すると **Completed at** の時刻が表示されます。ジョブを残すには **Save to Jobs** を使い、後で **Job Manager** から実行します（[Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)）。
 
 <RvCta title="Linux のクラウドをマウントして同期" subtitle="RcloneView は Google Drive と OneDrive をファイルマネージャーにマウントし、その間でプレビュー済みの一方向同期ジョブを FREE ライセンスで実行します。" bullets={["ネイティブの .deb、.rpm、AppImage ビルド", "同期のたびに Dry run プレビュー", "ジョブスケジュール（PLUS）で毎晩実行"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

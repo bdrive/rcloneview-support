@@ -106,7 +106,7 @@ sudo dpkg -i rclone_view-*-linux-x86_64.deb
 
 4. 按 **Run**，依預覽內容原樣啟動作業。
 
-現在你會在 **Transferring** 分頁看到作業進度，完成後顯示 **Completed at** 時間。若要保留作業，請使用 **Save to Jobs**，之後從 **Job Manager** 執行（[Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)）。
+現在你會在 **Transfer** 分頁看到作業進度，完成後顯示 **Completed at** 時間。若要保留作業，請使用 **Save to Jobs**，之後從 **Job Manager** 執行（[Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)）。
 
 <RvCta title="掛載並同步你在 Linux 上的雲端" subtitle="RcloneView 將 Google Drive 與 OneDrive 掛載到檔案管理員中，並以 FREE 授權執行兩者之間經過預覽的單向同步作業。" bullets={["原生 .deb、.rpm 與 AppImage 版本", "每次同步前的 Dry run 預覽", "使用作業排程（PLUS）每晚執行"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

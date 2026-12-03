@@ -106,7 +106,7 @@ Tangkapan layar diambil di Windows dengan alias MEGA sebagai tujuan; di komputer
 
 4. Klik **Run** untuk memulai job persis seperti yang dipratinjau.
 
-Sekarang progres job terlihat di tab **Transferring**, dengan waktu **Completed at** saat selesai. Untuk menyimpan job, gunakan **Save to Jobs** dan jalankan nanti dari **Job Manager** ([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)).
+Sekarang progres job terlihat di tab **Transfer**, dengan waktu **Completed at** saat selesai. Untuk menyimpan job, gunakan **Save to Jobs** dan jalankan nanti dari **Job Manager** ([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)).
 
 <RvCta title="Mount dan sinkronkan cloud Linux Anda" subtitle="RcloneView me-mount Google Drive dan OneDrive di pengelola file Anda dan menjalankan job sinkronisasi satu arah yang sudah dipratinjau di antara keduanya dengan lisensi FREE." bullets={["Build native .deb, .rpm, dan AppImage", "Pratinjau Dry run sebelum setiap sinkronisasi", "Jalan setiap malam dengan Penjadwalan Job (PLUS)"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

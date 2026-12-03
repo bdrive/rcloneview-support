@@ -121,7 +121,7 @@ Formulir ini sama dengan yang diisi `rclone config`, sehingga menulis `rclone.co
 
 1. Di panel Explorer, buka remote OneDrive dan jelajahi beberapa folder. Bilah jalur (breadcrumb) menampilkan ruang kosong drive.
 2. Jalankan uji kecil: di tab **Home**, klik **Copy**, pilih folder lokal sebagai sumber dan folder uji di OneDrive sebagai tujuan, lalu klik **Dry run**. Pratinjau mencantumkan apa yang akan ditransfer. Klik **Run** untuk menyalin sungguhan.
-3. Perhatikan tab **Transferring** di bagian bawah jendela. Setelah penyalinan selesai, tab itu menampilkan waktu **Completed at**.
+3. Perhatikan tab **Transfer** di bagian bawah jendela. Setelah penyalinan selesai, tab itu menampilkan waktu **Completed at**.
 
 <RvCta title="Selesaikan persetujuan sekali, lalu otomatiskan" subtitle="RcloneView mengubah ID tenant, client ID, dan secret menjadi empat kolom formulir dan menjalankan job pencadangan OneDrive Anda dari jendela yang sama." bullets={["Kolom lanjutan untuk client_id, auth_url, token_url", "Pratinjau Dry run sebelum setiap penyalinan", "Jalan setiap malam dengan Penjadwalan Job (PLUS)"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

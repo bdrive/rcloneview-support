@@ -106,7 +106,7 @@ The screenshot was taken on Windows with a MEGA alias as the destination; on you
 
 4. Click **Run** to start exactly the job you previewed.
 
-You should now see the job progress in the **Transferring** tab, with a **Completed at** time when it is done. To keep the job, use **Save to Jobs** and run it later from **Job Manager** ([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)).
+You should now see the job progress in the **Transfer** tab, with a **Completed at** time when it is done. To keep the job, use **Save to Jobs** and run it later from **Job Manager** ([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)).
 
 <RvCta title="Mount and sync your Linux clouds" subtitle="RcloneView mounts Google Drive and OneDrive in your file manager and runs previewed one-way sync jobs between them on the FREE license." bullets={["Native .deb, .rpm and AppImage builds", "Dry run preview before each sync", "Nightly runs with Job Scheduling (PLUS)"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

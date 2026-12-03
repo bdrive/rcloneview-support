@@ -121,7 +121,7 @@ token_url     = https://login.microsoftonline.com/<TENANT_ID>/oauth2/v2.0/token
 
 1. Explorer ペインで OneDrive リモートを開き、いくつかのフォルダーを閲覧します。パンくずパスバーにドライブの空き容量が表示されます。
 2. 小さなテストを実行します。**Home** タブで **Copy** をクリックし、ローカルフォルダーをソース、OneDrive のテストフォルダーを宛先に選んで **Dry run** をクリックします。プレビューに転送される内容が一覧表示されます。実際にコピーするには **Run** をクリックします。
-3. ウィンドウ下部の **Transferring** タブを確認します。コピーが終わると **Completed at** の時刻が表示されます。
+3. ウィンドウ下部の **Transfer** タブを確認します。コピーが終わると **Completed at** の時刻が表示されます。
 
 <RvCta title="同意は一度で解決、あとは自動化" subtitle="RcloneView はテナント ID、クライアント ID、シークレットを 4 つのフォーム項目にまとめ、同じウィンドウから OneDrive のバックアップジョブを実行します。" bullets={["client_id、auth_url、token_url の詳細フィールド", "コピーのたびに Dry run プレビュー", "ジョブスケジュール（PLUS）で毎晩実行"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

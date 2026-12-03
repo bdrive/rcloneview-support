@@ -106,7 +106,7 @@ sudo dpkg -i rclone_view-*-linux-x86_64.deb
 
 4. **Run**을 클릭해 미리 본 작업을 그대로 시작합니다.
 
-이제 **Transferring** 탭에서 작업 진행 상황을 볼 수 있고, 끝나면 **Completed at** 시간이 표시됩니다. 작업을 보관하려면 **Save to Jobs**를 사용하고 나중에 **Job Manager**에서 실행하세요([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)).
+이제 **Transfer** 탭에서 작업 진행 상황을 볼 수 있고, 끝나면 **Completed at** 시간이 표시됩니다. 작업을 보관하려면 **Save to Jobs**를 사용하고 나중에 **Job Manager**에서 실행하세요([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)).
 
 <RvCta title="Linux의 클라우드를 마운트하고 동기화하기" subtitle="RcloneView는 Google Drive와 OneDrive를 파일 관리자에 마운트하고, 그 사이의 미리 본 단방향 동기화 작업을 FREE 라이선스로 실행합니다." bullets={["네이티브 .deb, .rpm, AppImage 빌드", "동기화마다 Dry run 미리 보기", "작업 예약(PLUS)으로 매일 밤 실행"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

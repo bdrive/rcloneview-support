@@ -121,7 +121,7 @@ Das Formular ist dasselbe, das `rclone config` ausfüllt, und schreibt daher die
 
 1. Öffnen Sie im Explorer-Bereich das OneDrive-Remote und durchsuchen Sie ein paar Ordner. Die Pfadleiste (Breadcrumb) zeigt den freien Speicher des Laufwerks.
 2. Führen Sie einen kleinen Test aus: Klicken Sie im Tab **Home** auf **Copy**, wählen Sie einen lokalen Ordner als Quelle und einen Testordner auf OneDrive als Ziel, und klicken Sie auf **Dry run**. Die Vorschau listet, was übertragen würde. Klicken Sie auf **Run**, um tatsächlich zu kopieren.
-3. Beobachten Sie den Tab **Transferring** unten im Fenster. Ist die Kopie fertig, zeigt er eine Zeit unter **Completed at**.
+3. Beobachten Sie den Tab **Transfer** unten im Fenster. Ist die Kopie fertig, zeigt er eine Zeit unter **Completed at**.
 
 <RvCta title="Die Zustimmung einmal klären, dann automatisieren" subtitle="RcloneView macht aus Mandanten-ID, Client-ID und Geheimnis vier Formularfelder und führt Ihre OneDrive-Sicherungsjobs im selben Fenster aus." bullets={["Erweiterte Felder für client_id, auth_url, token_url", "Dry-run-Vorschau vor jeder Kopie", "Nächtliche Läufe mit Jobplanung (PLUS)"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

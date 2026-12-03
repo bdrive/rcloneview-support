@@ -121,7 +121,7 @@ The form is the same one `rclone config` fills in, so it writes the same `rclone
 
 1. In the Explorer pane, open the OneDrive remote and browse a few folders. The breadcrumb path bar shows the free space of the drive.
 2. Run a small test: on the **Home** tab, click **Copy**, pick a local folder as source and a test folder on OneDrive as destination, and click **Dry run**. The preview lists what would be transferred. Click **Run** to copy for real.
-3. Watch the **Transferring** tab at the bottom of the window. When the copy finishes, it shows a **Completed at** time.
+3. Watch the **Transfer** tab at the bottom of the window. When the copy finishes, it shows a **Completed at** time.
 
 <RvCta title="Fix the consent once, then automate" subtitle="RcloneView turns the tenant ID, client ID and secret into four form fields and runs your OneDrive backup jobs from the same window." bullets={["Advanced fields for client_id, auth_url, token_url", "Dry run preview before every copy", "Nightly runs with Job Scheduling (PLUS)"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

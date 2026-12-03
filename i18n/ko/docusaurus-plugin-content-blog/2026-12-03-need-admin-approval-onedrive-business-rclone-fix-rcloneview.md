@@ -121,7 +121,7 @@ token_url     = https://login.microsoftonline.com/<TENANT_ID>/oauth2/v2.0/token
 
 1. Explorer 창에서 OneDrive 리모트를 열고 폴더 몇 개를 탐색합니다. 경로 표시줄(breadcrumb)에 드라이브의 여유 공간이 표시됩니다.
 2. 작은 테스트를 실행합니다. **Home** 탭에서 **Copy**를 클릭하고 로컬 폴더를 소스로, OneDrive의 테스트 폴더를 대상으로 고른 뒤 **Dry run**을 클릭합니다. 미리 보기에 전송될 항목이 나열됩니다. 실제로 복사하려면 **Run**을 클릭합니다.
-3. 창 아래쪽의 **Transferring** 탭을 지켜봅니다. 복사가 끝나면 **Completed at** 시간이 표시됩니다.
+3. 창 아래쪽의 **Transfer** 탭을 지켜봅니다. 복사가 끝나면 **Completed at** 시간이 표시됩니다.
 
 <RvCta title="동의는 한 번 해결하고, 그다음은 자동화" subtitle="RcloneView는 테넌트 ID, 클라이언트 ID, 시크릿을 양식 필드 네 개로 바꾸고, 같은 창에서 OneDrive 백업 작업을 실행합니다." bullets={["client_id, auth_url, token_url 고급 필드", "복사할 때마다 Dry run 미리 보기", "작업 예약(PLUS)으로 매일 밤 실행"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

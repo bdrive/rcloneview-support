@@ -106,7 +106,7 @@ sudo dpkg -i rclone_view-*-linux-x86_64.deb
 
 4. 点击 **Run**，按预览内容原样启动作业。
 
-现在你会在 **Transferring** 选项卡中看到作业进度，完成后显示 **Completed at** 时间。要保留该作业，请使用 **Save to Jobs**，之后在 **Job Manager** 中运行（[Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)）。
+现在你会在 **Transfer** 选项卡中看到作业进度，完成后显示 **Completed at** 时间。要保留该作业，请使用 **Save to Jobs**，之后在 **Job Manager** 中运行（[Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)）。
 
 <RvCta title="挂载并同步你在 Linux 上的云" subtitle="RcloneView 将 Google Drive 和 OneDrive 挂载到文件管理器中，并在 FREE 许可证下运行二者之间经过预览的单向同步作业。" bullets={["原生 .deb、.rpm 和 AppImage 构建", "每次同步前的 Dry run 预览", "使用作业计划（PLUS）每晚运行"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

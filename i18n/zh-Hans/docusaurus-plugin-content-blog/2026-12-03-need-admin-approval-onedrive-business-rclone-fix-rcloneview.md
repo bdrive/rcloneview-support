@@ -121,7 +121,7 @@ token_url     = https://login.microsoftonline.com/<TENANT_ID>/oauth2/v2.0/token
 
 1. 在 Explorer 窗格中打开 OneDrive 远程并浏览几个文件夹。面包屑路径栏会显示该驱动器的可用空间。
 2. 做一个小测试：在 **Home** 选项卡点击 **Copy**，选择一个本地文件夹作为源、OneDrive 上的一个测试文件夹作为目标，然后点击 **Dry run**。预览会列出将要传输的内容。点击 **Run** 进行真正的复制。
-3. 查看窗口底部的 **Transferring** 选项卡。复制完成后会显示 **Completed at** 时间。
+3. 查看窗口底部的 **Transfer** 选项卡。复制完成后会显示 **Completed at** 时间。
 
 <RvCta title="一次解决同意问题，然后实现自动化" subtitle="RcloneView 把租户 ID、客户端 ID 和密钥变成四个表单字段，并在同一窗口中运行你的 OneDrive 备份作业。" bullets={["client_id、auth_url、token_url 高级字段", "每次复制前的 Dry run 预览", "使用作业计划（PLUS）每晚运行"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 

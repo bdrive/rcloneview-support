@@ -106,7 +106,7 @@ Der Screenshot entstand unter Windows mit einem MEGA-Alias als Ziel; auf Ihrem R
 
 4. Klicken Sie auf **Run**, um genau den geprüften Job zu starten.
 
-Der Fortschritt erscheint nun im Tab **Transferring**, mit einer Zeit unter **Completed at**, wenn er fertig ist. Um den Job zu behalten, nutzen Sie **Save to Jobs** und führen ihn später aus dem **Job Manager** aus ([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)).
+Der Fortschritt erscheint nun im Tab **Transfer**, mit einer Zeit unter **Completed at**, wenn er fertig ist. Um den Job zu behalten, nutzen Sie **Save to Jobs** und führen ihn später aus dem **Job Manager** aus ([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)).
 
 <RvCta title="Ihre Linux-Clouds einbinden und synchronisieren" subtitle="RcloneView bindet Google Drive und OneDrive in Ihren Dateimanager ein und führt geprüfte Einweg-Sync-Jobs zwischen ihnen mit der FREE-Lizenz aus." bullets={["Native .deb-, .rpm- und AppImage-Builds", "Dry-run-Vorschau vor jeder Synchronisation", "Nächtliche Läufe mit Jobplanung (PLUS)"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 
