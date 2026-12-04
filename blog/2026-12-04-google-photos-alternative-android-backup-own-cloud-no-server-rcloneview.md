@@ -52,7 +52,7 @@ Your phone keeps nagging that Google storage is full, and the usual escape route
 - A PLUS license: Media Backup (PLUS) needs one, and RcloneView Mobile has no in-app trial.
 - Wi-Fi and a charged phone for the first run, which uploads everything already on the phone.
 
-What this does not do: it backs up the photos and videos stored on your phone. Photos that live only in Google Photos are not touched; Google Takeout is the way to export those ([Takeout + RcloneView guide](https://rcloneview.com/support/blog/backup-google-photos-external-drive-nas-rcloneview)).
+What this does not do: it backs up the photos and videos stored on your phone. Photos that live only in Google Photos are not touched, and third-party apps can't pull them out through Google's API: since March 31, 2025 the Google Photos Library API only manages media the connecting app uploaded itself (as of December 2026, [Google's announcement](https://developers.google.com/photos/support/updates)). Google Takeout is the way to export those ([Takeout + RcloneView guide](https://rcloneview.com/support/blog/backup-google-photos-external-drive-nas-rcloneview)). This guide does not connect a Google Photos remote.
 
 ## Set it up
 
@@ -87,7 +87,7 @@ You should now see the selected cloud highlighted and the full destination path 
 
 <img src="/support/images/en/captures/ios/media-backup-destination-ios-dark-01.png" alt="RcloneView Mobile Media Backup: Where do we back up? with Home NAS WebDAV selected, SFTP Server, S3 Archive and Encrypted NAS listed, and media-backup as the backup folder with a path preview" class="img-phone img-center" />
 
-One phone backs up to one destination. If you want a second copy, back up to one cloud here and copy onward from there, for example with a job in RcloneView Desktop.
+One phone backs up to one destination. If you want a second copy, back up to one cloud here and copy onward from there, for example with a cloud-to-cloud Sync job (PLUS) on the app's **Sync** tab.
 
 ### Step 5 — Pick a folder layout
 
@@ -141,7 +141,7 @@ You can also open the cloud from the **Home** tab and browse the `Year/Month` fo
 
 ## Go further: free up phone space
 
-Once the backup is verified, **Free up space** removes from the phone only the items that match their cloud copy ("Only items that match their cloud copy are removed"). Tap **Start check**, review the list, then tap "Remove {count} ({size})". Each item is re-checked against the cloud first, and on Android removed photos sit in the system trash and the app's **Trash** for 30 days. The cloud copies are never touched. It is not available when Google Photos is the destination.
+Once the backup is verified, **Free up space** removes from the phone only the items that match their cloud copy ("Only items that match their cloud copy are removed"). Tap **Start check**, review the list, then tap `Remove {count} ({size})`. Each item is re-checked against the cloud first, and on Android removed photos sit in the system trash and the app's **Trash** for 30 days. The cloud copies are never touched. It is not available when Google Photos is the destination.
 
 ## When it fails
 
@@ -155,7 +155,7 @@ Once the backup is verified, **Free up space** removes from the phone only the i
 
 ## FAQ
 
-**Do I need a server?** No. Immich needs a server; RcloneView Mobile talks directly to the cloud or NAS, with no middleman server and no account.
+**Do I need a server?** No. Immich needs a server; RcloneView Mobile talks directly to your cloud or NAS — it works with 68 clouds — with no middleman server and no account.
 
 **Will it move what is already in Google Photos?** No. It backs up the media on the phone, new and existing. For photos that exist only in Google Photos, use Google Takeout.
 
@@ -168,7 +168,7 @@ Once the backup is verified, **Free up space** removes from the phone only the i
 - Check backup integrity: PLUS (part of Media Backup).
 - Free up space: PLUS (Android 11+ on Android).
 
-iPhone: buy PLUS as an in-app purchase. Android: activate with a license key, or QR import from RcloneView Desktop; one license covers both apps. See [pricing](https://rcloneview.com/src/pricing.html).
+iPhone: buy PLUS as an in-app purchase. Android: activate with a license key, or QR import from RcloneView Desktop. See [pricing](https://rcloneview.com/src/pricing.html).
 
 ## Next step
 

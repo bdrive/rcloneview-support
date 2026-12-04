@@ -43,7 +43,7 @@ You have run rclone from the command line for years: a Google Drive remote with 
 
 ## What's new
 
-RcloneView 1.7 or later, on Windows, macOS and Linux, adds a menu to **Remote Manager** with the tooltip "Back up or restore remotes". It reads any rclone config file, compares it with the remotes you already have, and lets you decide per remote what happens. It also writes your remotes out to a file, optionally without passwords and tokens. Because RcloneView uses the same `rclone.conf` format as the rclone CLI, a file from a CLI-only machine imports just as well as one exported from RcloneView.
+RcloneView 1.7 or later, on Windows, macOS and Linux, adds Remote Import & Export (PLUS — included in the 14-day free trial, and it has its own 7-day trial on FREE): a menu in **Remote Manager** with the tooltip "Back up or restore remotes". It reads any rclone config file, compares it with the remotes you already have, and lets you decide per remote what happens. It also writes your remotes out to a file, optionally without passwords and tokens. Because RcloneView uses the same `rclone.conf` format as the rclone CLI, a file from a CLI-only machine imports just as well as one exported from RcloneView.
 
 ## Before you start
 
@@ -60,7 +60,7 @@ Pick the path that matches the old machine.
 **Path A — the old machine runs RcloneView 1.7 or later**
 
 1. Open the **Remote** tab and click **Remote Manager**.
-2. Click the menu button with the tooltip "Back up or restore remotes" and choose **Export remotes to a file…**. Export and import are Remote Import & Export (PLUS — included in the 14-day free trial, and it has its own 7-day trial on FREE).
+2. Click the menu button with the tooltip "Back up or restore remotes" and choose **Export remotes to a file…**.
 3. Decide on **Leave out passwords and tokens**. Turned on, the dialog labels the file "Safe to share", but every OAuth remote will need a new sign-in on the new PC. Turned off, the file carries working tokens, so treat it like a password and delete it once the move is done.
 4. Save the file somewhere the new PC can read.
 
@@ -124,7 +124,7 @@ Remotes are only half of a setup. Saved jobs are stored separately, so move them
 | Symptom | Cause | Fix |
 |---|---|---|
 | Import refuses the file | The config is encrypted with a config password | Remove the password on the old machine, copy again. See [Fix rclone config password errors](https://rcloneview.com/support/blog/fix-rclone-config-password-errors-rcloneview) |
-| Import is missing from the menu | RcloneView is connected to an external rclone | Switch back to the Embedded Rclone under **Settings** > **Rclone Connections** |
+| Import is unavailable in the menu | RcloneView is connected to an external rclone | Switch back to the Embedded Rclone under **Settings** > **Rclone Connections** |
 | `empty token found - please run "rclone config reconnect gdrive:"` | The token was left out of the file, or never written | Click **Edit** on the remote and sign in again (Step 4) |
 | Google sign-in fails on an old remote | The remote uses an old or deleted client ID | Create a new client ID: [step-by-step guide](https://rcloneview.com/support/blog/create-google-drive-client-id-for-rclone-step-by-step-rcloneview) |
 | An imported remote replaced one you wanted | **Use imported** was chosen on a clash | **Undo a recent import**, then import again and choose **Keep both** |
@@ -133,7 +133,7 @@ Remotes are only half of a setup. Saved jobs are stored separately, so move them
 
 **Can I just copy rclone.conf into place instead?** Yes. The rclone forum answer is exactly that: install rclone, run `rclone config file`, and put the old file at that path ([thread](https://forum.rclone.org/t/how-to-move-rclone-to-a-new-pc-the-remote-drive-isnt-changing/34244)). The import adds what a raw copy lacks: a diff against existing remotes, per-remote choices and an undo.
 
-**Will a copied token keep working?** A user on the rclone forum [reported](https://forum.rclone.org/t/move-rclone-config-to-another-machine/33472) that a copied Google Drive remote stopped working until it was reconnected. If a remote fails after the move, sign in again from **Edit**.
+**Will a copied token keep working?** Not always. A user on the rclone forum [reported](https://forum.rclone.org/t/move-rclone-config-to-another-machine/33472) that a copied Google Drive remote did not work on the new machine, and the suggested fix was `rclone config reconnect`. If a remote fails after the move, sign in again from **Edit**.
 
 ## What's free and what needs PLUS
 
@@ -149,7 +149,7 @@ PLUS features are included in the 14-day free trial. See [pricing](https://rclon
 
 With the remotes in place, back up the new setup itself: [Backup, Restore, and Migrate RcloneView Configuration](https://rcloneview.com/support/blog/config-backup-restore-migrate-rcloneview) covers keeping a copy for the next move.
 
-Your phone can use the same remotes: **Send to Mobile** in the **Remote** tab passes them to RcloneView Mobile with one QR. The free app lets you browse & transfer across 68 clouds; PLUS adds streaming, sync, photo backup & free up space. Get it on [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) or the [App Store](https://apps.apple.com/app/id6773249753), and see [what RcloneView Mobile does](https://rcloneview.com/support/blog/rcloneview-mobile-back-up-stream-sync-phone-own-cloud).
+Your phone can use the same remotes: **Send to Mobile** in the **Remote** tab passes them to RcloneView Mobile by QR code, where the free app lets you browse & transfer across 68 clouds and PLUS adds streaming, sync, photo backup & free up space. Get it on [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) or the [App Store](https://apps.apple.com/app/id6773249753), and see [what RcloneView Mobile does](https://rcloneview.com/support/blog/rcloneview-mobile-back-up-stream-sync-phone-own-cloud).
 
 **[Download RcloneView](https://rcloneview.com/src/download.html?utm_content=end)** — free on Windows, macOS and Linux.
 
@@ -163,6 +163,5 @@ Your phone can use the same remotes: **Send to Mobile** in the **Remote** tab pa
 - [Use an Encrypted Rclone Config File](https://rcloneview.com/support/tutorials/use-encrypted-rclone-config)
 - [Backup, Restore, and Migrate RcloneView Configuration — Complete Guide](https://rcloneview.com/support/blog/config-backup-restore-migrate-rcloneview)
 - [Create your own Google Drive client ID for rclone — step by step (2026)](https://rcloneview.com/support/blog/create-google-drive-client-id-for-rclone-step-by-step-rcloneview)
-- [RcloneView Mobile: back up, stream and sync your phone with your own cloud](https://rcloneview.com/support/blog/rcloneview-mobile-back-up-stream-sync-phone-own-cloud)
 
 <CloudSupportGrid />
