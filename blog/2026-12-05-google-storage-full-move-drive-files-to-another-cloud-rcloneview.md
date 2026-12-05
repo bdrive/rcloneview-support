@@ -43,7 +43,7 @@ The "Your storage is almost full" banner has started following you from Gmail to
 ## Before you start
 
 - **Know what counts.** As of December 2026, Google says each account's storage (up to 15 GB on the free tier) is shared by Gmail, Google Drive and Google Photos ([Google One Help](https://support.google.com/googleone/answer/9312312)). This post moves **Drive files**. Photos and Gmail need their own cleanup.
-- **Google Photos is not part of this.** RcloneView cannot read the existing Photos library (Google's API shows a third-party app just the items it uploaded itself). To export photos, use Google Takeout; see [How to Back Up Google Photos to an External Drive or NAS](https://rcloneview.com/support/blog/backup-google-photos-external-drive-nas-rcloneview).
+- **Google Photos is not part of this.** RcloneView cannot read the existing Photos library (Google's API shows a third-party app just the items it uploaded itself, and a Google Photos remote needs your own OAuth client ID). To export photos, use Google Takeout; see [How to Back Up Google Photos to an External Drive or NAS](https://rcloneview.com/support/blog/backup-google-photos-external-drive-nas-rcloneview).
 - **The destination account**: OneDrive or pCloud, with more free space than the folders you plan to move.
 - **RcloneView 1.7 or later** on Windows, macOS or Linux.
 - **Time**: about 15 minutes of setup. The copy itself runs between the two clouds and takes as long as your data needs.
@@ -75,7 +75,7 @@ You should now see both remotes as cards in an empty Explorer pane.
 
 <img src="/support/images/en/captures/windows/explorer-two-pane-win-dark-02.png" alt="Two Explorer panes: Google Drive root folders on the left and a second cloud remote's root folders on the right" class="img-large img-center" />
 
-The screenshot uses a different destination remote; OneDrive or pCloud look the same. The right pane's path bar shows the destination's free space ("{free} free"); check it against Step 1.
+The screenshot uses a different destination remote; OneDrive or pCloud look the same. The right pane's path bar shows the destination's free space ("`{free} free`"); check it against Step 1.
 
 You should now see Google Drive on the left and the empty `From-Google-Drive` folder on the right.
 
@@ -140,7 +140,7 @@ You should now see the freed space on Google's storage page; Google says the fig
 | Google Docs files appear under **Show different files** | rclone can't know a Google doc's size before exporting it ([rclone docs](https://rclone.org/drive/#limitations-of-google-docs)) | Open a few of the copied `.docx` / `.xlsx` files on the destination to confirm they are complete |
 | Storage is still full after deleting | The files sit in Drive's Trash, or Gmail and Photos use the rest | Empty Trash; check the breakdown on Google's storage page |
 | Files that others shared with you were not copied | They live in "Shared with me", not My Drive, and count toward the owner's storage, not yours | Nothing to free; copy them if you want your own copy |
-| The job stops partway with errors on the destination | The destination ran out of space | Compare the "{free} free" figure with Step 1; move one folder at a time |
+| The job stops partway with errors on the destination | The destination ran out of space | Compare the "`{free} free`" figure with Step 1; move one folder at a time |
 
 ## FAQ
 
