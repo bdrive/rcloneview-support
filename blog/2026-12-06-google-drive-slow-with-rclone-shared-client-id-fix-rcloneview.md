@@ -46,7 +46,7 @@ Your movie library lives in Google Drive, mounted with rclone so Plex or Jellyfi
 
 - RcloneView 1.7 or later on Windows, macOS or Linux, with your Google Drive remote already added.
 - A Google account for the Google Cloud console. It does not need to own the Drive.
-- Stop the Plex or Jellyfin scan while you work: the remote has to sign in again, and the mount stops while you change it.
+- Stop the Plex or Jellyfin scan while you work: the remote has to sign in to Google again, and you remount the library in Step 5.
 - Windows mounts need WinFsp; Linux mounts need FUSE (fuse3 recommended).
 
 ## Step 1 — Find out which 403 you have
@@ -65,6 +65,8 @@ To check the remote:
 
 You should now know which case you are in. Notice present and problems during scans: continue with Step 2. No notice and errors only while uploading: skip to "When it fails".
 
+The same notice appears in the **Add Google Drive** dialog when you create a Google Drive remote without a client ID:
+
 <img src="/support/images/en/captures/windows/new-remote-gdrive-client-id-win-dark-02.png" alt="RcloneView Add Google Drive dialog on Windows showing the notice that the remote uses rclone's shared client ID, the How to create your own client ID link, and the remote name Team Drive" class="img-large img-center" />
 
 Why this matters now: rclone's [documentation](https://rclone.org/drive/#making-your-own-client-id) says the shared client ID is being retired, and on 26 November 2026 rclone's author [reported on the rclone forum](https://forum.rclone.org/t/google-drive-and-google-photos-users-action-required/54005/28) that Google will instead rate-limit it heavily from 1 April 2027. A media server that scans thousands of folders will feel that first.
@@ -81,7 +83,7 @@ The full walkthrough with screenshots is our guide [Use Your Own Google Drive Cl
 
 You should now have both values saved somewhere private.
 
-A media server runs unattended, so note the publishing status. rclone's docs say that an app left in **Testing** has its sign-in grants expire after a week. For a server that should keep reading for months, publish the app, or plan to sign in again weekly.
+A media server runs unattended, so note the publishing status. [rclone's docs](https://rclone.org/drive/#making-your-own-client-id) say (as of December 2026) that an app left in **Testing** has its sign-in grants expire after a week. For a server that should keep reading for months, publish the app, or plan to sign in again weekly.
 
 ## Step 3 — Paste the client ID into the remote
 

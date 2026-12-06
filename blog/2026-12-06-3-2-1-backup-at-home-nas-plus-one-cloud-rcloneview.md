@@ -53,7 +53,7 @@ The 3-2-1 rule, as Backblaze [describes it](https://www.backblaze.com/blog/the-3
 
 1. If you have a Synology NAS on the same network, RcloneView lists it automatically (**Auto-detect Synology NAS** in General settings). Pick it and choose a connection method: **WebDAV**, **SMB**, **FTP** or **SFTP**.
 2. Otherwise click **+ New Remote** on the **Remote** tab and choose SMB, SFTP or WebDAV yourself.
-3. Enter the host (for example `192.168.1.100`) and port, plus your NAS **Username** and **Password**. Change the **Remote Name** to something clear, such as `HomeNAS`.
+3. Enter the host (for example `192.168.1.100`) and port (for WebDAV, the full URL), plus your NAS **Username** and **Password**. Change the **Remote Name** to something clear, such as `HomeNAS`.
 4. Click **Add Remote**.
 
 You should now see your NAS shares when you open the remote in an Explorer pane. Our tutorial [Synology NAS Integration with RcloneView](https://rcloneview.com/support/tutorials/synology-nas-cloud-transfer) covers each connection method.
@@ -82,12 +82,12 @@ You should now see the empty folder in the pane. On macOS, if the drive does not
 
 Use **Copy**, not **Sync**. A one-way sync makes each destination match the NAS, so a file deleted or encrypted on the NAS is deleted or overwritten in the backup on the next run. Copy only adds and updates; it never removes files from the destination.
 
-1. On the **Home** tab, click **Copy** (or open **Job Manager** and click **Add Job**). The job dialog opens at **Configure Storage**.
+1. On the **Home** tab, click **Copy**. The job dialog opens at **Configure Storage**.
 2. Select the source: `HomeNAS` and the share to protect, for example `/photo`.
 3. Select the first destination: `B2Offsite` and a folder in your bucket, for example `home-nas/photo`.
 4. Click **Add Destination** and select the USB folder from Step 3.
 5. Enter a **Job Name** using letters, numbers, `-` or `_` only, for example `nas-photo-321`.
-6. Click **Next** through **Advanced Settings** and **Filtering Settings**; the defaults are fine for a first run. Save the job.
+6. Click **Next** through **Advanced Settings** and **Filtering Settings**; the defaults are fine for a first run. Click **Save to Jobs**.
 
 You should now see `nas-photo-321` in Job Manager. One source to several destinations (1:N) is Free, and every destination gets the same content.
 
@@ -118,7 +118,7 @@ If the status is **Errored**, the details show which files failed. Rerun the job
 A backup you have to remember to run gets skipped. Job Scheduling (PLUS — included in the 14-day free trial) runs the job for you:
 
 1. In Job Manager, edit `nas-photo-321` and go to the **Scheduling** step.
-2. Choose **Simple** and **Every day**, and set a time when the computer is on but idle.
+2. Choose **Simple** and **Every day**, or choose **Advanced** to set an exact time with the crontab fields (for example Minute `0` and Hour `2` for 2:00 every night, when the computer is on but idle).
 3. Click **Simulate** to see the next run times, then save.
 
 Scheduled jobs run from RcloneView's main window, so keep the app running (it can sit in the system tray) and stop the computer from sleeping at that hour.
@@ -132,7 +132,7 @@ To hear when a run fails, email notifications through your own SMTP server are F
 | Symptom | Cause | Fix |
 |---|---|---|
 | **Sign-in failed** on the NAS remote | Wrong NAS password; RcloneView stops retrying so the NAS does not block your IP | Click **Edit Remote**, correct the password, then **Retry** |
-| The NAS is not in the detected list | Auto-detection uses broadcast, which VLANs often block | Add the remote by IP with **+ New Remote**. See [Fix Synology NAS detection errors](https://rcloneview.com/support/blog/fix-synology-nas-detection-connection-errors-rcloneview) |
+| The NAS is not in the detected list | The NAS is on a VLAN or another network segment, where auto-detection may not find it | Add the remote by IP with **+ New Remote**. See [Fix Synology NAS detection errors](https://rcloneview.com/support/blog/fix-synology-nas-detection-connection-errors-rcloneview) |
 | USB drive missing on macOS | macOS file permissions, or the volume is not listed | Browse `/Volumes` and create an Alias remote |
 | B2 run ends **Errored** | Key without access to the bucket, or a bucket cap | Check the key's bucket access. See [Fix Backblaze B2 upload errors](https://rcloneview.com/support/blog/fix-backblaze-b2-upload-errors-rcloneview) |
 | The nightly run never happened | Computer asleep, or the app was closed | See [Fix scheduled sync not running](https://rcloneview.com/support/blog/fix-scheduled-sync-not-running-rcloneview) |
