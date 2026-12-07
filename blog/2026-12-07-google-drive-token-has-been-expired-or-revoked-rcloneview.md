@@ -66,7 +66,7 @@ The six-month and 100-token rules come from the same [Google page](https://devel
 ### Step 1 — Check which client ID the remote uses
 
 1. On the **Remote** tab, click **Remote Manager**.
-2. Click **Edit** on the Google Drive remote's card (or click the gear icon at the top right of an Explorer pane that shows the remote). See [Edit Remote Settings](https://rcloneview.com/support/howto/rcloneview-basic/remote-manager#edit-remote-settings).
+2. Click **Edit** on the Google Drive remote's card (or click the **gear icon** of the Explorer pane that shows the remote). See [Edit Remote Settings](https://rcloneview.com/support/howto/rcloneview-basic/remote-manager#edit-remote-settings).
 3. Click **Show advanced options** and look at **client_id**.
 
 You should now see one of two things. A notice that rclone's shared client ID can be slow or return 403, with the link **How to create your own client ID**, means `client_id` is empty. In that case the 7-day Testing rule is not your cause: work through the other rows of the table, then go to Step 5. If `client_id` holds a value ending in `.apps.googleusercontent.com`, continue with Step 2.
@@ -93,7 +93,7 @@ You should now see **Publishing status** In production. For personal use under 1
 
 ### Step 4 — Path B: stay in Testing and sign in weekly
 
-If you can't fill in the Branding page, leave the app in **Testing** and repeat Step 5 about once a week. A user on the rclone forum reported that Testing with their account as a test user worked when publishing did not ([forum thread](https://forum.rclone.org/t/token-creation-replacement-failing-google-drive/54279)).
+If you can't fill in the Branding page, leave the app in **Testing** and repeat Step 5 about once a week. On the rclone forum, when the Branding checks blocked publishing, a user advised staying in Testing with your own account under **Test users** ([forum thread](https://forum.rclone.org/t/token-creation-replacement-failing-google-drive/54279)).
 
 You should now know your schedule: Path A once, or Path B every week.
 

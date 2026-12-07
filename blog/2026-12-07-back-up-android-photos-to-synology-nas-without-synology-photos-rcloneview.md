@@ -57,7 +57,7 @@ RcloneView Mobile reaches the NAS through rclone's protocol backends, part of it
 
 | Protocol | Turn on in DSM | What the app form asks for |
 |---|---|---|
-| SMB | The Windows/macOS file service. If your computers already open the NAS shares, it is on | `host`, `user`, `pass`; the share name is the first folder of the path ([rclone SMB](https://rclone.org/smb/)) |
+| SMB | The SMB service ([Synology: Windows/macOS file service](https://kb.synology.com/en-global/DSM/help/DSM/AdminCenter/file_winmacnfs_winmac)). If your computers already open the NAS shares, it is on | `host`, `user`, `pass`; the share name is the first folder of the path ([rclone SMB](https://rclone.org/smb/)) |
 | SFTP | The SFTP service ([Synology: SFTP](https://kb.synology.com/en-global/DSM/help/DSM/AdminCenter/file_ftp_sftp)) | `host`, `user`, `pass`, and `port` if you changed it ([rclone SFTP](https://rclone.org/sftp/)) |
 | WebDAV | The WebDAV Server package ([Synology: WebDAV Server](https://kb.synology.com/en-global/DSM/help/WebDAVServer/webdav_server)) | **Url**, **User**, **Pass** ([rclone WebDAV](https://rclone.org/webdav/)) |
 
@@ -105,7 +105,7 @@ You should now see the NAS selected and the full destination path in the preview
 
 <img src="/support/images/en/captures/ios/media-backup-destination-ios-dark-01.png" alt="RcloneView Mobile Where do we back up? screen with the Home NAS WebDAV remote selected, SFTP Server, S3 Archive and Encrypted NAS also listed, media-backup as the backup folder and a path preview" class="img-phone img-center" />
 
-A phone has one backup destination. Choose the NAS here, and copy onward from the NAS when you want a second copy (see Go further).
+The screenshot uses a demo remote named Home NAS WebDAV; your list shows `My NAS`. A phone has one backup destination. Choose the NAS here, and copy onward from the NAS when you want a second copy (see Go further).
 
 ### Step 5 — Choose the folder layout
 
@@ -135,7 +135,7 @@ On Android, Media Backup runs as a foreground service after you leave the app. T
 2. On the **Media Backup** tab, tap **Run check now** under "Check backup integrity". The app compares the phone's media with the NAS copy.
 3. Turn on **Monthly auto check** so the comparison repeats on its own.
 
-You should now see "All items verified ({count})". "Missing files detected" means some items never arrived; the check uploads them again.
+You should now see `All items verified ({count})`. "Missing files detected" means some items never arrived; the check uploads them again.
 
 **Get RcloneView Mobile** ("RcloneView: Photo Backup"): [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753)
 
@@ -179,7 +179,7 @@ iPhone: buy PLUS as an in-app purchase. Android: activate with a license key, or
 
 ## Next step
 
-With the photos on the NAS, give them a copy outside the house: [3-2-1 backup at home: a NAS plus one cloud](https://rcloneview.com/support/blog/3-2-1-backup-at-home-nas-plus-one-cloud-rcloneview) sets that up from your computer. If you use RcloneView Desktop, import all its remotes, the NAS included, with one QR; one PLUS license covers both apps.
+With the photos on the NAS, give them a copy outside the house: [3-2-1 backup at home: a NAS plus one cloud](https://rcloneview.com/support/blog/3-2-1-backup-at-home-nas-plus-one-cloud-rcloneview) sets that up from your computer.
 
 **Get RcloneView Mobile** ("RcloneView: Photo Backup"): [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753)
 
