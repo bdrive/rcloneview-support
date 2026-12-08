@@ -135,7 +135,7 @@ Before you delete a finished project's raw clips from the editing drive, prove t
 | Symptom | Cause | Fix |
 |---|---|---|
 | No scheduled run in the history | Computer asleep or RcloneView closed at that time | Keep the app running in the tray and stop sleep at that hour. See [Fix scheduled sync not running](https://rcloneview.com/support/blog/fix-scheduled-sync-not-running-rcloneview) |
-| B2 run ends **Errored** | Key without access to the bucket, or a bucket cap | Check the key's bucket access. See [Fix Backblaze B2 upload errors](https://rcloneview.com/support/blog/fix-backblaze-b2-upload-errors-rcloneview) |
+| B2 run ends **Errored** | The application key has no access to that bucket | Check the key's bucket access. See [Fix Backblaze B2 upload errors](https://rcloneview.com/support/blog/fix-backblaze-b2-upload-errors-rcloneview) |
 | Wasabi remote won't open the bucket | Endpoint does not match the bucket's region | Edit the remote and use the service URL for that region from Wasabi's list |
 | The workstation slows down during a run | Many large chunks in memory at once | Lower **Upload concurrency (backend)** or **Number of file transfers** for this job |
 | No email arrives | Wrong SMTP host, port, username or password, or the size threshold skipped a small run | Re-check the SMTP fields and **Only send email for jobs larger than** |

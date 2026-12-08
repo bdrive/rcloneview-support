@@ -45,7 +45,7 @@ You run a small office, the Dropbox renewal is coming up, and the team already w
 - **RcloneView 1.7 or later** on one Windows, macOS or Linux computer. Files travel Dropbox → this computer → the new cloud, so keep it awake and online during the copy.
 - **The Dropbox login** of the account that owns the files, and the login for the destination (Google Drive or OneDrive).
 - **A target folder** in the new cloud, for example `Dropbox-Archive` at the top of Google Drive. Keeping the copy in its own folder makes the check in Step 5 clean.
-- **Time.** The first copy of a large account can take hours or days. Start it at least a week before the renewal date so you have room to re-run and check.
+- **Time.** Start at least a week before the renewal date: a large account can take hours or days, and you need room to re-run and check.
 
 ## Step 1 — Connect Dropbox and the new cloud
 
@@ -78,7 +78,7 @@ You should now see `dropbox-exit` in **Job Manager**. The [Create Sync jobs guid
 2. Read the preview: the list of files that would be copied. A Copy job lists nothing to delete. Click **See details** if you want the full file list.
 3. If it looks right, click **Run** in the preview. It runs exactly the job you previewed.
 
-You should now see the job in the **Transfer** tab at the bottom, with progress, file count and size. If you are copying to Google Drive and the job stops with **Google Drive daily upload limit reached**, that is Google's daily upload cap (about 750 GB). Run the job again the next day: files already copied are skipped.
+You should now see the job in the **Transfer** tab, with progress, file count and size. If you are copying to Google Drive and the job stops with **Google Drive daily upload limit reached**, that is Google's daily upload cap (about 750 GB). Run the job again the next day: files already copied are skipped.
 
 ## Step 4 — Read the result in Job History
 
@@ -86,7 +86,7 @@ You should now see the job in the **Transfer** tab at the bottom, with progress,
 2. Check the latest run: **Status** should be **Completed**, with **Files** and **Total Size** filled in.
 3. Open the run's details. **Changed Items** lists each file with its action. Look for any row marked **Failed**.
 
-A **Completed** status tells you the job finished. It does not yet prove that every folder you care about is in the archive. That is what the next step is for.
+A **Completed** status means the job finished, not that every folder you care about is in the archive. The next step checks that.
 
 ## Step 5 — Compare Dropbox with the archive
 
@@ -106,7 +106,7 @@ Read it like this:
 
 The comparison checks names and sizes. Dropbox and Google Drive (or OneDrive) store different hash types, according to rclone's [overview table](https://rclone.org/overview/) (as of December 2026), so a hash comparison between them has nothing to match.
 
-You should now see a summary with numbers for each group. In the example above, 10 files are still missing on the right.
+In the example above, 10 files are still missing on the right.
 
 ## Step 6 — Close the gaps and compare again
 
