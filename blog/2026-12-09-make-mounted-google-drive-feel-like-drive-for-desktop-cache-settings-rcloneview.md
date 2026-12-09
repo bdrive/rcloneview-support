@@ -88,7 +88,7 @@ The settings are grouped as **Basic / Cache / Playback / Folder listing / Writin
 
 You should now see your values in black in those four fields, and rclone's grey defaults everywhere else.
 
-Why a long folder listing time is safe on Google Drive: changes made through the mount show up at once, and for remotes that support polling, rclone picks up changes made elsewhere within its poll interval, `--poll-interval`, default `1m` ([rclone mount docs](https://rclone.org/commands/rclone_mount/), as of December 2026). On the rclone forum, volunteers note that Google Drive is one of the remotes that support polling, and one [suggested a far longer listing time](https://forum.rclone.org/t/guidance-req-mount-flags-for-gdrive-remotes-to-emulate-windows-gdrive-client-behavior/54109) than 24 hours for Drive mounts. If you keep the size small, files simply drop out of the cache sooner. Nothing is lost from Drive.
+Why a long folder listing time is safe on Google Drive: changes made through the mount show up at once, and for remotes that support polling, rclone picks up changes made elsewhere within its poll interval, `--poll-interval`, default `1m` ([rclone mount docs](https://rclone.org/commands/rclone_mount/), as of December 2026). On the rclone forum, a volunteer notes that Google Drive is a polling remote and [suggests a far longer listing time](https://forum.rclone.org/t/guidance-req-mount-flags-for-gdrive-remotes-to-emulate-windows-gdrive-client-behavior/54109) than 24 hours for Drive mounts. If you keep the size small, files simply drop out of the cache sooner. Nothing is lost from Drive.
 
 ## Step 4 — Save and mount
 

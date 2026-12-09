@@ -62,7 +62,7 @@ The "storage full" banner keeps showing up, and the photos of your kids are the 
    - **iPhone:** buy it in the app ("Plus Yearly" or "Plus Lifetime"). The purchase also sends a license key to your email, which RcloneView Desktop accepts too.
    - **Android:** use **Register license** with your email and 16-character key, or import the QR from RcloneView Desktop.
 
-You should now see your license in **Settings**, for example "Lifetime License" or "Subscription · until {date}", instead of "Using RcloneView for free".
+You should now see your license in **Settings**, for example "Lifetime License" or "Subscription · until \{date\}", instead of "Using RcloneView for free".
 
 ### Step 2 — Add OneDrive, Dropbox or pCloud
 
@@ -93,13 +93,13 @@ You should now see the next screen ask "Where do we back up?".
 
 The screenshot shows demo servers; your cloud appears in the same list.
 
-You should now see your cloud selected and its path under it. Each phone has one backup destination.
+Each phone has one backup destination.
 
 ### Step 5 — Pick a folder layout
 
 1. Under "Folder layout", keep **Year / Month folders**, the default.
 
-You should now see the layout in the setup summary. Year and month folders keep "Christmas 2026" easy to find years from now.
+Year and month folders keep "Christmas 2026" easy to find years from now.
 
 ### Step 6 — Set the rules and start
 
@@ -119,12 +119,12 @@ Do this only after the integrity check under "Check that it worked" says every i
 1. Open the Google Photos app and tap your profile picture.
 2. Tap **Photos settings** › **Backup**, and turn **Backup** off ([Google Photos Help](https://support.google.com/photos/answer/6193313), steps for Android, as of December 2026).
 
-You should now see "Backup is off" in Google Photos, and new pictures only go to your other cloud.
+You should now see the **Backup** switch off in Google Photos; new pictures go only to your other cloud.
 
 ## Check that it worked
 
 1. On the **Media Backup** tab, tap **Run check now** under "Check backup integrity". It compares the media on your phone with the copies in the cloud.
-2. Wait for "All items verified ({count})". If it says "Missing files detected", the app re-uploads what's missing; run the check again afterwards.
+2. Wait for "All items verified (\{count\})". If it says "Missing files detected", the app re-uploads what's missing; run the check again afterwards.
 3. Turn on **Monthly auto check**.
 4. Open the cloud on the **Home** tab, or on your computer, and look inside a `Year/Month` folder.
 
