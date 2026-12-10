@@ -43,7 +43,7 @@ You use RaiDrive so Google Drive shows up as a drive letter in File Explorer, an
 
 ## At a glance
 
-Competitor facts are from RaiDrive's pricing page, as of June 2026. The free-tier and Amazon S3 rows still read the same on that page in December 2026.
+Competitor facts are from RaiDrive's pricing page, as of June 2026. Tiers and prices change, so check the [RaiDrive pricing](https://www.raidrive.com/pricing) page before you decide.
 
 | | RaiDrive (as of June 2026) | RcloneView |
 |---|---|---|

@@ -157,7 +157,7 @@ Set the job to run every night and let it work through the archive; [Job schedul
 
 **[Download RcloneView](https://rcloneview.com/src/download.html?utm_content=end)** — free on Windows, macOS and Linux.
 
-Shooting on your phone as well? RcloneView Mobile browses and transfers across 68 clouds for free, and adds streaming, sync, photo backup and free up space with PLUS: [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753). Read [how RcloneView Mobile backs up your phone to your own cloud](https://rcloneview.com/support/blog/rcloneview-mobile-back-up-stream-sync-phone-own-cloud).
+If you also shoot on your phone, RcloneView Mobile browses and transfers across 68 clouds for free, and adds streaming, sync, photo backup and free up space with PLUS: [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753). Read [how RcloneView Mobile backs up your phone to your own cloud](https://rcloneview.com/support/blog/rcloneview-mobile-back-up-stream-sync-phone-own-cloud).
 
 **Sources:** [Google Workspace Admin Help: Storage and upload limits](https://support.google.com/a/answer/172541) · [rclone: Google Drive](https://rclone.org/drive/) · [rclone forum: Error 403 User rate limit exceeded](https://forum.rclone.org/t/error-googleapi-error-403-user-rate-limit-exceeded-userratelimitexceeded/41956)
 
