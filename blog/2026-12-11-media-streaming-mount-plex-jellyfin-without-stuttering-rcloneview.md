@@ -44,13 +44,13 @@ You keep the film and TV library in Google Drive, a Backblaze B2 bucket or a box
 
 ## What's new
 
-Since RcloneView 1.7 (Windows 1.7.7, macOS 1.7.4, Linux 1.7.2 and later), the new and edit mount window opens with two cards. **Standard** is "For opening and saving files, such as documents and photos". **Media streaming** fills in cache and read-ahead values "so Plex, Jellyfin and video players can read videos without stuttering". It also mounts read-only and sizes the maximum cache from the free space on your disk. Mount Manager marks these mounts with a "Media streaming" tag. Both cards are free on Windows, macOS and Linux.
+In RcloneView 1.7 or later on Windows, macOS and Linux, the new and edit mount window opens with two cards. **Standard** is "For opening and saving files, such as documents and photos". **Media streaming** fills in cache and read-ahead values "so Plex, Jellyfin and video players can read videos without stuttering". It also mounts read-only and sizes the maximum cache from the free space on your disk. Mount Manager marks these mounts with a "Media streaming" tag. Both cards are free on Windows, macOS and Linux.
 
-What the preset changes is the read path. rclone reads `--buffer-size` plus `--vfs-read-ahead` bytes ahead of the player, the first in memory and the second on disk ([rclone mount documentation](https://rclone.org/commands/rclone_mount/), as of December 2026). The Media streaming card sets those values for you. For what each cache mode does, read [Optimize Plex Performance with RcloneView's VFS Cache](https://rcloneview.com/support/blog/plex-vfs-cache-rcloneview); this post covers only the setup.
+What the preset changes is the read path. rclone reads `--buffer-size` plus `--vfs-read-ahead` bytes ahead of the player, the first in memory and the second on disk ([rclone mount documentation](https://rclone.org/commands/rclone_mount/), as of December 2026). The Media streaming card fills in the cache and read-ahead values for you. For what each cache mode does, read [Optimize Plex Performance with RcloneView's VFS Cache](https://rcloneview.com/support/blog/plex-vfs-cache-rcloneview); this post covers only the setup.
 
 ## Before you start
 
-- RcloneView 1.7 or later, installed on the same computer that runs Plex Media Server or Jellyfin. The mount is a local folder or drive letter, so the media server must sit next to it.
+- RcloneView 1.7 or later, installed on the same computer that runs Plex Media Server or Jellyfin. The mount is a local folder or drive letter, so the media server must sit next to it. RcloneView is a desktop app and needs a display; on a headless server, use the rclone command line there instead.
 - The remote that holds your library, already added: Google Drive (sign-in in the browser), Backblaze B2 (Application Key ID and Application Key, see the [Backblaze B2 guide](https://rcloneview.com/support/howto/remote-storage-connection-settings/backblaze)) or SFTP (host and SSH login, see the [SFTP guide](https://rcloneview.com/support/howto/remote-storage-connection-settings/sftp)).
 - Free disk space for the cache. The preset sizes the cache from it, so a nearly full system disk leaves little room.
 - About five minutes.
@@ -70,14 +70,14 @@ You should now see the mount window with the remote path filled in. You can also
 
 You should now see **Media streaming** selected and **Read only** switched on.
 
-<img src="/support/images/en/captures/macos/mount-media-streaming-mac-dark-01.png" alt="RcloneView mount window on macOS with the Media streaming kind selected for Plex and Jellyfin, read-only with cache and read-ahead filled in, Google Drive /Music mounted to /Users/Shared/RcloneView/Music, and a notice about the shared client ID" class="img-large img-center" />
+<img src="/support/images/en/captures/macos/mount-media-streaming-mac-dark-01.png" alt="RcloneView mount window on macOS with the Media streaming kind selected for Plex and Jellyfin, read-only with cache and read-ahead filled in, Google Drive /Music with the mount location /Users/Shared/RcloneView/Music, and a notice about the shared client ID" class="img-large img-center" />
 
 Google Drive remotes with an empty `client_id` show the notice in the screenshot: rclone's shared client ID can be slow or return 403. A media library lists many folders, so follow [Use Your Own Google Drive Client ID](https://rcloneview.com/support/howto/remote-storage-connection-settings/google-drive-own-client-id) before you point Plex at the mount.
 
 ## Step 3 — Set the mount location
 
 1. In **Mount location**, keep **Auto** for a drive letter on Windows, or pick one from the list. On macOS and Linux, click **Browse** and pick an empty folder such as `/Users/Shared/RcloneView/Movies`.
-2. For an SFTP library that receives new files, open the **Folder listing** group and set **Refresh new files**, so new episodes show up without remounting.
+2. For an SFTP library that receives new files, set **Refresh new files** in the mount settings, so new episodes show up without remounting. On Windows it is not available when cmount runs as a separate process.
 
 You should now see the real path (and on Windows the Explorer drive name) under **Mount location**. On macOS, Media streaming always uses nfsmount, so nothing else needs to be installed.
 
@@ -113,7 +113,7 @@ If a mount drops, its status turns to **Error** with rclone's reason and the tim
 | Status **Error** in Mount Manager | The connection dropped; rclone's reason is shown | Click **Remount**; for SFTP with **Sign-in failed**, use **Edit Remote**, then **Retry** |
 | Google Drive listing is slow or returns 403 | The remote uses rclone's shared client ID | [Create your own client ID](https://rcloneview.com/support/howto/remote-storage-connection-settings/google-drive-own-client-id) and enter it in Edit Remote |
 | Plex shows an empty library after a reboot | The mount was not mounted when the server started | Mount from Mount Manager, then rescan; or turn on Auto mount (PLUS) |
-| Stutter stays on one device only | Not the mount: a user on the rclone forum [reported](https://forum.rclone.org/t/vfs-mount-stuttering-skipping-during-plex-playback/28148) the skipping came from the playback client | Test the same file on a second player before changing mount settings |
+| Stutter stays on one device only | Possibly not the mount: in one [rclone forum thread](https://forum.rclone.org/t/vfs-mount-stuttering-skipping-during-plex-playback/28148), the log showed playback from the cache and the poster then suspected the browser player | Test the same file on a second player before changing mount settings |
 
 ## FAQ
 

@@ -47,7 +47,7 @@ Your phone says storage is almost full, most of it is camera roll, and you alrea
 - A PLUS license for both features. The app has no in-app trial.
 - Time and power for the first run: it uploads the whole library, so start it on Wi-Fi with the charger plugged in.
 
-RcloneView Mobile talks to OneDrive directly. Nothing runs between the phone and Microsoft, and there is no RcloneView account to create.
+RcloneView Mobile talks to OneDrive directly, one of the 68 clouds it supports. Nothing runs between the phone and Microsoft, and there is no RcloneView account to create.
 
 ## Set it up
 
@@ -77,7 +77,7 @@ You should now see OneDrive selected and the full path in the preview.
 
 <img src="/support/images/en/captures/ios/media-backup-destination-ios-dark-01.png" alt="RcloneView Mobile Where do we back up? screen with a demo remote Home NAS WebDAV selected, other demo remotes listed, media-backup as the backup folder and the destination path preview" class="img-phone img-center" />
 
-The screenshot shows demo remotes; your list shows OneDrive. One phone backs up to one destination.
+The screenshot was taken on iPhone with demo remotes; your list shows OneDrive. One phone backs up to one destination.
 
 ### Step 4 — Pick the layout and rules, then start
 
@@ -121,7 +121,7 @@ The app checks each photo and video against its OneDrive copy again, by the clou
 
 <img src="/support/images/en/captures/ios/free-up-space-review-ios-dark-01.png" alt="RcloneView Mobile free up space review: 48 items can be removed, about 136 MB, a verification line Verified by cloud hash 0 · by size 48, a monthly grid of selected photos and the Remove 48 (136 MB) button" class="img-phone img-center" />
 
-The line "Verified by cloud hash … · by size …" says how each item was matched. The screenshot comes from a demo server that reports no hash, so all 48 items were matched by size there.
+The line "Verified by cloud hash … · by size …" says how each item was matched. The screenshot (taken on iPhone) comes from a demo server that reports no hash, so all 48 items were matched by size there.
 
 ### Step 7 — Remove and keep the safety net
 
@@ -143,7 +143,7 @@ You should now see the phone's free space go up. Removed items go to the Android
 | Symptom | Cause | Fix |
 |---|---|---|
 | "Media backup is a PLUS feature" | No PLUS license on the phone | **Register license**, or import the QR from RcloneView Desktop |
-| Work OneDrive sign-in asks for admin approval | Your organization blocks unapproved apps | See ["Need admin approval" when connecting OneDrive for Business](https://rcloneview.com/support/blog/need-admin-approval-onedrive-business-rclone-fix-rcloneview) |
+| Work OneDrive sign-in asks for admin approval | Your organization blocks unapproved apps; the app signs in with rclone's shared client ID | Ask your admin to approve it (Path A in ["Need admin approval" when connecting OneDrive for Business](https://rcloneview.com/support/blog/need-admin-approval-onedrive-business-rclone-fix-rcloneview)) |
 | Items fail after weeks of working | The OneDrive sign-in expired | Use "Re-authenticate" on the cloud, then **Retry** |
 | Uploads stop with the screen off | Battery management paused the app | Set battery usage to **Unrestricted** |
 | Fewer items offered for removal than you expected | They didn't match their cloud copy, or were edited | Read the exclusion reasons; run **Run check now** and check again |
