@@ -67,7 +67,7 @@ You should now have two remotes. Open the work remote in the left pane and the p
 
 <img src="/support/images/en/captures/windows/explorer-two-pane-win-dark-02.png" alt="RcloneView on Windows in dark mode with two Explorer panes side by side, a Google Drive root folder list on the left and a MEGA root folder list on the right" class="img-large img-center" />
 
-The breadcrumb path bar of the right pane shows the free space of your personal OneDrive ("{size} free"). In the left pane, right-click the folders you plan to copy and choose **Get Size** to compare.
+The breadcrumb path bar of the right pane shows the free space of your personal OneDrive ("`{size} free`"). In the left pane, right-click the folders you plan to copy and choose **Get Size** to compare.
 
 ## Step 3 — Create a destination folder in your personal OneDrive
 
@@ -85,6 +85,8 @@ For a handful of files, you can stop here: drag them from the left pane onto thi
 3. Click **Next** to **Advanced Settings** and keep the defaults.
 4. Click **Next** to **Filtering Settings**. Under the custom filters, exclude anything that belongs to your employer, for example a folder rule such as `Clients/` (all `Clients` folders) or a file type such as `.pst`.
 5. Click **Dry run**.
+
+The **Configure Storage** step looks like this. The screenshot was taken in the **Sync** dialog with Google Drive and MEGA; the **Copy** dialog has the same step, with your two OneDrive remotes in their place.
 
 <img src="/support/images/en/captures/windows/job-create-dryrun-win-dark-01.png" alt="RcloneView Configure Storage step on Windows with Google Drive as Source, MEGA as Destination, and the sync direction and warning text below them" class="img-large img-center" />
 

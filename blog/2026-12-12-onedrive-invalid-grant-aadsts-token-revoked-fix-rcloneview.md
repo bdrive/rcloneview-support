@@ -62,7 +62,7 @@ In RcloneView you see it as a job with the status **Errored** in Job History, th
 | MFA was newly required by your organization | The message says `AADSTS50076` and mentions multi-factor authentication | Sign in again (Step 3) and complete MFA in the browser |
 | Your own app registration lacks `offline_access` | You set **client_id**; the remote fails about an hour after every sign-in | Add `offline_access` to the app's API permissions, then sign in again |
 
-The 90-day rule comes from [rclone's OneDrive docs](https://rclone.org/onedrive/) ("If you don't use rclone for 90 days the refresh token will expire"), which also describe the `AADSTS50076` MFA case. The permission list for your own app, including `offline_access`, is on the same page. On the rclone forum, a university OneDrive user saw the token revoked almost daily; rclone's author pointed to the AADSTS50173 text and suggested asking the university about its token policy ([forum thread](https://forum.rclone.org/t/onedrive-token-keeps-getting-revoked/15479)). Another user reported the one-hour failure pattern with a self-registered app ([forum thread](https://forum.rclone.org/t/onedrive-token-expires-in-an-hour-and-cannot-sync/52582)).
+The 90-day rule comes from [rclone's OneDrive docs](https://rclone.org/onedrive/) ("If you don't use rclone for 90 days the refresh token will expire"), which also describe the `AADSTS50076` MFA case. The permission list for your own app, including `offline_access`, is on the same page. Microsoft explains why it matters: an app must request the `offline_access` scope to receive refresh tokens, and an access token alone is valid for around one hour ([Scopes and permissions in the Microsoft identity platform](https://learn.microsoft.com/en-us/entra/identity-platform/scopes-oidc), as of December 2026). On the rclone forum, a university OneDrive user saw the token revoked almost daily; rclone's author pointed to the AADSTS50173 text and suggested asking the university about its token policy ([forum thread](https://forum.rclone.org/t/onedrive-token-keeps-getting-revoked/15479)). Another user reported the one-hour failure pattern with a self-registered app ([forum thread](https://forum.rclone.org/t/onedrive-token-expires-in-an-hour-and-cannot-sync/52582)).
 
 ## Fix it step by step
 
@@ -153,7 +153,7 @@ Set up the email alert now, so the next revoked token reaches your inbox the sam
 
 **[Download RcloneView](https://rcloneview.com/src/download.html?utm_content=end)** — free on Windows, macOS and Linux.
 
-**Sources:** [Microsoft Entra authentication and authorization error codes](https://learn.microsoft.com/en-us/entra/identity-platform/reference-error-codes) · [Refresh tokens in the Microsoft identity platform](https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens) · [rclone: Microsoft OneDrive](https://rclone.org/onedrive/)
+**Sources:** [Microsoft Entra authentication and authorization error codes](https://learn.microsoft.com/en-us/entra/identity-platform/reference-error-codes) · [Refresh tokens in the Microsoft identity platform](https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens) · [Scopes and permissions in the Microsoft identity platform](https://learn.microsoft.com/en-us/entra/identity-platform/scopes-oidc) · [rclone: Microsoft OneDrive](https://rclone.org/onedrive/)
 
 ---
 
