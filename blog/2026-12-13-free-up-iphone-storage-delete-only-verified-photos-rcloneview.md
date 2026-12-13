@@ -100,7 +100,7 @@ Behind the scenes, each item is re-checked against the cloud by the cloud's hash
 ### Step 6 — Review, then remove
 
 1. Look at the summary: the number of items and the space they hold, grouped by month.
-2. Check the items that were left out and why. "Original is only in iCloud" means the iPhone holds only a reduced copy, so there is nothing verified to remove. "Edited — the original wasn't backed up" keeps your edited shots on the phone. Live Photos are left out by default; including them removes the motion part.
+2. Check the items that were left out and why. "Original is only in iCloud" means the full original is not on the iPhone, so the app does not offer it for removal. "Edited — the original wasn't backed up" keeps your edited shots on the phone. Live Photos are left out by default; including them removes the motion part.
 3. Tap `Remove {count} ({size})`.
 
 <img src="/support/images/en/captures/ios/free-up-space-review-ios-dark-01.png" alt="Check result in RcloneView Mobile listing 48 items that can be removed, about 136 MB, photos grouped by month and all selected, with a Remove 48 (136 MB) button" class="img-phone img-center" />
@@ -120,7 +120,7 @@ Behind the scenes, each item is re-checked against the cloud by the cloud's hash
 | Free up space | Available | Android 11 or later |
 | Where removed items go | Photos "Recently Deleted", 30 days | System trash plus the app's own **Trash**, 30 days |
 | Background backup | When iOS allows; mostly with the app open | Keeps running as a foreground service |
-| Buying PLUS | In-app purchase, a license key, or QR import from Desktop | A license key, or QR import from RcloneView Desktop |
+| Getting PLUS | In-app purchase, a license key, or QR import from Desktop | A license key, or QR import from RcloneView Desktop |
 
 ## When it fails
 

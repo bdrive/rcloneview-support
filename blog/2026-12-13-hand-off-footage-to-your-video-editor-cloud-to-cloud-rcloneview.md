@@ -118,6 +118,10 @@ Google lets each user upload and copy 750 GB to Drive within 24 hours, as of Dec
 
 Since version 1.7, RcloneView stops the job at that point with "Google Drive daily upload limit reached" instead of retrying for days. Run the same copy again after the limit refreshes: files already copied are skipped, and only the rest goes up. There is no setting that gets around the limit, so plan big hand-offs over two days. Our post on the [750 GB limit](https://rcloneview.com/support/blog/google-drive-daily-upload-limit-reached-750gb-rcloneview) covers the details.
 
+## Go further
+
+If you send the editor new material every few days, drop it into a `to-editor` folder on the NAS and turn the hand-off into a saved Copy job from that folder to `editor-shared` ([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)). Running a saved job by hand is free, and a **Dry Run** shows what would be copied first. **Job Scheduling** (PLUS — included in the 14-day free trial) then runs it every hour or every night on its own, and **Email Notifications** can tell you when it's done: with your own SMTP server that's free, or the RcloneView Email Relay (PLUS) needs no mail setup.
+
 ## When it fails
 
 | Symptom | Cause | Fix |
@@ -127,10 +131,6 @@ Since version 1.7, RcloneView stops the job at that point with "Google Drive dai
 | "Google Drive daily upload limit reached" | You hit the 750 GB per-user daily quota | Wait for it to refresh, then repeat the copy; copied files are skipped ([details](https://rcloneview.com/support/blog/google-drive-daily-upload-limit-reached-750gb-rcloneview)) |
 | Slow listing or 403 errors on Google Drive | The remote uses rclone's shared client ID | Create your own client ID ([guide](https://rcloneview.com/support/howto/remote-storage-connection-settings/google-drive-own-client-id)) |
 | **Sign-in failed** on the NAS remote | The NAS rejected the password; RcloneView stops retrying to avoid an IP ban | Click **Edit Remote**, fix the password, then **Retry** ([NAS connection errors](https://rcloneview.com/support/blog/fix-synology-nas-detection-connection-errors-rcloneview)) |
-
-## Go further
-
-If you send the editor new material every few days, drop it into a `to-editor` folder on the NAS and turn the hand-off into a saved Copy job from that folder to `editor-shared` ([Create Sync jobs](https://rcloneview.com/support/howto/rcloneview-basic/create-sync-jobs)). Running a saved job by hand is free, and a **Dry Run** shows what would be copied first. **Job Scheduling** (PLUS — included in the 14-day free trial) then runs it every hour or every night on its own, and **Email Notifications** can tell you when it's done: with your own SMTP server that's free, or the RcloneView Email Relay (PLUS) needs no mail setup.
 
 ## FAQ
 
