@@ -71,7 +71,7 @@ You should now see your license type in the account area of **Settings** instead
 
 You should now see the cloud under "My clouds". Open it once to be sure its folders load.
 
-A note for Google Drive: the app signs in with rclone's shared OAuth client, which Google is retiring during 2026, so a Google sign-in may need renewing later. OneDrive or B2 avoids that question.
+A note for Google Drive: the app signs in with rclone's shared Google client, and as of December 2026 [rclone's Google Drive documentation](https://rclone.org/drive/#making-your-own-client-id) says that shared client is being retired, so don't count on the Google sign-in staying valid long term. OneDrive or B2 avoids that question.
 
 ### Step 3 — Open Media Backup
 
@@ -105,7 +105,7 @@ You should now see "Looking through your media", then a count that climbs as fil
 
 On iPhone, iOS decides when an app may work in the background, so background backup happens only now and then. Keep RcloneView Mobile open on the charger for the first upload; after that, new photos follow whenever the app gets time.
 
-When the count stops climbing, scroll to the backup settings and tap **Run check now**. You should now see "All items verified (\{count\})". "Missing files detected" means some items are still on their way: open the app again and repeat the check later.
+When the count stops climbing, scroll to the backup settings and tap **Run check now**. You should now see "All items verified (\{count\})". "Missing files detected" means the check found items that are not in the cloud yet and uploads them again: keep the app open on Wi-Fi and repeat the check later.
 
 **Get RcloneView Mobile** ("RcloneView: Photo Backup"): [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753)
 
@@ -119,7 +119,7 @@ The backup alone stops the risk; it doesn't give iCloud space back. If iCloud Ph
 
 <img src="/support/images/en/captures/ios/free-up-space-review-ios-dark-01.png" alt="RcloneView Mobile check result on iPhone: 48 items can be removed, about 136 MB, photos grouped by month and all selected, and a Remove 48 (136 MB) button" class="img-phone img-center" />
 
-Watch for "Original is only in iCloud". The full original of those photos is not on the iPhone, so the app leaves them alone. Removed items wait in the Photos app's Recently Deleted album for 30 days, and the cloud copies are never touched.
+Watch for "Original is only in iCloud". The full original of those photos is not on the iPhone, so the app leaves them alone. Removed items normally wait in the Photos app's Recently Deleted album for 30 days, and the cloud copies are never touched. One exception from the same Apple page: while you are over your iCloud storage limit, photos and videos you delete are removed at once and do not go to Recently Deleted, so read the result screen carefully before you tap Remove.
 
 ## iPhone and Android
 
@@ -160,7 +160,7 @@ Once the backup runs, read [Free Up iPhone Storage Without Losing Photos](https:
 
 **Get RcloneView Mobile** ("RcloneView: Photo Backup"): [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753)
 
-**Sources:** [Apple Support — Manage your iCloud storage on your Apple device](https://support.apple.com/en-us/108922)
+**Sources:** [Apple Support — Manage your iCloud storage on your Apple device](https://support.apple.com/en-us/108922) · [rclone: Google Drive — Making your own client_id](https://rclone.org/drive/#making-your-own-client-id)
 
 ---
 

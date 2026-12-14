@@ -106,20 +106,20 @@ You should now see a production publishing status on **Audience**. Google still 
 
 1. The remote opens in an Explorer pane and lists your Drive's top folders.
 2. Open **Edit Remote** once more: with **client_id** filled in, the shared client ID notice is gone.
-3. Copy one small folder to your computer and look at the run in **Job History**: **Status** should read **Completed**.
+3. Copy one small folder to your computer and watch it in the **Transfer** tab at the bottom of the window: it should finish with a time in the **Completed at** column.
 
 <RvCta title="Paste your own Google client ID, no prompts" subtitle="RcloneView flags Google Drive remotes that still use the shared client ID and lets you enter client_id and client_secret in a form instead of rclone config prompts." bullets={["Notice on remotes with an empty client_id", "Edit Remote reopens the Google sign-in", "Free on Windows, macOS and Linux"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 
 ## Prevent it next time
 
-- **Add every account up front.** If a partner's or a second Gmail's Drive will use the same client ID, put each address under **Test users** before the first sign-in. rclone's author notes that one client ID and secret can be added to all your Google Drive remotes ([rclone forum](https://forum.rclone.org/t/clientid-automation-winter-is-coming-deadline-closing-in/54145)).
+- **Add every account up front.** If a partner's or a second Gmail's Drive will use the same client ID, put each address under **Test users** before the first sign-in. rclone's announcement, quoted on the [rclone forum](https://forum.rclone.org/t/clientid-automation-winter-is-coming-deadline-closing-in/54145), says you only need one client ID and secret and can add it to all your Google Drive remotes.
 - **Plan for the 7-day expiry.** In Testing, the sign-in lapses after a week and the remote stops refreshing. The follow-up post [Google Drive "Token has been expired or revoked"](https://rcloneview.com/support/blog/google-drive-token-has-been-expired-or-revoked-rcloneview) explains both ways out.
 - **Hear about a failed backup.** Once the Drive copy runs every night with Job Scheduling (PLUS — included in the 14-day free trial), an expired sign-in makes the job fail quietly. Email Notifications through your own SMTP server are free; the RcloneView Email Relay (PLUS) sends them with no SMTP setup.
 - **Preview first.** Before a large first copy, run **Dry Run** (free) and read the file list.
 
 ## FAQ
 
-**Do I have to get my app verified by Google?** Not for your own use. The forum helper noted that verification is a long process only needed for a production app that many people use; for yourself, Testing with your account as a test user works.
+**Do I have to get my app verified by Google?** Not for your own use. In the [rclone forum thread on this error](https://forum.rclone.org/t/after-completing-the-setup-wizard-and-launching-the-rclone-on-windows-10-the-message-error-403-access-denied-appears/24814), the helper explains that a Testing app works once your account is a test user, and that the long app verification process comes with switching the app to production. Our [client ID guide](https://rcloneview.com/support/howto/remote-storage-connection-settings/google-drive-own-client-id) adds that for personal use, under 100 users, verification is usually not required: you accept the "unverified app" warning at sign-in.
 
 **I use Google Workspace. Can I skip test users?** If everyone who signs in belongs to your organization, you can set the audience to **Internal** when you configure the consent screen; Internal apps need no test users and have no Testing status.
 
