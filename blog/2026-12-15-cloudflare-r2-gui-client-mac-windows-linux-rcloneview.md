@@ -54,7 +54,7 @@ You ship static assets, model checkpoints or nightly database dumps to R2, and t
 3. Pick a permission. **Admin Read & Write** lets you list and create buckets. **Object Read & Write** limits the token to reading, writing and listing objects in the buckets you choose ([Cloudflare R2 docs](https://developers.cloudflare.com/r2/api/tokens/), as of December 2026).
 4. Click **Create API Token** and copy the **Access Key ID** and **Secret Access Key**. The secret is shown only once.
 
-You should now have three values: Access Key ID, Secret Access Key, and the endpoint `https://<ACCOUNT_ID>.r2.cloudflarestorage.com`. Buckets created in the EU jurisdiction use `https://<ACCOUNT_ID>.eu.r2.cloudflarestorage.com` instead. The [Cloudflare R2 credentials guide](https://rcloneview.com/support/howto/cloud-storage-setting/cloudflare-r2-credential) shows each dashboard screen.
+You should now have three values: Access Key ID, Secret Access Key, and the endpoint `https://<ACCOUNT_ID>.r2.cloudflarestorage.com`. Buckets created in the EU jurisdiction use `https://<ACCOUNT_ID>.eu.r2.cloudflarestorage.com` instead ([Cloudflare R2 data location](https://developers.cloudflare.com/r2/reference/data-location/), as of December 2026). The [Cloudflare R2 credentials guide](https://rcloneview.com/support/howto/cloud-storage-setting/cloudflare-r2-credential) shows each dashboard screen.
 
 ## Step 2 — Add the R2 remote in RcloneView
 
@@ -78,7 +78,7 @@ You should now see the new remote open in an Explorer pane, listing your buckets
 1. Open `R2` in the left pane and a local folder (or another cloud) in the right pane.
 2. Double-click a bucket to open it. With an **Object Read & Write** token, the bucket list may stay empty because the token cannot list buckets; type `R2:your-bucket` into the path bar and press Enter.
 3. Drag files from the right pane into the bucket. Between different remotes, drag and drop copies, so the source files stay where they are.
-4. Right-click any object for **Download**, **Rename**, **Delete** or **Get Size**. **Copy Full Path** copies `R2:bucket/path` for use with the CLI.
+4. Right-click any object for **Download**, **Rename**, **Delete** or **Get Size**. Right-click the path bar and choose **Copy Full Path (with Remote)** to copy `R2:bucket/path` for use with the CLI.
 
 The two-pane layout looks like this; here Google Drive is on the left and a MEGA alias remote on the right, with R2 and your local disk it is the same:
 
@@ -150,7 +150,7 @@ Moving off another object store? [Migrate Amazon S3 to Cloudflare R2](https://rc
 
 **[Download RcloneView](https://rcloneview.com/src/download.html?utm_content=end)** — free on Windows, macOS and Linux.
 
-**Sources:** [Cloudflare R2: API tokens](https://developers.cloudflare.com/r2/api/tokens/) · [Cloudflare R2: rclone](https://developers.cloudflare.com/r2/examples/rclone/) · [rclone: Amazon S3 (Cloudflare R2 section)](https://rclone.org/s3/)
+**Sources:** [Cloudflare R2: API tokens](https://developers.cloudflare.com/r2/api/tokens/) · [Cloudflare R2: Data location](https://developers.cloudflare.com/r2/reference/data-location/) · [Cloudflare R2: rclone](https://developers.cloudflare.com/r2/examples/rclone/) · [rclone: Amazon S3 (Cloudflare R2 section)](https://rclone.org/s3/)
 
 ---
 

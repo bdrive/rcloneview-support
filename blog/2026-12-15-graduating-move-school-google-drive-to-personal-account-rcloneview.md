@@ -70,7 +70,7 @@ If the dialog warns that rclone's shared client ID can be slow or return 403, yo
 1. Click **New Remote** again, choose **Google Drive** and name it `PersonalDrive`.
 2. Click **Add Remote**. On Google's account chooser, pick your personal Gmail account. If the browser jumps straight into the school account, choose to use another account, or paste the sign-in link into a private window.
 
-You should now have both remotes. Open `SchoolDrive` in the left pane and `PersonalDrive` in the right pane. The screenshot shows the same two-pane layout with Google Drive on the left and a MEGA alias remote on the right:
+You should now have both remotes. Open `SchoolDrive` in the left pane and `PersonalDrive` in the right pane. Here, Google Drive is on the left and a MEGA alias remote on the right:
 
 <img src="/support/images/en/captures/windows/explorer-two-pane-win-dark-02.png" alt="RcloneView on Windows in dark mode with two Explorer panes: a Google Drive root folder list on the left and a MEGA root folder list on the right" class="img-large img-center" />
 
@@ -102,7 +102,7 @@ One thing to know before you run it: Google Docs, Sheets and Slides cannot trave
 ## Step 5 — Run the copy
 
 1. In the Dry run preview, click **Run**. It runs exactly the job you previewed.
-2. Follow the progress in the **Transfer** tab at the bottom: percentage, speed and file count.
+2. Follow the progress in the **Transfer** tab at the bottom.
 3. Click **Save to Jobs** if you want to run the same copy again later from **Job Manager**. A second run only copies new or changed files.
 
 You should now see the job finish in the **Transfer** tab with a **Completed at** time.
@@ -139,7 +139,7 @@ Copying in April but graduating in June? Schedule the saved job with Job Schedul
 
 ## FAQ
 
-**What about my photos in the school's Google Photos?** RcloneView cannot read an existing Google Photos library: Google only lets third-party apps see photos they uploaded themselves. Export them with Google Takeout instead; [this Takeout guide](https://rcloneview.com/support/blog/backup-google-photos-external-drive-nas-rcloneview) shows the steps.
+**What about my photos in the school's Google Photos?** RcloneView cannot read an existing Google Photos library: Google only lets third-party apps see photos they uploaded themselves, and a Google Photos remote needs your own OAuth client ID. Export the library with Google Takeout instead; [this Takeout guide](https://rcloneview.com/support/blog/backup-google-photos-external-drive-nas-rcloneview) shows the steps.
 
 **Will my sharing settings come along?** No. The copies are new files owned by your personal account; share them again where needed.
 
