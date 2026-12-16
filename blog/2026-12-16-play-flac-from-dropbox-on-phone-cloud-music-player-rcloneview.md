@@ -145,7 +145,7 @@ iPhone: buy PLUS as an in-app purchase. Android: activate with a license key, or
 
 ## Next step
 
-Once the albums play, the same app can back up your camera roll to the NAS with Media Backup (PLUS): [Back Up Android Photos to a Synology NAS Automatically](https://rcloneview.com/support/blog/back-up-android-photos-to-synology-nas-without-synology-photos-rcloneview). Already have your remotes in RcloneView Desktop? One QR imports all of them, and one PLUS license covers both apps.
+Once the albums play, the same app can back up your camera roll to the NAS with Media Backup (PLUS): [Back Up Android Photos to a Synology NAS Automatically](https://rcloneview.com/support/blog/back-up-android-photos-to-synology-nas-without-synology-photos-rcloneview).
 
 **Get RcloneView Mobile** ("RcloneView: Photo Backup"): [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753)
 
