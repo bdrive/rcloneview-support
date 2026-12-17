@@ -128,7 +128,7 @@ You should now see the remote open in an Explorer pane with your OneDrive folder
 Use this when no remote was saved, or when you'd rather not edit the file.
 
 1. Check the rclone version in the footer at the bottom of the window.
-2. Open the **Update Embedded Rclone** dialog. It shows **Latest stable version** and **Latest beta version**. Click **Install Stable {version}**.
+2. On the **Settings** tab, click **Rclone Connections** and click **Self Update** next to **Embedded Rclone** (see [Manage Rclone Connections in RcloneView](https://rcloneview.com/support/howto/rcloneview-basic/connection-manager)). The **Update Embedded Rclone** dialog shows **Latest stable version** and **Latest beta version**. Click **Install Stable \{version\}**.
 3. Repeat Step 1.
 
 You should now either finish the setup normally or get the same 403. A newer rclone may or may not change the result for your account, so treat this as one option to try, not a guaranteed fix. If you still get the 403, use Steps 3 and 4. On Linux, RcloneView cannot update the bundled rclone, only an rclone binary you own.

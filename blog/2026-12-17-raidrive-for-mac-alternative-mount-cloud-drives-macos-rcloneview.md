@@ -68,7 +68,7 @@ The example is a small design studio: Google Drive for client folders, OneDrive 
 ### Step 1 — Install RcloneView and add your remotes
 
 1. Download the .dmg from [rcloneview.com](https://rcloneview.com/src/download.html) and open `RcloneView-{version}.dmg` to install the app.
-2. On the **Remote** tab, click **New Remote**. For Google Drive and OneDrive, enter a **Remote name** and click **Add Remote**; you sign in in the browser ([Auto Login guide](https://rcloneview.com/support/howto/remote-storage-connection-settings/add-oath-online-login)).
+2. On the **Remote** tab, click **New Remote** and choose the provider. For Google Drive and Microsoft OneDrive, enter a **Remote name** and click **Add Remote**; you sign in in the browser ([Auto Login guide](https://rcloneview.com/support/howto/remote-storage-connection-settings/add-oath-online-login)).
 3. For the NAS, choose **SFTP** and enter the host and SSH sign-in, as in the [SFTP guide](https://rcloneview.com/support/howto/remote-storage-connection-settings/sftp).
 
 You should now see each new remote open in an Explorer pane. You can open two remotes side by side, even two accounts of the same cloud.
@@ -90,7 +90,7 @@ You should now see the remote path filled in and the settings below the two card
 3. Turn on **Open in file manager after mounting** if you want Finder to open the folder for you.
 4. Click **Save and mount**.
 
-You should now see a Finder window with your Google Drive folders. Repeat Steps 2 and 3 for OneDrive and the NAS. The full option list is in [Mount Cloud Storage as a Local Drive](https://rcloneview.com/support/howto/rcloneview-basic/mount-cloud-storage-as-a-local-drive).
+You should now see the mounted folder at that path in Finder, with your Google Drive folders inside; with **Open in file manager after mounting** on, Finder opens it for you. Repeat Steps 2 and 3 for OneDrive and the NAS. The full option list is in [Mount Cloud Storage as a Local Drive](https://rcloneview.com/support/howto/rcloneview-basic/mount-cloud-storage-as-a-local-drive).
 
 ### Step 4 — Check every mount in one table
 
@@ -98,9 +98,9 @@ You should now see a Finder window with your Google Drive folders. Repeat Steps 
 2. Read the summary line, for example "2 mounts · 2 mounted · 0 need attention".
 3. Use the ⋯ menu on a row for **Open folder**, **Copy path**, **Edit**, **Duplicate** or **Delete**.
 
-You should now see each drive with the status **Mounted** and the method nfsmount. In the screenshot, a Google Drive `Music` folder uses the **Media streaming** kind, and a NAS reached over SFTP (`Home NAS:/Family Photos`) is mounted next to it.
+You should now see each drive with the status **Mounted** and the method nfsmount. In the screenshot, a Google Drive `Music` folder uses the **Media streaming** kind, and an SFTP remote named `Home NAS` (`Home NAS:/Family Photos`) is mounted next to it.
 
-<img src="/support/images/en/captures/macos/mount-manager-mac-dark-01.png" alt="Mount Manager on macOS listing Google Drive Music with the Media streaming tag mounted at /Users/Shared/RcloneView/Music and Home NAS Family Photos mounted next to it, both Mounted with nfsmount and the line 2 mounts, 2 mounted, 0 need attention" class="img-large img-center" />
+<img src="/support/images/en/captures/macos/mount-manager-mac-dark-01.png" alt="Mount Manager on macOS listing Google Drive Music with the Media streaming tag mounted at /Users/Shared/RcloneView/Music and the SFTP remote Home NAS Family Photos mounted next to it, both Mounted with nfsmount and the line 2 mounts, 2 mounted, 0 need attention" class="img-large img-center" />
 
 If a row shows **Error**, it lists rclone's reason and a **Remount** button. If the NAS rejects your password, RcloneView stops retrying and offers **Edit Remote** and **Retry**, so the NAS doesn't block your IP after repeated failed sign-ins.
 
