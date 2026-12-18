@@ -30,7 +30,7 @@ import RvCta from '../src/components/RvCta';
 
 :::tip[Quick answer]
 
-- Load the **Cold archive (move old files only)** template in a Batch Job, point its Move step at last season's folder on the NAS and at a Backblaze B2 or Wasabi bucket, preview it with **Dry Run**, then **Run**.
+- Load the **Cold archive (move old files only)** template in a Batch Job (PLUS), point its step at last season's folder on the NAS and at a Backblaze B2 or Wasabi bucket, preview it with **Dry Run**, then **Run**.
 - Six steps, no terminal. Have the NAS login, the bucket keys and the season folder path ready.
 - Batch Jobs and their templates are PLUS (7-day trial on FREE). Connecting the NAS and bucket, Dry Run on a Copy job, Folder Compare and Job History are Free, so the same archive can also be done by hand.
 

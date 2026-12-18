@@ -42,7 +42,7 @@ You shoot on an action cam, pull the keepers to your phone over the camera's app
 
 ## Before you start
 
-- **The clips must be in the phone's photo library.** Media Backup reads Photos on iPhone and the gallery on Android. Save or export each clip there from the GoPro Quik app (or DJI's app). RcloneView does not connect to the camera or to GoPro's cloud and cannot import from them.
+- **The clips must be in the phone's photo library.** Media Backup (PLUS) reads Photos on iPhone and the gallery on Android. Save or export each clip there from the GoPro Quik app (or DJI's app). RcloneView does not connect to the camera or to GoPro's cloud and cannot import from them.
 - **Leaving the subscription?** Check GoPro's terms before cancelling, so you know what happens to footage stored in their cloud.
 - **A phone** with iOS 15 or later, or Android 7.0 or later.
 - **A cloud account:** Google Drive, OneDrive or a Backblaze B2 bucket with an **Application Key ID** and **Application Key** ([Backblaze: create app keys](https://www.backblaze.com/docs/cloud-storage-create-and-manage-app-keys)).
@@ -64,7 +64,7 @@ You should now see your license instead of "Using RcloneView for free" in **Sett
 3. **Backblaze B2:** search for `b2`, pick it and enter the Key ID in `account` and the Application Key in `key` ([rclone B2](https://rclone.org/b2/)).
 4. Name the remote, for example `ClipsB2`, and save.
 
-You should now see the cloud under "My clouds" on the **Home** tab. Already set up in RcloneView Desktop? Tap **Import** instead, scan the **Send to Mobile** QR and enter the 6-digit PIN; no sign-in again.
+You should now see the cloud under "My clouds" on the **Home** tab. The app talks directly to 68 clouds, with no middleman server. Already set up in RcloneView Desktop? Tap **Import** instead, scan the **Send to Mobile** QR and enter the 6-digit PIN; no sign-in again.
 
 Google Drive on the phone signs in through rclone's shared OAuth client, so we can't promise how long that sign-in stays stable. For an archive you want to forget about, B2 uses keys instead.
 
@@ -102,19 +102,19 @@ You should now see "Looking through your media" while the app scans the library,
 
 <img src="/support/images/en/captures/ios/media-backup-done-ios-dark-01.png" alt="RcloneView Mobile Media backup screen showing DONE 48 of 48 items, a destination folder with Year / Month folders and Photos + Videos, Done 48, Pending 0, Errors 0, the backup rules and the Check backup integrity card" class="img-phone img-center" />
 
-The screenshot uses a demo NAS destination; yours shows your cloud and folder. **Done**, **Pending** and **Errors** tell you at a glance whether clips are still queued.
+The screenshot uses a demo WebDAV destination; yours shows your cloud and folder. **Done**, **Pending** and **Errors** tell you at a glance whether clips are still queued.
 
 **Get RcloneView Mobile** ("RcloneView: Photo Backup"): [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753)
 
 ## Check that it worked
 
 1. On the **Home** tab, open your cloud and browse into `action-cam/2026/…`. Your clips should be there.
-2. On the **Media Backup** tab, tap **Check backup integrity**, then **Run check now**. The app compares the phone's media with the cloud.
+2. On the **Media Backup** tab, tap **Check backup integrity** (PLUS), then **Run check now**. The app compares the phone's media with the cloud.
 3. Turn on **Monthly auto check**.
 
 <img src="/support/images/en/captures/ios/backup-integrity-check-ios-dark-01.png" alt="RcloneView Mobile Media backup screen with the message All items verified (48) after an integrity check" class="img-phone img-center" />
 
-You should now see "All items verified ({count})". "Missing files detected" means some clips never arrived; the check uploads them again.
+You should now see "All items verified (N)". "Missing files detected" means some clips never arrived; the check uploads them again.
 
 ## iPhone and Android
 
@@ -138,7 +138,7 @@ You should now see "All items verified ({count})". "Missing files detected" mean
 
 **If I delete a clip on the phone, is it removed from the cloud?** No. Media Backup only copies: "We never delete cloud files".
 
-**Can I clear the clips off my phone afterwards?** Yes, with **Free up space** (PLUS) inside Media Backup. It removes only items that match their cloud copy, and they stay in the phone's trash for 30 days. With iCloud Photos on, the deletion also reaches iCloud. On Android it needs Android 11 or later.
+**Can I clear the clips off my phone afterwards?** Yes, with **Free up space** (PLUS) inside Media Backup. It removes only items that match their cloud copy, and they stay in the phone's trash for 30 days. With iCloud Photos on, the deletion also reaches iCloud. On Android it needs Android 11+.
 
 ## What's free and what needs PLUS
 
