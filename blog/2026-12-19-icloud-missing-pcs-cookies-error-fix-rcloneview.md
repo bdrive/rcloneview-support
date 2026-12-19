@@ -47,7 +47,7 @@ Apple's side of it: with ADP on, access to your data through iCloud.com is disab
 
 In RcloneView it appears when you open the iCloud Drive remote in an Explorer pane, or when a job that reads from it ends with **Errored** in Job History. In the **Terminal** tab, `rclone lsd icloud:` shows the full message.
 
-Keep in mind that iCloud Drive is an experimental backend in rclone (Tier 4, [rclone support tiers](https://rclone.org/tiers/)). It may break or change when Apple changes its service, and RcloneView has no form for it yet: the remote is created with `rclone config`.
+Keep in mind that iCloud Drive is an experimental backend in rclone (Tier 4, [rclone support tiers](https://rclone.org/tiers/)). It may break or change when Apple changes its service, and RcloneView has no form for it: the remote is created with `rclone config`.
 
 ## Causes and fixes
 
@@ -128,7 +128,7 @@ A user on the rclone forum reported the same 423 with ADP already off and web ac
 ## Prevent it next time
 
 - **Leave web access on.** Turning **Access iCloud Data on the Web** off later can bring the error back.
-- **Expect a monthly re-sign-in.** rclone's docs say the iCloud trust token is valid for 30 days; after that, run `rclone config reconnect icloud:` again.
+- **Expect a monthly re-sign-in.** [rclone's docs](https://rclone.org/iclouddrive/) say the iCloud trust token is valid for 30 days (as of December 2026); after that, run `rclone config reconnect icloud:` again.
 - **Preview first.** A free **Dry run** of the job lists files from iCloud before anything is copied, so a broken sign-in shows up before the real run.
 - **Find out the same day.** Email notifications through your own SMTP server are free. The RcloneView Email Relay (PLUS — included in the 14-day free trial) sends them without an SMTP server. If the job runs at night with Job Scheduling (PLUS), the email tells you the iCloud remote needs attention before the next run.
 

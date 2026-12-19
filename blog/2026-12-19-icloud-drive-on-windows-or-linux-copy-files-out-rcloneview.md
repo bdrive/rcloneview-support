@@ -103,8 +103,6 @@ You should now see it next to your other remotes. Open it in an Explorer pane li
 
 <img src="/support/images/en/howto/Remote Storage Connection Settings/Connect using CLI/add-icloud-verify-step2.png" alt="RcloneView Remote Manager listing the iCloud Drive remote created with rclone config" class="img-large img-center" />
 
-Note: only iCloud Drive files are reachable here. iCloud Photos is a separate, read-only Beta remote in RcloneView, so photos need their own plan (see Next step).
-
 ## Step 4 — Add OneDrive or Google Drive
 
 1. Click **+ New Remote**.
@@ -122,6 +120,10 @@ For Google Drive, RcloneView shows a notice when the remote uses rclone's shared
 
 Use **Copy** for this move. Copy only adds files to the destination. A one-way Sync makes the destination match the source, so it deletes destination files that aren't in iCloud.
 
+The **Sync** dialog warns about this on its first step:
+
+<img src="/support/images/en/captures/windows/job-create-dryrun-win-dark-01.png" alt="RcloneView Sync dialog on Windows at the Configure Storage step, with a Google Drive source, a MEGA alias destination and the warning that a sync may delete existing data in the destination folder" class="img-large img-center" />
+
 1. Open `icloud:` in the left Explorer pane and the destination folder (for example `onedrive:iCloud-Archive`) in the right pane.
 2. On the **Home** tab, click **Copy**.
 3. In **Configure Storage**, check the source and destination folders and enter a **Job Name** such as `icloud-to-onedrive` (letters, numbers, `-` and `_` only).
@@ -129,8 +131,6 @@ Use **Copy** for this move. Copy only adds files to the destination. A one-way S
 5. Leave **Advanced Settings** at the defaults. In **Filtering Settings**, you can skip big video files with **Max file size** if they're going somewhere else.
 
 You should now see both folders filled in on the **Configure Storage** step.
-
-<img src="/support/images/en/captures/windows/job-create-dryrun-win-dark-01.png" alt="RcloneView Configure Storage step on Windows, shown here with a Google Drive source and a MEGA alias destination plus the direction notes" class="img-large img-center" />
 
 ## Step 6 — Preview with Dry Run, then run
 
@@ -164,8 +164,8 @@ New files keep landing in iCloud Drive from the iPhone. Turn on Job Scheduling (
 | `Missing PCS cookies from the request` (HTTP 423) | Advanced Data Protection approval didn't complete, or web access is off | Turn on **Access iCloud Data on the Web**, approve the prompt on your iPhone, run `rclone config reconnect icloud:` |
 | `rclone config` doesn't list `iclouddrive` | RcloneView is connected to an external rclone older than v1.69 | Update that rclone, or switch back to the embedded rclone in Settings tab → **Rclone Connections** |
 | Sign-in fails although the password is right | An app-specific password was used | Use your regular Apple ID password plus the 2FA code |
-| The remote stopped working weeks later | The trust token is valid for 30 days, per [rclone's docs](https://rclone.org/iclouddrive/) | Run `rclone config reconnect icloud:` in the Terminal and enter a new 2FA code |
-| "Google Drive daily upload limit reached" | Google's ~750 GB per day upload limit | Run the job again the next day. Files already copied are skipped |
+| The remote stopped working weeks later | The trust token is valid for 30 days, per [rclone's docs](https://rclone.org/iclouddrive/) (as of December 2026) | Run `rclone config reconnect icloud:` in the Terminal and enter a new 2FA code |
+| "Google Drive daily upload limit reached" | Google's 750 GB per day upload limit ([Google](https://support.google.com/a/answer/172541), as of December 2026) | Run the job again the next day. Files already copied are skipped |
 
 For more iCloud Drive errors, see [Fix iCloud Drive Sync Errors](https://rcloneview.com/support/blog/fix-icloud-drive-sync-errors-rcloneview).
 
@@ -173,7 +173,7 @@ For more iCloud Drive errors, see [Fix iCloud Drive Sync Errors](https://rclonev
 
 **Can I do this on a Mac too?** Yes, the steps are the same in RcloneView for macOS.
 
-**Will my iPhone photos come across?** Not through this remote. iCloud Drive and iCloud Photos are different services, and iCloud Photos is read-only Beta in RcloneView.
+**Will my iPhone photos come across?** Not through this remote. iCloud Drive and iCloud Photos are different services, and iCloud Photos is a separate, read-only Beta remote in RcloneView. See Next step for new photos.
 
 ## What's free and what needs PLUS
 
