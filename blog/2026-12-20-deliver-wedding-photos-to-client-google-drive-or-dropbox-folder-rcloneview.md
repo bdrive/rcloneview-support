@@ -51,7 +51,7 @@ The wedding was three weeks ago, the edit is done, and the couple has sent you a
 
 ## Step 1 — Connect the NAS and the client's folder
 
-1. Click **+ New Remote**. For the NAS, let auto-detection find it and pick **WebDAV**, SMB or SFTP; the [Synology NAS tutorial](https://rcloneview.com/support/tutorials/synology-nas-cloud-transfer) lists each field. Skip this if your edits are on a local disk.
+1. Click **+ New Remote**. For the NAS, add it as a **WebDAV**, SMB or SFTP remote; the [Synology NAS tutorial](https://rcloneview.com/support/tutorials/synology-nas-cloud-transfer) lists each field. Skip this if your edits are on a local disk.
 2. **Google Drive client:** click **+ New Remote** again, choose **Google Drive** on the **Provider** tab, name it `client-shared`, and on the **Options** tab click **Show advanced options** and set `shared_with_me` to **true**. A folder someone shares with you lives under "Shared with me", not in your My Drive, and this option is what makes it visible ([Auto Login guide](https://rcloneview.com/support/howto/remote-storage-connection-settings/add-oath-online-login), [rclone Google Drive docs](https://rclone.org/drive/)).
 3. **Dropbox client:** accept the client's invitation in Dropbox first. A shared folder you've joined appears in your own Dropbox, so your normal **Dropbox** remote lists it.
 4. Click **Save** and sign in on the browser page that opens.
@@ -73,7 +73,9 @@ You should now see the mixed wedding folder on one side and the client's empty (
 1. With the wedding folder selected on the left and the client's folder on the right, click **Copy** on the **Home** tab.
 2. **Configure Storage:** check the source and destination, and give the job a name using only letters, digits, `-` and `_`, such as `Kim-Lee-delivery`. A **Copy** adds files to the client's folder and never deletes anything already there, which is what you want in a folder the client also uses.
 
-<img src="/support/images/en/captures/windows/job-create-dryrun-win-dark-01.png" alt="Configure Storage step of the RcloneView job dialog on Windows, with a Google Drive source, an alias remote named MEGA as destination, and the direction notice" class="img-large img-center" />
+<img src="/support/images/en/captures/windows/job-create-dryrun-win-dark-01.png" alt="Configure Storage step of the RcloneView job dialog on Windows, shown for a Sync job, with a Google Drive source, an alias remote named MEGA as destination, and the direction notice" class="img-large img-center" />
+
+The screenshot shows this step for a Sync job; **Copy** opens the same four-step dialog.
 
 3. **Advanced Settings:** leave the defaults.
 4. **Filtering Settings:** under the custom filters, add one rule per RAW extension:
@@ -133,8 +135,6 @@ If you deliver in rounds (a sneak peek first, the full set later), click **Save 
 ## FAQ
 
 **Will the job delete anything in the client's folder?** No. A Copy job only adds and updates files. A one-way Sync would remove files the client added, which is why this post uses Copy.
-
-**Where do I set who can see the photos, or a link expiry?** In Google Drive or Dropbox. RcloneView copies the files; sharing settings and link expiry for the client's folder stay with the cloud service.
 
 **Do I need to download the edits to my computer first?** No. The job reads from the NAS and writes to the cloud folder in one pass.
 

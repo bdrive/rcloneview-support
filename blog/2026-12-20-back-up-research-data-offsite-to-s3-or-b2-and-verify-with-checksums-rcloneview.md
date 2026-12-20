@@ -37,7 +37,7 @@ import RvCta from '../src/components/RvCta';
 
 :::
 
-Your lab's instrument output, analysis scripts and the dataset behind next year's paper live on one workstation or a lab server. Two university data-management guides give the same advice: keep three copies on two kinds of storage, one of them offsite, and test that the backup is actually restorable ([Indiana University](https://rdc.iu.edu/faqs/storage-compute-analysis/best-practices-for-backing-up-research-data/), [University of Cambridge](https://data.cam.ac.uk/data-management-guide/looking-after-your-data)). This post builds the offsite copy and the "is it really all there" check.
+Your lab's instrument output, analysis scripts and the dataset behind next year's paper live on one workstation or a lab server. Two university data-management guides give the same advice: keep three copies on two kinds of storage, one of them offsite ([Indiana University](https://rdc.iu.edu/faqs/storage-compute-analysis/best-practices-for-backing-up-research-data/), [University of Cambridge](https://data.cam.ac.uk/data-management-guide/looking-after-your-data)). Indiana University adds: regularly test that the data can be restored. This post builds the offsite copy and the "is it really all there" check.
 
 <!-- truncate -->
 
