@@ -135,7 +135,7 @@ Repeat Steps 4 and 5 with `Offsite Bucket`. Upload from the phone a second time:
 | Uploads land under "Failed" away from home | The NAS address only works on your home network | Tap **Retry all** when you are back on the home Wi-Fi |
 | The bucket stays empty or errors on open | Wrong `region` or `endpoint`, or a key without write access | Copy the endpoint from your provider's region list and check the key's permissions |
 | "Re-authenticate" appears | A cloud login expired | Tap it and sign in again; your remote's settings stay |
-| "Media backup is a PLUS feature" | You opened the **Media Backup** tab on Free | Manual upload from the file browser stays Free; Media Backup needs PLUS |
+| "Media backup is a PLUS feature" | You opened the **Media Backup** (PLUS) tab on Free | Manual upload from the file browser stays Free; Media Backup (PLUS) needs a PLUS license |
 
 ## Go further
 
@@ -152,7 +152,7 @@ iPhone: buy PLUS as an in-app purchase. Android: activate with a license key, or
 
 ## Next step
 
-With the shoot on the NAS, set up the copy outside the house from your computer: [3-2-1 backup at home: a NAS plus one cloud](https://rcloneview.com/support/blog/3-2-1-backup-at-home-nas-plus-one-cloud-rcloneview). Already on RcloneView Desktop? Import all its remotes to the phone with one QR, and one PLUS license covers both apps.
+With the shoot on the NAS and in the bucket, read [RcloneView Mobile: back up, stream and sync your phone with your own cloud](https://rcloneview.com/support/blog/rcloneview-mobile-back-up-stream-sync-phone-own-cloud) to see what else the app does with the same two remotes. Already on RcloneView Desktop? Import all its remotes to the phone with one QR, and one PLUS license covers both apps.
 
 **Get RcloneView Mobile** ("RcloneView: Photo Backup"): [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753)
 
