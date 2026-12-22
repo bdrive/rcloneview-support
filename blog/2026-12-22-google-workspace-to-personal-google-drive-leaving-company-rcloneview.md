@@ -45,7 +45,7 @@ You have handed in your notice, and somewhere in your work Drive are things that
 | Route | What Google says | Fits this task? |
 |---|---|---|
 | **Transfer ownership** in Drive's share dialog | With a work or school account, you can transfer ownership only to someone in your organization ([Google Drive Help](https://support.google.com/drive/answer/2494892)) | No, a Gmail address is outside it |
-| Your admin moves the files | Admins can reassign a leaver's files to another user in the organization, but not to an external account ([Google Workspace Help](https://support.google.com/a/answer/7664884)) | No, but it is how your team keeps its files |
+| Your admin moves the files | Admins can reassign a leaver's files to another user in the organization, but not to an external account ([Google Workspace Help](https://support.google.com/a/answer/1247799)) | No, but it is how your team keeps its files |
 | Google Takeout | Exports your data as an archive ([Google Account Help](https://support.google.com/accounts/answer/3024190)) | Yes, if you are happy to unpack the archive and upload it again |
 | Copy from account to account | You end up with new files that your personal account owns | Yes, the steps below |
 
@@ -175,7 +175,7 @@ To keep your personal Drive backed up somewhere else, set up a repeatable job wi
 
 **[Download RcloneView](https://rcloneview.com/src/download.html?utm_content=end)** — free on Windows, macOS and Linux.
 
-**Sources:** [Google Drive Help: Make someone else the owner of your file](https://support.google.com/drive/answer/2494892) · [Google Workspace Help: Transfer Drive files as an admin](https://support.google.com/a/answer/7664884) · [Google Workspace Help: Control which apps access data](https://support.google.com/a/answer/7281227) · [rclone: Google Drive](https://rclone.org/drive/)
+**Sources:** [Google Drive Help: Make someone else the owner of your file](https://support.google.com/drive/answer/2494892) · [Google Workspace Help: Transfer Drive files to a new owner as an admin](https://support.google.com/a/answer/1247799) · [Google Workspace Help: Control which apps access data](https://support.google.com/a/answer/7281227) · [rclone: Google Drive](https://rclone.org/drive/)
 
 ---
 
