@@ -3,7 +3,7 @@ slug: copy-vs-sync-vs-move-cloud-files-explained-rcloneview
 title: "Copy vs Sync vs Move: Which One Deletes Files? (Cloud Backup Basics)"
 authors:
   - morgan
-description: "Copy vs sync vs move: Copy deletes nothing, Sync deletes at the destination, Move deletes at the source. See it safely with a Dry run in RcloneView."
+description: "Copy vs sync vs move: Copy deletes nothing, Sync deletes at the destination, Move deletes at the source. Preview it with a Dry run in RcloneView first."
 keywords:
   - "Copy vs sync vs move: which one deletes files? (cloud backup basics)"
   - copy vs sync cloud backup
