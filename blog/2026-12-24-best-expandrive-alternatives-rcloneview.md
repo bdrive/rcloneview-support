@@ -46,7 +46,7 @@ All competitor facts are as of June 2026.
 
 | | Runs on | Main job | Free use |
 |---|---|---|---|
-| **ExpanDrive** | macOS, Windows, Linux | Mounting cloud storage as drives | Free for personal use |
+| **ExpanDrive** | macOS, Windows, Linux | Mounting cloud storage as drives, with some sync flexibility | Free for personal use |
 | **RcloneView** | Windows, macOS, Linux | Mount, one-way sync, Folder Compare, file explorer | FREE license, no ads; some features need PLUS |
 | **Mountain Duck** | macOS, Windows | Mounting only | Paid license per major version |
 | **CloudMounter** | macOS, Windows | Mounting only | Limited free version |
@@ -100,7 +100,7 @@ You should now see **Comparison Completed** with four counts: **Left Only**, **R
 
 *The screenshots in this step and the next compare Google Drive with MEGA. Two buckets look the same.*
 
-By default, files are matched by name and size. **Use hashes for comparison** compares content hashes instead, but only when both services provide the same hash type. S3 offers MD5 and B2 offers SHA1 ([rclone overview](https://rclone.org/overview/)), so for this pair use the size comparison.
+By default, files are matched by name and size. **Use hashes for comparison** compares content hashes instead, but only when both services provide the same hash type. S3 offers MD5 and B2 offers SHA1 ([rclone overview](https://rclone.org/overview/), as of December 2026), so for this pair use the size comparison.
 
 ### Step 4 — Copy only what is missing
 

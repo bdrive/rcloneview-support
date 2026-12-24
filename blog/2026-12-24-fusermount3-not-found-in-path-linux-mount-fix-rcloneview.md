@@ -31,12 +31,12 @@ import RvCta from '../src/components/RvCta';
 :::tip[Quick answer]
 
 - Install the `fuse3` package (on Debian or Ubuntu: `sudo apt install fuse3`), then mount again. Your remote and its sign-in are not the problem.
-- Three steps and about two terminal commands. You need `sudo` rights on the computer where rclone runs.
+- Three steps and three short terminal commands. You need `sudo` rights on the computer where rclone runs.
 - Mounting by hand and **Remount** in RcloneView are Free. Auto mount (PLUS) brings the mount back when RcloneView starts.
 
 :::
 
-You use Linux on the desktop, there is no official Google Drive client for it, and rclone was going to put Drive or your SFTP server in the file manager. The remote lists files without trouble, but the mount stops with a line about a program you have never heard of. One missing package is the usual reason.
+You use Linux on the desktop, Google offers no Drive desktop app for it ([Google Drive Help](https://support.google.com/drive/answer/2375082), as of December 2026), and rclone was going to put Drive or your SFTP server in the file manager. The remote lists files without trouble, but the mount stops with a line about a program you have never heard of. One missing package is the usual reason.
 
 <!-- truncate -->
 
@@ -136,7 +136,7 @@ You should now have a working mount on at least one machine, without changing th
 
 ## If a different message appears next
 
-Getting past this error can uncover another one. These are the usual followers:
+Getting past this error can uncover another one. These are the usual followers (third-party details as of December 2026):
 
 | Message or symptom | Cause | Fix |
 |---|---|---|
