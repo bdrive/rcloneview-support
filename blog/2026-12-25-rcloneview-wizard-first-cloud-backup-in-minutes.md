@@ -37,7 +37,7 @@ import RvCta from '../src/components/RvCta';
 
 :::
 
-Your documents live on one computer, and you have read that rclone can copy them to nearly any cloud. Then you opened the manual. You're not alone: one Linux user [wrote on the rclone forum](https://forum.rclone.org/t/make-rclone-more-user-friendly-with-a-little-effort/53911) in June 2026 that they got rclone working only after two unsuccessful attempts. This guide gets one real folder backed up first, and leaves the options for later.
+Your documents live on one computer, and you have read that rclone can copy them to dozens of clouds. Then you opened the manual. One Linux user [wrote on the rclone forum](https://forum.rclone.org/t/make-rclone-more-user-friendly-with-a-little-effort/53911) in June 2026 that they got rclone working only after two unsuccessful attempts. This guide gets one real folder backed up first, and leaves the options for later.
 
 <!-- truncate -->
 
@@ -82,7 +82,7 @@ If you connected your cloud earlier, click **Skip remote setup** instead and go 
 2. Sign in with the account that should hold the backup, and allow access.
 3. Go back to RcloneView. The Wizard tests the connection.
 
-You should now see the checks pass: connect, authenticate, and list the top folder. You type your password on the provider's own page, not into RcloneView. The same browser login is described in [Auto Login (OneDrive, Box ...)](https://rcloneview.com/support/howto/remote-storage-connection-settings/add-oath-online-login).
+You should now see the checks pass: connect, authenticate, and list the top folder. You type your password on the provider's own page, not into RcloneView. More: [Auto Login (OneDrive, Box ...)](https://rcloneview.com/support/howto/remote-storage-connection-settings/add-oath-online-login).
 
 ## Step 4 — Choose the source and the destination
 
@@ -119,7 +119,7 @@ You should now see your files counted off as they arrive. The Wizard has also sa
 
 1. In an Explorer pane, open a new tab with **+** and choose your cloud.
 2. Go to `Backup/Taxes`. Open the source folder in the other pane.
-3. Compare the footers: the number of files and the total size should match.
+3. Compare the footers: the file count and total size should match. They cover one folder level, so check subfolders with right-click > **Get Size** in both panes.
 4. Right-click one file in the cloud folder, choose **Download**, and open it.
 
 If the destination already held other files, its count will be higher. Backup leaves those alone.
@@ -148,7 +148,7 @@ Job Scheduling (PLUS — included in the 14-day free trial) runs the job for you
 
 You should now see the next run under **Upcoming Schedule**. RcloneView has to be running at that time: see [Job scheduling and Automated Execution](https://rcloneview.com/support/howto/rcloneview-advanced/job-scheduling-and-execution).
 
-While you are in **Edit Job**, look at **Keep old versions** (PLUS) under **Advanced Settings**. If you edit a file, the next backup replaces the older copy in the cloud. With this on, the older copy moves to a dated folder first.
+**Edit Job** also has **Keep old versions** (PLUS), under **Advanced Settings**. If you edit a file, the next backup replaces the older copy in the cloud. With this on, the older copy moves to a dated folder first.
 
 ## When it fails
 

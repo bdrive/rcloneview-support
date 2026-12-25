@@ -83,7 +83,7 @@ You should now see the phone's shared storage, including folders such as Documen
 
 ### Step 4 — Choose source, destination and operation
 
-1. Open the **Sync** tab and tap **+**. The **New Sync job** screens open.
+1. Open the **Sync** tab and tap **+**. The **New Sync job** (PLUS) screens open.
 2. **Choose a source:** tap **My device** and open the folder, for example `Recordings`.
 3. **Choose a destination:** tap your cloud and open a folder made for this job, for example `Phone/Recordings`.
 4. **Choose the operation:** pick **Backup**.
@@ -100,7 +100,7 @@ With an automatic job nobody is watching, so **Backup** is the safer pick. Both 
 
 ### Step 5 — Set the schedule
 
-1. Under **When to run?**, tap **Run automatically**. "Notify me" is only a reminder that you tap to run.
+1. Under **When to run?**, tap **Run automatically** (PLUS). "Notify me" is only a reminder that you tap to run.
 2. Choose **Daily** or **Weekly**, and set the time.
 3. Tap **Continue**.
 
@@ -112,13 +112,13 @@ With an automatic job nobody is watching, so **Backup** is the safer pick. Both 
 
 <img src="/support/images/en/captures/ios/sync-new-job-conditions-ios-dark-01.png" alt="RcloneView Mobile step 5 of 5, Conditions and name, with a job name, Wi-Fi only on, Only when charging off, and a summary showing Backup and Auto, Daily at 22:00" class="img-phone img-center" />
 
-You should now see the job on the **Sync** tab. The screenshots use demo servers as source and destination; yours shows **My device** and your cloud.
+You should now see the job on the **Sync** tab. The screenshots were taken on an iPhone with demo servers as source and destination; yours shows **My device** and your cloud.
 
 ### Step 6 — Let Android start it on time
 
 Both settings below decide whether the job starts by itself or stays silent.
 
-1. **Alarms & reminders.** Allow it for RcloneView. On recent versions, Android's documentation puts the switch at [Settings > Apps > Special app access > Alarms & reminders](https://developer.android.com/about/versions/14/changes/schedule-exact-alarms). It was introduced with Android 12, and since Android 14 it is off by default for most newly installed apps. Without it you get a notification with **Run** instead of an automatic run.
+1. **Alarms & reminders.** Allow it for RcloneView. As of December 2026, Android's documentation puts the switch at [Settings > Apps > Special app access > Alarms & reminders](https://developer.android.com/about/versions/14/changes/schedule-exact-alarms). It was introduced with Android 12, and since Android 14 it is off by default for most newly installed apps. Without it you get a notification with **Run** instead of an automatic run.
 2. **Battery usage.** Open the app's battery settings and make sure it isn't on **Restricted**. As of December 2026, [Android's documentation](https://developer.android.com/topic/performance/background-optimization) says this setting "fully prevents an app from running in the background".
 
 Menu names differ between phone makers. If you can't find a page, search for its name in your phone's settings.
