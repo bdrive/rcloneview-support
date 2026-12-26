@@ -53,7 +53,7 @@ Your laptop has a 256 GB SSD, and the sync folders for Google Drive, OneDrive an
 |---|---|---|
 | Full sync, or "mirroring" in Google Drive | A complete copy of every file | Yes |
 | Online-only files in the cloud's own app | Files you opened, until you set them back to online-only | Opened files only |
-| RcloneView mount | A cache of recent files, with a size limit you set | No, treat it as online |
+| RcloneView mount | A cache with a size limit you set | No, treat it as online |
 
 If you use one cloud and like its app, online-only files may be all you need (Step 5). A mount makes more sense when you have several clouds, want a cache limit for each, or would rather not run three sync apps.
 
@@ -129,12 +129,12 @@ While the sync app is connected, deleting a file in its folder deletes it in the
 | Cloud | Keep the app, free the space | Stop using the app |
 |---|---|---|
 | Google Drive | Settings > Preferences > Folders from Drive > **Stream files**, quit Drive for desktop, then delete the old mirrored folder ([Google](https://support.google.com/drive/answer/13401938)) | Do the same, then leave Drive for desktop closed |
-| OneDrive | Right-click a folder > **Free up space** ([Microsoft](https://support.microsoft.com/en-us/office/save-disk-space-with-onedrive-files-on-demand-for-windows-0e6860d3-d9f3-4971-b321-7092438fb38e)) | OneDrive settings > **Account** > **Unlink this PC** ([Microsoft](https://support.microsoft.com/en-us/office/turn-off-disable-or-uninstall-onedrive-f32a17ce-3336-40fe-9c38-6efb09f944b0)), then delete the local folder |
+| OneDrive | Right-click a folder > **Free up space** ([Microsoft](https://support.microsoft.com/en-us/office/save-disk-space-with-onedrive-files-on-demand-for-windows-0e6860d3-d9f3-4971-b321-7092438fb38e)) | OneDrive settings > **Account** > **Unlink this PC** (**Unlink this Mac** on macOS) ([Microsoft](https://support.microsoft.com/en-us/office/turn-off-disable-or-uninstall-onedrive-f32a17ce-3336-40fe-9c38-6efb09f944b0)), then delete the local folder |
 | Dropbox | Right-click a folder > **Make online-only** ([Dropbox](https://help.dropbox.com/sync/make-files-online-only)) | Uninstall the app, which leaves the folder on disk, then delete it ([Dropbox](https://help.dropbox.com/installs/uninstall-dropbox)) |
 
 *Vendor menus as of December 2026.*
 
-**Check this before you delete a OneDrive folder.** If OneDrive backs up your Desktop, Documents or Pictures, those files live inside the OneDrive folder, and they stay there when you turn the backup off ([Microsoft](https://support.microsoft.com/en-us/office/back-up-your-folders-with-onedrive-d61a7930-a6fb-4b95-b28a-6552e77c3057)). Move them out first, or use **Free up space** and keep the app.
+**Check this before you delete a OneDrive folder.** If OneDrive backs up your Desktop, Documents or Pictures, those files live inside the OneDrive folder. When you stop the backup, Windows asks whether to keep them only in OneDrive or only on your PC; on a Mac they stay in the OneDrive folder ([Microsoft](https://support.microsoft.com/en-us/office/back-up-your-folders-with-onedrive-d61a7930-a6fb-4b95-b28a-6552e77c3057)). Move what you want to keep on the laptop out first, or use **Free up space** and keep the app.
 
 You should now see more free space once the trash is emptied, with every file still on the cloud's website.
 

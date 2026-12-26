@@ -59,7 +59,7 @@ authSRPInit: HTTP error 400
 "serviceErrors": [{"code": "-900007"}]
 ```
 
-This one comes from the newer sign-in code. A user [reported it in December 2026](https://forum.rclone.org/t/icloud-drive-sign-in-fails-with-http-401-20283-on-rclone-v1-76-0/54580) with rclone v1.76.0 on an Apple silicon Mac.
+This one, shortened here, comes from the newer sign-in code. A user [reported it in December 2026](https://forum.rclone.org/t/icloud-drive-sign-in-fails-with-http-401-20283-on-rclone-v1-76-0/54580) with rclone v1.76.0 on an Apple silicon Mac.
 
 ## Causes and fixes
 
@@ -121,8 +121,8 @@ rclone's docs suggest clearing old sign-in data, or deleting and recreating the 
 
 3. In the **Terminal** tab, run `rclone config` and type `n`.
 4. Enter the same name as before, so saved jobs still match. At `Storage>`, type `iclouddrive`.
-5. Keep `drive` at `service>`. Enter your Apple ID and your regular password.
-6. Answer `n` to the advanced config, enter the 2FA code, and confirm with `y`.
+5. Keep `drive` at `service>`. Enter your Apple ID, answer `y` to type in your own password, and enter your regular one.
+6. Answer `n` to the advanced config, enter the 2FA code, and confirm with `y`. Type `q` to leave the setup.
 
 You should now see the remote in **Remote Manager**. The [iCloud Drive guide](https://rcloneview.com/support/howto/remote-storage-connection-settings/connect-using-cli/add-icloud-drive) lists each prompt.
 
