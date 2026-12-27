@@ -111,7 +111,7 @@ You should now see a **Copy** entry in the **Transfer** tab with a row per file.
 
 <img src="/support/images/en/captures/windows/drag-drop-copy-win-dark-02.png" alt="RcloneView after a drag-and-drop copy: both panes show 12 files, and the Transfer tab lists a Copy job marked Success at 100% with a row for each file" class="img-large img-center" />
 
-Going the other way works the same: drag input files or scripts from your computer into the server pane.
+The screenshot shows the other direction, from Google Drive to the demo server. That works the same way: drag input files or scripts from your computer into the server pane.
 
 When you copy from the cluster to OneDrive, your computer does the work. Keep it awake, and connected to the VPN if you need one, until the copy ends.
 
