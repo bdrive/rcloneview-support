@@ -108,13 +108,13 @@ Two reports on the rclone forum came down to password and domain. One user found
 
 If the logon is still refused, find out whether the account or the remote is at fault.
 
-- **Windows:** open Command Prompt and run the line below with your own address, share and account. The `*` makes Windows ask for the password.
+- **Windows:** open Command Prompt and run the line below with your own address, share and account. The `*` makes Windows ask for the password ([Microsoft: net use](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/gg651155%28v=ws.11%29), as of December 2026).
 
 ```
-net use \\192.168.1.20\backup /user:backup *
+net use \\192.168.1.20\backup * /user:backup
 ```
 
-- **macOS:** in Finder, choose **Go** > **Connect to Server**, enter `smb://192.168.1.20` and sign in with the same account.
+- **macOS:** in Finder, choose **Go** > **Connect to Server**, enter `smb://192.168.1.20` and sign in with the same account ([Apple: Connect to servers](https://support.apple.com/guide/mac-help/connect-mac-shared-computers-servers-mchlp1140/mac), as of December 2026).
 
 Type the login rather than trusting a share that is already open: that window may be using a different, saved account.
 
@@ -122,7 +122,7 @@ If this login works, go back to Step 2 and compare **user** and **domain** lette
 
 ### Step 4 — Check the account on the NAS
 
-On a Synology with DSM 7, as an administrator:
+On a Synology with DSM 7 (menus as of December 2026), as an administrator:
 
 1. Go to **Control Panel** > **File Services** and check that **Enable SMB service** is ticked ([Synology: SMB Settings](https://kb.synology.com/en-us/DSM/help/SMBService/smbservice_smb_settings)).
 2. Go to **Control Panel** > **Application Privileges**, select SMB and click **Edit**. The account should have **Allow**; a **Deny** on the user or a group wins over it ([Synology: Application Privileges](https://kb.synology.com/en-us/DSM/help/DSM/AdminCenter/application_appprivilege)).
