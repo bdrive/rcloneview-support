@@ -89,7 +89,7 @@ You should now see the RcloneView window. There is no AUR, Snap, Flathub or apt 
 
 You should now see your Drive folders in an Explorer pane. (The screenshots here are from Windows; the dialog has the same fields on Linux.)
 
-You can leave the two fields empty and still connect, but don't build a daily setup on that. As of December 2026, [rclone's documentation](https://rclone.org/drive/#making-your-own-client-id) says the shared client ID is being retired and tells users to create their own. A later [post by rclone's author](https://forum.rclone.org/t/google-drive-and-google-photos-users-action-required/54005/28) says Google will heavily rate-limit it from 1 April 2027 instead.
+You can leave the two fields empty and still connect, but don't build a daily setup on that. As of December 2026, [rclone's documentation](https://rclone.org/drive/#making-your-own-client-id) says the shared client ID is being retired and tells users to create their own. A [November 2026 post by rclone's author](https://forum.rclone.org/t/google-drive-and-google-photos-users-action-required/54005/28) says Google will heavily rate-limit it from 1 April 2027 instead.
 
 ## Step 3 — Mount Google Drive as a folder
 

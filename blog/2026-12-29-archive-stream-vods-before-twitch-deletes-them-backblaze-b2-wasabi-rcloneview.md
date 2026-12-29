@@ -151,7 +151,7 @@ This example is not ready for deletion: **Left Only: 10 files** means ten files 
 2. In **Job Manager**, click the **History** icon next to the job. **Status** should read **Completed**.
 3. Download one recording from the bucket to another folder and play a minute from the middle.
 
-<RvCta title="Move finished streams off your game drive" subtitle="RcloneView copies your recordings to Backblaze B2, Wasabi or Cloudflare R2 and shows you what is missing before you delete anything." bullets={["Copy jobs leave the bucket's files alone", "Folder Compare is free", "Uploads at a set time (PLUS)"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
+<RvCta title="Move finished streams off your game drive" subtitle="RcloneView copies your recordings to Backblaze B2, Wasabi or Cloudflare R2 and shows you what is missing before you delete anything." bullets={["Copy jobs never delete files from the bucket", "Folder Compare is free", "Uploads at a set time (PLUS)"]} downloadUrl="https://rcloneview.com/src/download.html?utm_content=mid" />
 
 ## Go further
 
