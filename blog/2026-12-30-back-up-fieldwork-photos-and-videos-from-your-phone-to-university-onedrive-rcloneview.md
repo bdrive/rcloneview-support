@@ -44,7 +44,7 @@ You photograph quadrats, trenches, interview sites or instrument readings on you
 
 - **Check your data plan.** Whether field photos may go to a cloud depends on how your institution classifies them, so check your data plan or ask your research data team first. Take particular care with identifiable people and sensitive locations: files upload in their original format, and on Android that includes the embedded location.
 - **Test the OneDrive sign-in on campus.** Many universities restrict which apps can connect to a work or school account. If IT has to approve it, you want to find out this week, not at the field station.
-- **Know what gets backed up.** Media Backup (PLUS) covers the phone's whole photo library, not one album. If personal pictures must stay out, see [Keep personal photos out](#keep-personal-photos-out).
+- **Know what gets backed up.** Media Backup (PLUS) covers the phone's whole photo library, not one album. If personal pictures must stay out, see "Keep personal photos out" below.
 - **Plan separately for voice recordings.** They are not photos or videos, so Media Backup skips them. There is a free manual route in the FAQ.
 - **A phone** with iOS 15 or later, or Android 7.0 or later, and a PLUS license.
 
@@ -72,11 +72,14 @@ If Microsoft shows "Need admin approval" or "Approval required" instead, stop th
 1. Open the **Media Backup** tab, go through the intro and allow access to your photos and videos.
 2. Under "Where do we back up?", select `Uni OneDrive`.
 3. In **Backup folder path**, type a project folder such as `Fieldwork/phone-photos`, or tap **Browse folders** to pick one. Tap **Continue**.
-4. Under "Folder layout", choose **Year / Month / Day folders**.
 
 <img src="/support/images/en/captures/ios/media-backup-destination-ios-dark-01.png" alt="RcloneView Mobile Where do we back up? screen with a demo WebDAV remote selected, three other demo remotes, the Backup folder path field set to media-backup, Browse folders, a path preview and the Continue button" class="img-phone img-center" />
 
-You should now see a preview of the path, with your remote in place of the demo ones in the screenshot. One folder per day makes it quick to line photos up with a dated notebook page. The app has a single backup destination, so pick the account that should hold the project record.
+The preview under the path field shows where files will go, with your remote in place of the demo ones in the screenshot. The app has a single backup destination, so pick the account that should hold the project record.
+
+4. Under "Folder layout", choose **Year / Month / Day folders** and tap **Continue**.
+
+You should now see the "Backup rules" screen. One folder per day makes it quick to line photos up with a dated notebook page.
 
 ### Step 4 — Set the rules and start
 
@@ -101,12 +104,12 @@ Expect the backup to wait. On a patchy connection it pauses and picks up again w
 ## Check that it worked
 
 1. On the **Media Backup** tab, confirm that **Pending** and **Errors** are both 0.
-2. Under **Check backup integrity** (PLUS), tap **Run check now**. The app compares the media on the phone with the cloud.
+2. On the same tab, tap **Check backup integrity** (PLUS). The app compares the media on the phone with the cloud. The same check is in "Backup settings" as **Run check now**.
 3. On the **Home** tab, open `Uni OneDrive` and look in the folder for a day you remember.
 
 <img src="/support/images/en/captures/ios/backup-integrity-check-ios-dark-01.png" alt="RcloneView Mobile Media backup screen after an integrity check: 48 of 48 items done, Pending 0, Errors 0 and the message All items verified (48)" class="img-phone img-center" />
 
-You should now see "All items verified" with your item count. If you get "Missing files detected", the app uploads those items again; stay on Wi-Fi and repeat the check afterwards. **Monthly auto check** repeats it for long projects.
+You should now see "All items verified" with your item count. If you get "Missing files detected", the app uploads those items again; stay on Wi-Fi and repeat the check afterwards. For long projects, turn on **Monthly auto check** in "Backup settings".
 
 **Get RcloneView Mobile** ("RcloneView: Photo Backup"): [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753)
 

@@ -79,7 +79,7 @@ You should now see `office-daily` in **Job Manager** on the **Home** tab, with *
 
 <img src="/support/images/en/captures/windows/job-manager-history-win-dark-01.png" alt="RcloneView Jobs window on Windows listing a Sync job and a Copy job with the columns Job Type, Details, Upcoming Schedule (both Unscheduled), Last execution, Created At and History, and the buttons Add Job, Edit Job, Dry run and Run" class="img-large img-center" />
 
-The jobs in the screenshot copy between clouds; yours shows your Windows folder on the left of the arrow.
+The jobs in the screenshot start from Google Drive; yours shows your Windows folder on the left of the arrow.
 
 ## Step 3 — Preview it, then run it once by hand
 
@@ -144,7 +144,7 @@ Then test a restore. Open the cloud folder, right-click one document, choose **D
 | No **Scheduled** line in the history | The PC was off or asleep, nobody had signed in, or RcloneView was closed | Repeat Step 5, or move the run to working hours. More checks in [Fix scheduled sync not running](https://rcloneview.com/support/blog/fix-scheduled-sync-not-running-rcloneview) |
 | "can't copy - source file is being updated" | The file changed while it was uploading; rclone stops that file on purpose ([rclone docs](https://rclone.org/local/)) | Close the program that writes to it, or schedule the run for a quieter time |
 | "Need admin approval" when adding OneDrive | The company's Microsoft 365 settings block new apps | Ask the administrator; see [the two ways to fix it](https://rcloneview.com/support/blog/need-admin-approval-onedrive-business-rclone-fix-rcloneview) |
-| "Google Drive daily upload limit reached" | The first upload hit Google's limit of about 750 GB a day ([rclone docs](https://rclone.org/drive/)) | Run the job again the next day; files already copied are skipped |
+| "Google Drive daily upload limit reached" | The first upload hit Google's limit of about 750 GB a day ([rclone docs](https://rclone.org/drive/), as of December 2026) | Run the job again the next day; files already copied are skipped |
 
 ## FAQ
 
@@ -169,7 +169,7 @@ Look at the history once a week for the first month. When it is steadily green, 
 
 **[Download RcloneView](https://rcloneview.com/src/download.html?utm_content=end)** — free on Windows, macOS and Linux.
 
-**Sources:** [rclone copy](https://rclone.org/commands/rclone_copy/) · [rclone: local filesystem](https://rclone.org/local/) · [Microsoft: Power settings in Windows 11](https://support.microsoft.com/en-us/windows/power-settings-in-windows-11-0d6a2b6b-2e87-4611-9980-ac9ea2175734)
+**Sources:** [rclone copy](https://rclone.org/commands/rclone_copy/) · [rclone: local filesystem](https://rclone.org/local/) · [rclone: Google Drive](https://rclone.org/drive/) · [Microsoft: Power settings in Windows 11](https://support.microsoft.com/en-us/windows/power-settings-in-windows-11-0d6a2b6b-2e87-4611-9980-ac9ea2175734)
 
 ---
 
