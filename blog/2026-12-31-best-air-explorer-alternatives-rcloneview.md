@@ -48,7 +48,7 @@ Air Explorer, Air Live Drive and ExpanDrive facts are as of June 2026. MultCloud
 |---|---|---|---|
 | **[Air Explorer](https://www.airexplorer.net)** | Transfers files across clouds | Windows-centric, with a macOS version | Freemium, paid Pro version |
 | **RcloneView** | File explorer, one-way sync, Folder Compare and mounting, 90+ services | Windows, macOS, Linux | FREE license without ads; some features need PLUS |
-| **[MultCloud](https://www.multcloud.com)** | Cloud-to-cloud transfer and sync on its own servers | Web-based, nothing to install | Monthly traffic allowance |
+| **[MultCloud](https://www.multcloud.com)** | Cloud-to-cloud transfer and sync on its own servers | Web-based, nothing to install | Free tier with a monthly traffic allowance |
 | **[Insync](https://www.insynchq.com/pricing)** | Desktop sync for Google Drive, OneDrive and Dropbox | Windows, macOS, Linux | One-time payment per cloud account on the desktop plan |
 | **[ExpanDrive](https://www.expandrive.com)** | Mounts clouds as drives, with some sync flexibility | Windows, macOS, Linux | Free for personal use |
 
@@ -59,7 +59,7 @@ If you want your clouds as drive letters, the Air Explorer vendor has a separate
 ## Where Air Explorer is stronger
 
 - **It concentrates on one job.** Air Explorer is a transfer manager. RcloneView adds mounts, jobs, compare and a terminal, which means more menus to learn.
-- **You may already have it set up.** If you work on Windows, your accounts are connected and the free version covers your transfers, switching costs you an afternoon and gains you little.
+- **You may already have it set up.** If you work on Windows, your accounts are connected and the free version covers your transfers, switching gains you little.
 
 MultCloud has a different strength: transfers run on its servers and continue with your device powered off. In RcloneView, your own computer does the copying, so it has to stay on.
 
@@ -172,7 +172,7 @@ Before you save jobs for every client, decide which ones may delete files: [Copy
 
 **[Download RcloneView](https://rcloneview.com/src/download.html?utm_content=end)** — free on Windows, macOS and Linux.
 
-**Sources:** [Air Explorer](https://www.airexplorer.net) · [Air Live Drive](https://www.airlivedrive.com) · [MultCloud: transfers across clouds](https://www.multcloud.com/features/transfer-data-across-clouds.html) · [Insync pricing page](https://www.insynchq.com/pricing)
+**Sources:** [Air Explorer](https://www.airexplorer.net) · [Air Live Drive](https://www.airlivedrive.com) · [MultCloud: transfers across clouds](https://www.multcloud.com/features/transfer-data-across-clouds.html) · [Insync pricing page](https://www.insynchq.com/pricing) · [ExpanDrive](https://www.expandrive.com)
 
 ---
 

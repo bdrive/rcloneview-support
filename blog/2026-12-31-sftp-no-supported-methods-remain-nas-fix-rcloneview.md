@@ -54,7 +54,7 @@ rclone can sign in with a password, a key file or an ssh-agent ([rclone SFTP doc
 
 | In the brackets | What happened | Go to |
 |---|---|---|
-| `[none password]` | A password was sent and refused | Steps 2 and 3 |
+| `[none password]`, sometimes followed by `keyboard-interactive` | A password was sent and refused | Steps 2 and 3 |
 | `[none publickey]` | A key was offered and refused | Step 4 |
 | `[none]` | The server doesn't accept the type you set up, such as a password on a key-only server | Step 4 |
 
@@ -124,7 +124,7 @@ Use this when the brackets show `[none]` or `[none publickey]`.
 
 You should now see your folders. If the message changes to "no key found", the path points to the `.pub` file or to a file that isn't a key.
 
-If your key has a passphrase, note that rclone can't read passphrase-protected keys in the newer OpenSSH format from a file ([rclone docs](https://rclone.org/sftp/)). Load such a key into your computer's ssh-agent, then leave **pass** and `key_file` empty.
+If your key has a passphrase, enter it in `key_file_pass`. The [rclone docs](https://rclone.org/sftp/) (as of December 2026) say that passphrase-protected keys in the newer OpenSSH format can't be used, although one did open in our test with rclone 1.76. If yours is refused, load it into your computer's ssh-agent and leave **pass** and `key_file` empty. On Windows, the only agent rclone supports is PuTTY's Pageant.
 
 ## Confirm it's fixed
 
@@ -176,7 +176,7 @@ With the NAS connected, use it: [Synology NAS integration](https://rcloneview.co
 
 **[Download RcloneView](https://rcloneview.com/src/download.html?utm_content=end)** — free on Windows, macOS and Linux.
 
-**Sources:** [rclone: SFTP](https://rclone.org/sftp/) · [Synology: SFTP](https://kb.synology.com/en-us/DSM/help/DSM/AdminCenter/file_ftp_sftp) · [Synology: Protection (Auto Block)](https://kb.synology.com/en-us/DSM/help/DSM/AdminCenter/connection_security_protection) · [OpenSSH: sshd_config](https://man.openbsd.org/sshd_config)
+**Sources (as of December 2026):** [rclone: SFTP](https://rclone.org/sftp/) · [Synology: SFTP](https://kb.synology.com/en-us/DSM/help/DSM/AdminCenter/file_ftp_sftp) · [Synology: Protection (Auto Block)](https://kb.synology.com/en-us/DSM/help/DSM/AdminCenter/connection_security_protection) · [OpenSSH: sshd_config](https://man.openbsd.org/sshd_config)
 
 ---
 
