@@ -76,7 +76,7 @@ You should now see no files in the list, which means every clip on the card is o
 
 You should now see the cloud's folders in an Explorer pane. The [auto login guide](https://rcloneview.com/support/howto/remote-storage-connection-settings/add-oath-online-login) has the details.
 
-X
+For Google Drive, RcloneView shows a notice if the remote has no client ID of its own, because rclone's shared one can be slow or return a 403 error. Before the trip, [create your own](https://rcloneview.com/support/howto/remote-storage-connection-settings/google-drive-own-client-id).
 
 ## Step 3 — Build the Copy job
 
