@@ -43,7 +43,7 @@ You are back from a day of flying with full cards, a laptop and a connection tha
 
 ## What's new
 
-From version 1.7, RcloneView on Windows, macOS and Linux re-runs a failed Sync or Copy job on its own. The setting is **Retry the entire operation if it fails this many times**, and it is used even if you never touch it, with a default of 3. While the job waits for its next attempt, it shows "Retrying in {n}s".
+From version 1.7, RcloneView on Windows, macOS and Linux re-runs a failed Sync or Copy job on its own. The setting is **Retry the entire operation if it fails this many times**, and it is used even if you never touch it, with a default of 3. While the job waits for its next attempt, it shows `Retrying in {n}s`.
 
 The field existed in older versions but did nothing there, so update first. Retries don't apply to bidirectional sync.
 
@@ -116,7 +116,7 @@ You should now see `trip-upload` in **Job Manager**. The other fields are explai
 2. Click **Run** in the preview.
 3. Open the **Transfer** tab at the bottom and check that the first clip is moving.
 
-You should now see progress, file count and size. After a failed attempt it says "Retrying in {n}s". Leave it alone: the ✕ next to it cancels the whole run.
+You should now see progress, file count and size. After a failed attempt it says `Retrying in {n}s`. Leave it alone: the ✕ next to it cancels the whole run.
 
 ## Check that it worked
 
@@ -161,7 +161,7 @@ PLUS features are included in the 14-day free trial. See [pricing](https://rclon
 
 Once the footage is in the cloud, you can [send it to your editor's Google Drive](https://rcloneview.com/support/blog/hand-off-footage-to-your-video-editor-cloud-to-cloud-rcloneview) without downloading it again.
 
-For the clips you pulled onto your phone, there is RcloneView Mobile. Free covers browse & transfer across 68 clouds, and PLUS adds streaming, sync, photo backup & free up space. Read [what it does](https://rcloneview.com/support/blog/rcloneview-mobile-back-up-stream-sync-phone-own-cloud) or get it on [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753).
+For the clips you pulled onto your phone, there is RcloneView Mobile: Free covers browse & transfer across 68 clouds, and PLUS adds streaming, sync, photo backup & free up space. Read [what it does](https://rcloneview.com/support/blog/rcloneview-mobile-back-up-stream-sync-phone-own-cloud) or get it on [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753).
 
 **[Download RcloneView](https://rcloneview.com/src/download.html?utm_content=end)** — free on Windows, macOS and Linux.
 

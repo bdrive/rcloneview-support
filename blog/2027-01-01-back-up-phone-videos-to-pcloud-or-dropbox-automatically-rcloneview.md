@@ -122,7 +122,7 @@ Client work is safer in two accounts. Media Backup has one destination, but a Sy
 4. Set when to run it, turn on **Wi-Fi only**, and name the job.
 5. Use **Preview changes** to see what will be copied, then confirm.
 
-You should now see the job in the **Sync** tab, with each run listed under "Run history". The app has no server in the middle, so the videos pass through your phone's connection on the way. That is why **Wi-Fi only** matters here too.
+You should now see the job in the **Sync** tab, with each run listed under "Run history". The app has no server in the middle, so the videos pass through your phone's connection on the way. That is why **Wi-Fi only** matters here too. On an iPhone, keep the app open during the run: on iOS 26 or later, a run you start in the app can continue after you leave it, but on earlier versions it stops after about 30 seconds.
 
 ## iPhone and Android
 
