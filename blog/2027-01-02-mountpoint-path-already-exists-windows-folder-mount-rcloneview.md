@@ -145,9 +145,9 @@ You should now see the row change to **Mounted**. The other fields are explained
 | Message or symptom | Cause | Fix |
 |---|---|---|
 | `Cannot create WinFsp-FUSE file system: mount point in use` | The same problem, as reported with an [older rclone version](https://forum.rclone.org/t/windows-rclone-mount-refuses-pathname-mount-point-winfsp-issue/15264) | Follow Steps 1 to 4 |
-| `--allow-non-empty flag does nothing on Windows` | The flag was copied from a Linux guide | Remove it. It can't make rclone use an existing folder |
+| `--allow-non-empty flag does nothing on Windows` | The flag was copied from a Linux guide. It is [not supported on Windows](https://rclone.org/commands/rclone_mount/) | Remove it. It can't make rclone use an existing folder |
 | The mount fails although the last folder is gone | The parent folder or its drive is missing | Create the parent, or reconnect the drive |
-| **Sign-in failed** | The remote's password was rejected | Click **Edit Remote**, correct it, then **Retry** |
+| **Sign-in failed** | The password of an SFTP, FTP, WebDAV or SMB remote was rejected | Click **Edit Remote**, correct it, then **Retry** |
 
 ## Prevent it next time
 

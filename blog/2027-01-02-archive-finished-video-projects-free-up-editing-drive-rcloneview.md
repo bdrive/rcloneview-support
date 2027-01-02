@@ -53,7 +53,7 @@ The video is published, the client has signed off, and 400 GB of 4K footage is s
 | Worth knowing | You manage buckets and keys yourself | Each user can upload 750 GB within 24 hours, and a file can be up to 5 TB ([Google](https://support.google.com/a/answer/172541)) |
 | Good fit | A long-term archive you rarely open | Projects you share with a client or co-editor |
 
-A 3 TB backlog therefore needs at least four days to reach Google Drive, whatever your connection.
+A 3 TB backlog therefore uses up four daily upload allowances on Google Drive, whatever your connection.
 
 ## Step 1 — Put the whole project in one folder
 
@@ -152,7 +152,7 @@ Add a line to a spreadsheet or text file with the project name, date, client and
 
 ## Go further
 
-- **Upload a backlog at night.** Use **Save to Jobs** in the Copy window, then set a time with Job Scheduling (PLUS — included in the 14-day free trial). For Google Drive, a daily run also carries a multi-terabyte archive past the daily limit. RcloneView must be running at that hour; see the [scheduling guide](https://rcloneview.com/support/howto/rcloneview-advanced/job-scheduling-and-execution).
+- **Upload a backlog at night.** Use **Save to Jobs** in the Copy window, then set a time with Job Scheduling (PLUS — included in the 14-day free trial). For a multi-terabyte archive on Google Drive, each daily run continues where the limit stopped the last one. RcloneView must be running at that hour; see the [scheduling guide](https://rcloneview.com/support/howto/rcloneview-advanced/job-scheduling-and-execution).
 - **Keep proxies on the drive, but out of the comparison.** Folder Compare with Filter (PLUS) skips folders by rule. Add `Proxies/` and they no longer count as left-only.
 
 ## When it fails
@@ -187,7 +187,7 @@ PLUS features are included in the 14-day free trial. See [pricing](https://rclon
 
 Archive your largest finished project today, then protect the one you are editing now: [back up new footage every night](https://rcloneview.com/support/blog/back-up-youtube-footage-to-backblaze-b2-or-wasabi-on-schedule-rcloneview).
 
-To look up an archived clip from your phone, use RcloneView Mobile. Free lets you browse & transfer across 68 clouds; PLUS adds streaming, sync, photo backup & free up space. See [what the app does](https://rcloneview.com/support/blog/rcloneview-mobile-back-up-stream-sync-phone-own-cloud), or get it from [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753).
+To look up an archived clip from your phone, use RcloneView Mobile: Free lets you browse & transfer across 68 clouds; PLUS adds streaming, sync, photo backup & free up space. See [what the app does](https://rcloneview.com/support/blog/rcloneview-mobile-back-up-stream-sync-phone-own-cloud), or get it from [Google Play](https://play.google.com/store/apps/details?id=com.bdrive.rcloneviewmobile) · [App Store](https://apps.apple.com/app/id6773249753).
 
 **[Download RcloneView](https://rcloneview.com/src/download.html?utm_content=end)** — free on Windows, macOS and Linux.
 
